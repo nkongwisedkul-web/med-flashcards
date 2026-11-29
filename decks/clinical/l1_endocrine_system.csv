@@ -1,0 +1,163 @@
+"front","back","tags","image"
+"A 45-year-old woman's levothyroxine dose was raised from 75 to 100 µg. She asks to recheck TSH next week.
+
+**When should TSH be rechecked, and why?**","**In about 6 weeks**
+T₄ half-life is ~7 days; steady state takes ~5 half-lives (> 1 month).","hormones thyroid",""
+"A 30-year-old man takes liothyronine (T₃) and is told to split it into 2–3 doses a day.
+
+**Why can't he take it once daily like T₄?**","**T₃ half-life is only ~1 day**
+Levels would swing too much; T₄ (~7 days) is stable with once-daily dosing.","hormones thyroid",""
+"A pregnant woman feels well. Total T₄ is high (↑ binding globulin from estrogen); free T₄ and TSH are normal.
+
+**Is she hyperthyroid?**","**No — euthyroid**
+Only the free hormone is active and drives feedback; extra binding protein raises only the total.","hormones thyroid",""
+"Cells treated with cortisol change their protein output only after several hours, and a transcription inhibitor blocks the effect.
+
+**What type of receptor is involved?**","**Intracellular (nuclear) receptor**
+Lipid-soluble steroids cross the membrane and act by changing gene transcription — slow.","receptors",""
+"A drug blocks adenylyl cyclase.
+
+**Which hormone's action is most reduced: TSH, insulin, GH or TRH?**","**TSH**
+TSH uses Gs → cAMP. Insulin = tyrosine kinase, GH = JAK–STAT, TRH = Gq (IP₃/Ca²⁺).","receptors high-yield",""
+"A teenager with acanthosis nigricans has severe hyperglycemia despite very high insulin levels. A mutation is found in the insulin receptor's kinase domain.
+
+**Mechanism of disease, and which receptor type is affected?**","**Hormone resistance (altered tissue response)**
+The insulin receptor is a receptor tyrosine kinase; hormone is high but the cell can't respond.","receptors pancreas",""
+"A 6-year-old has severe short stature with ↑ GH but very low IGF-1. The GH receptor is defective (Laron syndrome).
+
+**Which signaling pathway fails?**","**JAK2 → STAT (cytokine-receptor pathway)**
+GH can't signal the liver, so no IGF-1 is made despite high GH.","receptors growth",""
+"A 16-year-old with a female phenotype and 46,XY karyotype has high testosterone. The androgen receptor binds testosterone but cannot bind DNA.
+
+**Which receptor domain is mutated?**","**C domain — DNA-binding domain (DBD)**
+The ligand-binding E domain works, but the receptor can't attach to the hormone response element.","receptors",""
+"A pancreatic δ-cell tumor causes diabetes, gallstones and steatorrhea.
+
+**How does somatostatin normally suppress insulin within the islet?**","**Paracrine signaling**
+δ-cells release somatostatin that acts on neighboring β-cells (and α-cells) via a Gi receptor (↓ cAMP).","general pancreas",""
+"During labor, contractions get stronger as the baby's head presses on the cervix, until delivery.
+
+**What type of hormonal control is this?**","**Positive feedback (oxytocin)**
+Cervical stretch → brain → more oxytocin → stronger contractions; delivery ends the loop.","regulation high-yield",""
+"A 35-year-old woman with fatigue has a low cortisol drawn at 11 pm in the emergency room.
+
+**Why doesn't this prove adrenal insufficiency?**","**Cortisol is normally lowest near midnight**
+Check an early-morning (≈8 am) cortisol, when levels peak.","regulation adrenal",""
+"A 34-year-old woman with central obesity and purple striae has a high late-night salivary cortisol.
+
+**Why is the late-night sample useful?**","**Loss of the normal midnight low**
+Cushing syndrome removes the circadian nadir; a healthy person's cortisol is lowest at night.","regulation adrenal",""
+"A 28-year-old woman has amenorrhea and milky nipple discharge. Prolactin is high; MRI shows a pituitary microadenoma.
+
+**Diagnosis, and which hypothalamic hormone normally restrains this cell?**","**Prolactinoma; dopamine**
+Lactotrophs are under tonic dopamine inhibition.","pituitary high-yield",""
+"A 30-year-old man starts risperidone and develops galactorrhea and low libido.
+
+**Mechanism?**","**D2 (dopamine) blockade → loss of tonic inhibition → ↑ prolactin**","pituitary",""
+"A 40-year-old woman with untreated primary hypothyroidism has mildly raised prolactin.
+
+**Why?**","**↑ TRH stimulates lactotrophs**
+Low T₄ removes feedback, so TRH rises and also drives prolactin release.","pituitary thyroid",""
+"A 45-year-old man's ring no longer fits. He has a protruding jaw, wide-spaced teeth and carpal tunnel syndrome.
+
+**Diagnosis and best screening test?**","**Acromegaly (GH excess); serum IGF-1**
+IGF-1 is stable through the day and reflects average GH; GH itself is pulsatile.","pituitary growth high-yield",""
+"A 13-year-old boy is 198 cm tall and growing fast; MRI shows a somatotroph adenoma. Growth plates are open.
+
+**Diagnosis?**","**Gigantism**
+GH excess before epiphyseal closure → excessive linear growth (after closure = acromegaly).","pituitary growth",""
+"After a head injury, a 25-year-old man passes 6 L/day of dilute urine and serum Na⁺ is 150.
+
+**Diagnosis and missing hormone?**","**Central diabetes insipidus — ADH deficiency**
+No ADH → kidneys can't concentrate urine → water loss.","pituitary",""
+"A 65-year-old smoker with small-cell lung cancer is euvolemic with Na⁺ 118 and concentrated urine.
+
+**Diagnosis?**","**SIADH**
+Excess ADH → water retention → dilutional hyponatremia.","pituitary",""
+"Two days after total thyroidectomy, a woman has perioral tingling; inflating a BP cuff causes carpal spasm.
+
+**Cause and name of the sign?**","**Hypocalcemia from parathyroid injury; Trousseau's sign**
+Low PTH → low Ca²⁺ → neuromuscular irritability.","calcium high-yield",""
+"The same post-thyroidectomy patient is put on a cardiac monitor.
+
+**Expected ECG change?**","**Prolonged QT interval**
+Low Ca²⁺ lengthens the plateau phase (risk of arrhythmia).","calcium",""
+"A healthy medical student finds that tapping his own cheek makes his lip twitch. His calcium is normal.
+
+**How should this be interpreted?**","**Chvostek's sign is non-specific**
+It is positive in ~25% of normocalcemic people; Trousseau's sign is more specific.","calcium",""
+"A 60-year-old woman has kidney stones, bone pain, constipation and low mood. Ca²⁺ 11.5 mg/dL, ↑ PTH, low phosphate.
+
+**Diagnosis?**","**Primary hyperparathyroidism**
+Stones, bones, moans, groans; PTH raises Ca²⁺ and wastes phosphate in urine.","calcium high-yield",""
+"A 68-year-old man with lung cancer becomes confused over 1 week. Ca²⁺ 15.2 mg/dL.
+
+**Severity and likely cause?**","**Severe hypercalcemia (> 14 mg/dL), likely malignancy**
+Rapid onset and high levels suggest malignancy rather than primary hyperparathyroidism.","calcium",""
+"A man with chronic kidney disease has low calcium despite high PTH.
+
+**Why can't he absorb enough calcium from food?**","**↓ 1α-hydroxylase → ↓ 1,25(OH)₂D**
+The failing kidney can't activate vitamin D, so gut Ca²⁺ absorption falls.","calcium",""
+"A 35-year-old woman has fatigue, BP 86/54, dark skin creases, Na⁺ 128, K⁺ 6.0 and very high ACTH.
+
+**Diagnosis?**","**Primary adrenal insufficiency (Addison)**
+Zona glomerulosa loss → no aldosterone → ↑ K⁺, ↓ Na⁺; ↑ ACTH → hyperpigmentation.","adrenal high-yield",""
+"After pituitary surgery, a 50-year-old man has low cortisol and low ACTH, but normal K⁺ and no hyperpigmentation.
+
+**Why is his potassium normal?**","**Secondary adrenal insufficiency — aldosterone preserved**
+Aldosterone is driven by RAAS (angiotensin II), not ACTH.","adrenal",""
+"A 42-year-old has resistant hypertension, K⁺ 2.9, high aldosterone and suppressed renin.
+
+**Which adrenal zone is overactive?**","**Zona glomerulosa — primary aldosteronism**","adrenal",""
+"A 38-year-old has episodes of headache, sweating and palpitations with BP 220/120.
+
+**Diagnosis and site of origin?**","**Pheochromocytoma — adrenal medulla**
+Excess catecholamines (epinephrine, norepinephrine).","adrenal",""
+"A woman has Cushingoid features; ACTH is high and MRI shows a pituitary adenoma.
+
+**Cushing disease or Cushing syndrome?**","**Cushing disease** (pituitary ACTH source)
+Cushing syndrome = cortisol excess from any cause.","adrenal pituitary",""
+"A 25-year-old bodybuilder injects testosterone. He has small testes and a low sperm count.
+
+**Mechanism?**","**Negative feedback ↓ GnRH → ↓ LH & FSH**
+Low LH → Leydig cells stop; low intratesticular testosterone + low FSH → poor spermatogenesis.","gonad",""
+"After chemotherapy, a man has damaged Sertoli cells. FSH is high but LH is normal.
+
+**Why only FSH?**","**↓ Inhibin**
+Sertoli cells make inhibin, which selectively suppresses FSH.","gonad",""
+"A 12-year-old presents in diabetic ketoacidosis with autoimmune islet destruction.
+
+**Which islet cell is lost, and what share of the islet is it?**","**β-cells (~70% of islet cells)**
+Insulin-producing cells are the majority, so their loss causes absolute insulin deficiency.","pancreas",""
+"A woman with type 2 diabetes on empagliflozin has glucose in her urine.
+
+**Which 'deleterious dozen' defect does the drug target?**","**Kidney ↑ glucose reabsorption (SGLT2)**
+Blocking SGLT2 makes the kidney excrete glucose.","pancreas",""
+"A man on weekly semaglutide reports early fullness and weight loss.
+
+**Which hormone does it mimic and how does it act?**","**GLP-1 (incretin)**
+Glucose-dependent ↑ insulin, ↓ glucagon, slower gastric emptying, satiety.","gut pancreas",""
+"After sleeve gastrectomy, a patient says he is much less hungry.
+
+**Which hormone fell?**","**Ghrelin**
+Made mainly in the stomach; it is the main hunger-promoting gut hormone.","gut",""
+"A 2-year-old has extreme hunger and severe early obesity. Serum leptin is undetectable.
+
+**Role of the missing hormone?**","**Leptin** (from white fat)
+Signals the brain that energy stores are full → ↓ appetite.","gut",""
+"A flight attendant has insomnia after long flights across time zones.
+
+**What normally triggers melatonin release?**","**Darkness**
+Retina → retinohypothalamic tract → SCN → sympathetic → pineal; light inhibits it.","pineal",""
+"A newborn has seizures from hypocalcemia and recurrent infections; chest X-ray shows no thymic shadow (DiGeorge syndrome).
+
+**Which two glands are missing?**","**Parathyroids (→ ↓ PTH, ↓ Ca²⁺) and thymus (→ ↓ T cells)**
+The thymus makes thymosin, thymulin and thymopoietin for T-cell development.","calcium pineal",""
+"A 28-year-old woman has weight loss, heat intolerance, palpitations and bulging eyes. TSH is suppressed.
+
+**Diagnosis, and why is TSH low?**","**Graves disease (hyperthyroidism)**
+High T₄/T₃ give negative feedback to the pituitary.","thyroid",""
+"A 55-year-old woman has cold intolerance, weight gain, constipation, slow pulse and a puffy face. TSH is high.
+
+**Diagnosis, and why is TSH high?**","**Primary hypothyroidism**
+Low T₄ removes negative feedback → pituitary raises TSH.","thyroid",""

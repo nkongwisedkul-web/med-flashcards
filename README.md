@@ -1,11 +1,16 @@
 # 🧠 Med Flashcards
 
-Flashcards for medical school lectures, starting with **L4 Physiology & Functions of the Endocrine System (MD3 2569)**, in two sections:
+Flashcards for medical school lectures:
 
-| Section | Folder | Style | L4 cards |
-| --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 131 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 51 |
+- **L1 Endocrine System** (overview: hormones, receptors, regulation, glands & disorders)
+- **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
+
+Each lecture has two sections:
+
+| Section | Folder | Style | L1 cards | L4 cards |
+| --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 131 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 51 |
 
 The app shows each section as a tab.
 
@@ -40,8 +45,10 @@ Then open `dist/index.html` in your browser.
 Each deck is a CSV file inside a section folder:
 
 ```
-decks/memorize/l4_endocrine.csv     keyword cards
-decks/clinical/l4_endocrine.csv     vignette cards
+decks/memorize/l1_endocrine_system.csv   keyword cards (L1)
+decks/clinical/l1_endocrine_system.csv   vignette cards (L1)
+decks/memorize/l4_endocrine.csv          keyword cards (L4)
+decks/clinical/l4_endocrine.csv          vignette cards (L4)
 ```
 
 ### Option 1: edit the CSV (easiest for many cards)
