@@ -3,16 +3,17 @@
 Flashcards for medical school lectures:
 
 - **L1 Endocrine System** (overview: hormones, receptors, regulation, glands & disorders)
+- **L2 Development & Anatomy of Pituitary and Pineal Glands** (parts, cell types & hormones, blood supply, embryology, congenital anomalies, pineal)
 - **L3 Anatomy of Endocrine System II** (pancreas, adrenal, thyroid, parathyroid, adipose — gross, histology, embryology)
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
 
 Each lecture has up to three sections:
 
-| Section | Folder | Style | L1 cards | L3 cards | L4 cards |
-| --- | --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 173 | 131 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 52 | 51 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 |
+| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards |
+| --- | --- | --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 109 | 173 | 131 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 |
 
 The app shows each section as a tab.
 
@@ -49,6 +50,8 @@ Each deck is a CSV file inside a section folder:
 ```
 decks/memorize/l1_endocrine_system.csv   keyword cards (L1)
 decks/clinical/l1_endocrine_system.csv   vignette cards (L1)
+decks/memorize/l2_pituitary_pineal.csv   keyword cards (L2)
+decks/clinical/l2_pituitary_pineal.csv   vignette cards (L2)
 decks/memorize/l3_endocrine_anatomy.csv  keyword cards (L3)
 decks/clinical/l3_endocrine_anatomy.csv   vignette cards (L3)
 decks/memorize/l4_endocrine.csv          keyword cards (L4)
