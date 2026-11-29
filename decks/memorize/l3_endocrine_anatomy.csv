@@ -2,14 +2,15 @@
 "Pancreas: location (regions)","Posterior abdominal wall, **epigastric + left hypochondriac** regions","pancreas",""
 "Pancreas: 4 parts","**Head (+ uncinate process), neck, body, tail**
 *Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","pancreas","https://upload.wikimedia.org/wikipedia/commons/1/15/Gray1100.png"
-"Structure lying behind the pancreatic neck","**Portal vein** (formed by SMV + splenic vein)","pancreas",""
+"Structure lying behind the pancreatic neck","**Portal vein** (formed by SMV + splenic vein)
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — pancreas dissected: main & accessory ducts, gastroduodenal a. with pancreaticoduodenal branches, inferior pancreaticoduodenal a., uncinate process, portal vein at SMV–splenic junction*","pancreas","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0146.003.L.jpg"
 "Pancreatic part hooking behind the SMV","**Uncinate process**","pancreas",""
 "Main pancreatic duct opens at","**Major duodenal papilla** (with the bile duct)","pancreas",""
 "Pancreas: 2 gland types","**Exocrine** (acinar + ducts → enzymes into ducts)
 **Endocrine** (islets of Langerhans → hormones into blood)","pancreas",""
 "Pancreatic head: arterial supply","**Superior pancreaticoduodenal a.** (from gastroduodenal a.)
 + **inferior pancreaticoduodenal a.** (from SMA)
-*Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","pancreas high-yield","https://upload.wikimedia.org/wikipedia/commons/3/3b/Gray533.png"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — pancreas dissected: main & accessory ducts, gastroduodenal a. with pancreaticoduodenal branches, inferior pancreaticoduodenal a., uncinate process, portal vein at SMV–splenic junction*","pancreas high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0146.003.L.jpg"
 "Pancreatic neck, body, tail: arterial supply","Branches of the **splenic artery**","pancreas",""
 "Pancreas: venous drainage","**Splenic vein** + **superior mesenteric vein** → portal vein","pancreas",""
 "Pancreas: lymphatic drainage","**Pancreaticosplenic** + **hepatic** nodes → **celiac** nodes","pancreas",""
@@ -37,8 +38,10 @@
 "Dorsal pancreatic bud arises from","**Dorsal wall of the duodenum**","pancreas",""
 "Why the ventral bud moves dorsally","Duodenum **rotates right → C-shape**; ventral bud lies below & behind dorsal bud","pancreas",""
 "Ventral & dorsal buds fuse at","**7th week** (in dorsal mesentery)","pancreas",""
-"Main pancreatic duct (Wirsung) is formed from","**Ventral bud duct + distal dorsal bud duct**","pancreas high-yield",""
-"Accessory duct (Santorini) is formed from","**Proximal part of the dorsal bud duct**","pancreas high-yield",""
+"Main pancreatic duct (Wirsung) is formed from","**Ventral bud duct + distal dorsal bud duct**
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — pancreas dissected: main & accessory ducts, gastroduodenal a. with pancreaticoduodenal branches, inferior pancreaticoduodenal a., uncinate process, portal vein at SMV–splenic junction*","pancreas high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0146.003.L.jpg"
+"Accessory duct (Santorini) is formed from","**Proximal part of the dorsal bud duct**
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — pancreas dissected: main & accessory ducts, gastroduodenal a. with pancreaticoduodenal branches, inferior pancreaticoduodenal a., uncinate process, portal vein at SMV–splenic junction*","pancreas high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0146.003.L.jpg"
 "Pancreatic ducts form during","**8th week**","pancreas",""
 "Acinar cells arise from","Cells at the **tips** of the branching epithelium","pancreas",""
 "Islet & duct cells arise from","**Trunk** portion of the epithelium","pancreas",""
@@ -51,21 +54,22 @@
 "Other name for adrenal glands","**Suprarenal glands**","adrenal",""
 "Adrenal size & weight","~**50 × 30 × 10 mm**, ~**5 g**","adrenal",""
 "Right adrenal relations","Below **liver**, **posterior to IVC**, anterior to diaphragm
-*Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal","https://upload.wikimedia.org/wikipedia/commons/d/da/Gray1120.png"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — right suprarenal gland tucked behind the IVC; superior suprarenal aa. from inferior phrenic a., inferior suprarenal a. from renal a.*","adrenal","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0150.002.L.jpg"
 "Left adrenal relations","Medial to **spleen**, superior to splenic vessels, lateral to **aorta**, anterior to diaphragm
 *Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal","https://upload.wikimedia.org/wikipedia/commons/d/da/Gray1120.png"
 "Superior suprarenal a. arises from","**Inferior phrenic artery**
-*Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal high-yield","https://upload.wikimedia.org/wikipedia/commons/6/61/Gray1121.png"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — right suprarenal gland tucked behind the IVC; superior suprarenal aa. from inferior phrenic a., inferior suprarenal a. from renal a.*","adrenal high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0150.002.L.jpg"
 "Middle suprarenal a. arises from","**Abdominal aorta**
-*Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal high-yield","https://upload.wikimedia.org/wikipedia/commons/6/61/Gray1121.png"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — right suprarenal gland windowed: yellow cortex around brown medulla; middle suprarenal a. from aorta, inferior from renal a.*","adrenal high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0150.004.L.jpg"
 "Inferior suprarenal a. arises from","**Renal artery**
-*Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal high-yield","https://upload.wikimedia.org/wikipedia/commons/6/61/Gray1121.png"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — right suprarenal gland windowed: yellow cortex around brown medulla; middle suprarenal a. from aorta, inferior from renal a.*","adrenal high-yield","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0150.004.L.jpg"
 "Right suprarenal vein drains into","**IVC** directly","adrenal high-yield",""
 "Left suprarenal vein drains into","**Left renal vein** (joined by inferior phrenic v.)","adrenal high-yield",""
 "Adrenal lymph drainage","Subcapsular + medullary plexuses → **lumbar (para-aortic) nodes**","adrenal",""
 "Adrenal nerve supply","**Celiac plexus** + **greater, lesser, least splanchnic nn.**","adrenal",""
 "Adrenal cortex: % of gland & product","~**90%** by weight; **steroids**","adrenal",""
-"Adrenal medulla: product","**Catecholamines** (epinephrine, norepinephrine)","adrenal",""
+"Adrenal medulla: product","**Catecholamines** (epinephrine, norepinephrine)
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — right suprarenal gland windowed: yellow cortex around brown medulla; middle suprarenal a. from aorta, inferior from renal a.*","adrenal","https://lane.stanford.edu/elane/public/L254573/medium/AD.B.0150.004.L.jpg"
 "Cortical zones, outside → in","**Glomerulosa → fasciculata → reticularis**
 (""GFR"" = salt, sugar, sex)
 *Image: Gray's Anatomy (1918), public domain, via Wikimedia Commons*","adrenal high-yield","https://upload.wikimedia.org/wikipedia/commons/5/5c/Gray1185.png"
@@ -104,9 +108,10 @@
 "Thyroid: vertebral level","**C5–T1**","thyroid",""
 "Thyroid lobes extend from … to …","Middle of **thyroid cartilage → 5th tracheal ring**","thyroid",""
 "Thyroid isthmus overlies","**2nd–3rd tracheal rings**
-*Image: NCI SEER, public domain, via Wikimedia Commons*","thyroid high-yield","https://upload.wikimedia.org/wikipedia/commons/f/fd/Illu08_thyroid.jpg"
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — thyroid, anterior view: right & left lobes, isthmus, pyramidal lobe, superior & inferior thyroid vessels*","thyroid high-yield","https://lane.stanford.edu/elane/public/L254573/medium/HD.B.0075.002.L.jpg"
 "Thyroid weight & lobe size","~**25 g**; lobes ~5 × 2.5 × 2.5 cm","thyroid",""
-"Pyramidal lobe: frequency & position","~**50%**; from upper isthmus, usually **left** of midline","thyroid",""
+"Pyramidal lobe: frequency & position","~**50%**; from upper isthmus, usually **left** of midline
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — thyroid, anterior view: right & left lobes, isthmus, pyramidal lobe, superior & inferior thyroid vessels*","thyroid","https://lane.stanford.edu/elane/public/L254573/medium/HD.B.0075.002.L.jpg"
 "Superior thyroid a. arises from","**External carotid a.** → anterosuperior gland","thyroid high-yield",""
 "Inferior thyroid a. arises from","**Thyrocervical trunk** (1st part subclavian) → posteroinferior gland","thyroid high-yield",""
 "Thyroid ima artery","~**10%**; from brachiocephalic trunk/aortic arch etc. → supplies **isthmus**","thyroid",""
@@ -153,9 +158,11 @@
 "Parathyroid size & weight","~**6 × 3 × 2 mm**, **30–50 mg**","parathyroid",""
 "Usual number of parathyroids","**4** (95%); ~5% have more","parathyroid",""
 "Superior parathyroid position","Posterolateral superior pole, **~1 cm above RLN–inferior thyroid a. junction**
-*Image: NCI SEER, public domain, via Wikimedia Commons*","parathyroid","https://upload.wikimedia.org/wikipedia/commons/a/a3/Illu_thyroid_parathyroid.jpg"
-"Inferior parathyroid position","Near **inferior pole**, within 1–2 cm of inferior thyroid a. entry","parathyroid",""
-"Main artery of BOTH parathyroids","**Inferior thyroid artery**","parathyroid high-yield",""
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — thyroid & parathyroids, posterior view. Sup. & inf. parathyroids sit on the back of each lobe; inferior thyroid a. sends a branch to the inferior parathyroid*","parathyroid","https://lane.stanford.edu/elane/public/L254573/medium/HD.B.0075.003.L.jpg"
+"Inferior parathyroid position","Near **inferior pole**, within 1–2 cm of inferior thyroid a. entry
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — thyroid & parathyroids, posterior view. Sup. & inf. parathyroids sit on the back of each lobe; inferior thyroid a. sends a branch to the inferior parathyroid*","parathyroid","https://lane.stanford.edu/elane/public/L254573/medium/HD.B.0075.003.L.jpg"
+"Main artery of BOTH parathyroids","**Inferior thyroid artery**
+*Image: Real dissection: David L. Bassett Collection, © Stanford, CC BY-SA 4.0 — thyroid & parathyroids, posterior view. Sup. & inf. parathyroids sit on the back of each lobe; inferior thyroid a. sends a branch to the inferior parathyroid*","parathyroid high-yield","https://lane.stanford.edu/elane/public/L254573/medium/HD.B.0075.003.L.jpg"
 "Parathyroid venous drainage","**Thyroid venous plexus**","parathyroid",""
 "Parathyroid lymph drainage","**Paratracheal + deep cervical** nodes","parathyroid",""
 "Parathyroid nerves","**Cervical sympathetic** ganglia (vasomotor)","parathyroid",""
