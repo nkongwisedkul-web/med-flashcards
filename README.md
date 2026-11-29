@@ -34,6 +34,8 @@ python flashcards.py build
 
 Then open `dist/index.html` in your browser.
 
+Use **Part** to jump to one topic of a lecture (e.g. *Blood supply*, *Pineal*) and **Question** to jump straight to any numbered question in that part. Every card shows its part and number (e.g. *Pineal · Q5*). A card's part is its first tag.
+
 | Key | Action |
 | --- | --- |
 | Space / click | Flip card |

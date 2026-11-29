@@ -49,6 +49,10 @@
   .choice[disabled] { cursor:default; color:var(--ink); }
   .card.mcq { cursor:default; }
   .verdict { font-weight:700; margin-bottom:6px; }
+  .jump { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px; }
+  .jump label { font-size:13px; color:var(--muted); }
+  .jump select { flex:1 1 200px; min-width:0; max-width:100%; }
+  .qbadge { display:inline-block; font-size:12px; font-weight:700; color:#fff; background:var(--accent); border-radius:99px; padding:2px 10px; margin-bottom:10px; align-self:flex-start; }
 </style>
 </head>
 <body>
@@ -66,6 +70,10 @@
 <nav class="tabs" id="tabs"></nav>
 <p class="sec-desc" id="secdesc"></p>
 <main>
+  <div class="jump">
+    <label for="part">Part</label><select id="part"></select>
+    <label for="qnum">Question</label><select id="qnum"></select>
+  </div>
   <div class="meta"><span id="pos"></span><span id="score"></span></div>
   <div class="bar"><div id="progress"></div></div>
   <div id="stage"></div>
@@ -85,6 +93,16 @@ try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} };
 
 const $ = id => document.getElementById(id);
+// Part = first tag of a card; questions are numbered in file order within each deck + part.
+const nice = t => t.replace(/-/g, " ").replace(/^./, ch => ch.toUpperCase());
+const partCount = {};
+CARDS.forEach(c => {
+  c.part = c.deck + "|" + (c.tags[0] || "general");
+  c.partName = nice(c.tags[0] || "general");
+  c.qn = (partCount[c.section + "/" + c.part] = (partCount[c.section + "/" + c.part] || 0) + 1);
+});
+CARDS.forEach(c => { c.qtotal = partCount[c.section + "/" + c.part]; });
+const plain = h => { const d = document.createElement("div"); d.innerHTML = h; return d.textContent.replace(/\s+/g, " ").trim(); };
 let queue = [], i = 0;
 const SECTION_INFO = {
   memorize: ["🔑 Memorization", "See the keyword → recall the answer fast."],
@@ -112,11 +130,32 @@ function fillFilters() {
   const inSec = CARDS.filter(c => c.section === section);
   fillSelect($("deck"), "All decks", [...new Set(inSec.map(c => c.deck))]);
   fillSelect($("tag"), "All tags", [...new Set(inSec.flatMap(c => c.tags))].sort());
+  fillParts();
+}
+function fillParts() {
+  const inDeck = CARDS.filter(c => c.section === section && (!$("deck").value || c.deck === $("deck").value));
+  const parts = [...new Map(inDeck.map(c => [c.part, c])).values()];
+  const many = !$("deck").value && new Set(inDeck.map(c => c.deck)).size > 1;
+  $("part").innerHTML = `<option value="">All parts</option>` + parts.map(c =>
+    `<option value="${c.part}">${many ? c.deck + " · " : ""}${c.partName} (${c.qtotal})</option>`).join("");
+}
+function fillQuestions() {
+  const list = pool();
+  $("qnum").innerHTML = list.map(c => {
+    const t = plain(c.front);
+    return `<option value="${c.id}">${$("part").value ? "" : c.partName + " "}Q${c.qn}: ${t.length > 60 ? t.slice(0, 60) + "…" : t}</option>`;
+  }).join("") || `<option value="">No questions</option>`;
+}
+function jumpTo(id) {
+  let k = queue.findIndex(c => c.id === id);
+  if (k < 0) { $("mode").value = "all"; rebuild(); k = queue.findIndex(c => c.id === id); }
+  if (k >= 0) { i = k; render(); }
 }
 
 function pool() {
   return CARDS.filter(c => c.section === section &&
     (!$("deck").value || c.deck === $("deck").value) &&
+    (!$("part").value || c.part === $("part").value) &&
     (!$("tag").value || c.tags.includes($("tag").value)));
 }
 function rebuild(shuffle = false) {
@@ -124,7 +163,7 @@ function rebuild(shuffle = false) {
   if (shuffle) for (let k = queue.length - 1; k > 0; k--) {
     const j = Math.floor(Math.random() * (k + 1)); [queue[k], queue[j]] = [queue[j], queue[k]];
   }
-  i = 0; render();
+  i = 0; fillQuestions(); render();
 }
 function render() {
   const p = pool(), done = p.filter(c => known[c.id]).length;
@@ -137,18 +176,20 @@ function render() {
     return;
   }
   const c = queue[i];
-  $("pos").textContent = `Card ${i + 1} of ${queue.length} · ${c.deck}`;
-  if (c.choices) return renderMcq(c);
+  $("pos").textContent = `${c.partName} · Q${c.qn} of ${c.qtotal} · ${c.deck}  (card ${i + 1} of ${queue.length})`;
+  if ([...$("qnum").options].some(o => o.value === c.id)) $("qnum").value = c.id;
+  const badge = `<div class="qbadge">${c.partName} · Q${c.qn}</div>`;
+  if (c.choices) return renderMcq(c, badge);
   const vig = c.section === "clinical";
-  $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">
+  $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">${badge}
       <div class="side-label">${vig ? "Clinical vignette" : "Keyword / Question"}</div><div class="front">${c.front}</div>
       <div class="back"><div class="side-label">Answer</div>${c.back}
         ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" title="Tap to enlarge" onclick="event.stopPropagation(); window.open(this.src, '_blank')">` : ""}</div>
       <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
   $("card").onclick = flip;
 }
-function renderMcq(c) {
-  $("stage").innerHTML = `<div class="card vignette mcq" id="card">
+function renderMcq(c, badge) {
+  $("stage").innerHTML = `<div class="card vignette mcq" id="card">${badge}
       <div class="side-label">Multiple choice</div><div class="front">${c.front}</div>
       <div class="choices">${c.choices.map(([k, t]) =>
         `<button class="choice" data-k="${k}"><span class="k">${k}</span><span>${t}</span></button>`).join("")}</div>
@@ -188,7 +229,9 @@ function mark(ok) {
   else move(1);
 }
 
-$("deck").onchange = $("tag").onchange = $("mode").onchange = () => rebuild();
+$("deck").onchange = () => { fillParts(); rebuild(); };
+$("part").onchange = $("tag").onchange = $("mode").onchange = () => rebuild();
+$("qnum").onchange = () => jumpTo($("qnum").value);
 $("shuffle").onclick = () => rebuild(true);
 $("reset").onclick = () => {
   if (!confirm("Reset progress for the cards shown?")) return;
