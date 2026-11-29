@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Flashcard builder — standard library only (Python 3.9+).
+
+Cards live in CSV files under decks/ (one file = one deck). Columns:
+    front, back, tags, image
+  * front / back : text. **bold** and line breaks are supported.
+  * tags         : space-separated, e.g. "thyroid high-yield"
+  * image        : optional path relative to the repo (e.g. images/hpa.png)
+
+Commands
+    python flashcards.py build              # -> dist/index.html + dist/anki/*.txt
+    python flashcards.py add DECK           # add cards interactively
+    python flashcards.py add DECK --front "..." --back "..." --tags "a b"
+    python flashcards.py new DECK           # create an empty deck file
+    python flashcards.py list               # decks, card counts, tags
+    python flashcards.py validate           # check for empty fields, duplicates, missing images
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import csv
+import hashlib
+import html
+import json
+import mimetypes
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DECKS = ROOT / "decks"
+DIST = ROOT / "dist"
+TEMPLATE = ROOT / "template.html"
+FIELDS = ["front", "back", "tags", "image"]
+
+
+# ---------------------------------------------------------------- loading
+def deck_path(name: str) -> Path:
+    name = name[:-4] if name.endswith(".csv") else name
+    if not re.fullmatch(r"[A-Za-z0-9_\-]+", name):
+        sys.exit(f"Deck name '{name}' may only contain letters, digits, _ and -")
+    return DECKS / f"{name}.csv"
+
+
+def read_deck(path: Path) -> list[dict]:
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        reader = csv.DictReader(f)
+        missing = {"front", "back"} - set(reader.fieldnames or [])
+        if missing:
+            sys.exit(f"{path.name}: missing column(s) {', '.join(sorted(missing))}")
+        cards = []
+        for line, row in enumerate(reader, start=2):
+            card = {k: (row.get(k) or "").strip() for k in FIELDS}
+            if not card["front"] and not card["back"]:
+                continue  # skip blank rows
+            card["line"] = line
+            cards.append(card)
+    return cards
+
+
+def load_all() -> dict[str, list[dict]]:
+    if not DECKS.exists():
+        sys.exit("No decks/ folder found.")
+    return {p.stem: read_deck(p) for p in sorted(DECKS.glob("*.csv"))}
+
+
+# ---------------------------------------------------------------- rendering
+def to_html(text: str) -> str:
+    """Escape, then allow **bold**, *italic* and line breaks."""
+    s = html.escape(text)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", s)
+    return s.replace("\n", "<br>")
+
+
+def embed_image(rel: str) -> str:
+    if not rel:
+        return ""
+    p = (ROOT / rel).resolve()
+    if not p.is_file():
+        print(f"  ! image not found: {rel}", file=sys.stderr)
+        return ""
+    mime = mimetypes.guess_type(p.name)[0] or "image/png"
+    return f"data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}"
+
+
+def build() -> None:
+    decks = load_all()
+    DIST.mkdir(exist_ok=True)
+    (DIST / "anki").mkdir(exist_ok=True)
+
+    payload = []
+    for deck, cards in decks.items():
+        for c in cards:
+            payload.append({
+                "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
+                "deck": deck,
+                "front": to_html(c["front"]),
+                "back": to_html(c["back"]),
+                "tags": c["tags"].split(),
+                "image": embed_image(c["image"]),
+            })
+        write_anki(deck, cards)
+
+    page = TEMPLATE.read_text(encoding="utf-8").replace(
+        "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False))
+    (DIST / "index.html").write_text(page, encoding="utf-8")
+    total = sum(len(c) for c in decks.values())
+    print(f"Built {total} cards from {len(decks)} deck(s)")
+    print(f"  -> {DIST / 'index.html'}  (open in any browser)")
+    print(f"  -> {DIST / 'anki'}/*.txt   (Anki: File > Import)")
+
+
+def write_anki(deck: str, cards: list[dict]) -> None:
+    """Tab-separated file that Anki imports directly (Basic note type)."""
+    out = DIST / "anki" / f"{deck}.txt"
+    with out.open("w", encoding="utf-8", newline="") as f:
+        f.write("#separator:tab\n#html:true\n#tags column:3\n")
+        f.write(f"#deck:{deck}\n")
+        for c in cards:
+            back = to_html(c["back"])
+            if c["image"]:
+                back += f'<br><img src="{Path(c["image"]).name}">'
+            tags = " ".join(c["tags"].split() + [deck])
+            row = [to_html(c["front"]), back, tags]
+            f.write("\t".join(x.replace("\t", " ") for x in row) + "\n")
+
+
+# ---------------------------------------------------------------- editing
+def new_deck(name: str) -> None:
+    p = deck_path(name)
+    if p.exists():
+        sys.exit(f"{p.name} already exists")
+    DECKS.mkdir(exist_ok=True)
+    with p.open("w", newline="", encoding="utf-8") as f:
+        csv.writer(f).writerow(FIELDS)
+    print(f"Created decks/{p.name}")
+
+
+def append_cards(name: str, cards: list[dict]) -> None:
+    p = deck_path(name)
+    if not p.exists():
+        new_deck(name)
+    existing = {c["front"].lower() for c in read_deck(p)}
+    with p.open("a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, quoting=csv.QUOTE_ALL)
+        added = 0
+        for c in cards:
+            if c["front"].lower() in existing:
+                print(f"  skipped duplicate: {c['front'][:60]}")
+                continue
+            w.writerow({k: c.get(k, "") for k in FIELDS})
+            existing.add(c["front"].lower())
+            added += 1
+    print(f"Added {added} card(s) to {p.name}")
+
+
+def add(args: argparse.Namespace) -> None:
+    if args.front:
+        if not args.back:
+            sys.exit("--back is required with --front")
+        append_cards(args.deck, [{"front": args.front, "back": args.back,
+                                  "tags": args.tags or "", "image": args.image or ""}])
+        return
+    print(f"Adding to '{args.deck}'. Leave Front empty to finish. Use \\n for a new line.")
+    cards = []
+    while True:
+        front = input("\nFront: ").strip()
+        if not front:
+            break
+        back = input("Back : ").strip()
+        tags = input("Tags (space-separated, optional): ").strip()
+        image = input("Image path (optional): ").strip()
+        cards.append({"front": front.replace("\\n", "\n"), "back": back.replace("\\n", "\n"),
+                      "tags": tags, "image": image})
+    if cards:
+        append_cards(args.deck, cards)
+
+
+# ---------------------------------------------------------------- info
+def list_decks() -> None:
+    for deck, cards in load_all().items():
+        tags: dict[str, int] = {}
+        for c in cards:
+            for t in c["tags"].split():
+                tags[t] = tags.get(t, 0) + 1
+        tag_s = ", ".join(f"{t}({n})" for t, n in sorted(tags.items()))
+        print(f"{deck}: {len(cards)} cards\n  tags: {tag_s or '-'}")
+
+
+def validate() -> int:
+    problems = 0
+    for deck, cards in load_all().items():
+        seen: dict[str, int] = {}
+        for c in cards:
+            where = f"{deck}.csv line {c['line']}"
+            if not c["front"] or not c["back"]:
+                print(f"{where}: empty front or back"); problems += 1
+            key = c["front"].lower()
+            if key in seen:
+                print(f"{where}: duplicate of line {seen[key]}"); problems += 1
+            seen.setdefault(key, c["line"])
+            if c["image"] and not (ROOT / c["image"]).is_file():
+                print(f"{where}: image not found ({c['image']})"); problems += 1
+    print("OK — no problems found" if not problems else f"{problems} problem(s) found")
+    return 1 if problems else 0
+
+
+# ---------------------------------------------------------------- CLI
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Build and edit flashcard decks.")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("build", help="build dist/index.html and Anki files")
+    sub.add_parser("list", help="show decks and tags")
+    sub.add_parser("validate", help="check decks for problems")
+    p_new = sub.add_parser("new", help="create an empty deck")
+    p_new.add_argument("deck")
+    p_add = sub.add_parser("add", help="add cards to a deck")
+    p_add.add_argument("deck")
+    p_add.add_argument("--front"); p_add.add_argument("--back")
+    p_add.add_argument("--tags"); p_add.add_argument("--image")
+    args = ap.parse_args()
+
+    if args.cmd == "build":
+        build()
+    elif args.cmd == "list":
+        list_decks()
+    elif args.cmd == "validate":
+        sys.exit(validate())
+    elif args.cmd == "new":
+        new_deck(args.deck)
+    elif args.cmd == "add":
+        add(args)
+
+
+if __name__ == "__main__":
+    main()

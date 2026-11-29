@@ -1,0 +1,155 @@
+"front","back","tags","image"
+"What is a hormone?","A chemical messenger released in **very small amounts** that binds a **specific receptor** on target cells to produce a response and maintain homeostasis.","general",""
+"What makes an endocrine gland different from an exocrine gland?","Endocrine glands are **ductless** — they secrete into the interstitial fluid → blood → target organs.","general",""
+"3 main functions of the endocrine system?","1. Normal development & growth
+2. Maintain internal **homeostasis**
+3. Onset of **puberty** & adult reproductive function","general",""
+"Peptide hormones: how are they made and stored?","Gene → **preprohormone** → prohormone → hormone; stored in **secretory vesicles**, released by **exocytosis**.","general",""
+"Catecholamines are made from which amino acid?","**Tyrosine** (adrenal medulla, neurons).","general",""
+"Steroid hormones are made from what, and are they stored?","From **cholesterol**; **not stored** — made on demand and diffuse out of the cell.","general",""
+"Where are the receptors for peptide vs steroid hormones?","Peptide → **cell-surface** receptor + 2nd messenger (fast).
+Steroid/thyroid → **intracellular** receptor → gene transcription (slow).","general",""
+"Which peptide hormones travel bound to carrier proteins?","**GH and IGFs** (most other peptides circulate free).","general",""
+"How much steroid/thyroid hormone circulates free?","Usually **<1–10% free**; >90–99% bound to carriers (albumin, SHBG, CBG, TBG). Only the **free** fraction is active.","general",""
+"3 reasons hormones bind transport proteins","1. Prolong circulating **t½**
+2. **Reservoir** buffering acute changes
+3. Stop lipophilic hormones partitioning into nearby cells","general",""
+"Why must insulin be injected but thyroxine can be swallowed?","Insulin is a **peptide** → digested by GI proteases. Thyroid/steroid hormones are lipophilic and **absorbed intact**.","general",""
+"How are steroids cleared?","**Liver**: oxidation → **glucuronide/sulfate** conjugation → water-soluble → urine/bile.","general",""
+"3 ways hormone secretion is controlled","1. **Negative feedback** (set point)
+2. **Neuroendocrine reflex** (sudden burst, e.g. suckling → oxytocin)
+3. **Circadian/diurnal rhythm**","general",""
+"When is cortisol highest and lowest?","Highest **early morning (~8 am)**, lowest around **midnight**.","general",""
+"When is GH secreted most?","In pulses during **deep (slow-wave) sleep**.","general",""
+"Primary vs secondary hypersecretion","**Primary**: the gland itself makes too much.
+**Secondary**: gland is normal but driven by too much **tropic hormone**.","general",""
+"What is hormone resistance?","**Normal (or high) plasma hormone**, but target cells don't respond (e.g. inborn **lack of receptors**).","general",""
+"Lab rule: how do you tell primary from pituitary/hypothalamic disease?","Peripheral hormone and tropic hormone move **opposite** → **primary** (gland). Move the **same direction** → pituitary/hypothalamus.","general high-yield",""
+"Anterior vs posterior pituitary link to hypothalamus","**Anterior** = blood link (portal vessels).
+**Posterior** = neural link (axons from hypothalamus).","pituitary",""
+"Describe the hypothalamic–hypophyseal portal system","Hypothalamic neurons → releasing hormones into **primary capillaries at the median eminence** → **portal veins** → secondary capillaries → anterior pituitary.","pituitary",""
+"Where are ADH and oxytocin synthesized?","In **supraoptic (SON) and paraventricular (PVN) nuclei** of the hypothalamus → down axons → stored/released in the posterior pituitary.","pituitary",""
+"ADH: stimuli and actions","Stimuli: ↑ **plasma osmolarity**, ↓ ECF volume/BP.
+Actions: **conserve water** (↑ permeability of distal & collecting tubules), **arteriolar vasoconstriction**.","pituitary",""
+"Oxytocin: stimuli and actions","Stimuli: birth-canal reflexes, **suckling**.
+Actions: **uterine contraction**, **milk ejection**.","pituitary",""
+"Which anterior pituitary hormone is under tonic inhibition?","**Prolactin**, inhibited by **dopamine (PIH)**.","pituitary",""
+"Pituitary stalk is cut — which hormone rises?","**Prolactin** (loss of dopamine brake). All other anterior hormones fall.","pituitary high-yield",""
+"Name the 5 anterior pituitary cell types and hormones","Somatotroph → **GH**
+Thyrotrope → **TSH**
+Corticotrope → **ACTH**
+Gonadotrope → **FSH, LH**
+Lactotrope → **PRL**","pituitary",""
+"Which pituitary hormones are tropic hormones?","**GH, TSH, ACTH, FSH, LH** (act on other endocrine glands).","pituitary",""
+"Releasing hormones and what they stimulate","**TRH** → TSH (+PRL) · **CRH** → ACTH · **GnRH** → FSH/LH · **GHRH** → GH","pituitary",""
+"Inhibiting hypothalamic hormones","**Somatostatin (GHIH)** → ↓ GH, TSH
+**Dopamine (PIH)** → ↓ PRL","pituitary",""
+"ACTH comes from which precursor?","**POMC** (pro-opiomelanocortin), which also gives **α-MSH**.","pituitary",""
+"ACTH: t½, receptor, action","Circulates unbound, **t½ ≈ 10 min**; binds **MC2R** → ↑ **cortisol** & adrenal androgens.","pituitary",""
+"Why does Addison's disease cause hyperpigmentation?","↓ cortisol → loss of feedback → ↑↑ **POMC** → excess ACTH/**α-MSH** → binds **MC1R** on melanocytes → ↑ melanin.","pituitary high-yield",""
+"Hypercortisolism — does skin darken?","No (when ACTH is not high) — cortisol feedback keeps POMC/ACTH low.","pituitary",""
+"Cortisol feedback acts where?","1. Inhibits **CRH neurons** (hypothalamus)
+2. Decreases **POMC/ACTH** (pituitary)","pituitary",""
+"Main actions of cortisol","↑ **gluconeogenesis**, ↑ **lipolysis**, ↑ protein breakdown, ↓ **inflammatory/immune** response.","pituitary",""
+"TRH and TSH second messengers","**TRH-R → Gq** (Ca²⁺/PKC) · **TSH-R → Gs** (cAMP/PKA)","pituitary",""
+"GnRH pulse frequency rule","**Fast pulses → LH**, **slow pulses → FSH**, **continuous → suppression** of both.","pituitary high-yield",""
+"Clinical use of continuous GnRH agonist","Desensitizes gonadotrophs → ↓ LH/FSH → ↓ sex steroids (prostate cancer, endometriosis, precocious puberty).","pituitary",""
+"Which gonadal hormone selectively inhibits FSH?","**Inhibin**.","pituitary",""
+"Stimuli that increase GH","**Stress, exercise, starvation, hypoglycemia, deep sleep** (+ arginine).","pituitary",""
+"GH signals through which pathway?","**JAK/STAT** → liver makes **IGF-1**.","pituitary",""
+"Direct (metabolic) effects of GH","↓ glucose uptake, ↑ **lipolysis**, ↑ gluconeogenesis → **diabetogenic / anti-insulin**.","pituitary",""
+"IGF-1-mediated effects of GH","↑ protein & DNA synthesis, ↑ cell size & number, **linear growth** (chondrocytes).","pituitary",""
+"GH feedback","IGF-1 ↑ **somatostatin** and ↓ **GHRH**.","pituitary",""
+"Gigantism vs acromegaly","GH excess **before** epiphyseal closure → **gigantism**; **after** → **acromegaly**.","pituitary",""
+"Products of the 3 thyroid components","**Follicular cells** → T4/T3
+**Parafollicular (C) cells** → calcitonin
+**Colloid** → stores **thyroglobulin**","thyroid",""
+"Daily iodine requirement","Adult **150 µg** · children 90–120 µg · pregnant **200 µg**","thyroid",""
+"How does iodide enter the follicular cell?","**NIS** (Na⁺/I⁻ symporter) — **secondary active**, **2 Na⁺ : 1 I⁻**, powered by the Na⁺ gradient of Na⁺/K⁺-ATPase.","thyroid",""
+"Apical iodide channel","**Pendrin** (I⁻/Cl⁻), under TSH control.","thyroid",""
+"The 3 jobs of thyroid peroxidase (TPO)","1. **Oxidation** of I⁻ (with H₂O₂ from dual oxidase)
+2. **Organification** of tyrosines on TG → MIT, DIT
+3. **Coupling** → T3, T4","thyroid high-yield",""
+"Coupling products","MIT + DIT → **T3**
+DIT + DIT → **T4**","thyroid",""
+"How are T4/T3 released?","TSH → **endocytosis** of colloid → **lysosomal proteolysis** of TG → T4 (mostly) & T3 exit (via **MCT8**).","thyroid",""
+"Role of iodotyrosine deiodinase","Removes iodine from free **MIT/DIT** → **recycles iodine**.","thyroid",""
+"Drugs that block TPO","**PTU, methimazole**.","thyroid",""
+"Which thyroid hormone is secreted most and which is active?","Secreted mostly **T4**; **T3 is the active** form.","thyroid",""
+"Free fraction of T4 and T3","T4: **0.02% free** (99.98% bound) · T3: **0.3% free** (99.7% bound). Carriers: TBG > transthyretin > albumin.","thyroid",""
+"Deiodinase D1","T4 → **T3** (outer ring); liver, kidney, thyroid; supplies **basal circulating T3**.","thyroid",""
+"Deiodinase D2","T4 → **T3** (outer ring); **CNS, anterior pituitary, brown fat**; local T3 when T4 low.","thyroid",""
+"Deiodinase D3","T4 → **reverse T3 (inactive)** (inner ring); placenta, brain, skin; ↑ in **hyperthyroidism**.","thyroid high-yield",""
+"How does the pituitary sense T4?","Thyrotrophs use **D2** to convert T4 → T3 locally, which suppresses TSH.","thyroid",""
+"Immediate, intermediate and sustained actions of TSH","Immediate: colloid **pinocytosis**, TG proteolysis, ↑ I⁻ uptake.
+Intermediate: ↑ NIS, TG, TPO synthesis.
+Sustained: **hypertrophy + hyperplasia → goiter**.","thyroid",""
+"What is the Wolff-Chaikoff effect?","High iodide (**>2 mg/day**) **inhibits TPO** → ↓ T3/T4 (protective).","thyroid",""
+"How does the thyroid escape Wolff-Chaikoff?","↓ **NIS expression** → less iodide enters → TPO recovers (days–weeks).","thyroid high-yield",""
+"Why are preterm babies at risk from iodine antiseptics?","Escape from Wolff-Chaikoff matures only at **~36 weeks** gestation.","thyroid",""
+"Mechanism of T3 action","T3 binds nuclear **TR** heterodimer with **RXR** → gene transcription.","thyroid",""
+"How does T3 increase BMR and heat?","↑ **Na⁺/K⁺-ATPase** → ↑ O₂ consumption.","thyroid",""
+"Why do hyperthyroid patients look sympathetic, and what helps quickly?","T3 ↑ **β-adrenergic receptors** → tachycardia, tremor → **β-blocker**.","thyroid",""
+"Effect of thyroid hormone on the developing brain","Essential for neurological development; deficiency → **cretinism** (→ newborn screening).","thyroid",""
+"Why does hypothyroidism cause myxedema?","↓ breakdown of **glycosaminoglycans** & fibronectin → GAGs accumulate → non-pitting edema.","thyroid",""
+"Hashimoto thyroiditis","Most common primary hypothyroidism; **anti-TPO, anti-TG** antibodies; ↓ T4, **↑ TSH**.","thyroid",""
+"Graves disease","**TSH-receptor stimulating antibodies** → ↑ T4/T3, **↓ TSH**; exophthalmos.","thyroid",""
+"Cause of exophthalmos in Graves","Lymphocyte/fibroblast infiltration + **hyaluronate (GAG)** accumulation behind the eye.","thyroid",""
+"↑ TSH and ↑ free T4 — think?","**TSH-secreting pituitary adenoma** (secondary hyperthyroidism).","thyroid high-yield",""
+"Hypo vs hyperthyroid: temperature, weight, GI","Hypo: cold intolerance, weight gain, **constipation**.
+Hyper: heat intolerance, weight loss, **diarrhea**.","thyroid",""
+"Normal plasma calcium and its forms","**8.5–10.2 mg/dL**: **50% ionized (active)**, 45% protein-bound, 5% complexed.","calcium",""
+"Low albumin: what happens to calcium?","Total Ca ↓ but **ionized Ca normal** → no symptoms.","calcium",""
+"Alkalosis and calcium","↑ binding to albumin → ↓ **ionized** Ca²⁺ → tetany.","calcium",""
+"PTH: size, normal level, t½","**84 aa**, 10–55 pg/mL, **t½ ≈ 5–8 min**.","calcium",""
+"How does Ca²⁺ control PTH?","↑ Ca²⁺ activates **CaSR** (GPCR) → **↓ PTH**; ↓ Ca²⁺ → ↑ PTH.","calcium",""
+"Long-term inhibitor of the PTH gene","**Calcitriol** (1,25-(OH)₂D).","calcium",""
+"Actions of PTH on the kidney","↑ **Ca²⁺ reabsorption** (distal), ↑ **phosphate excretion**, ↑ **1α-hydroxylase**.","calcium",""
+"How does PTH activate osteoclasts?","Osteoclasts lack PTH receptors → PTH acts on **osteoblasts** → ↑ **RANKL** → RANK on osteoclast precursors → resorption.","calcium high-yield",""
+"What is OPG?","**Osteoprotegerin** — a decoy receptor that binds RANKL (brake on resorption).","calcium",""
+"Intermittent vs continuous PTH on bone","**Intermittent low-dose** → net bone formation (teriparatide); **continuous high** → resorption.","calcium",""
+"Steps of vitamin D activation","Skin (UV) D3 / diet D2 → **liver 25-hydroxylase** → **kidney 1α-hydroxylase** → **1,25-(OH)₂D (calcitriol)**.","calcium",""
+"What stimulates renal 1α-hydroxylase?","**PTH** and **low phosphate**.","calcium",""
+"Actions of calcitriol","↑ gut Ca²⁺ & Pi absorption, ↑ renal Ca reabsorption, bone remodeling, **↓ PTH synthesis**.","calcium",""
+"Calcitonin","From **C cells**; ↓ Ca²⁺ — only a **minor** role in humans.","calcium",""
+"Primary hyperparathyroidism labs and clue","**Adenoma** → ↑ PTH, **↑ Ca²⁺**, ↓ PO₄; **kidney stones** (hypercalciuria).","calcium",""
+"Secondary hyperparathyroidism","**Chronic renal failure** / low vit D → ↑ PTH, ↓/N Ca²⁺, ↑ PO₄.","calcium",""
+"Hypoparathyroidism: cause and labs","Usually **after thyroidectomy** → ↓ PTH, **↓ Ca²⁺**, ↑ PO₄.","calcium",""
+"Chvostek sign","Tap **facial nerve** in front of the ear → facial muscle twitch (hypocalcemia).","calcium",""
+"Trousseau sign","BP cuff **above systolic for 3 min** → **carpopedal spasm** (hypocalcemia).","calcium",""
+"Islet cell types and hormones","**β** → insulin, C-peptide, amylin
+**α (~20%)** → glucagon
+**δ** → somatostatin
+**F (PP)** → pancreatic polypeptide","pancreas",""
+"Direction of blood flow in an islet","**Center (β) → periphery (α, δ)**.","pancreas",""
+"Insulin synthesis steps","**Preproinsulin** → (ER) proinsulin → (granule) **insulin + C-peptide** in equal amounts.","pancreas",""
+"Why measure C-peptide?","Not cleared by the liver, **t½ ~35 min** (insulin 3–8 min) → index of **endogenous** insulin secretion.","pancreas",""
+"High insulin + low C-peptide = ?","**Exogenous (injected) insulin**.","pancreas high-yield",""
+"Glucose-stimulated insulin secretion — the chain","Glucose → **GLUT2** → **glucokinase** → ↑ ATP/ADP → **K⁺-ATP closes** → depolarization → **Ca²⁺ channels** open → exocytosis.","pancreas high-yield",""
+"β-cell glucose sensor","**Glucokinase**.","pancreas",""
+"Mechanism of sulfonylureas","Close the **K⁺-ATP channel** → insulin release even at low glucose → hypoglycemia risk.","pancreas",""
+"What is the incretin effect?","Oral glucose → **GLP-1** (ileal L cells) → GLP1R → **Gs/cAMP/PKA** → amplifies insulin → more insulin than IV glucose.","pancreas",""
+"Enzyme that degrades GLP-1","**DPP-4** → drugs: DPP-4 inhibitors, DPP-4-resistant GLP-1 analogs.","pancreas",""
+"Stimulators of insulin release","**Glucose**, **arginine, lysine**, parasympathetic **ACh (M3, Gq)**, GLP-1, β₂ (minor).","pancreas",""
+"Inhibitors of insulin release","**NE/Epi via α₂ (Gi, ↓cAMP)** — exercise, hypoglycemia, stress; **somatostatin**.","pancreas",""
+"Biphasic insulin secretion","1st phase = **readily releasable pool (~5%)**, lost early in T2DM.
+2nd phase = **reserve pool (>95%)**.","pancreas",""
+"Insulin receptor structure","**2α + 2β**, disulfide-linked; **β-subunit = tyrosine kinase** → IRS.","pancreas",""
+"Two arms of insulin signaling","**PI3K → Akt** = metabolic (GLUT4, glycogen, lipid, protein)
+**Ras/MAPK** = mitogenic (growth)","pancreas",""
+"Which GLUT is insulin-sensitive and where?","**GLUT4** — skeletal muscle & adipocytes.","pancreas",""
+"GLUT2 location and role","**β-cells, liver**, gut, kidney — low affinity, insulin-independent, glucose sensor.","pancreas",""
+"How does insulin increase liver glucose uptake without GLUT4?","↑ **glucokinase** traps glucose as G6P.","pancreas",""
+"Insulin effects in liver","↑ glycogen synthesis, glycolysis, lipogenesis, protein synthesis.
+↓ G6Pase, gluconeogenesis, FA oxidation, ketogenesis.","pancreas",""
+"Insulin effects in adipose tissue","↑ GLUT4 uptake, TAG storage, **LPL**; ↓ **hormone-sensitive lipase**.","pancreas",""
+"Glucagon: precursor processing","Proglucagon: **α-cell (PC2) → glucagon**; **L-cell (PC1/3) → GLP-1, GLP-2**.","pancreas",""
+"Glucagon signaling","**Gs → adenylyl cyclase → cAMP → PKA** in **liver** → ↑ glycogenolysis, ↑ gluconeogenesis.","pancreas",""
+"Which tissue has no glucagon receptor?","**Skeletal muscle**.","pancreas high-yield",""
+"Why does a protein meal raise glucagon?","Amino acids stimulate insulin; glucagon rises too to **prevent hypoglycemia**.","pancreas",""
+"Low insulin:glucagon ratio leads to?","Glycogenolysis, gluconeogenesis, lipolysis → β-oxidation → **ketone bodies**.","pancreas",""
+"Somatostatin (pancreatic)","**δ-cells**, 14 aa; paracrine **inhibition of insulin, glucagon, PP**.","pancreas",""
+"Type 1 vs type 2 diabetes","T1: **autoimmune β-cell destruction**, young, **ketoacidosis**.
+T2: **insulin resistance** → compensatory ↑ insulin → β-cell exhaustion; obese adults.","pancreas",""
+"Why polyuria in diabetes?","Glucose exceeds renal reabsorption → glucosuria → **osmotic diuresis** → polyuria → polydipsia.","pancreas",""
+"Features of DKA","↓ pH, **Kussmaul breathing**, acetone breath, ketonuria, loss of Na⁺/K⁺, dehydration, coma.","pancreas",""
