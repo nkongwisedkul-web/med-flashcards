@@ -10,6 +10,7 @@ Any new folder you create becomes a new section. Columns:
   * front / back : text. **bold** and line breaks are supported.
   * tags         : space-separated, e.g. "thyroid high-yield"
   * image        : optional path relative to the repo (e.g. images/hpa.png)
+                   or an https:// URL (e.g. a Wikimedia Commons file)
 
 Commands
     python flashcards.py build              # -> dist/index.html + dist/anki/*.txt
@@ -90,9 +91,15 @@ def to_html(text: str) -> str:
     return s.replace("\n", "<br>")
 
 
+def is_url(rel: str) -> bool:
+    return rel.startswith(("https://", "http://"))
+
+
 def embed_image(rel: str) -> str:
     if not rel:
         return ""
+    if is_url(rel):
+        return rel  # remote image (e.g. Wikimedia Commons), loaded by the browser
     p = (ROOT / rel).resolve()
     if not p.is_file():
         print(f"  ! image not found: {rel}", file=sys.stderr)
@@ -138,7 +145,8 @@ def write_anki(deck: str, cards: list[dict]) -> None:
         for c in cards:
             back = to_html(c["back"])
             if c["image"]:
-                back += f'<br><img src="{Path(c["image"]).name}">'
+                src = c["image"] if is_url(c["image"]) else Path(c["image"]).name
+                back += f'<br><img src="{src}">'
             tags = " ".join(c["tags"].split() + deck.split("/"))
             row = [to_html(c["front"]), back, tags]
             f.write("\t".join(x.replace("\t", " ") for x in row) + "\n")
@@ -218,7 +226,7 @@ def validate() -> int:
             if key in seen:
                 print(f"{where}: duplicate of line {seen[key]}"); problems += 1
             seen.setdefault(key, c["line"])
-            if c["image"] and not (ROOT / c["image"]).is_file():
+            if c["image"] and not is_url(c["image"]) and not (ROOT / c["image"]).is_file():
                 print(f"{where}: image not found ({c['image']})"); problems += 1
     print("OK — no problems found" if not problems else f"{problems} problem(s) found")
     return 1 if problems else 0

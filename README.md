@@ -3,14 +3,15 @@
 Flashcards for medical school lectures:
 
 - **L1 Endocrine System** (overview: hormones, receptors, regulation, glands & disorders)
+- **L3 Anatomy of Endocrine System II** (pancreas, adrenal, thyroid, parathyroid, adipose — gross, histology, embryology)
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
 
 Each lecture has two sections:
 
-| Section | Folder | Style | L1 cards | L4 cards |
-| --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 131 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 51 |
+| Section | Folder | Style | L1 cards | L3 cards | L4 cards |
+| --- | --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 173 | 131 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 52 | 51 |
 
 The app shows each section as a tab.
 
@@ -47,6 +48,8 @@ Each deck is a CSV file inside a section folder:
 ```
 decks/memorize/l1_endocrine_system.csv   keyword cards (L1)
 decks/clinical/l1_endocrine_system.csv   vignette cards (L1)
+decks/memorize/l3_endocrine_anatomy.csv  keyword cards (L3)
+decks/clinical/l3_endocrine_anatomy.csv   vignette cards (L3)
 decks/memorize/l4_endocrine.csv          keyword cards (L4)
 decks/clinical/l4_endocrine.csv          vignette cards (L4)
 ```
@@ -64,7 +67,7 @@ Open the file in Excel or Google Sheets and add rows:
 - **Clinical**: put the vignette and a bolded question on the front, and the answer plus one or two lines of reasoning on the back.
 - `**bold**` and `*italic*` work, and a new line inside a cell becomes a line break.
 - `tags` are optional and separated by spaces. You can filter by tag in the app.
-- `image` is optional. Put the picture in `images/` and write `images/your_picture.png`.
+- `image` is optional. Put the picture in `images/` and write `images/your_picture.png`, or paste an `https://` link to a freely licensed picture (e.g. Wikimedia Commons). Linked pictures load when you're online; credit the author in the back text.
 
 Save as **CSV (UTF-8)**, then run `python flashcards.py build` again.
 

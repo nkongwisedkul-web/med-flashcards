@@ -132,7 +132,7 @@ function render() {
   $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">
       <div class="side-label">${vig ? "Clinical vignette" : "Keyword / Question"}</div><div class="front">${c.front}</div>
       <div class="back"><div class="side-label">Answer</div>${c.back}
-        ${c.image ? `<img src="${c.image}" alt="">` : ""}</div>
+        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</div>
       <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
   $("card").onclick = flip;
 }
