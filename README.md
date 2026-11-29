@@ -1,6 +1,13 @@
 # 🧠 Med Flashcards
 
-Flashcards for medical school lectures, starting with **L4 Physiology & Functions of the Endocrine System (MD3 2569)** — 122 cards.
+Flashcards for medical school lectures, starting with **L4 Physiology & Functions of the Endocrine System (MD3 2569)**, in two sections:
+
+| Section | Folder | Style | L4 cards |
+| --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 131 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 51 |
+
+The app shows each section as a tab.
 
 You write cards in simple **CSV files** (editable in Excel, Google Sheets, Numbers or any text editor). One Python script turns them into:
 
@@ -30,41 +37,47 @@ Then open `dist/index.html` in your browser.
 
 ## Adding more flashcards later
 
+Each deck is a CSV file inside a section folder:
+
+```
+decks/memorize/l4_endocrine.csv     keyword cards
+decks/clinical/l4_endocrine.csv     vignette cards
+```
+
 ### Option 1: edit the CSV (easiest for many cards)
 
-Open `decks/l4_endocrine_physiology.csv` in Excel or Google Sheets and add rows:
+Open the file in Excel or Google Sheets and add rows:
 
 | front | back | tags | image |
 | --- | --- | --- | --- |
-| What does D3 make? | **Reverse T3** (inactive) | thyroid high-yield | |
+| ↑ TSH + ↑ free T4 | **TSH-secreting pituitary adenoma** | thyroid high-yield | |
+| A 52-year-old man is thyrotoxic with ↑ TSH… **Diagnosis?** | **TSH adenoma**<br>Feedback can't suppress TSH. | thyroid | |
 
-- `front`: the question. `back`: the answer.
-- `**bold**` and `*italic*` work. A new line inside the cell becomes a line break.
-- `tags`: optional, separated by spaces (e.g. `thyroid high-yield`). You can filter by tag in the app.
-- `image`: optional. Put the picture in `images/` and write `images/your_picture.png`.
+- **Memorization**: put the keyword or trigger on the front and a short answer on the back.
+- **Clinical**: put the vignette and a bolded question on the front, and the answer plus one or two lines of reasoning on the back.
+- `**bold**` and `*italic*` work, and a new line inside a cell becomes a line break.
+- `tags` are optional and separated by spaces. You can filter by tag in the app.
+- `image` is optional. Put the picture in `images/` and write `images/your_picture.png`.
 
 Save as **CSV (UTF-8)**, then run `python flashcards.py build` again.
 
 ### Option 2: from the command line
 
 ```bash
-# one card
-python flashcards.py add l4_endocrine_physiology --front "Main inhibitor of prolactin?" --back "**Dopamine**" --tags "pituitary"
-
-# several cards, prompted one by one (empty Front to stop)
-python flashcards.py add l4_endocrine_physiology
+python flashcards.py add memorize/l4_endocrine --front "Selectively inhibits FSH" --back "**Inhibin**" --tags "pituitary"
+python flashcards.py add clinical/l4_endocrine        # prompts card by card; empty Front to stop
 ```
 
 Cards whose question already exists are skipped automatically.
 
-### Option 3: a new lecture = a new deck
+### Option 3: a new lecture
 
 ```bash
-python flashcards.py new l5_adrenal
-python flashcards.py add l5_adrenal
+python flashcards.py new memorize/l5_adrenal
+python flashcards.py new clinical/l5_adrenal
 ```
 
-Every `.csv` file in `decks/` becomes its own deck, and the app has a deck selector.
+New decks show up in the app's deck selector. If you create a new folder (e.g. `decks/pharm/`), it becomes a new section tab.
 
 ### Useful commands
 
@@ -97,8 +110,8 @@ python flashcards.py validate   # finds empty cards, duplicates, missing images
 ## Import into Anki
 
 1. Run `python flashcards.py build`.
-2. In Anki: **File → Import** → choose `dist/anki/l4_endocrine_physiology.txt`.
-3. The file already sets the separator, HTML, tags and deck name, so just click **Import**.
+2. In Anki: **File → Import** → choose `dist/anki/memorize__l4_endocrine.txt` and/or `dist/anki/clinical__l4_endocrine.txt`.
+3. The file already sets the separator, HTML, tags and deck name (`memorize::l4_endocrine`, `clinical::l4_endocrine`), so just click **Import**.
 4. For cards with images, copy the picture files into Anki's `collection.media` folder.
 
 ---
@@ -106,7 +119,8 @@ python flashcards.py validate   # finds empty cards, duplicates, missing images
 ## Project layout
 
 ```
-decks/                 your cards (one CSV per deck)
+decks/memorize/        keyword → answer cards (one CSV per deck)
+decks/clinical/        USMLE-style vignette cards
 images/                optional pictures used by cards
 flashcards.py          build / add / new / list / validate
 template.html          design of the study app

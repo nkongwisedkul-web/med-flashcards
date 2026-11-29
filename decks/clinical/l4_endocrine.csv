@@ -1,0 +1,205 @@
+"front","back","tags","image"
+"A 14-year-old with new type 1 diabetes asks why he cannot take insulin as a tablet.
+
+**Why must insulin be injected?**","**Insulin is a peptide**
+Gastric and pancreatic proteases digest it. Steroid and thyroid hormones are lipophilic and survive oral dosing.","general",""
+"A 30-year-old woman with an asthma flare takes oral prednisolone; her wheeze improves only after 6–8 h.
+
+**Why is the onset slow?**","**Intracellular receptor → gene transcription**
+New proteins must be made before the effect appears.","general",""
+"A 32-year-old woman on an estrogen pill has high total T4, normal free T4 and normal TSH. She feels well.
+
+**What explains the labs?**","**↑ TBG (estrogen ↑ hepatic synthesis)**
+More hormone is bound; the free (active) fraction and TSH are normal → euthyroid.","general",""
+"An intern draws cortisol at 23:00 in a tired patient; it is low.
+
+**Is this adrenal insufficiency?**","**Not necessarily — circadian nadir**
+Cortisol is lowest near midnight. Repeat at ~8 am.","general",""
+"A child has signs of hormone deficiency, but the hormone level is high; target cells lack its receptor.
+
+**Classify the disorder.**","**Hormone resistance**
+Normal/high hormone + target cells that don't respond.","general",""
+"A 9-year-old girl: short stature, short 4th metacarpals, ↓ Ca²⁺, ↑ PO₄, ↑↑ PTH; normal kidneys and vitamin D.
+
+**What is the mechanism?**","**PTH resistance (pseudohypoparathyroidism)**
+PTH is present but kidney and bone don't respond.","general",""
+"A 38-year-old woman has central obesity, purple striae and hypertension. MRI: corticotroph adenoma.
+
+**Hormone pattern and classification?**","**↑ ACTH, ↑ cortisol = secondary hypersecretion**
+A normal adrenal is driven by excess tropic hormone.","pituitary",""
+"A 40-year-old woman: fatigue, BP 88/56, salt craving, dark palmar creases and gums. Low 8 am cortisol, ↑↑ ACTH.
+
+**Why is her skin dark?**","**Addison → ↑ POMC → ACTH/α-MSH on MC1R**
+Loss of cortisol feedback raises POMC; high ACTH stimulates melanocytes.","pituitary",""
+"A 58-year-old man stops prednisolone (30 mg for 8 months) abruptly. Four days later: BP 84/50, glucose 52, no hyperpigmentation.
+
+**What happened to his HPA axis?**","**Suppressed CRH/ACTH → adrenal atrophy**
+Exogenous steroid fed back on the axis; ACTH is low, so no dark skin.","pituitary",""
+"A 22-year-old's head injury transects the pituitary stalk.
+
+**Which anterior pituitary hormone rises?**","**Prolactin**
+Dopamine (tonic inhibitor) can no longer reach the lactotrophs.","pituitary",""
+"A 30-year-old woman: amenorrhea, galactorrhea. MRI: 2.5-cm non-functioning macroadenoma compressing the stalk; prolactin moderately ↑.
+
+**Mechanism of hyperprolactinemia?**","**Stalk effect — ↓ dopamine delivery**
+The tumor itself is non-functioning; the portal dopamine supply is cut.","pituitary",""
+"A 68-year-old man with prostate cancer gets a continuous long-acting GnRH agonist; testosterone falls to castrate levels.
+
+**Why?**","**Continuous GnRH desensitizes gonadotrophs → ↓ LH/FSH**
+GnRH must be pulsatile to stimulate.","pituitary",""
+"A 26-year-old runner with hypothalamic amenorrhea gets GnRH from a pump every 90 min.
+
+**Why pulses rather than a continuous infusion?**","**Pulses stimulate; continuous suppresses LH/FSH**
+Fast pulses favour LH, slow pulses favour FSH.","pituitary",""
+"After transsphenoidal surgery removing the posterior lobe, a man has dilute polyuria for 2 weeks, which then resolves.
+
+**Why does ADH recover?**","**ADH is made in SON/PVN neurons**
+The posterior pituitary only stores it; the cut axons in the stalk still release it.","pituitary",""
+"A breastfeeding mother's milk sprays out within a minute of suckling.
+
+**Which hormone is responsible?**","**Oxytocin (posterior pituitary)**
+Neuroendocrine reflex → myoepithelial contraction. Prolactin makes milk; it doesn't eject it.","pituitary",""
+"A 45-year-old man with enlarged hands, coarse face and new impaired glucose tolerance. GH-secreting adenoma.
+
+**Why is glucose high?**","**GH is anti-insulin (direct effect)**
+↓ glucose uptake, ↑ lipolysis, ↑ gluconeogenesis → acromegaly.","pituitary",""
+"A short 7-year-old has a low single GH level drawn at 2 pm.
+
+**Why is this unreliable?**","**GH is pulsatile, peaking in deep sleep**
+Use stimulation tests (insulin-induced hypoglycemia, arginine) or IGF-1.","pituitary",""
+"A 35-year-old woman from a mountain village without iodized salt has a diffuse goiter; free T4 low-normal.
+
+**Mechanism of the goiter?**","**↓ iodide → ↓ T4 → ↑ TSH → hypertrophy + hyperplasia**
+Loss of negative feedback.","thyroid",""
+"A 48-year-old woman: tired, cold, weight gain, constipation, firm goiter; ↑ TSH, ↓ free T4, anti-TPO and anti-TG positive.
+
+**Diagnosis?**","**Hashimoto thyroiditis**
+Primary hypothyroidism: hormone and TSH move in opposite directions.","thyroid",""
+"A 27-year-old woman: weight loss, heat intolerance, tremor, proptosis, diffuse goiter.
+
+**Expected labs?**","**↓ TSH, ↑ free T4, TSH-receptor stimulating Ab = Graves**
+Eye findings: retro-orbital lymphocytes + hyaluronate (GAG).","thyroid",""
+"A 52-year-old man is thyrotoxic: ↑ free T4 and ↑ TSH; pituitary mass.
+
+**Diagnosis?**","**TSH-secreting pituitary adenoma**
+Secondary hyperthyroidism — feedback can't suppress TSH.","thyroid",""
+"A 31-year-old woman had massive postpartum hemorrhage with pituitary infarction; now tired and cold.
+
+**Expected thyroid labs?**","**↓ TSH, ↓ free T4 (secondary hypothyroidism)**
+Sheehan syndrome. Dose levothyroxine by free T4, not TSH.","thyroid",""
+"A 30-week preterm baby cleaned with povidone-iodine has ↑ TSH and ↓ T4.
+
+**Why?**","**Can't escape the Wolff-Chaikoff effect (<36 wk)**
+Excess iodide keeps TPO inhibited; escape needs ↓ NIS, which is immature.","thyroid",""
+"A man on amiodarone (iodine-rich) for 6 months develops hypothyroidism.
+
+**Mechanism?**","**Failure to escape Wolff-Chaikoff → persistent TPO inhibition**
+Normally NIS is down-regulated within days.","thyroid",""
+"A woman with Graves disease starts methimazole.
+
+**Which steps are blocked?**","**TPO: oxidation, organification, coupling**
+Trapping (NIS) and release (proteolysis) are not affected.","thyroid",""
+"A thyrotoxic man has HR 128/min and tremor; propranolol helps within hours.
+
+**Why does a β-blocker help?**","**T3 ↑ β-adrenergic receptors**
+Blocks the exaggerated sympathetic effects while antithyroid drugs take weeks.","thyroid",""
+"A 3-week-old infant: prolonged jaundice, big tongue, umbilical hernia, hypotonia; very high TSH.
+
+**Why treat immediately?**","**Prevent irreversible intellectual disability (cretinism)**
+T3 is essential for brain development.","thyroid",""
+"A woman with untreated hypothyroidism has a puffy face and non-pitting leg swelling.
+
+**Mechanism?**","**Myxedema — glycosaminoglycan accumulation**
+T3 normally drives GAG breakdown.","thyroid",""
+"A woman with untreated hyperthyroidism has a high reverse T3.
+
+**Which enzyme is up-regulated?**","**Type 3 deiodinase (inner ring)**
+Converts T4 → inactive rT3 to limit hormone action.","thyroid",""
+"After total thyroidectomy a woman is euthyroid on T4 (levothyroxine) alone.
+
+**What supplies her active T3?**","**D1 and D2 deiodinases (outer ring)**
+Tissues convert T4 to T3; the pituitary uses D2 to sense T4.","thyroid",""
+"A cirrhotic man: albumin 2.0 g/dL, total Ca 7.6 mg/dL, no tingling or tetany.
+
+**Why no symptoms?**","**Ionized Ca²⁺ is normal**
+Only the albumin-bound fraction fell.","calcium",""
+"A 24-year-old woman hyperventilates during a panic attack: perioral numbness, carpopedal spasm, pH 7.55, normal total Ca.
+
+**Mechanism?**","**Alkalosis → ↑ albumin binding → ↓ ionized Ca²⁺**
+Total calcium is unchanged.","calcium",""
+"Two days after total thyroidectomy: perioral tingling, positive Chvostek and Trousseau signs.
+
+**Expected labs?**","**↓ PTH, ↓ Ca²⁺, ↑ PO₄ (hypoparathyroidism)**
+Low ionized Ca²⁺ → nerve hyperexcitability.","calcium",""
+"A 55-year-old woman: recurrent kidney stones, constipation; ↑ Ca, ↓ PO₄, ↑ PTH, one enlarged gland.
+
+**Diagnosis?**","**Primary hyperparathyroidism (adenoma)**
+Hypercalciuria → stones.","calcium",""
+"A man with CKD: ↑ PTH, low-normal Ca, ↑ PO₄.
+
+**Mechanism?**","**Secondary hyperPTH: ↓ 1α-hydroxylase + PO₄ retention → ↓ Ca²⁺**
+Later the glands become resistant to feedback.","calcium",""
+"A housebound 78-year-old woman: low 25-OH vitamin D, low-normal Ca, low PO₄, high PTH.
+
+**Why is phosphate low?**","**↑ PTH → phosphaturia + ↓ gut absorption**
+Secondary hyperPTH from vitamin D deficiency.","calcium",""
+"A postmenopausal woman takes denosumab (anti-RANKL).
+
+**How does it reduce bone resorption?**","**Blocks RANKL → RANK on osteoclast precursors**
+PTH acts on osteoblasts → RANKL; osteoclasts have no PTH receptor.","calcium",""
+"A patient with parathyroid hyperplasia receives a calcimimetic that sensitizes the CaSR.
+
+**Effect on PTH?**","**↓ PTH**
+The drug mimics high Ca²⁺ on the CaSR.","calcium",""
+"A nurse without diabetes: glucose 38 mg/dL, very high insulin, very low C-peptide.
+
+**Cause?**","**Exogenous insulin injection**
+Endogenous secretion releases C-peptide 1:1.","pancreas",""
+"A 44-year-old woman has fasting hypoglycemia with ↑ insulin, ↑ C-peptide and a negative sulfonylurea screen.
+
+**Diagnosis?**","**Insulinoma**
+Autonomous β-cell tumor.","pancreas",""
+"A 70-year-old on glibenclamide skips lunch and becomes sweaty and confused.
+
+**Mechanism?**","**Sulfonylurea closes K⁺-ATP → insulin regardless of glucose**
+Hypoglycemia.","pancreas",""
+"A 3-month-old has hyperglycemia from an activating mutation that keeps the β-cell K⁺-ATP channel open.
+
+**Best drug?**","**Sulfonylurea**
+Closes the channel → depolarization → insulin release.","pancreas",""
+"The same glucose rise gives much more insulin after oral glucose than after IV glucose.
+
+**Why?**","**Incretin effect — GLP-1 from L cells**
+GLP-1 → Gs/cAMP amplifies release; DPP-4 degrades it.","pancreas",""
+"A healthy runner's insulin falls during a 90-min run while glucose stays normal.
+
+**What suppresses insulin?**","**NE/Epi on β-cell α₂ receptors (Gi, ↓ cAMP)**
+This lets the liver release glucose.","pancreas",""
+"An obese man with T2DM starts exercising; muscle glucose uptake rises although insulin falls.
+
+**Mechanism?**","**Contraction-induced GLUT4 translocation (insulin-independent)**
+Exercise ↓ insulin resistance.","pancreas",""
+"A T1DM woman unconscious with glucose 35 mg/dL wakes after IM glucagon.
+
+**How did glucose rise?**","**Hepatic Gs → cAMP → PKA → glycogenolysis**
+Skeletal muscle has no glucagon receptor.","pancreas",""
+"A 16-year-old with T1DM stopped insulin: abdominal pain, deep fast breathing, fruity breath, pH 7.12.
+
+**Mechanism?**","**↓ insulin:glucagon → lipolysis → hepatic β-oxidation → ketones (DKA)**
+Glucagon ↓ malonyl-CoA → CPT-1 open.","pancreas",""
+"A man with new diabetes reports large urine volumes and constant thirst.
+
+**Mechanism of polyuria?**","**Glucosuria → osmotic diuresis**
+Water loss → polydipsia.","pancreas",""
+"A man with new diabetes, gallstones and steatorrhea has a pancreatic tumor; insulin and glucagon are both low.
+
+**Which hormone is in excess?**","**Somatostatin (δ-cell tumor)**
+Inhibits insulin, glucagon, gallbladder and exocrine secretion.","pancreas",""
+"An obese 45-year-old with a family history of diabetes: normal fasting glucose, insulin 3× normal.
+
+**What stage is this?**","**Compensated insulin resistance**
+Next: IGT → β-cell exhaustion → T2DM.","pancreas",""
+"Early type 2 diabetes is studied with a glucose clamp.
+
+**Which secretory defect appears first?**","**Loss of first-phase insulin release**
+From the readily releasable pool (~5% of granules).","pancreas",""

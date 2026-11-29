@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Flashcard builder — standard library only (Python 3.9+).
 
-Cards live in CSV files under decks/ (one file = one deck). Columns:
+Cards live in CSV files under decks/<section>/ (one file = one deck).
+Sections (folders) shown as tabs in the app, e.g.
+    decks/memorize/   keyword → answer cards ("if you see X, think Y")
+    decks/clinical/   USMLE-style vignettes
+Any new folder you create becomes a new section. Columns:
     front, back, tags, image
   * front / back : text. **bold** and line breaks are supported.
   * tags         : space-separated, e.g. "thyroid high-yield"
@@ -9,9 +13,9 @@ Cards live in CSV files under decks/ (one file = one deck). Columns:
 
 Commands
     python flashcards.py build              # -> dist/index.html + dist/anki/*.txt
-    python flashcards.py add DECK           # add cards interactively
-    python flashcards.py add DECK --front "..." --back "..." --tags "a b"
-    python flashcards.py new DECK           # create an empty deck file
+    python flashcards.py add SECTION/DECK   # add cards interactively
+    python flashcards.py add memorize/l4_endocrine --front "..." --back "..." --tags "a b"
+    python flashcards.py new clinical/l5_adrenal   # create an empty deck file
     python flashcards.py list               # decks, card counts, tags
     python flashcards.py validate           # check for empty fields, duplicates, missing images
 """
@@ -37,10 +41,21 @@ FIELDS = ["front", "back", "tags", "image"]
 
 # ---------------------------------------------------------------- loading
 def deck_path(name: str) -> Path:
+    """'memorize/l4_endocrine' -> decks/memorize/l4_endocrine.csv"""
     name = name[:-4] if name.endswith(".csv") else name
-    if not re.fullmatch(r"[A-Za-z0-9_\-]+", name):
-        sys.exit(f"Deck name '{name}' may only contain letters, digits, _ and -")
-    return DECKS / f"{name}.csv"
+    name = name.replace("\\", "/").removeprefix("decks/")
+    parts = name.split("/")
+    if len(parts) > 2 or not all(re.fullmatch(r"[A-Za-z0-9_\-]+", p) for p in parts):
+        sys.exit(f"Deck '{name}' must look like SECTION/DECK using letters, digits, _ and -")
+    return DECKS.joinpath(*parts[:-1], f"{parts[-1]}.csv")
+
+
+def deck_id(path: Path) -> str:
+    return path.relative_to(DECKS).with_suffix("").as_posix()
+
+
+def section_of(deck: str) -> str:
+    return deck.split("/")[0] if "/" in deck else "general"
 
 
 def read_deck(path: Path) -> list[dict]:
@@ -62,7 +77,8 @@ def read_deck(path: Path) -> list[dict]:
 def load_all() -> dict[str, list[dict]]:
     if not DECKS.exists():
         sys.exit("No decks/ folder found.")
-    return {p.stem: read_deck(p) for p in sorted(DECKS.glob("*.csv"))}
+    files = sorted(DECKS.glob("*.csv")) + sorted(DECKS.glob("*/*.csv"))
+    return {deck_id(p): read_deck(p) for p in files}
 
 
 # ---------------------------------------------------------------- rendering
@@ -95,7 +111,8 @@ def build() -> None:
         for c in cards:
             payload.append({
                 "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
-                "deck": deck,
+                "deck": deck.split("/")[-1],
+                "section": section_of(deck),
                 "front": to_html(c["front"]),
                 "back": to_html(c["back"]),
                 "tags": c["tags"].split(),
@@ -114,15 +131,15 @@ def build() -> None:
 
 def write_anki(deck: str, cards: list[dict]) -> None:
     """Tab-separated file that Anki imports directly (Basic note type)."""
-    out = DIST / "anki" / f"{deck}.txt"
+    out = DIST / "anki" / f"{deck.replace('/', '__')}.txt"
     with out.open("w", encoding="utf-8", newline="") as f:
         f.write("#separator:tab\n#html:true\n#tags column:3\n")
-        f.write(f"#deck:{deck}\n")
+        f.write(f"#deck:{deck.replace('/', '::')}\n")
         for c in cards:
             back = to_html(c["back"])
             if c["image"]:
                 back += f'<br><img src="{Path(c["image"]).name}">'
-            tags = " ".join(c["tags"].split() + [deck])
+            tags = " ".join(c["tags"].split() + deck.split("/"))
             row = [to_html(c["front"]), back, tags]
             f.write("\t".join(x.replace("\t", " ") for x in row) + "\n")
 
@@ -132,10 +149,10 @@ def new_deck(name: str) -> None:
     p = deck_path(name)
     if p.exists():
         sys.exit(f"{p.name} already exists")
-    DECKS.mkdir(exist_ok=True)
+    p.parent.mkdir(parents=True, exist_ok=True)
     with p.open("w", newline="", encoding="utf-8") as f:
         csv.writer(f).writerow(FIELDS)
-    print(f"Created decks/{p.name}")
+    print(f"Created decks/{deck_id(p)}.csv")
 
 
 def append_cards(name: str, cards: list[dict]) -> None:
@@ -153,7 +170,7 @@ def append_cards(name: str, cards: list[dict]) -> None:
             w.writerow({k: c.get(k, "") for k in FIELDS})
             existing.add(c["front"].lower())
             added += 1
-    print(f"Added {added} card(s) to {p.name}")
+    print(f"Added {added} card(s) to {deck_id(p)}")
 
 
 def add(args: argparse.Namespace) -> None:
@@ -194,7 +211,7 @@ def validate() -> int:
     for deck, cards in load_all().items():
         seen: dict[str, int] = {}
         for c in cards:
-            where = f"{deck}.csv line {c['line']}"
+            where = f"decks/{deck}.csv line {c['line']}"
             if not c["front"] or not c["back"]:
                 print(f"{where}: empty front or back"); problems += 1
             key = c["front"].lower()

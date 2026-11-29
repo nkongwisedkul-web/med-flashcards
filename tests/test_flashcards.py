@@ -21,21 +21,27 @@ class FlashcardTests(unittest.TestCase):
         self.assertEqual(fc.to_html("<b> **x**\ny"), "&lt;b&gt; <b>x</b><br>y")
 
     def test_add_skips_duplicates(self):
-        fc.append_cards("demo", [{"front": "Q", "back": "A"}])
-        fc.append_cards("demo", [{"front": "q", "back": "other"}])
-        self.assertEqual(len(fc.read_deck(fc.deck_path("demo"))), 1)
+        fc.append_cards("memorize/demo", [{"front": "Q", "back": "A"}])
+        fc.append_cards("memorize/demo", [{"front": "q", "back": "other"}])
+        self.assertEqual(len(fc.read_deck(fc.deck_path("memorize/demo"))), 1)
 
     def test_build_writes_site_and_anki(self):
-        fc.append_cards("demo", [{"front": "Q", "back": "A, with comma", "tags": "t"}])
+        fc.append_cards("clinical/demo", [{"front": "Q", "back": "A, with comma", "tags": "t"}])
         fc.build()
         page = (fc.DIST / "index.html").read_text(encoding="utf-8")
         self.assertIn("A, with comma", page)
-        lines = (fc.DIST / "anki" / "demo.txt").read_text(encoding="utf-8").splitlines()
-        self.assertEqual(lines[-1].split("\t"), ["Q", "A, with comma", "t demo"])
+        self.assertIn('"section": "clinical"', page)
+        text = (fc.DIST / "anki" / "clinical__demo.txt").read_text(encoding="utf-8")
+        self.assertIn("#deck:clinical::demo", text)
+        self.assertEqual(text.splitlines()[-1].split("\t"), ["Q", "A, with comma", "t clinical demo"])
+
+    def test_deck_path_rejects_bad_names(self):
+        with self.assertRaises(SystemExit):
+            fc.deck_path("../evil")
 
     def test_real_decks_are_valid(self):
         real = Path(__file__).resolve().parents[1] / "decks"
-        for path in real.glob("*.csv"):
+        for path in real.glob("**/*.csv"):
             with path.open(encoding="utf-8") as f:
                 rows = list(csv.DictReader(f))
             self.assertTrue(rows, path.name)
