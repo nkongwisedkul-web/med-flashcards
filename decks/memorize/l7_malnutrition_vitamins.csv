@@ -1,0 +1,103 @@
+"front","back","tags","image"
+"Nutrition screening: when + 3 tools","Within **24 h of admission** → picks who needs full assessment
+**MST** (Malnutrition Screening Tool), **MNA-SF** (Mini Nutritional Assessment–Short Form), **PNST** (Pediatric)","assessment",""
+"Dietary history: 3 methods","**24-h recall** → quick snapshot
+**3- or 7-day food diary** → more accurate
+**Food frequency questionnaire** → research
+Always ask **supplements + herbal** intake","assessment",""
+"Physical sign → think","**Temporal wasting** → protein-energy deficiency
+**Brittle hair, dry skin** → micronutrient deficiency
+**Angular stomatitis** → vitamin B deficiency
+**Bilateral leg oedema** → protein deficiency","assessment high-yield","images/l7/slide_07.jpg"
+"Wasting vs stunting","**Wasting** = low **weight-for-height** (or BMI) Z-score → acute
+**Stunting** = low **height-for-age** Z-score → chronic
+MUAC useful in young children & critically ill; measure at **≥2 timepoints**","assessment high-yield","images/l7/slide_08.jpg"
+"Biochemical assessment: 3 pitfalls","**Albumin / prealbumin** unreliable with inflammation/illness (check **CRP**)
+Severe malnutrition → check **glucose + electrolytes** (Na, K, Mg, P)
+Order micronutrients **selectively**, not a broad routine panel","assessment high-yield","images/l7/slide_09.jpg"
+"Malnutrition: definition + primary vs secondary PEM","Deficiency, **excess** or imbalance of energy/protein/nutrients that harms function
+**Primary** = poor intake (poverty, old age, alcohol, psychiatric/eating disorders, restrictive diets, neglect)
+**Secondary** = malabsorption, gastroenteritis, ↑ requirements (chronic infection, malignancy, AIDS)","malnutrition","images/l7/slide_11.jpg"
+"Severe acute malnutrition (6–59 mo): what defines it","Severe **WHZ**, OR severe **MUAC**, OR **bilateral pitting nutritional oedema**
+Oedema = SAM **regardless of anthropometry**; **one** severe criterion is enough
+< 6 months → separate pathway","malnutrition high-yield","images/l7/slide_13.jpg"
+"Marasmus vs kwashiorkor: core mechanism","**Marasmus** = starvation; fat stores exhausted, **no systemic inflammation**; gradual
+**Kwashiorkor** = insufficient protein/nutrition with adequate calories during **stress** (sepsis, trauma, acute illness); subacute","malnutrition high-yield","images/l7/slide_14.jpg"
+"Marasmus: picture","**No oedema**; loss of fat & muscle; **monkey facies**; **starved but alert**
+Dry wrinkled skin, **lanugo** hair, purpura
+**Bradycardia, hypotension, hypothermia**; infections less frequent","malnutrition high-yield","images/l7/slide_15.jpg"
+"Kwashiorkor: picture","**Bilateral oedema** (→ anasarca); may **look well-nourished**; **apathetic**
+**Flaky paint dermatosis**, dyschromia, ulcers
+Sparse dry **reddish hair + flag sign**
+**Hepatomegaly** (steatosis), diarrhea, **frequent infections**","malnutrition high-yield","images/l7/slide_15.jpg"
+"Severe malnutrition: organ effects","**Gut**: villous blunting, dysbiosis → malabsorption, **bacterial translocation**
+**Liver**: steatosis, ↓ glucose & protein synthesis
+**Pancreas**: atrophy → poor fat digestion, glucose dysregulation
+**Brain**: altered serotonin → lethargy, irritability
+**Heart**: muscle atrophy","malnutrition","images/l7/slide_16.jpg"
+"Moderate acute malnutrition: management","**Supplementary feeding** (RUSF / fortified foods) + **nutrition counselling** + **growth monitoring**","management","images/l7/slide_18.jpg"
+"SAM: inpatient vs outpatient","**Inpatient (complicated)**: medical complications, **poor appetite**, or **age < 6 mo**
+**Outpatient (uncomplicated)**: no complications + **passes appetite test** → RUTF, weekly follow-up, infection prevention","management high-yield","images/l7/slide_19.jpg"
+"SAM inpatient: 3 phases","**Stabilization** → **F-75**; prevent hypoglycemia, treat infection, correct electrolytes
+**Transition** → **F-100 or RUTF**
+**Rehabilitation** → catch-up growth + micronutrients","management high-yield","images/l7/slide_19.jpg"
+"SAM: when to exit treatment","WHZ **and** MUAC recovered on **2 consecutive** assessments + **no oedema** on 2 consecutive assessments
+**Not** weight gain alone","management","images/l7/slide_19.jpg"
+"Refeeding syndrome: mechanism + what falls","Feeding → **↑ insulin** → electrolytes shift **into cells**
+**↓ PO₄, ↓ K, ↓ Mg**
+**↑ thiamine demand** (cofactor of pyruvate dehydrogenase)","refeeding high-yield","images/l7/slide_20.jpg"
+"Refeeding syndrome: complications + prevention","**Arrhythmia, respiratory weakness, neurological dysfunction**
+Baseline electrolytes → **thiamine** before feeding → advance **slowly** → monitor electrolytes & fluids","refeeding high-yield","images/l7/slide_20.jpg"
+"Vitamin A deficiency","Skin: **phrynoderma** (follicular keratotic plugs, extensors/buttocks), xerosis, fragile hair
+Eye: **night blindness** → xerophthalmia → **Bitot spots** → **keratomalacia**
+Risk: fat malabsorption, liver disease / alcohol","fat-soluble high-yield","images/l7/slide_22.jpg"
+"Vitamin D deficiency","No skin signs; **muscle weakness**, **rickets** (child) / **osteomalacia** (adult)
+Test **25(OH)D**; **no routine screening** in healthy adults
+Risk: little sun, malabsorption, **bariatric surgery**, **phenytoin / phenobarbital**
+Treat with vitamin D **+ calcium**","fat-soluble high-yield","images/l7/slide_23.jpg"
+"Vitamin E deficiency","No skin signs; **neuro**: ophthalmoplegia, ptosis, **ataxia, areflexia**, weakness + **pigmentary retinopathy**
+Risk: fat malabsorption, liver disease","fat-soluble","images/l7/slide_24.jpg"
+"Vitamin K deficiency","**Petechiae, purpura, ecchymoses, mucosal bleeding**; **↑ PT/INR**
+K1 = diet, K2 = gut bacteria
+Risk: fat malabsorption, **warfarin**, **orlistat**
+Emergency → IV/SC vit K ± **FFP**","fat-soluble high-yield","images/l7/slide_25.jpg"
+"Vitamin C deficiency (scurvy)","**Spongy bleeding gums**, petechiae, **corkscrew hairs + perifollicular hemorrhage**, follicular hyperkeratosis
+Children: **subperiosteal hemorrhage → pseudoparalysis**; arthralgia, joint swelling
+Risk: poor intake, **renal replacement therapy**","water-soluble high-yield","images/l7/slide_26.jpg"
+"Vitamin B1 (thiamine) deficiency","**Beriberi** (wet = heart/oedema, dry = neuropathy)
+**Wernicke**: ophthalmoplegia/nystagmus, ataxia, confusion
+Test: whole-blood **TDP**
+Risk: **alcohol**, dialysis/diuretics, **refeeding**
+Treat **IV first**, then oral","water-soluble high-yield","images/l7/slide_27.jpg"
+"Vitamin B2 (riboflavin) deficiency","Angular cheilitis, glossitis, seb-derm-like lesions
+**Eyes**: conjunctivitis, keratitis, **photophobia**, iris pigment clumping
+Anemia (marrow hypoplasia)
+Risk: alcohol, **strict vegan**, malabsorption","water-soluble","images/l7/slide_28.jpg"
+"Vitamin B3 (niacin) deficiency = pellagra","**Dermatitis, diarrhea, dementia (→ death)**
+Photodistributed **shellac-like** rash, **Casal necklace**, painful palm/sole fissures
+Risk: alcohol, malabsorption, **carcinoid syndrome**, **isoniazid**
+Treat with **nicotinamide**","water-soluble high-yield","images/l7/slide_29.jpg"
+"Vitamin B6 (pyridoxine) deficiency","Periorificial seb-derm-like rash, cheilitis, glossitis, intertrigo
+**Neuropathy, confusion, seizures**; **sideroblastic anemia**
+Risk: alcohol, malabsorption, **isoniazid** (give B6 with TB treatment)
+Seizures → **IV** pyridoxine","water-soluble high-yield","images/l7/slide_30.jpg"
+"Vitamin B12 deficiency","**Hyperpigmentation** (flexures, dorsal hands/feet), painful red **glossitis**, alopecia areata
+**Megaloblastic anemia** + **neuropathy, ataxia**
+Labs: **↑ MMA + ↑ homocysteine** (folate def → only homocysteine ↑)
+Risk: **metformin, PPI**, gastrectomy/bariatric, vegetarian
+Oral or IM by cause","water-soluble high-yield","images/l7/slide_31.jpg"
+"Angular cheilitis / glossitis → which deficiencies?","**B2, B3, B6, B12** (also B1) and **zinc**","water-soluble high-yield","images/l7/slide_32.jpg"
+"Zinc deficiency","**Acrodermatitis**: erosive scale-crusts at **perioral, acral, anogenital** sites; alopecia, paronychia
+Triad (not always): **diarrhea + dermatitis + depression**
+Labs: ↓ serum zinc + **↓ alkaline phosphatase** (zinc-dependent)","trace-elements high-yield","images/l7/slide_34.jpg"
+"Copper deficiency","**Hypopigmented skin & hair**
+**Hypochromic microcytic anemia + neutropenia**, failure to thrive
+**Myeloneuropathy**
+Labs: ↓ copper + **↓ ceruloplasmin**; treat copper histidine","trace-elements high-yield","images/l7/slide_35.jpg"
+"Vitamin toxicity: signature signs","**A**: cheilitis, xerosis, alopecia, **pseudotumor cerebri**, hepatitis
+**E**: **bleeding** (blocks vit K, ↓ platelet aggregation)
+**C**: **oxalate kidney stones**, diarrhea
+**B3**: **flushing**, acanthosis nigricans, hepatitis
+**B6**: photosensitivity, **peripheral neuropathy**","toxicity high-yield","images/l7/slide_36.jpg"
+"Peripheral neuropathy → nutritional causes","Deficiency: **B1, B3, B6, B12, E, copper**
+Excess: **B6**","toxicity high-yield","images/l7/slide_38.jpg"
