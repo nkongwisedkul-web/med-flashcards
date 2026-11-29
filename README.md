@@ -15,7 +15,9 @@ Each lecture has up to three sections:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 72 | 32 |
 | 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 44 | 41 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 | 30 | 30 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 + 50 | 30 | 30 |
+
+L4 also has a second MCQ deck, `decks/mcq/l4_endocrine_50_clinical.csv`: the full 50-question clinical exam (Q1–15 pituitary, Q16–35 thyroid/Ca²⁺, Q36–50 pancreas), numbered as in the PDF.
 
 The app shows each section as a tab.
 

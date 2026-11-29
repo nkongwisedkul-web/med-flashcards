@@ -1,0 +1,351 @@
+front,back,tags,image
+"A 14-year-old boy newly diagnosed with type 1 diabetes asks why he cannot simply swallow an insulin tablet each morning instead of injecting. Which property of insulin best explains why oral insulin is ineffective?
+A. It is highly lipophilic and dissolves into enterocyte membranes
+B. It is a peptide hormone that is digested by gastrointestinal proteases
+C. It circulates bound to carrier proteins that cannot be absorbed
+D. It acts on an intracellular receptor that the gut destroys
+E. It is conjugated to glucuronide during first pass through the liver","**B. It is a peptide hormone that is digested by gastrointestinal proteases**
+*Peptide digested in the GI tract.* Insulin is a protein/peptide hormone made from a preprohormone and stored in vesicles. Taken orally, it is broken down by gastric and pancreatic proteases like any dietary protein, so it must be injected. Steroids and thyroid hormones are the classes that survive oral dosing. A is wrong because peptides are hydrophilic. C is wrong because insulin circulates mostly free. D is wrong because insulin uses a surface (tyrosine kinase) receptor. E describes steroid clearance, not insulin.",50-clinical-mcqs general-pituitary,
+"A 30-year-old woman with an asthma flare starts oral prednisolone (a synthetic glucocorticoid). Her wheeze improves only after 6–8 hours, much slower than her inhaled salbutamol. Which mechanism best explains the slow onset of the steroid?
+A. It is stored in secretory vesicles and released slowly by exocytosis
+B. It must first be cleaved from a large prohormone
+C. It activates a membrane G-protein receptor that needs a second messenger
+D. It binds an intracellular receptor and acts by changing gene transcription
+E. It is mostly free in plasma and is rapidly cleared by the kidney","**D. It binds an intracellular receptor and acts by changing gene transcription**
+*Intracellular receptor → gene transcription.* Steroids are lipophilic, cross the membrane and bind cytosolic/nuclear receptors. The hormone–receptor complex changes transcription, so new proteins must be made before the effect appears (hours). A and B describe peptide hormones. C describes fast hydrophilic messengers. E is wrong: steroids are mostly bound (<10% free) and have a longer half-life.",50-clinical-mcqs general-pituitary,
+"A 26-year-old woman is found to have a high total T4 on routine testing. Free T4 and TSH are normal and she has no symptoms. Her physician explains that only part of the measured hormone affects her tissues. Which statement best explains why she is clinically euthyroid?
+A. Only the small free (unbound) fraction of T4 is biologically active
+B. Bound T4 is the form that enters cells and binds nuclear receptors
+C. Thyroid hormone binding proteins are produced by the thyroid itself
+D. High binding protein shortens the half-life of T4
+E. Bound T4 is filtered and lost in the urine","**A. Only the small free (unbound) fraction of T4 is biologically active**
+*Only free hormone is active.* T4 is ~99.98% bound to carriers (TBG > transthyretin > albumin). Only the free fraction enters cells, acts and gives feedback. The bound pool is a reservoir, so a rise in binding protein raises total T4 while free T4 and TSH stay normal. B reverses the free-hormone concept. C is wrong (binding proteins come from the liver). D is wrong: binding prolongs half-life. E is wrong: binding prevents urinary loss.",50-clinical-mcqs general-pituitary,
+"An intern draws a serum cortisol at 23:00 from a patient being evaluated for fatigue. The value is low, and the intern worries about adrenal insufficiency. What is the most appropriate interpretation?
+A. Cortisol is secreted at a constant rate, so any low value confirms insufficiency
+B. Cortisol peaks during deep sleep, so the night level should be the highest
+C. Cortisol has a circadian rhythm with its lowest level near midnight; repeat around 08:00
+D. Cortisol follows melatonin, so the sample should be taken in darkness
+E. Cortisol rises after meals, so a fasting sample is needed","**C. Cortisol has a circadian rhythm with its lowest level near midnight; repeat around 08:00**
+*Circadian rhythm; sample at ~08:00.* ACTH and cortisol peak on waking (early morning) and are lowest around midnight. A late-night low value is normal and cannot diagnose insufficiency. The lecture's exam point: always state the time of a cortisol sample. B describes GH (deep-sleep pulses), D melatonin (darkness). A and E are not how cortisol is regulated.",50-clinical-mcqs general-pituitary,
+"A 7-year-old boy is short for his age. A single growth hormone (GH) level drawn in clinic at 14:00 is low. Why is this single daytime value an unreliable basis for diagnosing GH deficiency?
+A. GH is mostly bound to IGF-1 and cannot be measured
+B. GH has a half-life of several days and changes slowly
+C. GH is secreted only during exercise
+D. GH secretion is suppressed by daytime somatostatin from the pancreas
+E. GH is secreted in pulses, with the largest pulses during deep sleep","**E. GH is secreted in pulses, with the largest pulses during deep sleep**
+*Pulsatile GH, peaks in deep sleep.* GH is released in bursts, with the largest pulses during slow-wave sleep. Between pulses it may be undetectable even in healthy children, so a random daytime value is unreliable; stimulation tests or IGF-1 are used. A is wrong: GH is not carried by IGF-1. B is wrong: GH has a short half-life. C and D are not correct physiology.",50-clinical-mcqs general-pituitary,
+"A 38-year-old woman has central obesity, purple striae and hypertension. MRI shows a corticotroph adenoma of the anterior pituitary. Which hormone pattern and classification fit best?
+A. ↑ ACTH, ↓ cortisol — primary hyposecretion
+B. ↑ ACTH, ↑ cortisol — secondary hypersecretion
+C. ↓ ACTH, ↑ cortisol — secondary hypersecretion
+D. ↓ ACTH, ↑ cortisol — primary hypersecretion
+E. Normal ACTH, normal cortisol — hormone resistance","**B. ↑ ACTH, ↑ cortisol — secondary hypersecretion**
+*↑ ACTH, ↑ cortisol = secondary hypersecretion.* The adrenal gland is normal but is driven by excess tropic hormone (ACTH) from the pituitary tumor. Primary hypersecretion would be an adrenal tumor making cortisol autonomously (↑ cortisol with ↓ ACTH, option D). A is adrenal failure. C is an impossible combination for a pituitary source. E describes resistance.",50-clinical-mcqs general-pituitary,
+"A child has clinical features of deficiency of a hormone, yet the plasma level of that hormone is normal to high. Genetic testing reveals an inherited absence of the hormone's receptor on target cells. This disorder is best classified as:
+A. Primary hypersecretion
+B. Secondary hypersecretion
+C. Hyposecretion due to gland destruction
+D. Hormone resistance
+E. Secondary hyposecretion","**D. Hormone resistance**
+*Hormone resistance.* The lecture defines resistance as normal plasma hormone with target cells that fail to respond, e.g. inborn lack of receptors. Hyposecretion (C, E) means low hormone. Hypersecretion (A, B) means too much hormone with an exaggerated effect.",50-clinical-mcqs general-pituitary,
+"A 22-year-old man has a severe head injury that transects the pituitary stalk. Over the next weeks, levels of ACTH, TSH, LH, FSH and GH fall. Which anterior pituitary hormone is most likely to rise?
+A. Prolactin
+B. Growth hormone
+C. Thyroid-stimulating hormone
+D. Luteinizing hormone
+E. Adrenocorticotropic hormone","**A. Prolactin**
+*Prolactin.* Anterior pituitary hormones depend on hypothalamic releasing hormones carried in portal blood. Cutting the stalk removes these, so most hormones fall. Prolactin is the only one under tonic inhibition (dopamine/PIH), so losing the hypothalamic signal releases the brake and PRL rises.",50-clinical-mcqs general-pituitary,
+"An 80-year-old woman with poor fluid intake has a high plasma osmolarity. Her urine becomes concentrated because of antidiuretic hormone (ADH). Where are the cell bodies that synthesize the ADH she releases?
+A. Somatotrophs of the anterior pituitary
+B. Pituicytes of the posterior pituitary
+C. Supraoptic and paraventricular nuclei of the hypothalamus
+D. Median eminence capillaries
+E. Corticotrophs of the anterior pituitary","**C. Supraoptic and paraventricular nuclei of the hypothalamus**
+*Supraoptic and paraventricular nuclei.* The posterior pituitary is a neural link. ADH and oxytocin are synthesized in magnocellular neurons of the SON and PVN, carried down axons, stored and released from terminals in the posterior pituitary. Pituicytes (B) are support cells that make no hormone. Anterior pituitary cells (A, E) make other hormones. The median eminence (D) is where releasing hormones enter portal capillaries.",50-clinical-mcqs general-pituitary,
+"A breastfeeding mother notices milk spraying from both breasts within a minute of her baby starting to suckle. Which hormone, released by a neuroendocrine reflex, causes this response?
+A. Prolactin from lactotrophs
+B. Vasopressin from the posterior pituitary
+C. Estrogen from the ovary
+D. Growth hormone from somatotrophs
+E. Oxytocin from the posterior pituitary","**E. Oxytocin from the posterior pituitary**
+*Oxytocin.* Suckling triggers a neuroendocrine reflex; oxytocin from the posterior pituitary contracts myoepithelial cells to eject milk. Prolactin (A) drives milk production, not ejection. Vasopressin (B) conserves water. C and D are not involved in the letdown reflex.",50-clinical-mcqs general-pituitary,
+"A 40-year-old woman has fatigue, weight loss, low blood pressure and darkening of her skin creases and gums. Serum cortisol is low after autoimmune destruction of both adrenal cortices. What is the most direct cause of her skin darkening?
+A. Low cortisol directly stimulates melanocytes
+B. Loss of cortisol negative feedback ↑ POMC, producing excess ACTH and α-MSH
+C. High aldosterone stimulates melanin production
+D. Excess dopamine from the hypothalamus darkens the skin
+E. Low ACTH removes inhibition of melanocytes","**B. Loss of cortisol negative feedback ↑ POMC, producing excess ACTH and α-MSH**
+*Loss of feedback → ↑ POMC → ACTH + α-MSH.* Low cortisol removes negative feedback at the hypothalamus and pituitary. CRH and POMC rise; POMC is cleaved into ACTH and α-MSH. Very high ACTH/α-MSH stimulates melanocytes (MC1R), causing hyperpigmentation. A and E reverse cause and effect. C is wrong: aldosterone falls in adrenal failure. D: dopamine inhibits prolactin, not skin pigment.",50-clinical-mcqs general-pituitary,
+"Two patients have low cortisol. Patient X has autoimmune adrenalitis; patient Y has a non-functioning pituitary macroadenoma that has destroyed the corticotrophs. Which finding is expected in patient Y but NOT in patient X?
+A. Hyperpigmentation of the skin
+B. Elevated plasma ACTH
+C. Loss of negative feedback on the adrenal
+D. Absence of hyperpigmentation with low ACTH
+E. High POMC expression in the pituitary","**D. Absence of hyperpigmentation with low ACTH**
+*No hyperpigmentation, low ACTH.* Patient Y has secondary adrenal insufficiency: the pituitary cannot make ACTH, so cortisol is low and ACTH is low. Without excess ACTH/α-MSH the skin does not darken. Patient X (primary) has high ACTH and hyperpigmentation (A, B, E). Both have a defect in the axis, so C does not distinguish them.",50-clinical-mcqs general-pituitary,
+"A 68-year-old man with metastatic prostate cancer receives a long-acting GnRH agonist given continuously. After an initial flare, his serum testosterone falls to castrate levels. What explains the fall?
+A. Continuous (non-pulsatile) GnRH suppresses LH and FSH release
+B. GnRH directly inhibits Leydig cells in the testis
+C. GnRH agonists block the androgen receptor
+D. Fast GnRH pulses favour FSH over LH
+E. GnRH stimulates inhibin, which blocks LH","**A. Continuous (non-pulsatile) GnRH suppresses LH and FSH release**
+*Continuous GnRH suppresses LH/FSH.* GnRH must be pulsatile to stimulate gonadotrophs. Continuous exposure desensitizes them, so LH falls and testosterone production by Leydig cells drops. This is the basis of GnRH-agonist therapy. D is reversed: fast pulses favour LH, slow pulses FSH. Inhibin (E) selectively inhibits FSH. B and C are not GnRH actions.",50-clinical-mcqs general-pituitary,
+"A 45-year-old man has coarse facial features, enlarged hands and newly impaired glucose tolerance. A GH-secreting pituitary adenoma is found. Which direct action of GH best explains his hyperglycemia?
+A. GH stimulates insulin secretion from β-cells
+B. GH increases GLUT4 in skeletal muscle
+C. GH decreases glucose uptake and increases lipolysis and gluconeogenesis (anti-insulin)
+D. GH converts T4 to T3 in the liver
+E. GH inhibits glucagon secretion","**C. GH decreases glucose uptake and increases lipolysis and gluconeogenesis (anti-insulin)**
+*Direct anti-insulin (diabetogenic) effects of GH.* Direct GH actions reduce glucose uptake, increase lipolysis and increase gluconeogenesis — the fasting (metabolic) arm. Chronic excess in acromegaly causes impaired glucose tolerance or diabetes. A, B and E would lower glucose. D is a deiodinase action.",50-clinical-mcqs general-pituitary,
+"To test GH reserve in a short child, the endocrinologist uses a stimulus known to provoke GH release. Which stimulus will most reliably increase GH secretion?
+A. An oral glucose load
+B. An infusion of IGF-1
+C. An infusion of somatostatin
+D. Prolonged sleep deprivation
+E. Insulin-induced hypoglycemia","**E. Insulin-induced hypoglycemia**
+*Insulin-induced hypoglycemia.* Hypoglycemia, stress, exercise, starvation and deep sleep all stimulate GH. Insulin-induced hypoglycemia is a classic provocative test. Hyperglycemia (A), IGF-1 (B, negative feedback) and somatostatin (C) suppress GH. Sleep deprivation (D) removes the deep-sleep pulses.",50-clinical-mcqs general-pituitary,
+"A 35-year-old woman from a remote mountain village with no iodized salt has a diffusely enlarged, non-tender thyroid. Free T4 is low-normal. Which sequence best explains her goiter?
+A. Excess iodide → TPO inhibition → colloid accumulation
+B. ↓ Iodide → ↓ T4/T3 → ↑ TSH → follicular cell hypertrophy and hyperplasia
+C. TSH receptor–stimulating antibodies → ↑ T4/T3 → gland growth
+D. ↓ TSH → ↑ thyroglobulin storage → gland enlargement
+E. ↑ Calcitonin from C cells → follicle expansion","**B. ↓ Iodide → ↓ T4/T3 → ↑ TSH → follicular cell hypertrophy and hyperplasia**
+*Iodine deficiency → ↑ TSH → goiter.* Hormone synthesis depends directly on iodide supply. Less iodide means less T4/T3, so negative feedback is lost and TSH rises. Sustained TSH causes hypertrophy and hyperplasia of follicular cells, giving a diffuse goiter. A is the Wolff-Chaikoff effect (excess iodide). C is Graves disease. D is wrong because TSH would be high, not low. Calcitonin (E) regulates Ca²⁺, not follicle growth.",50-clinical-mcqs thyroid-calcium,
+"In an experiment on isolated thyroid follicles, ouabain is added to block the basolateral Na⁺/K⁺-ATPase. Iodide accumulation in the cells falls sharply. Why?
+A. Pendrin requires ATP directly to move iodide
+B. TPO needs Na⁺ as a cofactor
+C. TSH receptors are inactivated by ouabain
+D. NIS is secondary active transport driven by the Na⁺ gradient (2 Na⁺ : 1 I⁻)
+E. Iodide enters only by simple diffusion with K⁺","**D. NIS is secondary active transport driven by the Na⁺ gradient (2 Na⁺ : 1 I⁻)**
+*NIS is secondary active transport.* NIS moves 2 Na⁺ with 1 I⁻, pulling iodide against its gradient using the Na⁺ gradient made by the basolateral Na⁺/K⁺-ATPase. Blocking the pump collapses the Na⁺ gradient and stops trapping. Pendrin (A) is an apical exchanger/channel and does not use ATP directly. B, C and E are not correct.",50-clinical-mcqs thyroid-calcium,
+"A 29-year-old woman with Graves disease starts methimazole. Which steps of thyroid hormone synthesis does this drug block by inhibiting thyroid peroxidase (TPO)?
+A. Oxidation of iodide, organification of tyrosine and coupling of MIT/DIT
+B. Iodide trapping by NIS and efflux by pendrin
+C. Endocytosis of colloid and lysosomal proteolysis of thyroglobulin
+D. Peripheral T4 → T3 conversion by D1 and D2
+E. Release of T4 into blood through MCT8","**A. Oxidation of iodide, organification of tyrosine and coupling of MIT/DIT**
+*TPO does oxidation, organification and coupling.* Thyroid peroxidase, with H₂O₂ from dual oxidase, oxidizes I⁻, attaches iodine to tyrosines on thyroglobulin (MIT, DIT) and couples them into T3/T4. Methimazole/PTU block TPO. Trapping (B), endocytosis/proteolysis (C) and release via MCT8 (E) do not use TPO. D is done by deiodinases.",50-clinical-mcqs thyroid-calcium,
+"A 48-year-old woman has fatigue, weight gain, cold intolerance and constipation. Her thyroid is firm and enlarged. TSH is high and free T4 is low. Anti-TPO and anti-thyroglobulin antibodies are strongly positive. What is the most likely diagnosis?
+A. Graves disease
+B. TSH-secreting pituitary adenoma
+C. Hashimoto thyroiditis
+D. Secondary hypothyroidism
+E. Wolff-Chaikoff escape","**C. Hashimoto thyroiditis**
+*Hashimoto thyroiditis.* Anti-TPO and anti-TG antibodies destroy follicles, causing primary hypothyroidism: ↓ free T4 with ↑ TSH (feedback intact). Graves (A) causes hyperthyroidism. A TSH adenoma (B) gives high hormone. Secondary hypothyroidism (D) has low TSH. Wolff-Chaikoff escape (E) restores normal function.",50-clinical-mcqs thyroid-calcium,
+"A 27-year-old woman has weight loss despite a good appetite, heat intolerance, tremor, palpitations and protruding eyes. Which laboratory pattern is most likely?
+A. ↑ TSH, ↓ free T4, anti-TPO positive
+B. ↑ TSH, ↑ free T4, no antibodies
+C. ↓ TSH, ↓ free T4
+D. Normal TSH, normal free T4
+E. ↓ TSH, ↑ free T4, TSH-receptor stimulating antibody positive","**E. ↓ TSH, ↑ free T4, TSH-receptor stimulating antibody positive**
+*Graves pattern.* TSH-receptor antibodies mimic TSH and drive hormone production, so free T4/T3 rise and pituitary TSH is suppressed. Exophthalmos comes from lymphocyte/fibroblast infiltration and glycosaminoglycan (hyaluronate) deposition behind the eye. A is Hashimoto. B suggests a TSH adenoma. C is secondary hypothyroidism. D is euthyroid.",50-clinical-mcqs thyroid-calcium,
+"A 52-year-old man has tachycardia, sweating and weight loss. Free T4 and free T3 are elevated, but TSH is also elevated. MRI shows a pituitary mass. What is the most likely diagnosis?
+A. Graves disease
+B. TSH-secreting pituitary adenoma (secondary hyperthyroidism)
+C. Hashimoto thyroiditis in its early phase
+D. Exogenous thyroxine overdose
+E. Primary hypothyroidism","**B. TSH-secreting pituitary adenoma (secondary hyperthyroidism)**
+*TSH-secreting adenoma.* High TSH with high free T4/T3 means the pituitary is not being suppressed by feedback — the hallmark of secondary hyperthyroidism. Graves (A) and exogenous T4 (D) suppress TSH. Hashimoto (C) and primary hypothyroidism (E) have low hormone.",50-clinical-mcqs thyroid-calcium,
+"A 31-year-old woman had massive postpartum hemorrhage with pituitary infarction. Months later she is tired and cold-intolerant. Which thyroid pattern is expected?
+A. ↑ TSH, ↓ free T4
+B. ↑ TSH, ↑ free T4
+C. ↓ TSH, ↑ free T4
+D. ↓ TSH, ↓ free T4
+E. Normal TSH, ↑ free T4","**D. ↓ TSH, ↓ free T4**
+*↓ TSH, ↓ free T4.* Pituitary infarction (Sheehan syndrome) destroys thyrotrophs, so TSH falls and the thyroid is under-stimulated: secondary hypothyroidism. Both hormones move in the same direction. A is primary hypothyroidism. B suggests a TSH adenoma. C is primary hyperthyroidism.",50-clinical-mcqs thyroid-calcium,
+"A patient with normal thyroid function receives a large iodinated contrast load (>2 mg/day iodide). T4 output falls for a day or two and then returns to normal despite continued iodide exposure. What mechanism restores normal hormone output?
+A. Down-regulation of NIS so less iodide enters the cell, allowing TPO to recover
+B. Increased TSH that overrides TPO inhibition
+C. Up-regulation of D3 to clear excess T4
+D. Increased pendrin activity that removes iodide from colloid
+E. Destruction of follicles that release stored hormone","**A. Down-regulation of NIS so less iodide enters the cell, allowing TPO to recover**
+*Down-regulation of NIS.* Iodide >2 mg/day inhibits TPO (acute Wolff-Chaikoff effect), lowering hormone output. Within days the follicular cell reduces NIS expression, so less iodide enters, the intracellular iodide falls and TPO recovers (escape). B, C, D and E are not the escape mechanism.",50-clinical-mcqs thyroid-calcium,
+"A neonate born at 30 weeks' gestation has repeated skin preparation with povidone-iodine in the NICU. Two weeks later TSH is high and free T4 is low. Why is this baby at particular risk?
+A. Preterm infants cannot synthesize thyroglobulin
+B. Maternal TSH-receptor antibodies cross the placenta
+C. The ability to escape the Wolff-Chaikoff effect is not mature until ~36 weeks
+D. Preterm infants lack deiodinase D2 in the pituitary
+E. Iodine directly destroys neonatal follicular cells","**C. The ability to escape the Wolff-Chaikoff effect is not mature until ~36 weeks**
+*Immature escape before ~36 weeks.* The ability to escape the Wolff-Chaikoff effect matures at about 36 weeks' gestation. A 30-week baby exposed to iodine antiseptic cannot down-regulate NIS, so TPO stays inhibited and hypothyroidism develops. A, B, D and E are not the lecture mechanism.",50-clinical-mcqs thyroid-calcium,
+"A woman with untreated hyperthyroidism has an increased level of reverse T3 (rT3). Which enzyme is up-regulated to limit the effect of excess hormone?
+A. Type 1 deiodinase removing outer-ring iodine
+B. Type 2 deiodinase removing outer-ring iodine
+C. Iodotyrosine deiodinase
+D. Thyroid peroxidase
+E. Type 3 deiodinase removing inner-ring iodine","**E. Type 3 deiodinase removing inner-ring iodine**
+*Type 3 deiodinase.* D3 removes inner-ring iodine, converting T4 to inactive reverse T3. It increases in hyperthyroidism to limit hormone action. D1 and D2 (A, B) remove outer-ring iodine and make active T3. Iodotyrosine deiodinase (C) recycles iodine from MIT/DIT. TPO (D) makes hormone.",50-clinical-mcqs thyroid-calcium,
+"The anterior pituitary thyrotroph adjusts TSH output according to circulating T4 even though T3 is the active hormone. How does it sense T4?
+A. Thyrotrophs express a membrane T4 receptor coupled to Gs
+B. Thyrotrophs convert T4 to T3 locally with type 2 deiodinase
+C. T4 binds TRH and inactivates it in portal blood
+D. Thyrotrophs use type 3 deiodinase to make active rT3
+E. T4 is converted to T3 by TPO inside the pituitary","**B. Thyrotrophs convert T4 to T3 locally with type 2 deiodinase**
+*Local D2 in thyrotrophs.* The anterior pituitary uses type 2 deiodinase to convert T4 to T3 inside the cell. Intracellular T3 then suppresses TSH, so the pituitary responds directly to circulating T4. A, C, D and E do not happen.",50-clinical-mcqs thyroid-calcium,
+"A 33-year-old man with thyrotoxicosis has a heart rate of 128/min and a fine tremor. Propranolol rapidly relieves these symptoms before antithyroid drugs take effect. What explains this benefit?
+A. Thyroid hormone increases the number of β-adrenergic receptors, so β-blockade reduces the exaggerated sympathetic effects
+B. Propranolol blocks NIS iodide uptake
+C. Propranolol inhibits TPO
+D. Propranolol increases TBG and binds free T4
+E. Propranolol stimulates TSH secretion","**A. Thyroid hormone increases the number of β-adrenergic receptors, so β-blockade reduces the exaggerated sympathetic effects**
+*T3 increases β-adrenergic receptors.* Thyroid hormone up-regulates β-receptors, increasing heart rate and contractility and making hyperthyroidism look sympathetic. A β-blocker controls tachycardia and tremor quickly while antithyroid drugs take weeks. Propranolol does not act on NIS, TPO, TBG or TSH (B–E).",50-clinical-mcqs thyroid-calcium,
+"A patient with hyperthyroidism complains of feeling hot and sweating in an air-conditioned room. Which cellular action of T3 contributes most to the increased heat production?
+A. Inhibition of mitochondrial oxygen use
+B. Reduced glycosaminoglycan synthesis in skin
+C. Increased synthesis of Na⁺/K⁺-ATPase, raising O₂ consumption and BMR
+D. Decreased β-adrenergic receptor number
+E. Increased conversion of T3 to rT3","**C. Increased synthesis of Na⁺/K⁺-ATPase, raising O₂ consumption and BMR**
+*↑ Na⁺/K⁺-ATPase.* T3 acts on nuclear receptors (TR–RXR) to increase Na⁺/K⁺-ATPase synthesis. More ATP use raises O₂ consumption, BMR and heat (calorigenic effect), causing heat intolerance. A is reversed. B relates to subcutaneous tissue (myxedema when low). D is reversed. E would reduce hormone effect.",50-clinical-mcqs thyroid-calcium,
+"All newborns in Thailand are screened for congenital hypothyroidism within the first days of life. What is the main physiological reason early treatment is so urgent?
+A. Thyroid hormone is needed to close the ductus arteriosus
+B. Untreated babies develop exophthalmos
+C. Lack of thyroid hormone causes immediate neonatal hypoglycemia
+D. Maternal T4 permanently replaces the baby's own thyroid
+E. Thyroid hormone is essential for fetal and early neurological development; deficiency causes irreversible cretinism","**E. Thyroid hormone is essential for fetal and early neurological development; deficiency causes irreversible cretinism**
+*Irreversible neurological damage.* Thyroid hormone is essential for neurological development in the fetus and infant. Without early replacement, deficiency causes cretinism with permanent intellectual disability, so newborns are screened. A and C are not thyroid effects. B is a Graves feature. D is wrong: maternal T4 does not replace the baby's thyroid long term.",50-clinical-mcqs thyroid-calcium,
+"A 60-year-old man with cirrhosis has serum albumin 2.0 g/dL and total calcium 7.6 mg/dL. He has no tingling, cramps or tetany. What best explains the absence of symptoms?
+A. Low albumin increases PTH resistance
+B. Calcitonin protects nerves from hypocalcemia
+C. Vitamin D is stored in the liver in large amounts
+D. Only protein-bound calcium is reduced; ionized (active) calcium is normal
+E. Phosphate binds calcium and keeps it inactive","**D. Only protein-bound calcium is reduced; ionized (active) calcium is normal**
+*Ionized Ca²⁺ is normal.* Plasma calcium is ~50% ionized (active), ~45% protein-bound (mostly albumin) and ~5% complexed. Low albumin lowers the bound fraction and total calcium, but ionized calcium stays normal, so there is no tetany. A, B, C and E do not explain the finding.",50-clinical-mcqs thyroid-calcium,
+"A patient with parathyroid hyperplasia is treated with a calcimimetic drug that makes the calcium-sensing receptor (CaSR) more sensitive to calcium. What is the expected effect?
+A. ↑ PTH release
+B. ↓ PTH release
+C. ↑ Renal 1α-hydroxylase activity
+D. ↑ Bone resorption
+E. ↓ Renal calcium excretion","**B. ↓ PTH release**
+*↓ PTH release.* High Ca²⁺ activates the CaSR (a GPCR) on parathyroid cells, decreasing PTH release and increasing breakdown of stored PTH. A calcimimetic mimics high calcium, so PTH falls. A is the opposite. C and D are PTH effects, which would fall. E is not the expected result.",50-clinical-mcqs thyroid-calcium,
+"A student notes that osteoclasts lack PTH receptors, yet high PTH increases bone resorption. How does PTH activate osteoclasts?
+A. PTH is converted to calcitriol inside osteoclasts
+B. PTH acts through calcitonin released from C cells
+C. PTH increases OPG, which binds RANK
+D. PTH directly opens Ca²⁺ channels in osteoclasts
+E. PTH binds osteoblasts, which increase RANKL to activate osteoclast precursors","**E. PTH binds osteoblasts, which increase RANKL to activate osteoclast precursors**
+*PTH → osteoblasts → RANKL.* Osteoclasts have no PTH receptors. PTH binds osteoblasts, which increase RANKL. RANKL binds RANK on osteoclast precursors and drives maturation and bone resorption, releasing Ca²⁺ and phosphate. OPG (C) is a decoy that blocks RANKL, and PTH lowers it. A, B and D are incorrect.",50-clinical-mcqs thyroid-calcium,
+"Two days after total thyroidectomy, a 45-year-old woman has perioral tingling. Tapping anterior to her ear causes facial twitching, and a BP cuff above systolic for 3 minutes causes carpal spasm. Which lab pattern is expected?
+A. ↓ PTH, ↓ Ca²⁺, ↑ PO₄³⁻
+B. ↑ PTH, ↓ Ca²⁺, ↓ PO₄³⁻
+C. ↑ PTH, ↑ Ca²⁺, ↓ PO₄³⁻
+D. ↓ PTH, ↑ Ca²⁺, ↑ PO₄³⁻
+E. Normal PTH, ↓ Ca²⁺, normal PO₄³⁻","**A. ↓ PTH, ↓ Ca²⁺, ↑ PO₄³⁻**
+*Hypoparathyroidism.* Thyroidectomy can remove or damage the parathyroids. Low PTH means less Ca²⁺ reabsorption and bone resorption (↓ Ca²⁺) and less phosphate excretion (↑ PO₄³⁻). Low ionized calcium makes nerves hyperexcitable. Chvostek sign = facial twitch on tapping the facial nerve; Trousseau sign = carpopedal spasm after 3 minutes of cuff inflation above systolic pressure.",50-clinical-mcqs thyroid-calcium,
+"A 55-year-old woman has recurrent kidney stones, fatigue and constipation. Serum calcium is high, phosphate is low, and PTH is high. Imaging shows a single enlarged parathyroid gland. What is the diagnosis?
+A. Secondary hyperparathyroidism
+B. Hypoparathyroidism
+C. Primary hyperparathyroidism (adenoma)
+D. Vitamin D deficiency
+E. Hypercalcemia from excess calcitonin","**C. Primary hyperparathyroidism (adenoma)**
+*Primary hyperparathyroidism.* A parathyroid adenoma secretes PTH autonomously. High PTH raises Ca²⁺, lowers phosphate (phosphaturia) and causes hypercalciuria and kidney stones. Secondary hyperparathyroidism (A) has low/normal Ca²⁺. Hypoparathyroidism (B) and vitamin D deficiency (D) cause low Ca²⁺. Calcitonin (E) lowers Ca²⁺.",50-clinical-mcqs thyroid-calcium,
+"A 62-year-old man with chronic kidney disease has high PTH, low-normal calcium and high phosphate. Which mechanism best explains his raised PTH?
+A. A parathyroid adenoma secreting PTH autonomously
+B. High calcium stimulating the CaSR
+C. Excess calcitonin from C cells
+D. Reduced renal 1α-hydroxylase (↓ calcitriol) and phosphate retention lowering Ca²⁺, which stimulates PTH
+E. Increased intestinal calcium absorption","**D. Reduced renal 1α-hydroxylase (↓ calcitriol) and phosphate retention lowering Ca²⁺, which stimulates PTH**
+*Secondary hyperparathyroidism in CKD.* Failing kidneys make less calcitriol (↓ 1α-hydroxylase) and retain phosphate. Less calcitriol reduces gut Ca²⁺ absorption and removes calcitriol's inhibition of the PTH gene. Low Ca²⁺ relaxes the CaSR, so PTH rises. Later the glands become resistant to feedback. A is primary disease. B would lower PTH. C and E are incorrect.",50-clinical-mcqs thyroid-calcium,
+"A 34-year-old nurse without diabetes is brought in confused, with blood glucose 38 mg/dL. Serum insulin is very high but C-peptide is very low. What is the most likely explanation?
+A. Insulin-secreting β-cell tumor (insulinoma)
+B. Injection of exogenous insulin
+C. Sulfonylurea ingestion
+D. Excess GLP-1 secretion after a meal
+E. Glucagon deficiency","**B. Injection of exogenous insulin**
+*Exogenous insulin.* β-cells release insulin and C-peptide in equal amounts. C-peptide is not cleared by the liver and lasts longer (t½ ~35 min vs 3–8 min for insulin), so it reflects endogenous secretion. High insulin with low C-peptide means insulin came from outside. An insulinoma (A) and sulfonylureas (C) raise both. D and E do not fit.",50-clinical-mcqs pancreas,
+"A 25-year-old lean woman has mild, stable fasting hyperglycemia since childhood. Genetic testing shows an inactivating mutation of β-cell glucokinase. Why is her insulin secretion impaired?
+A. Glucose cannot enter β-cells because GLUT2 is absent
+B. The K⁺-ATP channel is permanently open due to the mutation
+C. Proinsulin cannot be cleaved to insulin and C-peptide
+D. Voltage-gated Ca²⁺ channels cannot open
+E. The β-cell glucose sensor is defective, so higher glucose is needed to raise the ATP/ADP ratio","**E. The β-cell glucose sensor is defective, so higher glucose is needed to raise the ATP/ADP ratio**
+*Defective glucose sensor.* Glucose enters β-cells through GLUT2 and is phosphorylated by glucokinase, the rate-setting glucose sensor. With less glucokinase, glucose must be higher before metabolism raises ATP/ADP enough to close K⁺-ATP channels. The set point shifts up, causing mild stable hyperglycemia. A, B, C and D describe other defects.",50-clinical-mcqs pancreas,
+"A 70-year-old man with type 2 diabetes takes glibenclamide (a sulfonylurea). He skipped lunch and became sweaty and confused. What is the mechanism of the drug that caused this event?
+A. Closes β-cell K⁺-ATP channels, causing depolarization and insulin release even when glucose is low
+B. Opens β-cell K⁺-ATP channels
+C. Inhibits DPP-4 to prolong GLP-1 action
+D. Increases GLUT4 translocation in muscle
+E. Blocks glucagon receptors in the liver","**A. Closes β-cell K⁺-ATP channels, causing depolarization and insulin release even when glucose is low**
+*Sulfonylureas close K⁺-ATP.* Closing the channel depolarizes the β-cell, opens voltage-gated Ca²⁺ channels and triggers exocytosis whatever the glucose level. A missed meal therefore risks hypoglycemia. B would block insulin release. C is DPP-4 inhibitors (glucose-dependent, low hypoglycemia risk). D and E are not sulfonylurea actions.",50-clinical-mcqs pancreas,
+"In a physiology lab, the same rise in plasma glucose is produced either by drinking glucose or by IV glucose infusion. Insulin secretion is much greater after the oral load. What explains this difference?
+A. Oral glucose is absorbed faster than IV glucose
+B. The vagus nerve is inhibited by IV glucose
+C. Gut L cells release GLP-1, which raises β-cell cAMP and amplifies insulin release (incretin effect)
+D. Oral glucose bypasses the liver
+E. IV glucose stimulates somatostatin directly","**C. Gut L cells release GLP-1, which raises β-cell cAMP and amplifies insulin release (incretin effect)**
+*Incretin effect (GLP-1).* Oral glucose stimulates ileal L cells to release GLP-1. GLP-1 binds GLP1R → Gs → cAMP → PKA and amplifies the Ca²⁺-triggered insulin release. IV glucose bypasses the gut, so there is no incretin signal. A, B, D and E are incorrect.",50-clinical-mcqs pancreas,
+"A 58-year-old woman with type 2 diabetes starts sitagliptin, a DPP-4 inhibitor. How does this drug lower blood glucose?
+A. Blocks renal glucose reabsorption
+B. Closes K⁺-ATP channels directly
+C. Activates PPAR receptors in fat
+D. Prevents breakdown of GLP-1, enhancing glucose-dependent insulin secretion
+E. Stimulates glucagon release","**D. Prevents breakdown of GLP-1, enhancing glucose-dependent insulin secretion**
+*DPP-4 inhibition preserves GLP-1.* DPP-4 rapidly degrades GLP-1. Blocking it prolongs GLP-1 action, enhancing glucose-dependent insulin secretion. A is an SGLT2 inhibitor. B is a sulfonylurea. C is a PPAR agonist. E would raise glucose.",50-clinical-mcqs pancreas,
+"During a 90-minute marathon training run, a healthy man's plasma insulin falls even though his glucose stays normal. Which signal is mainly responsible for suppressing insulin secretion?
+A. Parasympathetic ACh acting on M3 receptors
+B. Norepinephrine/epinephrine acting on β-cell α₂-adrenergic receptors (Gi, ↓ cAMP)
+C. GLP-1 acting on GLP-1 receptors
+D. Arginine released from muscle
+E. Increased glucokinase activity","**B. Norepinephrine/epinephrine acting on β-cell α₂-adrenergic receptors (Gi, ↓ cAMP)**
+*α₂-adrenergic inhibition.* During exercise, stress and hypoglycemia, NE/Epi act on β-cell α₂ receptors (Gi, ↓ cAMP), suppressing insulin so the liver can release glucose. Parasympathetic ACh (A), GLP-1 (C) and arginine (D) stimulate insulin. E would increase insulin.",50-clinical-mcqs pancreas,
+"A 50-year-old man in the early stage of type 2 diabetes undergoes a glucose clamp study. Which abnormality of insulin secretion typically appears first?
+A. Complete loss of second-phase secretion
+B. Absence of C-peptide
+C. Excess proinsulin release with no insulin
+D. Increased first-phase insulin release
+E. Loss of the first-phase response from the readily releasable granule pool","**E. Loss of the first-phase response from the readily releasable granule pool**
+*Loss of first-phase secretion.* First-phase release (minutes) comes from the readily releasable pool (~5% of granules); second-phase release comes from the reserve pool. Loss of the first phase is an early defect in type 2 diabetes. A and B occur late or in type 1. C and D are incorrect.",50-clinical-mcqs pancreas,
+"After a carbohydrate meal, glucose uptake into skeletal muscle increases several-fold. Which signalling sequence mediates this effect of insulin?
+A. Insulin receptor tyrosine kinase → IRS → PI3K → Akt → GLUT4 translocation to the membrane
+B. Gs → adenylyl cyclase → cAMP → PKA → GLUT2 insertion
+C. JAK/STAT → IGF-1 release → GLUT1 synthesis
+D. Insulin binds a nuclear receptor → GLUT4 gene transcription only
+E. Ras/MAPK → glycogen phosphorylase activation","**A. Insulin receptor tyrosine kinase → IRS → PI3K → Akt → GLUT4 translocation to the membrane**
+*Tyrosine kinase → IRS → PI3K → Akt → GLUT4.* The insulin receptor (2α + 2β, β = tyrosine kinase) autophosphorylates, recruits IRS and activates PI3K/Akt (metabolic arm), translocating GLUT4 vesicles to the membrane in muscle and fat. B is glucagon-type signalling. C is GH signalling. D is wrong: insulin acts at the surface. E is the mitogenic arm, and phosphorylase is inhibited by insulin.",50-clinical-mcqs pancreas,
+"The liver takes up large amounts of glucose after a meal, but hepatocytes have no GLUT4. How does insulin increase net hepatic glucose uptake?
+A. By inserting GLUT4 into hepatocyte membranes
+B. By activating glucose-6-phosphatase
+C. By increasing glucokinase, which traps glucose as glucose-6-phosphate
+D. By stimulating glycogen phosphorylase
+E. By increasing gluconeogenic enzymes","**C. By increasing glucokinase, which traps glucose as glucose-6-phosphate**
+*↑ Glucokinase traps glucose.* Hepatocytes take up glucose through insulin-independent GLUT2. Insulin raises glucokinase, converting glucose to G6P, keeping the gradient and trapping glucose for glycogen synthesis. A is wrong (no GLUT4 in liver). B, D and E would release glucose, and insulin inhibits them.",50-clinical-mcqs pancreas,
+"A student says glucagon released during a fast mobilizes glycogen from both liver and skeletal muscle to raise blood glucose. Which statement corrects this?
+A. Glucagon acts only on adipose tissue
+B. Glucagon acts through tyrosine kinase receptors in muscle
+C. Muscle glycogen is broken down by insulin, not glucagon
+D. Skeletal muscle has no glucagon receptors; the liver is the main target
+E. Glucagon inhibits hepatic glycogenolysis","**D. Skeletal muscle has no glucagon receptors; the liver is the main target**
+*No glucagon receptors in skeletal muscle.* Glucagon acts mainly on the liver (Gs → cAMP → PKA) to increase glycogenolysis and gluconeogenesis. Skeletal muscle lacks glucagon receptors, and its glycogen serves the muscle itself. A, B, C and E are incorrect.",50-clinical-mcqs pancreas,
+"A healthy volunteer eats a pure protein meal (no carbohydrate). Both insulin and glucagon rise. What is the physiological benefit of the glucagon rise?
+A. It inhibits amino acid uptake into muscle
+B. It prevents hypoglycemia that amino-acid–stimulated insulin would otherwise cause
+C. It suppresses insulin secretion completely
+D. It increases ketone production to fuel the brain
+E. It stimulates GLP-1 release from L cells","**B. It prevents hypoglycemia that amino-acid–stimulated insulin would otherwise cause**
+*Prevents hypoglycemia.* Amino acids (e.g. arginine) stimulate insulin. Without carbohydrate, insulin alone could drop glucose. Amino acids also stimulate glucagon, which keeps hepatic glucose output up and holds glucose steady. A, C, D and E are not the purpose.",50-clinical-mcqs pancreas,
+"A 16-year-old with type 1 diabetes stopped her insulin. She has abdominal pain, deep rapid breathing and a fruity breath odor; blood pH is 7.12. Which mechanism best explains her ketoacidosis?
+A. Excess insulin stimulates hepatic ketogenesis
+B. High glucose is converted directly to acetone
+C. Glucagon is suppressed, so fatty acids accumulate in plasma
+D. Muscle protein is converted to ketones by the kidney
+E. ↓ Insulin:glucagon ratio → lipolysis → FFA to liver → β-oxidation → ketone bodies","**E. ↓ Insulin:glucagon ratio → lipolysis → FFA to liver → β-oxidation → ketone bodies**
+*Low insulin:glucagon → ketogenesis.* Without insulin, hormone-sensitive lipase releases FFA from fat. In the liver, glucagon lowers malonyl-CoA so FFA enter mitochondria for β-oxidation, producing acetoacetate and β-hydroxybutyrate (acids) and acetone (fruity breath). Acidosis drives Kussmaul breathing. A is reversed. B, C and D are incorrect.",50-clinical-mcqs pancreas,
+"A 40-year-old man with newly diagnosed diabetes reports passing large volumes of urine and drinking water all day. What is the main mechanism of his polyuria?
+A. Glucose exceeds renal reabsorption capacity → glucosuria → osmotic diuresis
+B. Insulin deficiency blocks ADH release
+C. Ketone bodies directly damage the collecting duct
+D. High glucagon increases glomerular filtration of water
+E. Hyperglycemia inhibits aldosterone","**A. Glucose exceeds renal reabsorption capacity → glucosuria → osmotic diuresis**
+*Osmotic diuresis.* When plasma glucose exceeds the renal threshold, glucose stays in the tubule and holds water, causing glucosuria and polyuria. Water loss causes dehydration and thirst (polydipsia). B, C, D and E are not the main mechanism.",50-clinical-mcqs pancreas,
+"A patient with acromegaly is treated with octreotide, a long-acting somatostatin analog. A few weeks later her blood glucose has risen. Which action of somatostatin explains this?
+A. It stimulates glucagon secretion only
+B. It increases GH secretion
+C. It inhibits insulin secretion by paracrine action on β-cells
+D. It blocks GLUT2 in hepatocytes
+E. It activates hepatic gluconeogenesis directly","**C. It inhibits insulin secretion by paracrine action on β-cells**
+*Somatostatin inhibits insulin.* Somatostatin from δ-cells acts as a paracrine inhibitor of insulin, glucagon and PP. Analogs such as octreotide reduce insulin secretion and can cause hyperglycemia. A is wrong (it inhibits glucagon). B is reversed (somatostatin inhibits GH, which is why it treats acromegaly). D and E are incorrect.",50-clinical-mcqs pancreas,
+"A 45-year-old obese man with a strong family history of diabetes has normal fasting glucose but plasma insulin three times the normal level. Which statement best describes this stage of type 2 diabetes?
+A. Autoimmune β-cell destruction has begun
+B. β-cell exhaustion with absolute insulin deficiency
+C. Ketoacidosis is imminent
+D. Peripheral insulin resistance compensated by increased β-cell insulin secretion
+E. Excess glucagon secretion is the primary defect","**D. Peripheral insulin resistance compensated by increased β-cell insulin secretion**
+*Compensated insulin resistance.* Early type 2 diabetes starts with peripheral insulin resistance. β-cells compensate by secreting more insulin, keeping glucose near normal. Later: impaired glucose tolerance → β-cell exhaustion → clinical diabetes. A is type 1. B is late type 2. C is typical of type 1. E is not the primary defect.",50-clinical-mcqs pancreas,
