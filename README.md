@@ -8,14 +8,15 @@ Flashcards for medical school lectures:
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
 - **L6 Histology & Pathology of the Endocrine System** (pituitary apoplexy, Sheehan, PitNET, craniopharyngioma; thyroiditis, Graves, goiter, thyroid adenomas & carcinomas; parathyroid hyperplasia vs adenoma)
 - **L7 Protein-Energy Malnutrition & Vitamin/Mineral Deficiency and Toxicity** (nutritional assessment, SAM, marasmus vs kwashiorkor, refeeding syndrome, vitamins A–K & B, zinc, copper, vitamin toxicity)
+- **L8 Calcium Disorders** (calcium homeostasis, PTH & vitamin D; hypocalcemia: causes, approach, treatment; hypercalcemia: PHPT, FHH, malignancy, vitamin D/granulomas, milk-alkali, treatment)
 
 Each lecture has up to three sections:
 
-| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards | L6 cards | L7 cards |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 72 | 32 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 44 | 41 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 + 50 | 30 | 30 |
+| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards | L6 cards | L7 cards | L8 cards |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 72 | 32 | 33 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 44 | 41 | 39 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 + 50 | 30 | 30 | 30 |
 
 L4 also has a second MCQ deck, `decks/mcq/l4_endocrine_50_clinical.csv`: the full 50-question clinical exam (Q1–15 pituitary, Q16–35 thyroid/Ca²⁺, Q36–50 pancreas), numbered as in the PDF.
 
@@ -66,6 +67,8 @@ decks/memorize/l6_endocrine_histology.csv keyword cards (L6)
 decks/clinical/l6_endocrine_histology.csv vignette cards (L6)
 decks/memorize/l7_malnutrition_vitamins.csv keyword cards (L7)
 decks/clinical/l7_malnutrition_vitamins.csv vignette cards (L7)
+decks/memorize/l8_calcium_disorders.csv  keyword cards (L8)
+decks/clinical/l8_calcium_disorders.csv  vignette cards (L8)
 ```
 
 ### Option 1: edit the CSV (easiest for many cards)

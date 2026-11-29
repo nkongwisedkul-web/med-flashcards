@@ -1,0 +1,94 @@
+"front","back","tags","image"
+"Serum calcium: 3 fractions + which is active","**Protein-bound** (mainly albumin), **ionized (free)** = active, **complexed** to anions (phosphate, citrate, lactate, bicarbonate)","homeostasis","images/l8/slide_06.jpg"
+"Albumin and pH → effect on calcium","↓/↑ albumin → total Ca ↓/↑, **ionized Ca unchanged** → use **corrected Ca**
+**Acidosis → ↑ iCa**; **alkalosis (hyperventilation) → ↓ iCa**","homeostasis high-yield","images/l8/slide_08.jpg"
+"When to measure ionized calcium instead of total","Critically ill, **citrated blood transfusion**, **respiratory alkalosis**, late CKD, 2nd–3rd trimester pregnancy, normocalcemic hyperparathyroidism","homeostasis","images/l8/slide_08.jpg"
+"Parathyroid glands: embryology + blood supply","**Inferior** ← **3rd** pouch; **superior** ← **4th** pouch
+Main supply **inferior thyroid artery** (injury → postsurgical hypoparathyroidism); **recurrent laryngeal nerve** runs nearby; position variable (can be mediastinal)","homeostasis high-yield","images/l8/slide_09.jpg"
+"PTH actions","**Bone**: ↑ turnover (osteoclast + osteoblast)
+**Kidney**: ↑ Ca reabsorption, **↓ PO₄ reabsorption**, **↑ 1α-hydroxylase** → calcitriol
+**Gut**: no direct action (via calcitriol)
+Suppressed by ↑ Ca via **CaSR**
+Net: ↑ Ca, normal PO₄","homeostasis high-yield","images/l8/slide_10.jpg"
+"Calcitriol (1,25(OH)₂D) actions","**Gut**: ↑ Ca + PO₄ absorption
+**Kidney**: ↑ Ca/PO₄ reabsorption, **inhibits 1α-**, **stimulates 24-hydroxylase**
+**Bone**: Ca mobilization
+**Parathyroid**: ↓ PTH
+25(OH)D = storage form; 1,25(OH)₂D = active","homeostasis high-yield","images/l8/slide_11.jpg"
+"Ca × P product: low vs high","**Low** → rickets / osteomalacia
+**High** → soft-tissue / ectopic calcification","homeostasis","images/l8/slide_12.jpg"
+"Pseudohypocalcemia: causes","**Hypoalbuminemia**, gadolinium contrast, hemolysis, **citrate/EDTA tube**","hypocalcemia","images/l8/slide_16.jpg"
+"Acute vs chronic hypocalcemia: features","**Acute**: perioral/digital paresthesia, muscle twitching, **carpopedal spasm**, laryngospasm, seizures, **prolonged QTc**, hypotension, heart failure
+**Chronic**: often asymptomatic; **basal ganglia calcification** (parkinsonism), **cataract**, dry skin, coarse hair, dental hypoplasia","hypocalcemia high-yield","images/l8/slide_17.jpg"
+"Chvostek vs Trousseau","**Chvostek**: tap facial nerve anterior to ear → ipsilateral facial twitch; **less specific** (positive in many normal people)
+**Trousseau**: BP cuff above systolic → **carpal spasm**; **more specific**
+Both also positive in alkalosis, ↓ K, ↓ Mg","hypocalcemia high-yield","images/l8/slide_19.jpg"
+"Hypocalcemia: approach by phosphate","First labs: total/iCa, **PTH, PO₄, Mg, Cr/eGFR**
+**High PO₄**: hypoparathyroidism (postsurgical, hereditary, infiltrative), pseudohypoPTH, ↓ Mg, CKD, phosphate load
+**Normal PO₄**: sepsis, pancreatitis, massive transfusion, malabsorption
+**Low PO₄**: **vitamin D deficiency**, malabsorption, phenytoin, **hungry bone**","hypocalcemia high-yield","images/l8/slide_21.jpg"
+"Hypoparathyroidism: labs + most common cause","**↓ Ca, ↑ PO₄, low/inappropriately normal PTH**
+Most common = **postsurgical** (thyroidectomy/neck surgery: gland removal or devascularization); often transient","hypocalcemia high-yield","images/l8/slide_23.jpg"
+"Hungry bone syndrome","After **parathyroidectomy** → sudden PTH withdrawal → bone avidly takes up minerals → **↓ Ca, ↓ PO₄, ↓ Mg**
+Risk: large adenoma, older age, high pre-op PTH/Ca/ALP, PHPT bone disease, low vitamin D
+Treat: high-dose Ca + calcitriol, Mg; **avoid PO₄** unless very low","hypocalcemia high-yield","images/l8/slide_24.jpg"
+"Magnesium and PTH","**Moderate ↓ Mg** → PTH resistance
+**Severe ↓ Mg** → ↓ PTH secretion
+**↑ Mg** → activates CaSR → ↓ PTH
+Hypocalcemia won't correct until **Mg is repleted**","hypocalcemia high-yield","images/l8/slide_25.jpg"
+"APECED (autoimmune hypoparathyroidism)","**AIRE** mutation (AR); triad: **chronic mucocutaneous candidiasis + Addison + hypoparathyroidism**
+Also enamel hypoplasia, keratitis; ↑ oral/esophageal SCC; antibodies to NALP5 / type 1 interferon","hypocalcemia","images/l8/slide_26.jpg"
+"DiGeorge syndrome","Most common **genetic** cause of hypoparathyroidism; **22q11 deletion (TBX1)**; 3rd/4th pouch defect
+**CATCH-22**: Cardiac (TOF, VSD, interrupted arch), Abnormal facies, Thymic hypoplasia, Cleft palate, Hypocalcemia","hypocalcemia high-yield","images/l8/slide_27.jpg"
+"Pseudohypoparathyroidism","**PTH resistance**: ↓ Ca, ↑ PO₄, **↑ PTH**
+**AHO**: short stature, round face, **short 4th/5th metacarpals**, obesity, subcutaneous ossification, developmental delay
+Test: urinary cAMP","hypocalcemia high-yield","images/l8/slide_28.jpg"
+"CKD → calcium/phosphate","↓ 1α-hydroxylation + **PO₄ retention** + FGF23 → ↓ calcitriol → **hypocalcemia + hyperphosphatemia** → **secondary hyperparathyroidism**","hypocalcemia high-yield","images/l8/slide_29.jpg"
+"Rickets vs osteomalacia","**Rickets** (growth plate, children): wide wrists, **rachitic rosary**, **bowed legs**, growth retardation
+**Osteomalacia** (mature bone): bone pain, fracture, **proximal myopathy**; X-ray **pseudofracture (Looser zone)**
+Hypocalcemia only in **severe** vitamin D deficiency","hypocalcemia high-yield","images/l8/slide_32.jpg"
+"Hypocalcemia: inpatient & drug causes","**TLS, rhabdomyolysis** (Ca sequestration), **pancreatitis** (saponification), **massive transfusion** (citrate), sepsis
+Drugs: **bisphosphonates, denosumab, cinacalcet, foscarnet**; **phenytoin/phenobarbital/rifampicin** (↓ vit D); ↓ Mg from **diuretics, cisplatin, aminoglycosides, PPI**","hypocalcemia high-yield","images/l8/slide_35.jpg"
+"Hypocalcemia: treatment","**Acute/symptomatic** (tetany, seizures, ECG change, severe): **IV calcium gluconate** (CaCl₂ needs central line) → then oral Ca; **IV Mg** if low
+**Chronic**: oral Ca + vitamin D
+**Vit D deficiency** → **D2/D3**; **hypoparathyroidism** → **calcitriol / alfacalcidol** (needs PTH to activate)","hypocalcemia high-yield","images/l8/slide_37.jpg"
+"Calcium carbonate vs citrate","**Carbonate**: take **with meals** (needs acid), constipation, also phosphate binder
+**Citrate**: better with **achlorhydria / PPI**
+Split doses (limit per meal)","hypocalcemia","images/l8/slide_38.jpg"
+"Pseudohypercalcemia: causes","Prolonged **tourniquet/cuff** time, **dehydration**/hemoconcentration, **hyperalbuminemia / hyperglobulinemia** (e.g. myeloma)","hypercalcemia","images/l8/slide_44.jpg"
+"Hypercalcemia: features","**Stones, bones, abdominal moans, psychic groans**
+Polyuria/polydipsia (**nephrogenic DI**), nephrolithiasis/nephrocalcinosis, bone pain, osteitis fibrosa cystica, **constipation, pancreatitis, peptic ulcer**, confusion → coma, **short QT**, **band keratopathy**","hypercalcemia high-yield","images/l8/slide_46.jpg"
+"Hypercalcemia: first test + split","**Intact PTH**
+High/inappropriately normal → **PTH-dependent** (PHPT, tertiary HPT, FHH, lithium)
+Suppressed → **PTH-independent** (malignancy, vitamin D, granulomas, milk-alkali, thyrotoxicosis, immobilization, vit A)","hypercalcemia high-yield","images/l8/slide_49.jpg"
+"Primary hyperparathyroidism","Most common cause of **outpatient** hypercalcemia; older **women**; mostly **single adenoma**
+↑ Ca, ↑/normal PTH, ↓/normal PO₄; mostly **asymptomatic**
+X-ray: **salt-and-pepper skull**, subperiosteal resorption (radial phalanges), brown tumor, loss of lamina dura
+Familial clue: young, family history, MEN, multigland","hypercalcemia high-yield","images/l8/slide_54.jpg"
+"Primary hyperparathyroidism: management","Hydration; **avoid thiazides & lithium**
+**Parathyroidectomy** or surveillance
+Cinacalcet if surgery not possible","hypercalcemia","images/l8/slide_55.jpg"
+"FHH vs PHPT","**FHH** = AD **loss-of-function CaSR** → **low urinary calcium**, family history, lifelong mild benign hypercalcemia, normal/mildly ↑ PTH → **no treatment**
+PHPT = normal/high urinary Ca, symptoms, low BMD, previously normal Ca","hypercalcemia high-yield","images/l8/slide_56.jpg"
+"Hypercalcemia of malignancy: 3 mechanisms","**Humoral (PTHrP)** — squamous cancers (lung, head & neck), breast, renal
+**Local osteolytic** — myeloma, bone metastases
+**Calcitriol excess** — lymphoma
+Most common cause of **inpatient** severe hypercalcemia; **PTH suppressed**","hypercalcemia high-yield","images/l8/slide_59.jpg"
+"Calcitriol-mediated hypercalcemia (granulomatous)","Macrophage **1α-hydroxylase**, no feedback
+**Sarcoidosis** (Thailand: **TB**), lymphoma
+Labs: normal 25(OH)D, **↑ 1,25(OH)₂D**, ↓ PTH, ↑ PO₄
+Treat: **glucocorticoids** (or ketoconazole)","hypercalcemia high-yield","images/l8/slide_60.jpg"
+"Vitamin D intoxication: which form rises","Calcitriol/alfacalcidol → **↑ 1,25(OH)₂D**, 25(OH)D normal
+D2/D3 megadoses → **↑↑ 25(OH)D**, prolonged (fat stores)
+PTH suppressed; stop vit D + Ca, steroids","hypercalcemia","images/l8/slide_61.jpg"
+"Calcium-alkali (milk-alkali) syndrome","Large **Ca + absorbable alkali** intake
+Triad: **hypercalcemia + metabolic alkalosis + renal dysfunction**
+Risk: CKD, volume depletion, thiazides; low PTH & calcitriol, **low urine Ca**
+Treat: saline + stop supplements","hypercalcemia high-yield","images/l8/slide_62.jpg"
+"Hypercalcemia treatment: drugs by speed","**Isotonic saline** (first, immediate) → **furosemide only after volume repletion**
+**Calcitonin**: fast, **tachyphylaxis** in days
+**Bisphosphonate** (zoledronate): slow onset, durable; avoid in poor GFR
+**Denosumab** (RANKL): if renal failure
+**Glucocorticoids**: granulomas, lymphoma, vit D toxicity, myeloma
+**Cinacalcet**: parathyroid cancer/PHPT
+**Dialysis**: refractory/renal or heart failure","hypercalcemia high-yield","images/l8/slide_66.jpg"
