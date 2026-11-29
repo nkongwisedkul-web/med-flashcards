@@ -1,91 +1,271 @@
 "front","back","tags","image"
-"Six months after surgery for a large pituitary macroadenoma, a 50-year-old man takes levothyroxine. His physician wants to adjust the dose.
+"A patient asks which of her hormone treatments can be taken as a tablet.
 
-**Which test should guide dosing?**
-A. TSH
-B. Reverse T3
-C. Free T4
+**Which one works when given orally?**
+A. Insulin
+B. Growth hormone
+C. Levothyroxine
+D. Oxytocin
+E. Teriparatide (PTH)","**C. Levothyroxine**
+Steroid and thyroid hormones are lipophilic and absorbed intact. Peptides are digested in the gut, so they must be injected.","general",""
+"A child is worked up for a growth problem. The lab notes that one hormone measured, although a peptide, circulates mostly bound to carrier proteins.
+
+**Which hormone is this?**
+A. IGF-1
+B. Insulin
+C. TSH
+D. ACTH
+E. Glucagon","**A. IGF-1**
+GH and IGFs are the carrier-bound peptides. Binding proteins ↑ half-life, act as a reservoir and prevent leakage into nearby cells.","general pituitary",""
+"A 35-year-old woman has fatigue and weight gain. Free T4 is low and TSH is also low.
+
+**Where is the problem most likely?**
+A. Thyroid gland (primary)
+B. Iodine excess
+C. Peripheral resistance to T3
+D. Pituitary or hypothalamus (secondary/tertiary)
+E. Graves disease","**D. Pituitary or hypothalamus (secondary/tertiary)**
+Gland hormone and tropic hormone moving in the SAME direction → secondary/tertiary. OPPOSITE directions → primary gland disease.","thyroid general",""
+"A man with an ACTH-secreting pituitary tumor has both adrenal glands enlarged. The adrenals themselves are histologically normal.
+
+**How is the adrenal overactivity classified?**
+A. Primary hypersecretion
+B. Secondary hypersecretion
+C. Hormone resistance
+D. Tertiary insufficiency
+E. Ectopic hormone production by the adrenal","**B. Secondary hypersecretion**
+A normal gland driven by excess tropic hormone = secondary hypersecretion.","pituitary general",""
+"A 10-year-old has low cortisol, very high ACTH and normal aldosterone. ACTH binds the adrenal poorly because of an inherited receptor defect.
+
+**Which receptor is affected?**
+A. MC1R
+B. TSH receptor
+C. Glucocorticoid receptor
+D. CRH receptor
+E. MC2R","**E. MC2R**
+ACTH acts on adrenal MC2R. At very high levels it also hits MC1R on melanocytes (pigmentation). Aldosterone stays normal (RAAS).","pituitary",""
+"A woman has abnormally fast GnRH pulses.
+
+**What is the expected effect on gonadotropins?**
+A. ↑ FSH more than LH
+B. ↑ LH more than FSH
+C. Both fall to zero
+D. No change
+E. ↑ prolactin only","**B. ↑ LH more than FSH**
+Fast pulses favour LH, slow pulses favour FSH, continuous GnRH suppresses both (desensitization).","pituitary",""
+"A woman with Graves disease has antibodies that bind and activate the TSH receptor.
+
+**Which signaling pathway do they switch on?**
+A. Gq → IP₃/Ca²⁺
+B. Tyrosine kinase → IRS
+C. JAK/STAT
+D. Gs → cAMP
+E. Nuclear TR–RXR","**D. Gs → cAMP**
+TSH, ACTH and LH receptors are Gs → cAMP. The TRH receptor is Gq.","thyroid",""
+"A child with suspected GH deficiency needs a stimulation test.
+
+**Which agent is used because it stimulates GH release?**
+A. Arginine
+B. Somatostatin
+C. Glucose load
+D. IGF-1 injection
+E. TRH","**A. Arginine**
+GH ↑ by sleep, stress, exercise, starvation, hypoglycemia and arginine. Hyperglycemia, somatostatin and IGF-1 inhibit it.","pituitary",""
+"A trauma patient loses 1.5 L of blood. Serum osmolality is normal, but ADH rises sharply.
+
+**What triggers the ADH release?**
+A. Raised osmolarity
+B. High cortisol
+C. Fall in blood volume/pressure
+D. Hyperglycemia
+E. Suckling reflex","**C. Fall in blood volume/pressure**
+ADH is stimulated by ↑ osmolarity AND by ↓ volume/BP.","pituitary",""
+"A patient with Graves disease swallows a capsule of radioactive iodine (I-131).
+
+**Which transporter carries it into the follicular cells?**
+A. Pendrin
+B. DUOX
+C. MCT8
+D. GLUT2
+E. Sodium–iodide symporter (NIS)","**E. Sodium–iodide symporter (NIS)**
+NIS: secondary active, 2 Na⁺ : 1 I⁻ at the basolateral membrane. Pendrin moves iodide out the apical side into colloid.","thyroid",""
+"A child has a goiter. The defect is in the apical channel that moves iodide from the follicular cell into the follicle lumen.
+
+**Which protein is defective?**
+A. Pendrin
+B. NIS
+C. TPO
 D. Thyroglobulin
-E. TRH stimulation test","**C. Free T4**
-Central (secondary) hypothyroidism: TSH is low/inappropriately normal regardless of dose, so it can't be used. Aim for mid–upper normal free T4.","thyroid pituitary",""
-"A 66-year-old in the ICU with septic shock has low T3, high reverse T3, normal-low T4 and normal TSH. She had no thyroid disease before.
+E. D2 deiodinase","**A. Pendrin**
+Pendrin = apical iodide channel. Without it, iodide can't reach TPO at the colloid → less hormone → ↑ TSH → goiter.","thyroid",""
+"A woman with Graves disease starts methimazole.
 
-**What is the best next step?**
-A. Treat the underlying illness and recheck later
-B. Start liothyronine (T3)
-C. Start levothyroxine
-D. Start methimazole
-E. Give radioactive iodine","**A. Treat the underlying illness and recheck later**
-Euthyroid sick syndrome: illness ↓ deiodinase activation of T4 → T3 and shunts to reverse T3. It's adaptive; thyroid hormone replacement doesn't help.","thyroid",""
-"A woman in thyroid storm is treated. The plan gives propylthiouracil first and Lugol's iodine 1 hour later.
+**Which enzyme does it block?**
+A. Deiodinase D3
+B. DPP-4
+C. Na⁺/K⁺-ATPase
+D. 1α-hydroxylase
+E. Thyroid peroxidase (TPO)","**E. Thyroid peroxidase (TPO)**
+TPO does oxidation, organification and coupling (H₂O₂ from DUOX). Methimazole and PTU block TPO.","thyroid",""
+"Inside thyroglobulin, TPO joins two iodotyrosine residues to make the main hormone the gland secretes.
 
-**Why is iodine delayed until after the thionamide?**
-A. Iodine blocks PTU absorption
-B. PTU must first stimulate deiodinase
-C. Iodine would worsen exophthalmos
-D. To stop the gland using the iodine as substrate for new hormone
-E. Iodine causes immediate hypothyroidism","**D. To stop the gland using the iodine as substrate for new hormone**
-Blocking TPO first prevents organification of the new iodine. Then high iodine shuts off hormone release (Wolff–Chaikoff effect). Given first, iodine can fuel more hormone (Jod-Basedow).","thyroid",""
-"A woman 7 weeks pregnant has newly diagnosed Graves disease needing an antithyroid drug.
+**Which coupling produces it?**
+A. MIT + MIT
+B. MIT + DIT
+C. DIT + DIT
+D. T3 + MIT
+E. DIT + T3","**C. DIT + DIT**
+DIT + DIT → T4 (most of the secretion); MIT + DIT → T3 (the active hormone).","thyroid",""
+"Patients on levothyroxine (T4 only) have normal TSH suppression, even though T3 is the hormone that binds the receptor.
 
-**Which drug is preferred now, and why?**
-A. Methimazole — less liver toxicity
-B. Propylthiouracil — methimazole is teratogenic in the first trimester
-C. Radioactive iodine — fastest cure
-D. Levothyroxine alone
-E. Propranolol alone for the whole pregnancy","**B. Propylthiouracil — methimazole is teratogenic in the first trimester**
-Methimazole in the 1st trimester can cause aplasia cutis and embryopathy, so PTU is used early, then switch to methimazole (PTU's liver toxicity). Radioiodine is contraindicated in pregnancy.","thyroid",""
-"A 35-year-old man has mild hypercalcemia (10.9 mg/dL) and mildly high PTH found on routine tests. He feels well. His father had the same. 24-h urine calcium is very low (Ca/Cr clearance ratio < 0.01).
+**How does the pituitary sense T4?**
+A. T4 binds the TSH receptor
+B. Local D2 deiodinase converts T4 to T3 in the pituitary
+C. D3 converts T4 to T3
+D. T4 binds RXR alone
+E. The pituitary only senses reverse T3","**B. Local D2 deiodinase converts T4 to T3 in the pituitary**
+D2 is in the pituitary, brain and brown fat. D1/D2 make T3; D3 makes reverse T3.","thyroid",""
+"A man gets a large iodine load from CT contrast. His thyroid hormone output falls for a few days, then recovers by itself.
 
-**What is the best management?**
-A. Parathyroidectomy
-B. Vitamin D supplements
-C. Cinacalcet
-D. IV bisphosphonate
-E. Reassurance — no surgery","**E. Reassurance — no surgery**
-Familial hypocalciuric hypercalcemia: loss-of-function CaSR → parathyroid and kidney ""read"" calcium as low. Benign; surgery doesn't cure it. Low urine calcium separates it from primary hyperparathyroidism.","calcium",""
-"A 40-year-old woman with hilar lymphadenopathy and non-caseating granulomas has Ca²⁺ 12.5 mg/dL, low PTH and high 1,25-(OH)₂ vitamin D.
+**What explains the recovery?**
+A. ↑ TPO expression
+B. D3 induction
+C. ↑ pendrin
+D. ↓ NIS expression lowers iodide entry
+E. ↑ TBG","**D. ↓ NIS expression lowers iodide entry**
+High iodide (> 2 mg/day) blocks TPO (Wolff–Chaikoff). Escape: NIS is down-regulated, cell iodide falls and synthesis restarts. Escape matures at ~36 weeks' gestation.","thyroid",""
+"A thyrotoxic woman is always hot and sweaty with a raised basal metabolic rate.
 
-**What explains the hypercalcemia?**
-A. Parathyroid adenoma
-B. 1α-hydroxylase activity in granuloma macrophages
-C. PTHrP from a tumor
-D. Low calcitonin
-E. Excess dietary calcium","**B. 1α-hydroxylase activity in granuloma macrophages**
-Sarcoid macrophages make calcitriol independent of PTH → ↑ gut Ca absorption → PTH suppressed. Steroids correct it.","calcium",""
-"A man with chronic alcohol use has tetany. Ca²⁺ 7.1 mg/dL and Mg²⁺ 0.6 mg/dL; PTH is inappropriately low. IV calcium helps only briefly.
+**Which T3 action mainly raises BMR?**
+A. Increased D3 activity
+B. More β-adrenergic receptors
+C. Inhibition of TPO
+D. Increased Na⁺/K⁺-ATPase activity
+E. Increased TBG","**D. Increased Na⁺/K⁺-ATPase activity**
+T3 ↑ Na⁺/K⁺-ATPase → ↑ ATP use and O₂ consumption → heat. ↑ β-receptors explains tachycardia (β-blocker helps).","thyroid",""
+"A 30-year-old woman with Graves disease has protruding eyes; CT shows enlarged extraocular muscles and orbital tissue.
 
-**What should be done to correct the hypocalcemia?**
-A. Give vitamin D only
-B. Start a thiazide
-C. Give calcitonin
-D. Replace magnesium
-E. Parathyroid transplant","**D. Replace magnesium**
-Severe hypomagnesemia impairs PTH secretion and causes PTH resistance. Calcium won't stay up until magnesium is replaced.","calcium",""
-"A 15-year-old with type 1 diabetes has fasting glucose of 230 mg/dL at 7 am. His 3 am glucose checks are 120–130 mg/dL, with no hypoglycemia.
+**What causes the exophthalmos?**
+A. High T3 acting on the orbit
+B. Lymphocyte and fibroblast infiltration with hyaluronate
+C. Calcium deposits
+D. Lid retraction only
+E. Glycogen storage","**B. Lymphocyte and fibroblast infiltration with hyaluronate**
+Exophthalmos = lymphocyte/fibroblast infiltration + hyaluronate accumulation. Myxedema (hypothyroid) is GAG in the skin.","thyroid",""
+"A pregnant woman asks how much iodine she needs per day.
 
-**What causes the high morning glucose?**
-A. Dawn phenomenon from early-morning GH and cortisol
-B. Somogyi effect from nighttime hypoglycemia
-C. Insulin allergy
-D. Too much evening carbohydrate digested overnight
-E. Insulin antibodies","**A. Dawn phenomenon from early-morning GH and cortisol**
-Counter-regulatory hormones (GH, cortisol) surge before waking and raise glucose. No 3 am low rules out Somogyi rebound. Adjust basal insulin timing.","pancreas pituitary",""
-"A man with kidney failure has K⁺ 7.1 mEq/L with peaked T waves. He gets IV calcium, then IV insulin with glucose.
+**What is the recommended intake?**
+A. 50 µg
+B. 100 µg
+C. 150 µg
+D. 2 mg
+E. 200 µg","**E. 200 µg**
+Adult 150 µg/day; pregnancy 200 µg/day. > 2 mg/day can trigger the Wolff–Chaikoff effect.","thyroid",""
+"A student asks why PTH increases bone resorption even though osteoclasts have no PTH receptors.
 
-**How does insulin lower serum potassium?**
-A. Increases renal K⁺ excretion
-B. Binds K⁺ in the gut
-C. Stimulates Na⁺/K⁺-ATPase so K⁺ moves into cells
-D. Stabilizes the cardiac membrane
-E. Stimulates aldosterone release","**C. Stimulates Na⁺/K⁺-ATPase so K⁺ moves into cells**
-Insulin activates Na⁺/K⁺-ATPase in muscle and liver → K⁺ shifts intracellularly within 15–30 min. It doesn't remove K⁺ from the body; glucose prevents hypoglycemia.","pancreas",""
-"A woman on long-term lithium for bipolar disorder has polyuria (7 L/day), dilute urine and high-normal sodium. After water deprivation, urine stays dilute; desmopressin does not raise urine osmolality.
+**What is the mechanism?**
+A. PTH acts on osteoblasts, which raise RANKL to activate osteoclasts
+B. PTH acts directly on osteoclast nuclei
+C. PTH increases OPG
+D. PTH stimulates calcitonin
+E. PTH blocks vitamin D","**A. PTH acts on osteoblasts, which raise RANKL to activate osteoclasts**
+Osteoblasts express the PTH receptor → ↑ RANKL. OPG is the decoy receptor that blocks RANKL.","calcium",""
+"A woman with severe osteoporosis gets daily injections of teriparatide (a PTH analog).
 
-**What is the diagnosis?**
-A. Central diabetes insipidus
-B. Osmotic diuresis from diabetes mellitus
-C. Primary polydipsia
-D. SIADH
-E. Nephrogenic diabetes insipidus","**E. Nephrogenic diabetes insipidus**
-Lithium damages collecting-duct responsiveness to ADH (V2/aquaporin-2). ADH levels are high but ineffective, so desmopressin fails. Central DI would concentrate after desmopressin.","pituitary",""
+**Why does this build bone, when hyperparathyroidism destroys it?**
+A. Teriparatide blocks the PTH receptor
+B. It acts only on the kidney
+C. Intermittent PTH favours bone formation; continuous PTH favours resorption
+D. It lowers serum calcium
+E. It inhibits osteoblasts","**C. Intermittent PTH favours bone formation; continuous PTH favours resorption**
+Intermittent PTH → net bone formation. Continuous high PTH → resorption.","calcium",""
+"A man with advanced chronic kidney disease has low calcitriol levels.
+
+**Why?**
+A. The liver cannot 25-hydroxylate vitamin D
+B. PTH is suppressed
+C. The kidney's 1α-hydroxylase is lost
+D. Phosphate is low
+E. Calcitonin is too high","**C. The kidney's 1α-hydroxylase is lost**
+1α-hydroxylation (→ calcitriol) happens in the proximal tubule; it is stimulated by PTH and low phosphate. 25-hydroxylation is in the liver.","calcium",""
+"A patient with severe cirrhosis has very low 25-OH vitamin D despite good sun exposure.
+
+**Which step of vitamin D activation is failing?**
+A. 25-hydroxylation in the liver
+B. Skin synthesis
+C. 1α-hydroxylation in the kidney
+D. VDR binding
+E. Intestinal absorption of calcitriol","**A. 25-hydroxylation in the liver**
+25-hydroxylation = liver; 1α-hydroxylation = kidney.","calcium",""
+"A man with CKD and secondary hyperparathyroidism is started on oral calcitriol.
+
+**Besides raising calcium absorption, how does calcitriol lower his PTH?**
+A. It blocks the PTH receptor in bone
+B. It increases phosphate
+C. It stimulates calcitonin
+D. It inhibits PTH gene transcription
+E. It blocks the CaSR","**D. It inhibits PTH gene transcription**
+Calcitriol directly suppresses the PTH gene; calcium also acts through the CaSR (↑ Ca²⁺ → ↓ PTH).","calcium",""
+"Two days after neck surgery, a woman has low PTH and perioral tingling.
+
+**Which lab pattern fits?**
+A. ↓ Ca²⁺, ↓ phosphate
+B. ↓ Ca²⁺, ↑ phosphate
+C. ↑ Ca²⁺, ↓ phosphate
+D. ↑ Ca²⁺, ↑ phosphate
+E. Normal Ca²⁺, ↓ phosphate","**B. ↓ Ca²⁺, ↑ phosphate**
+Without PTH: less Ca²⁺ reabsorption and bone release, and the kidney keeps phosphate (PTH normally increases PO₄ excretion).","calcium",""
+"A 40-year-old woman with type 1 diabetes for 20 years injects insulin daily. Her doctor wants to know if she still makes any insulin herself.
+
+**Which test answers this?**
+A. Serum insulin
+B. GLP-1
+C. Glucagon
+D. HbA1c
+E. C-peptide","**E. C-peptide**
+C-peptide is released 1:1 with endogenous insulin and isn't in injected insulin; t½ ~35 min vs insulin 3–8 min.","pancreas",""
+"A woman and her mother both have lifelong mildly raised fasting glucose (~110 mg/dL) that never worsens. A mutation makes the β-cell's glucose ""sensor"" less sensitive.
+
+**Which enzyme is affected?**
+A. Hexokinase in muscle
+B. Glucokinase
+C. Hormone-sensitive lipase
+D. DPP-4
+E. Adenylyl cyclase","**B. Glucokinase**
+β-cell: GLUT2 brings glucose in; glucokinase is the sensor → ATP → K⁺-ATP channel closes → Ca²⁺ in → insulin release.","pancreas",""
+"A patient with type 2 diabetes starts sitagliptin, which prolongs the effect of an incretin.
+
+**Which enzyme does it block, and which hormone is protected?**
+A. TPO; T4
+B. PC2; glucagon
+C. Glucokinase; insulin
+D. DPP-4; GLP-1
+E. Aromatase; estradiol","**D. DPP-4; GLP-1**
+GLP-1 from ileal L cells (Gs → cAMP) boosts glucose-stimulated insulin; DPP-4 degrades it.","pancreas",""
+"During major surgery, a non-diabetic patient's glucose rises but insulin secretion falls.
+
+**Which receptor on β-cells suppresses insulin in stress?**
+A. α₂-adrenergic (Gi)
+B. M3 muscarinic (Gq)
+C. GLP-1 receptor (Gs)
+D. Glucagon receptor
+E. Insulin receptor","**A. α₂-adrenergic (Gi)**
+Catecholamines via α₂ (Gi) inhibit insulin in stress/exercise. ACh via M3 (Gq) stimulates it.","pancreas",""
+"A healthy man eats a pure-protein meal (no carbohydrate). Both insulin and glucagon rise.
+
+**Why does glucagon rise?**
+A. To store amino acids as glycogen
+B. Because protein inhibits somatostatin
+C. To prevent hypoglycemia from amino-acid–stimulated insulin
+D. To block GLP-1
+E. To activate DPP-4","**C. To prevent hypoglycemia from amino-acid–stimulated insulin**
+Arginine and lysine ↑ insulin; glucagon rises too so glucose doesn't fall.","pancreas",""
+"In a man with early type 2 diabetes, an IV glucose test shows the rapid insulin spike in the first few minutes is missing, while later insulin output continues.
+
+**Which insulin pool is lost first?**
+A. C-peptide pool
+B. Reserve pool (second phase)
+C. Proinsulin pool
+D. Hepatic insulin stores
+E. Readily releasable pool (first phase)","**E. Readily releasable pool (first phase)**
+First-phase insulin comes from the readily releasable pool (~5%) and is lost early in type 2 DM.","pancreas",""

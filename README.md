@@ -12,7 +12,7 @@ Each lecture has up to three sections:
 | --- | --- | --- | --- | --- | --- |
 | 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 173 | 131 |
 | 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 52 | 51 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 10 | 10 | 10 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 |
 
 The app shows each section as a tab.
 

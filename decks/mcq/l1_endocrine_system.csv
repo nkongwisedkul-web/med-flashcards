@@ -1,91 +1,271 @@
 "front","back","tags","image"
-"A 6-year-old girl has breast development and vaginal bleeding, irregular ""coast of Maine"" café-au-lait spots and a limp from fibrous dysplasia of the femur. Her LH and FSH are suppressed. Genetic testing shows a mosaic activating mutation of the Gsα subunit.
+"A student is startled by a loud bang. Her heart rate jumps within a fraction of a second, but stays raised for several minutes after the danger has passed.
 
-**Which intracellular change explains her endocrine features?**
-A. Constant activation of the JAK–STAT pathway
-B. Loss of tyrosine-kinase receptor autophosphorylation
-C. Constant rise in cAMP in hormone target cells
-D. Increased IP₃ and Ca²⁺ release via Gq
-E. Defective nuclear steroid-receptor binding","**C. Constant rise in cAMP in hormone target cells**
-McCune–Albright syndrome: Gsα stays ""on"", so adenylyl cyclase keeps making cAMP. Ovaries, skin melanocytes and bone respond without their hormone — so this is gonadotropin-*independent* (peripheral) precocious puberty.","receptors",""
-"A 25-year-old nurse has palpitations, weight loss and tremor. Free T4 is high and TSH is suppressed. The thyroid is not enlarged or tender. Radioiodine uptake is very low and serum thyroglobulin is low.
+**What best explains the PROLONGED phase?**
+A. Paracrine release of somatostatin
+B. Sympathetic nerve impulses at the SA node
+C. Adrenal epinephrine carried in blood to distant targets
+D. Gap-junction coupling between cardiac cells
+E. Autocrine IGF-1 action","**C. Adrenal epinephrine carried in blood to distant targets**
+Nervous signals act in milliseconds at a local synapse; endocrine signals act over seconds–minutes and reach distant tissues via the blood.","general",""
+"In a pancreatic islet, somatostatin from δ-cells lowers insulin release from the β-cells next to them. Very little of this somatostatin reaches the systemic circulation.
+
+**What type of signaling is this?**
+A. Paracrine
+B. Autocrine
+C. Endocrine
+D. Neuroendocrine
+E. Gap-junction (direct)","**A. Paracrine**
+Paracrine = acts on nearby cells through extracellular fluid. Local factors like this are hard to measure in blood.","general pancreas",""
+"Growth-plate chondrocytes make IGF-1, which then binds IGF-1 receptors on the same chondrocytes and drives their proliferation.
+
+**This is an example of:**
+A. Endocrine signaling
+B. Paracrine signaling
+C. Neurohormonal signaling
+D. Autocrine signaling
+E. Long-loop feedback","**D. Autocrine signaling**
+Autocrine = the signal acts on the cell that made it (other example: T-cell activation).","general",""
+"Insulin is released from islets in regular pulses because neighbouring β-cells depolarize at the same moment.
+
+**Which mechanism synchronizes the β-cells?**
+A. Endocrine glucagon from the liver
+B. Gap junctions directly linking adjacent cells
+C. Portal blood from the hypothalamus
+D. Nuclear receptor dimerization
+E. Short-loop feedback","**B. Gap junctions directly linking adjacent cells**
+Direct cell-to-cell signaling through gap junctions occurs in cardiac and smooth muscle and pancreatic β-cells (pulsatile insulin).","general pancreas",""
+"A tumor destroys the supraoptic and paraventricular nuclei. The patient develops polyuria and thirst even though the posterior pituitary itself is intact.
+
+**How is the missing hormone best classified?**
+A. A paracrine factor
+B. An anterior pituitary tropic hormone
+C. A releasing hormone carried in portal blood
+D. A steroid made on demand
+E. A neurohormone made by magnocellular neurons","**E. A neurohormone made by magnocellular neurons**
+ADH is made by magnocellular SON/PVN neurons and released from their axon terminals into capillaries in the posterior pituitary — a neurohormone. Loss → diabetes insipidus.","pituitary",""
+"A newborn has a defect in the very first step that converts cholesterol into hormone precursors.
+
+**Which hormones can this baby NOT make?**
+A. Insulin and PTH
+B. Cortisol and estrogen
+C. Thyroid hormone and catecholamines
+D. GnRH and TRH
+E. Dopamine and vasopressin","**B. Cortisol and estrogen**
+Steroid hormones (cortisol, aldosterone, sex steroids) come from cholesterol. Thyroid hormone and catecholamines are amino-acid derivatives; insulin and PTH are proteins.","hormones",""
+"A housebound elderly woman has low levels of a vitamin-derived hormone that normally increases intestinal calcium absorption by changing gene transcription.
+
+**Which receptor does this hormone use?**
+A. GPCR coupled to Gs
+B. Receptor tyrosine kinase
+C. JAK2–STAT cytokine receptor
+D. VDR (nuclear receptor)
+E. Ligand-gated ion channel","**D. VDR (nuclear receptor)**
+1,25-(OH)₂D₃ is a vitamin-derived hormone acting on the nuclear vitamin D receptor (VDR).","receptors calcium",""
+"A patient asks why her levothyroxine (T₄) is taken once daily, while her friend's liothyronine (T₃) is taken 2–3 times a day.
+
+**What is the reason?**
+A. T₄ half-life ~7 days vs T₃ ~1 day
+B. T₃ is not absorbed orally
+C. T₄ acts on a cell-surface receptor
+D. T₃ is cleared only by the kidney
+E. T₄ is not protein-bound","**A. T₄ half-life ~7 days vs T₃ ~1 day**
+Circulating level depends on secretion/dose and half-life. Long t½ (T₄) → once daily, and steady state only after ~5 half-lives (> 1 month).","hormones thyroid",""
+"A researcher adds a hormone to liver cells. Within seconds cAMP rises and glycogen breakdown starts, without any new protein synthesis.
+
+**Which hormone is most likely?**
+A. Cortisol
+B. Thyroid hormone (T₃)
+C. Glucagon
+D. Aldosterone
+E. 1,25-(OH)₂ vitamin D","**C. Glucagon**
+Water-soluble hormones bind cell-surface receptors → second messenger → fast. Lipid-soluble hormones act on cytosolic/nuclear receptors → gene transcription → slow.","receptors",""
+"A mutant Gα subunit binds GTP normally but cannot hydrolyze it.
+
+**What happens to signaling through this receptor?**
+A. It is permanently off
+B. Only the β-γ subunits are lost
+C. It switches to JAK–STAT
+D. The receptor moves to the nucleus
+E. It stays switched on","**E. It stays switched on**
+Gα-GTP = active, Gα-GDP = inactive. The intrinsic GTPase is the off-switch (with arrestin/receptor kinase desensitization).","receptors",""
+"A patient with acromegaly is treated with a somatostatin analog. Inside the somatotroph, cAMP falls.
+
+**Which G protein does the somatostatin receptor use?**
+A. Gi
+B. Gs
+C. Gq/11
+D. Gt
+E. None — it is a tyrosine kinase","**A. Gi**
+Gi-coupled: somatostatin and α-adrenergic receptors → ↓ adenylyl cyclase → ↓ cAMP.","receptors pituitary",""
+"A GnRH analog is added to cultured gonadotrophs. Intracellular Ca²⁺ rises within seconds.
+
+**Which pathway explains this?**
+A. Gs → adenylyl cyclase → cAMP
+B. Ras → MAP kinase
+C. JAK2 → STAT
+D. SMAD phosphorylation
+E. Gq/11 → phospholipase C → IP₃ + DAG","**E. Gq/11 → phospholipase C → IP₃ + DAG**
+TRH and GnRH receptors are Gq/11-coupled: PLC → IP₃ (Ca²⁺ release) + DAG.","receptors",""
+"An experimental drug blocks PI3-kinase in muscle cells but leaves Ras/MAP kinase intact.
+
+**Which insulin effect is most impaired?**
+A. Cell growth and mitogenesis
+B. Binding of insulin to its receptor
+C. Metabolic actions such as glucose uptake
+D. Receptor autophosphorylation
+E. Insulin secretion from β-cells","**C. Metabolic actions such as glucose uptake**
+Insulin receptor (tyrosine kinase) → IRS → PI3K → PDK → AKT = metabolic arm. Shc → GRB-2 → SOS → Ras → MAPK = growth arm.","receptors pancreas",""
+"A patient takes a JAK2 inhibitor for a blood disorder.
+
+**Signaling of which pair of hormones would be most directly affected?**
+A. Insulin and IGF-1
+B. GH and prolactin
+C. TSH and LH
+D. Cortisol and aldosterone
+E. Epinephrine and glucagon","**B. GH and prolactin**
+GH and prolactin receptors are cytokine (enzyme-associated) receptors with no kinase of their own; they use JAK2 → STAT.","receptors pituitary",""
+"A 46,XY boy with normal male genitalia is found to have a uterus and fallopian tubes during hernia repair. He makes normal Müllerian inhibiting substance (AMH), but its receptor is defective.
+
+**What type of receptor is defective?**
+A. Receptor tyrosine kinase
+B. Gq-coupled GPCR
+C. Nuclear receptor
+D. Serine/threonine kinase receptor signaling via SMAD
+E. Ligand-gated ion channel","**D. Serine/threonine kinase receptor signaling via SMAD**
+TGF-β, activin and MIS (AMH) → serine/threonine kinase receptors → SMAD.","receptors gonad",""
+"A patient with type 2 diabetes starts pioglitazone (a thiazolidinedione) to improve insulin sensitivity.
+
+**Which receptor does this drug activate?**
+A. RXR alone
+B. PXR
+C. FXR
+D. PPARγ
+E. GR","**D. PPARγ**
+TZDs activate PPARγ, the nuclear receptor for fatty acids. FXR = bile acids; PXR/CAR = xenobiotics.","receptors",""
+"A family has a nuclear-receptor mutation. The hormone binds the receptor normally, but the receptor cannot attach to the hormone response element (HRE) on DNA.
+
+**Which receptor domain is mutated?**
+A. A/B domain (AF-1)
+B. C domain (DNA-binding domain)
+C. D domain (hinge)
+D. E domain (ligand-binding)
+E. Transmembrane domain","**B. C domain (DNA-binding domain)**
+C = DBD → binds HRE. E = LBD (hormone binding, dimerization, AF-2). D = hinge (nuclear localization). A/B = ligand-independent AF-1.","receptors",""
+"A patient takes high-dose prednisolone for months. Both CRH and ACTH are suppressed.
+
+**Which control loop is responsible?**
+A. Short-loop feedback
+B. Gap-junction signaling
+C. Positive feedback
+D. Paracrine feedback
+E. Long-loop negative feedback","**E. Long-loop negative feedback**
+Long loop = target-gland hormone (glucocorticoid) feeds back on hypothalamus AND pituitary. Short loop = pituitary hormone → hypothalamus.","regulation adrenal",""
+"A 30-year-old woman has a prolactinoma with galactorrhea and amenorrhea. She starts cabergoline, a dopamine agonist, and her prolactin falls.
+
+**Why does this drug work?**
+A. Dopamine is the main tonic inhibitor of prolactin
+B. Dopamine stimulates TRH release
+C. Dopamine blocks oxytocin
+D. Dopamine increases estrogen
+E. Dopamine increases GnRH pulses","**A. Dopamine is the main tonic inhibitor of prolactin**
+Prolactin is mainly under inhibitory control (dopamine); TRH stimulates it.","pituitary",""
+"A 50-year-old man after cranial radiation is tired and hypotensive. He has low cortisol, low ACTH and low CRH. Aldosterone is normal.
+
+**Where is the lesion?**
+A. Adrenal cortex (primary)
+B. Anterior pituitary (secondary)
+C. Hypothalamus (tertiary)
+D. Adrenal medulla
+E. Kidney","**C. Hypothalamus (tertiary)**
+Primary: ↓ cortisol, ↑ ACTH. Secondary: ↓ ACTH, ↓ cortisol. Tertiary: ↓ CRH → ↓ ACTH → ↓ cortisol.","adrenal",""
+"A patient with pituitary (secondary) adrenal insufficiency has normal potassium and no salt craving.
+
+**Why is aldosterone preserved?**
+A. Aldosterone is made in the medulla
+B. Cortisol substitutes for aldosterone in the kidney
+C. Aldosterone is mainly controlled by the RAAS, not ACTH
+D. The zona glomerulosa has its own blood supply only
+E. ACTH inhibits aldosterone","**C. Aldosterone is mainly controlled by the RAAS, not ACTH**
+Zona glomerulosa responds mainly to angiotensin II and K⁺. Only primary adrenal failure causes aldosterone loss.","adrenal",""
+"A 60-year-old woman has had calcium of 10.8–11.2 mg/dL on routine tests for 5 years. She has no symptoms.
 
 **What is the most likely cause?**
-A. Secret ingestion of levothyroxine
-B. Subacute (de Quervain) thyroiditis
-C. Graves disease
-D. TSH-secreting pituitary adenoma
-E. Toxic multinodular goiter","**A. Secret ingestion of levothyroxine**
-Exogenous T4 suppresses TSH → the gland goes quiet (low uptake) and releases no thyroglobulin. Thyroiditis also gives low uptake, but thyroglobulin is *high* because follicles are leaking.","thyroid regulation",""
-"A 12-year-old boy has headaches, cannot look upward, and his pupils react to near vision but not to light. He has early pubic hair and deep voice; serum β-hCG is raised. MRI shows a midline mass behind the third ventricle.
+A. Primary hyperparathyroidism
+B. Malignancy
+C. Hypoparathyroidism
+D. Vitamin D deficiency
+E. Acute kidney injury","**A. Primary hyperparathyroidism**
+Chronic/asymptomatic hypercalcemia → primary hyperparathyroidism. Acute, rapidly rising hypercalcemia → malignancy.","calcium",""
+"A 55-year-old with kidney stones, bone pain and constipation has a slit-lamp exam. There is a grey-white band across the cornea at the level of the eyelid opening.
 
-**Which structure is the mass arising from?**
-A. Anterior pituitary
-B. Posterior pituitary
-C. Hypothalamic arcuate nucleus
-D. Pineal gland
-E. Thymus","**D. Pineal gland**
-Pineal germinoma: compresses the tectum (Parinaud syndrome: upward-gaze palsy, light–near dissociation) and can cause obstructive hydrocephalus. β-hCG acts like LH → precocious puberty in boys.","pineal",""
-"A 50-year-old man has multiple ulcers in the distal duodenum and jejunum, chronic diarrhea and thick gastric folds. Fasting gastrin is very high and does not fall when gastric pH is low; it rises after IV secretin.
+**Which serum abnormality explains the eye finding?**
+A. Hypocalcemia
+B. Hypoglycemia
+C. Hyperkalemia
+D. Hypercalcemia
+E. Hyponatremia","**D. Hypercalcemia**
+Band keratopathy = calcium deposition in the cornea — eye sign of hypercalcemia (""stones, bones, abdominal moans, psychic groans"").","calcium",""
+"A patient with Ca²⁺ 14.8 mg/dL is put on a cardiac monitor.
 
-**What is the diagnosis?**
-A. Chronic atrophic gastritis
-B. Gastrinoma (Zollinger–Ellison syndrome)
-C. Somatostatinoma
-D. VIPoma
-E. Carcinoid syndrome","**B. Gastrinoma (Zollinger–Ellison syndrome)**
-Tumor gastrin ignores acid feedback and paradoxically rises with secretin. Atrophic gastritis also has high gastrin, but because acid is *low* — no ulcers.","gut",""
-"A 35-year-old woman has a prolactinoma. A year later she has kidney stones with high calcium and high PTH. Her brother has recurrent peptic ulcers from a pancreatic gastrinoma.
+**What ECG change and severity grade are expected?**
+A. Prolonged QT; moderate
+B. Short QT; severe
+C. Short QT; mild
+D. Prolonged QT; severe
+E. Short QT; moderate","**B. Short QT; severe**
+Hypercalcemia → short QT; hypocalcemia → long QT. Severity: mild < 12, moderate 12–14, severe > 14 mg/dL.","calcium",""
+"A woman with hypoparathyroidism since thyroid surgery 15 years ago has a CT head for headaches.
 
-**Which inherited syndrome links these findings?**
-A. Neurofibromatosis type 1
-B. MEN2A
-C. MEN2B
-D. Von Hippel–Lindau
-E. MEN1","**E. MEN1**
-MEN1 = 3 P's: **P**ituitary, **P**arathyroid, **P**ancreas (MEN1 / menin gene). MEN2A = medullary thyroid cancer, pheochromocytoma, parathyroid.","pituitary calcium pancreas high-yield",""
-"A 45-year-old man with nephrotic syndrome (urine protein 9 g/day) has low total T4. He feels well; free T4 and TSH are normal.
+**Which incidental finding is most typical of her chronic condition?**
+A. Pituitary enlargement
+B. Subdural hematoma
+C. Pineal cyst
+D. Cerebral edema
+E. Basal ganglia calcification","**E. Basal ganglia calcification**
+Chronic hypocalcemia → basal ganglia calcification. Acute hypocalcemia → tingling, carpopedal spasm, tetany, seizure.","calcium",""
+"A premenopausal woman takes a drug that blocks the ovarian enzyme converting androgens to estradiol under FSH control.
 
-**Why is the total T4 low?**
-A. Primary hypothyroidism
-B. Loss of thyroxine-binding globulin in urine
-C. Central (pituitary) hypothyroidism
-D. Low T4→T3 conversion in the liver
-E. Thyroid hormone resistance","**B. Loss of thyroxine-binding globulin in urine**
-Binding proteins leak out → less bound (total) hormone, but the free fraction — the active one — is normal, so TSH is normal. Opposite of pregnancy/estrogen, where TBG rises.","hormones thyroid",""
-"A man with undiagnosed adrenal insufficiency develops septic shock. BP stays 70/40 despite fluids and high-dose norepinephrine. After IV hydrocortisone, the same norepinephrine dose now raises his BP.
+**In which ovarian cell does that enzyme act?**
+A. Theca cell
+B. Granulosa cell
+C. Leydig cell
+D. Corpus luteum
+E. Sertoli cell","**B. Granulosa cell**
+LH → theca cells → androgen; FSH → granulosa cells → aromatase → estradiol. Corpus luteum → progesterone.","gonad",""
+"After a fatty meal, a woman with gallstones gets right-upper-quadrant pain. Her duodenum released a hormone that also slowed gastric emptying and increased pancreatic enzyme output.
 
-**Which hormone interaction does this show?**
-A. Synergism
-B. Antagonism
-C. Negative feedback
-D. Permissiveness
-E. Down-regulation","**D. Permissiveness**
-Cortisol is permissive: it keeps vascular α₁-receptor expression and catecholamine responsiveness. Without it, catecholamines can't work well.","regulation adrenal",""
-"A 28-year-old woman's estradiol has been above ~200 pg/mL for about 2 days in mid-cycle. A day later her LH rises tenfold and she ovulates.
+**Which hormone?**
+A. Secretin
+B. Gastrin
+C. Ghrelin
+D. Cholecystokinin (CCK)
+E. GIP","**D. Cholecystokinin (CCK)**
+CCK: gallbladder contraction, pancreatic enzymes, ↓ gastric emptying, satiety. Secretin → bicarbonate; gastrin → acid.","gut",""
+"Acidic chyme enters a healthy person's duodenum. Within minutes the pancreas releases a large volume of alkaline fluid.
 
-**What type of control causes the LH surge?**
-A. Positive feedback of estrogen on hypothalamus and pituitary
-B. Negative feedback of estrogen on the pituitary
-C. Neuroendocrine reflex from suckling
-D. Paracrine action of inhibin
-E. Autocrine action of progesterone","**A. Positive feedback of estrogen on hypothalamus and pituitary**
-High, sustained estrogen flips from negative to positive feedback → GnRH/LH surge. One of the few positive-feedback loops in endocrinology (others: oxytocin in labor).","regulation gonad",""
-"A 60-year-old man on long-term propranolol stops it suddenly before a trip. Two days later he has a racing pulse, palpitations and chest pain.
+**Which hormone drives this?**
+A. Secretin
+B. CCK
+C. Gastrin
+D. Somatostatin
+E. Ghrelin","**A. Secretin**
+Secretin → pancreatic bicarbonate, neutralizing gastric acid.","gut",""
+"A man who has been totally blind (no light perception) since birth has sleep that drifts later every day.
 
-**What best explains the rebound?**
-A. β-receptor down-regulation
-B. Increased catecholamine synthesis by the adrenal cortex
-C. β-receptor up-regulation during blockade
-D. Loss of permissive cortisol action
-E. Desensitization of α₁-receptors","**C. β-receptor up-regulation during blockade**
-Chronic receptor blockade → cells make more receptors (up-regulation). Sudden withdrawal leaves extra receptors exposed to normal catecholamine levels → exaggerated response. Taper β-blockers.","receptors",""
-"A 30-year-old woman has a gland removed. The pathologist notes it has ducts carrying secretions to the duodenum, and scattered pale cell clusters releasing hormones into capillaries.
+**Which pathway is he missing?**
+A. SON/PVN → posterior pituitary
+B. Hypothalamus → portal veins → anterior pituitary
+C. Retina → retinohypothalamic tract → SCN → pineal
+D. Vagus → pancreatic islets
+E. Thymus → T cells","**C. Retina → retinohypothalamic tract → SCN → pineal**
+Light inhibits and darkness stimulates melatonin. Without light input to the SCN, the clock can't be reset each day.","pineal",""
+"A 45-year-old man has headaches and keeps bumping into door frames. He has lost both outer (temporal) visual fields. Hormone levels are normal.
 
-**Which organ is it?**
-A. Parotid gland
-B. Liver
-C. Adrenal gland
-D. Thyroid gland
-E. Pancreas","**E. Pancreas**
-The pancreas is both exocrine (acini → ducts → duodenum) and endocrine (islets → blood). The liver is exocrine via bile ducts but has no islet-like clusters.","pancreas general",""
+**What is the most likely cause?**
+A. Prolactinoma
+B. Thyroid nodule
+C. Acromegaly
+D. Pineal tumor
+E. Non-functioning pituitary macroadenoma","**E. Non-functioning pituitary macroadenoma**
+Non-functioning tumors present with mass effect (headache, visual field loss) ± hypopituitarism.","pituitary",""
