@@ -24,13 +24,12 @@ Commands
 from __future__ import annotations
 
 import argparse
-import base64
 import csv
 import hashlib
 import html
 import json
-import mimetypes
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -128,8 +127,14 @@ def embed_image(rel: str) -> str:
     if not p.is_file():
         print(f"  ! image not found: {rel}", file=sys.stderr)
         return ""
-    mime = mimetypes.guess_type(p.name)[0] or "image/png"
-    return f"data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}"
+    # Copy the picture next to index.html and link to it, so a picture used
+    # by several cards is downloaded once and the page itself stays small.
+    rel_posix = p.relative_to(ROOT.resolve()).as_posix()
+    out = DIST / rel_posix
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if not out.exists() or out.stat().st_mtime < p.stat().st_mtime:
+        shutil.copy2(p, out)
+    return rel_posix
 
 
 def build() -> None:
