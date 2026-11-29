@@ -6,14 +6,15 @@ Flashcards for medical school lectures:
 - **L2 Development & Anatomy of Pituitary and Pineal Glands** (parts, cell types & hormones, blood supply, embryology, congenital anomalies, pineal)
 - **L3 Anatomy of Endocrine System II** (pancreas, adrenal, thyroid, parathyroid, adipose — gross, histology, embryology)
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
+- **L6 Histology & Pathology of the Endocrine System** (pituitary apoplexy, Sheehan, PitNET, craniopharyngioma; thyroiditis, Graves, goiter, thyroid adenomas & carcinomas; parathyroid hyperplasia vs adenoma)
 
 Each lecture has up to three sections:
 
-| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards |
-| --- | --- | --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 |
+| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards | L6 cards |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 175 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 44 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 | 30 |
 
 The app shows each section as a tab.
 
@@ -58,6 +59,8 @@ decks/memorize/l3_endocrine_anatomy.csv  keyword cards (L3)
 decks/clinical/l3_endocrine_anatomy.csv   vignette cards (L3)
 decks/memorize/l4_endocrine.csv          keyword cards (L4)
 decks/clinical/l4_endocrine.csv          vignette cards (L4)
+decks/memorize/l6_endocrine_histology.csv keyword cards (L6)
+decks/clinical/l6_endocrine_histology.csv vignette cards (L6)
 ```
 
 ### Option 1: edit the CSV (easiest for many cards)
