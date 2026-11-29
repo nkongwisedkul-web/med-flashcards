@@ -11,7 +11,7 @@ Each lecture has up to three sections:
 
 | Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 109 | 173 | 131 |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 |
 | 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 |
 | ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 |
 
