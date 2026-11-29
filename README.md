@@ -6,12 +6,13 @@ Flashcards for medical school lectures:
 - **L3 Anatomy of Endocrine System II** (pancreas, adrenal, thyroid, parathyroid, adipose — gross, histology, embryology)
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
 
-Each lecture has two sections:
+Each lecture has up to three sections:
 
 | Section | Folder | Style | L1 cards | L3 cards | L4 cards |
 | --- | --- | --- | --- | --- | --- |
 | 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 173 | 131 |
 | 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 52 | 51 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 10 | 10 | 10 |
 
 The app shows each section as a tab.
 
@@ -65,6 +66,7 @@ Open the file in Excel or Google Sheets and add rows:
 
 - **Memorization**: put the keyword or trigger on the front and a short answer on the back.
 - **Clinical**: put the vignette and a bolded question on the front, and the answer plus one or two lines of reasoning on the back.
+- **MCQ** (`decks/mcq/`): put the vignette and question on the front, then one option per line at the end (`A. ...`, `B. ...`). Start the back with the correct option in bold, e.g. `**C. Pyramidal lobe**`, followed by the explanation. `validate` checks that the answer letter matches an option.
 - `**bold**` and `*italic*` work, and a new line inside a cell becomes a line break.
 - `tags` are optional and separated by spaces. You can filter by tag in the app.
 - `image` is optional. Put the picture in `images/` and write `images/your_picture.png`, or paste an `https://` link to a freely licensed picture (e.g. Wikimedia Commons). Linked pictures load when you're online; credit the author in the back text.

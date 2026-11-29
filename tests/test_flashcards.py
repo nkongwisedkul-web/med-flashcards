@@ -35,6 +35,20 @@ class FlashcardTests(unittest.TestCase):
         self.assertIn("#deck:clinical::demo", text)
         self.assertEqual(text.splitlines()[-1].split("\t"), ["Q", "A, with comma", "t clinical demo"])
 
+    def test_mcq_is_parsed(self):
+        m = fc.parse_mcq("Stem line\n\n**Q?**\nA. one\nB. two\nC. three", "**B. two**\nwhy")
+        self.assertEqual(m["stem"], "Stem line\n\n**Q?**")
+        self.assertEqual([k for k, _ in m["choices"]], ["A", "B", "C"])
+        self.assertEqual(m["answer"], "B")
+        self.assertIsNone(fc.parse_mcq("No options here", "**A. x**"))
+
+    def test_mcq_build_payload(self):
+        fc.append_cards("mcq/demo", [{"front": "S\nA. x\nB. y", "back": "**A. x**"}])
+        fc.build()
+        page = (fc.DIST / "index.html").read_text(encoding="utf-8")
+        self.assertIn('"answer": "A"', page)
+        self.assertIn('"choices"', page)
+
     def test_deck_path_rejects_bad_names(self):
         with self.assertRaises(SystemExit):
             fc.deck_path("../evil")

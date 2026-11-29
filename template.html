@@ -40,6 +40,14 @@
   .hint { text-align:center; color:var(--muted); font-size:13px; margin-top:14px; }
   .empty { text-align:center; padding:60px 0; color:var(--muted); }
   b { color:var(--accent); }
+  .choices { display:flex; flex-direction:column; gap:8px; margin-top:18px; }
+  .choice { text-align:left; padding:10px 14px; border-radius:10px; display:flex; gap:10px; cursor:pointer; }
+  .choice .k { font-weight:700; min-width:1.2em; }
+  .choice.right { border-color:var(--good); background:rgba(24,130,79,.12); }
+  .choice.wrong { border-color:var(--bad); background:rgba(212,14,14,.10); }
+  .choice[disabled] { cursor:default; color:var(--ink); }
+  .card.mcq { cursor:default; }
+  .verdict { font-weight:700; margin-bottom:6px; }
 </style>
 </head>
 <body>
@@ -66,7 +74,7 @@
     <button id="good" class="good">✓ Know it (2)</button>
     <button id="next">Next →</button>
   </div>
-  <p class="hint">Click card or press <b>Space</b> to flip · <b>←/→</b> move · <b>1</b> again · <b>2</b> know it</p>
+  <p class="hint">Click card or press <b>Space</b> to flip · <b>←/→</b> move · <b>1</b> again · <b>2</b> know it · MCQ: <b>A–E</b> to answer</p>
 </main>
 <script>
 const CARDS = /*__CARDS__*/[];
@@ -80,6 +88,7 @@ let queue = [], i = 0;
 const SECTION_INFO = {
   memorize: ["🔑 Memorization", "See the keyword → recall the answer fast."],
   clinical: ["🩺 Clinically applied", "USMLE-style vignettes: read the case, answer, then flip for the reasoning."],
+  mcq:      ["✅ MCQ", "Clinical multiple choice: pick an answer (click or press A–E). Correct answers count as known."],
   general:  ["📚 General", ""],
 };
 const sections = [...new Set(CARDS.map(c => c.section))]
@@ -128,6 +137,7 @@ function render() {
   }
   const c = queue[i];
   $("pos").textContent = `Card ${i + 1} of ${queue.length} · ${c.deck}`;
+  if (c.choices) return renderMcq(c);
   const vig = c.section === "clinical";
   $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">
       <div class="side-label">${vig ? "Clinical vignette" : "Keyword / Question"}</div><div class="front">${c.front}</div>
@@ -136,7 +146,37 @@ function render() {
       <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
   $("card").onclick = flip;
 }
-const flip = () => { const el = $("card"); if (el) el.classList.toggle("flipped"); };
+function renderMcq(c) {
+  $("stage").innerHTML = `<div class="card vignette mcq" id="card">
+      <div class="side-label">Multiple choice</div><div class="front">${c.front}</div>
+      <div class="choices">${c.choices.map(([k, t]) =>
+        `<button class="choice" data-k="${k}"><span class="k">${k}</span><span>${t}</span></button>`).join("")}</div>
+      <div class="back"><div class="verdict" id="verdict"></div>${c.back}
+        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</div>
+      <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
+  $("card").querySelectorAll(".choice").forEach(b => b.onclick = () => choose(b.dataset.k));
+}
+function choose(k) {
+  const c = queue[i], card = $("card");
+  if (!c || !c.choices || !card || card.classList.contains("flipped")) return;
+  const btns = card.querySelectorAll(".choice");
+  if (![...btns].some(b => b.dataset.k === k)) return;
+  btns.forEach(b => {
+    b.disabled = true;
+    if (b.dataset.k === c.answer) b.classList.add("right");
+    else if (b.dataset.k === k) b.classList.add("wrong");
+  });
+  const ok = k === c.answer;
+  $("verdict").textContent = ok ? "✓ Correct" : `✗ Not quite: the answer is ${c.answer}`;
+  $("verdict").style.color = ok ? "var(--good)" : "var(--bad)";
+  card.classList.add("flipped");
+  if (ok) known[c.id] = Date.now(); else delete known[c.id];
+  save();
+  const p = pool(), done = p.filter(x => known[x.id]).length;
+  $("score").textContent = `Known ${done} / ${p.length}`;
+  $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
+}
+const flip = () => { const el = $("card"); if (el && !el.classList.contains("mcq")) el.classList.toggle("flipped"); };
 const move = d => { if (queue.length) { i = (i + d + queue.length) % queue.length; render(); } };
 function mark(ok) {
   if (!queue.length) return;
@@ -164,6 +204,7 @@ document.addEventListener("keydown", e => {
   else if (e.key === "ArrowLeft") move(-1);
   else if (e.key === "1") mark(false);
   else if (e.key === "2") mark(true);
+  else if (/^[a-h]$/i.test(e.key)) choose(e.key.toUpperCase());
 });
 drawTabs(); fillFilters(); rebuild();
 </script>

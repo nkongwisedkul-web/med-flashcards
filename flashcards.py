@@ -5,6 +5,7 @@ Cards live in CSV files under decks/<section>/ (one file = one deck).
 Sections (folders) shown as tabs in the app, e.g.
     decks/memorize/   keyword → answer cards ("if you see X, think Y")
     decks/clinical/   USMLE-style vignettes
+    decks/mcq/        multiple choice: options "A. ..." on the front, back starts "**C. ...**"
 Any new folder you create becomes a new section. Columns:
     front, back, tags, image
   * front / back : text. **bold** and line breaks are supported.
@@ -91,6 +92,29 @@ def to_html(text: str) -> str:
     return s.replace("\n", "<br>")
 
 
+OPTION = re.compile(r"^([A-H])[.)]\s+(.+)$")
+ANSWER = re.compile(r"^\**\s*(?:Answer:\s*)?([A-H])[.)]")
+
+
+def parse_mcq(front: str, back: str) -> dict | None:
+    """Split a multiple-choice card into stem, choices and answer letter.
+
+    Options are lines like "A. text" (or "A) text") at the end of the front;
+    the back starts with the correct letter, e.g. "**C. Answer text**".
+    Returns None when the card has no options.
+    """
+    lines = front.strip().split("\n")
+    choices = []
+    while lines and (m := OPTION.match(lines[-1].strip())):
+        choices.insert(0, (m.group(1), m.group(2)))
+        lines.pop()
+    if not choices:
+        return None
+    m = ANSWER.match(back.strip())
+    return {"stem": "\n".join(lines).strip(), "choices": choices,
+            "answer": m.group(1) if m else ""}
+
+
 def is_url(rel: str) -> bool:
     return rel.startswith(("https://", "http://"))
 
@@ -116,11 +140,17 @@ def build() -> None:
     payload = []
     for deck, cards in decks.items():
         for c in cards:
+            mcq = parse_mcq(c["front"], c["back"])
+            extra = {}
+            if mcq:
+                extra = {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
+                         "answer": mcq["answer"]}
             payload.append({
                 "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
                 "deck": deck.split("/")[-1],
                 "section": section_of(deck),
-                "front": to_html(c["front"]),
+                "front": to_html(mcq["stem"] if mcq else c["front"]),
+                **extra,
                 "back": to_html(c["back"]),
                 "tags": c["tags"].split(),
                 "image": embed_image(c["image"]),
@@ -226,6 +256,12 @@ def validate() -> int:
             if key in seen:
                 print(f"{where}: duplicate of line {seen[key]}"); problems += 1
             seen.setdefault(key, c["line"])
+            if section_of(deck) == "mcq":
+                mcq = parse_mcq(c["front"], c["back"])
+                if not mcq or len(mcq["choices"]) < 2:
+                    print(f"{where}: MCQ needs at least 2 options (lines like 'A. ...')"); problems += 1
+                elif mcq["answer"] not in {k for k, _ in mcq["choices"]}:
+                    print(f"{where}: back must start with the correct letter, e.g. '**C. ...**'"); problems += 1
             if c["image"] and not is_url(c["image"]) and not (ROOT / c["image"]).is_file():
                 print(f"{where}: image not found ({c['image']})"); problems += 1
     print("OK — no problems found" if not problems else f"{problems} problem(s) found")

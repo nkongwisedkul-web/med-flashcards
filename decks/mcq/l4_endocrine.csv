@@ -1,0 +1,91 @@
+"front","back","tags","image"
+"Six months after surgery for a large pituitary macroadenoma, a 50-year-old man takes levothyroxine. His physician wants to adjust the dose.
+
+**Which test should guide dosing?**
+A. TSH
+B. Reverse T3
+C. Free T4
+D. Thyroglobulin
+E. TRH stimulation test","**C. Free T4**
+Central (secondary) hypothyroidism: TSH is low/inappropriately normal regardless of dose, so it can't be used. Aim for mid–upper normal free T4.","thyroid pituitary",""
+"A 66-year-old in the ICU with septic shock has low T3, high reverse T3, normal-low T4 and normal TSH. She had no thyroid disease before.
+
+**What is the best next step?**
+A. Treat the underlying illness and recheck later
+B. Start liothyronine (T3)
+C. Start levothyroxine
+D. Start methimazole
+E. Give radioactive iodine","**A. Treat the underlying illness and recheck later**
+Euthyroid sick syndrome: illness ↓ deiodinase activation of T4 → T3 and shunts to reverse T3. It's adaptive; thyroid hormone replacement doesn't help.","thyroid",""
+"A woman in thyroid storm is treated. The plan gives propylthiouracil first and Lugol's iodine 1 hour later.
+
+**Why is iodine delayed until after the thionamide?**
+A. Iodine blocks PTU absorption
+B. PTU must first stimulate deiodinase
+C. Iodine would worsen exophthalmos
+D. To stop the gland using the iodine as substrate for new hormone
+E. Iodine causes immediate hypothyroidism","**D. To stop the gland using the iodine as substrate for new hormone**
+Blocking TPO first prevents organification of the new iodine. Then high iodine shuts off hormone release (Wolff–Chaikoff effect). Given first, iodine can fuel more hormone (Jod-Basedow).","thyroid",""
+"A woman 7 weeks pregnant has newly diagnosed Graves disease needing an antithyroid drug.
+
+**Which drug is preferred now, and why?**
+A. Methimazole — less liver toxicity
+B. Propylthiouracil — methimazole is teratogenic in the first trimester
+C. Radioactive iodine — fastest cure
+D. Levothyroxine alone
+E. Propranolol alone for the whole pregnancy","**B. Propylthiouracil — methimazole is teratogenic in the first trimester**
+Methimazole in the 1st trimester can cause aplasia cutis and embryopathy, so PTU is used early, then switch to methimazole (PTU's liver toxicity). Radioiodine is contraindicated in pregnancy.","thyroid",""
+"A 35-year-old man has mild hypercalcemia (10.9 mg/dL) and mildly high PTH found on routine tests. He feels well. His father had the same. 24-h urine calcium is very low (Ca/Cr clearance ratio < 0.01).
+
+**What is the best management?**
+A. Parathyroidectomy
+B. Vitamin D supplements
+C. Cinacalcet
+D. IV bisphosphonate
+E. Reassurance — no surgery","**E. Reassurance — no surgery**
+Familial hypocalciuric hypercalcemia: loss-of-function CaSR → parathyroid and kidney ""read"" calcium as low. Benign; surgery doesn't cure it. Low urine calcium separates it from primary hyperparathyroidism.","calcium",""
+"A 40-year-old woman with hilar lymphadenopathy and non-caseating granulomas has Ca²⁺ 12.5 mg/dL, low PTH and high 1,25-(OH)₂ vitamin D.
+
+**What explains the hypercalcemia?**
+A. Parathyroid adenoma
+B. 1α-hydroxylase activity in granuloma macrophages
+C. PTHrP from a tumor
+D. Low calcitonin
+E. Excess dietary calcium","**B. 1α-hydroxylase activity in granuloma macrophages**
+Sarcoid macrophages make calcitriol independent of PTH → ↑ gut Ca absorption → PTH suppressed. Steroids correct it.","calcium",""
+"A man with chronic alcohol use has tetany. Ca²⁺ 7.1 mg/dL and Mg²⁺ 0.6 mg/dL; PTH is inappropriately low. IV calcium helps only briefly.
+
+**What should be done to correct the hypocalcemia?**
+A. Give vitamin D only
+B. Start a thiazide
+C. Give calcitonin
+D. Replace magnesium
+E. Parathyroid transplant","**D. Replace magnesium**
+Severe hypomagnesemia impairs PTH secretion and causes PTH resistance. Calcium won't stay up until magnesium is replaced.","calcium",""
+"A 15-year-old with type 1 diabetes has fasting glucose of 230 mg/dL at 7 am. His 3 am glucose checks are 120–130 mg/dL, with no hypoglycemia.
+
+**What causes the high morning glucose?**
+A. Dawn phenomenon from early-morning GH and cortisol
+B. Somogyi effect from nighttime hypoglycemia
+C. Insulin allergy
+D. Too much evening carbohydrate digested overnight
+E. Insulin antibodies","**A. Dawn phenomenon from early-morning GH and cortisol**
+Counter-regulatory hormones (GH, cortisol) surge before waking and raise glucose. No 3 am low rules out Somogyi rebound. Adjust basal insulin timing.","pancreas pituitary",""
+"A man with kidney failure has K⁺ 7.1 mEq/L with peaked T waves. He gets IV calcium, then IV insulin with glucose.
+
+**How does insulin lower serum potassium?**
+A. Increases renal K⁺ excretion
+B. Binds K⁺ in the gut
+C. Stimulates Na⁺/K⁺-ATPase so K⁺ moves into cells
+D. Stabilizes the cardiac membrane
+E. Stimulates aldosterone release","**C. Stimulates Na⁺/K⁺-ATPase so K⁺ moves into cells**
+Insulin activates Na⁺/K⁺-ATPase in muscle and liver → K⁺ shifts intracellularly within 15–30 min. It doesn't remove K⁺ from the body; glucose prevents hypoglycemia.","pancreas",""
+"A woman on long-term lithium for bipolar disorder has polyuria (7 L/day), dilute urine and high-normal sodium. After water deprivation, urine stays dilute; desmopressin does not raise urine osmolality.
+
+**What is the diagnosis?**
+A. Central diabetes insipidus
+B. Osmotic diuresis from diabetes mellitus
+C. Primary polydipsia
+D. SIADH
+E. Nephrogenic diabetes insipidus","**E. Nephrogenic diabetes insipidus**
+Lithium damages collecting-duct responsiveness to ADH (V2/aquaporin-2). ADH levels are high but ineffective, so desmopressin fails. Central DI would concentrate after desmopressin.","pituitary",""
