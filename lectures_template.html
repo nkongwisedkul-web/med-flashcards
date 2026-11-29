@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectures · Med Flashcards</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#7e1a9b;
+          --line:#e3e1dc; --hl:rgba(255,214,0,.45); }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17161a; --card:#232227; --ink:#f1f0f3; --muted:#a09fa6; --line:#38363d; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  a { color:var(--accent); }
+  header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:10px 16px; }
+  .top { display:flex; gap:10px; align-items:center; flex-wrap:wrap; max-width:1000px; margin:0 auto; }
+  .top h1 { font-size:18px; margin:0 auto 0 0; }
+  .top a.back { text-decoration:none; font-weight:600; border:1px solid var(--line); border-radius:8px; padding:6px 12px; background:var(--card); }
+  input, button, select { font:inherit; padding:7px 12px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+  button { cursor:pointer; } button:hover { border-color:var(--accent); }
+  .tools { display:flex; gap:8px; flex-wrap:wrap; max-width:1000px; margin:10px auto 0; }
+  #q { flex:1 1 220px; min-width:0; }
+  #goto { width:84px; }
+  @media (max-width:600px) { #q { flex-basis:100%; } #goto, #view { flex:1; } }
+  nav.lecs { display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px; max-width:1032px; margin:0 auto; scrollbar-width:thin; }
+  nav.lecs button { flex:0 0 auto; border-radius:12px; text-align:left; padding:8px 12px; max-width:240px; }
+  nav.lecs button .c { font-weight:800; color:var(--accent); }
+  nav.lecs button .t { display:block; font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  nav.lecs button.on { background:var(--accent); border-color:var(--accent); }
+  nav.lecs button.on .c, nav.lecs button.on .t { color:#fff; }
+  main { max-width:1000px; margin:0 auto; padding:8px 16px 80px; }
+  .lechead h2 { margin:10px 0 0; font-size:22px; }
+  .lechead p { margin:2px 0 12px; color:var(--muted); font-size:14px; }
+  #slides { display:grid; grid-template-columns:1fr; gap:18px; }
+  #slides.grid { grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
+  .slide { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; scroll-margin-top:175px; }
+  .slide.flash { outline:3px solid var(--accent); }
+  .slide img { display:block; width:100%; height:auto; cursor:zoom-in; background:#fff; }
+  .slide .n { font-size:13px; color:var(--muted); padding:6px 12px; border-top:1px solid var(--line); display:flex; justify-content:space-between; }
+  #results { max-width:1000px; margin:0 auto; padding:0 16px; }
+  .res { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; margin:8px 0; cursor:pointer; display:flex; gap:12px; align-items:flex-start; }
+  .res:hover { border-color:var(--accent); }
+  .res img { width:110px; border-radius:6px; flex:0 0 auto; }
+  .res .where { font-weight:700; font-size:14px; }
+  .res .snip { font-size:13px; color:var(--muted); }
+  mark { background:var(--hl); color:inherit; border-radius:3px; }
+  .count { color:var(--muted); font-size:14px; margin:10px 0 0; }
+  /* viewer */
+  #viewer { position:fixed; inset:0; background:#111; z-index:20; display:none; flex-direction:column; }
+  #viewer.open { display:flex; }
+  #viewer .bar { display:flex; gap:8px; align-items:center; padding:8px 10px; color:#fff; }
+  #viewer .bar span { margin-right:auto; font-weight:600; }
+  #viewer .bar button { background:#2b2a30; color:#fff; border-color:#444; }
+  #pane { flex:1; overflow:auto; display:flex; touch-action:pan-x pan-y pinch-zoom; }
+  #pane img { margin:auto; max-width:100%; max-height:100%; object-fit:contain; background:#fff; }
+  #pane.zoom img { max-width:none; max-height:none; width:220%; }
+  #viewer .nav { display:flex; justify-content:center; gap:12px; padding:10px; }
+  #viewer .nav button { background:#2b2a30; color:#fff; border-color:#444; min-width:110px; }
+  @media (max-width:600px) { .res img { width:84px; } #slides.grid { grid-template-columns:repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>📖 Lectures</h1>
+    <a class="back" href="index.html">🧠 Flashcards</a>
+  </div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="🔍 ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT">
+    <input id="goto" type="number" min="1" placeholder="สไลด์ #" title="ไปที่สไลด์">
+    <button id="view" title="สลับมุมมอง">▦ Grid</button>
+  </div>
+</header>
+<nav class="lecs" id="lecs"></nav>
+<div id="results"></div>
+<main>
+  <div class="lechead"><h2 id="title"></h2><p id="sub"></p></div>
+  <div id="slides"></div>
+</main>
+<div id="viewer">
+  <div class="bar"><span id="vtitle"></span><button id="vzoom">🔍 Zoom</button><button id="vclose">✕</button></div>
+  <div id="pane"><img id="vimg" alt=""></div>
+  <div class="nav"><button id="vprev">← Prev</button><button id="vnext">Next →</button></div>
+</div>
+<script>
+const LECTURES = /*__LECTURES__*/[];
+const $ = id => document.getElementById(id);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const pad = n => String(n).padStart(3, "0");
+const src = (L, n) => `lectures/${L.id}/slide_${pad(n)}.jpg`;
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let cur = LECTURES[0], grid = store.get("lec-grid", false), vn = 1;
+
+function drawNav() {
+  $("lecs").innerHTML = LECTURES.map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
+    <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.slides} slides</span><span class="t">${esc(L.title)}</span></button>`).join("");
+  $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
+  const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
+}
+function open(id, slide) {
+  cur = LECTURES.find(L => L.id === id) || LECTURES[0];
+  store.set("lec-last", cur.id);
+  drawNav();
+  $("title").textContent = `${cur.code} ${cur.title}`;
+  $("sub").textContent = `${cur.by} · ${cur.slides} slides · แตะสไลด์เพื่อดูเต็มจอ`;
+  $("slides").className = grid ? "grid" : "";
+  $("slides").innerHTML = Array.from({ length: cur.slides }, (_, k) => k + 1).map(n =>
+    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="Slide ${n}" data-n="${n}">
+     <div class="n"><span>Slide ${n}</span><span>${cur.code}</span></div></div>`).join("");
+  $("slides").querySelectorAll("img").forEach(im => im.onclick = () => view(+im.dataset.n));
+  $("goto").max = cur.slides;
+  history.replaceState(null, "", `#${cur.id}` + (slide ? `/${slide}` : ""));
+  if (slide) scrollToSlide(slide); else window.scrollTo(0, 0);
+}
+function scrollToSlide(n) {
+  const el = $("s" + n); if (!el) return;
+  el.scrollIntoView({ block: "start" });
+  el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1600);
+}
+
+// search across every lecture
+function search() {
+  const q = $("q").value.trim();
+  if (q.length < 2) { $("results").innerHTML = ""; return; }
+  const words = q.toLowerCase().split(/\s+/);
+  const hits = [];
+  LECTURES.forEach(L => L.text.forEach((t, k) => {
+    const low = t.toLowerCase();
+    if (words.every(w => low.includes(w))) hits.push([L, k + 1, t]);
+  }));
+  const re = new RegExp("(" + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
+  const snip = t => { const p = Math.max(0, t.toLowerCase().indexOf(words[0]) - 60);
+    return (p ? "…" : "") + esc(t.slice(p, p + 180)).replace(re, "<mark>$1</mark>") + "…"; };
+  $("results").innerHTML = `<p class="count">พบ ${hits.length} สไลด์${hits.length > 60 ? " (แสดง 60 แรก)" : ""}</p>` +
+    hits.slice(0, 60).map(([L, n, t]) => `<div class="res" data-id="${L.id}" data-n="${n}">
+      <img src="${src(L, n)}" loading="lazy" alt=""><div><div class="where">${L.code} · Slide ${n}</div><div class="snip">${snip(t)}</div></div></div>`).join("");
+  $("results").querySelectorAll(".res").forEach(r => r.onclick = () => view(+r.dataset.n, r.dataset.id));
+}
+
+// full-screen viewer
+function view(n, id) {
+  if (id && id !== cur.id) open(id, n);
+  vn = Math.min(Math.max(1, n), cur.slides);
+  $("vimg").src = src(cur, vn);
+  $("vtitle").textContent = `${cur.code} · Slide ${vn} / ${cur.slides}`;
+  $("viewer").classList.add("open"); $("pane").classList.remove("zoom");
+  history.replaceState(null, "", `#${cur.id}/${vn}`);
+  [vn - 1, vn + 1].filter(k => k >= 1 && k <= cur.slides).forEach(k => { new Image().src = src(cur, k); });
+}
+function closeView() { $("viewer").classList.remove("open"); scrollToSlide(vn); }
+$("vclose").onclick = closeView;
+$("vprev").onclick = () => view(vn - 1);
+$("vnext").onclick = () => view(vn + 1);
+$("vzoom").onclick = () => $("pane").classList.toggle("zoom");
+$("vimg").ondblclick = () => $("pane").classList.toggle("zoom");
+let tx = null;
+$("pane").addEventListener("touchstart", e => { tx = e.touches.length === 1 && !$("pane").classList.contains("zoom") ? e.touches[0].clientX : null; }, { passive: true });
+$("pane").addEventListener("touchend", e => { if (tx === null) return; const d = e.changedTouches[0].clientX - tx;
+  if (Math.abs(d) > 60) view(vn + (d < 0 ? 1 : -1)); tx = null; });
+document.addEventListener("keydown", e => {
+  if (!$("viewer").classList.contains("open")) return;
+  if (e.key === "ArrowRight") view(vn + 1);
+  else if (e.key === "ArrowLeft") view(vn - 1);
+  else if (e.key === "Escape") closeView();
+});
+
+let timer; $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 200); };
+$("goto").onchange = () => { const n = +$("goto").value; if (n >= 1 && n <= cur.slides) scrollToSlide(n); };
+const setViewLabel = () => $("view").textContent = grid ? "☰ List" : "▦ Grid";
+$("view").onclick = () => { grid = !grid; store.set("lec-grid", grid); $("slides").className = grid ? "grid" : ""; setViewLabel(); };
+setViewLabel();
+
+// remember position per lecture
+let st; window.addEventListener("scroll", () => { clearTimeout(st); st = setTimeout(() => {
+  const s = [...document.querySelectorAll(".slide")].find(el => el.getBoundingClientRect().bottom > 160);
+  if (s) { const pos = store.get("lec-pos", {}); pos[cur.id] = +s.id.slice(1); store.set("lec-pos", pos); }
+}, 300); }, { passive: true });
+
+function fromHash() {
+  const [id, n] = location.hash.slice(1).split("/");
+  if (id && LECTURES.some(L => L.id === id)) { open(id, +n || 0); if (+n) view(+n); return true; }
+  return false;
+}
+window.addEventListener("hashchange", fromHash);
+if (!fromHash() && LECTURES.length) {
+  const last = store.get("lec-last", LECTURES[0].id);
+  open(last, store.get("lec-pos", {})[last] > 1 ? store.get("lec-pos", {})[last] : 0);
+}
+</script>
+</body>
+</html>

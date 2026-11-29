@@ -13,6 +13,8 @@ class FlashcardTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         fc.DECKS, fc.DIST = root / "decks", root / "dist"
+        fc.LECTURES = root / "lectures"
+        fc.LECTURE_INDEX = fc.LECTURES / "lectures.json"
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -34,6 +36,18 @@ class FlashcardTests(unittest.TestCase):
         text = (fc.DIST / "anki" / "clinical__demo.txt").read_text(encoding="utf-8")
         self.assertIn("#deck:clinical::demo", text)
         self.assertEqual(text.splitlines()[-1].split("\t"), ["Q", "A, with comma", "t clinical demo"])
+
+    def test_build_writes_lecture_viewer(self):
+        import json
+        (fc.LECTURES / "l9").mkdir(parents=True)
+        (fc.LECTURES / "l9" / "slide_001.jpg").write_bytes(b"jpg")
+        fc.LECTURE_INDEX.write_text(json.dumps([{"id": "l9", "code": "L9", "title": "Thyroid",
+            "by": "x", "slides": 1, "w": 1400, "h": 788, "text": ["TSH receptor"]}]), encoding="utf-8")
+        fc.append_cards("clinical/l9_demo", [{"front": "Q", "back": "A"}])
+        fc.build()
+        self.assertTrue((fc.DIST / "lectures" / "l9" / "slide_001.jpg").is_file())
+        self.assertIn("TSH receptor", (fc.DIST / "lectures.html").read_text(encoding="utf-8"))
+        self.assertIn('{"l9": {"code": "L9", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
 
     def test_mcq_is_parsed(self):
         m = fc.parse_mcq("Stem line\n\n**Q?**\nA. one\nB. two\nC. three", "**B. two**\nwhy")

@@ -52,12 +52,15 @@
   .jump { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px; }
   .jump label { font-size:13px; color:var(--muted); }
   .jump select { flex:1 1 200px; min-width:0; max-width:100%; }
+  .leclink { text-decoration:none; font-weight:600; border:1px solid var(--accent); color:var(--accent); border-radius:8px; padding:7px 12px; }
+  .slidelink { display:inline-block; margin-top:12px; font-size:14px; font-weight:600; color:var(--accent); text-decoration:none; }
   .qbadge { display:inline-block; font-size:12px; font-weight:700; color:#fff; background:var(--accent); border-radius:99px; padding:2px 10px; margin-bottom:10px; align-self:flex-start; }
 </style>
 </head>
 <body>
 <header>
   <h1>🧠 Flashcards</h1>
+  <a class="leclink" id="leclink" href="lectures.html" hidden>📖 Lectures</a>
   <select id="deck"></select>
   <select id="tag"></select>
   <select id="mode">
@@ -87,6 +90,16 @@
 </main>
 <script>
 const CARDS = /*__CARDS__*/[];
+const LECTURES = /*__LECTURES__*/{};
+if (Object.keys(LECTURES).length) document.getElementById("leclink").hidden = false;
+// "📖 slide N" link: from the card's slide picture (images/l6/slide_26.jpg), else the deck's lecture
+function slideLink(c) {
+  const m = (c.image || "").match(/images\/(l[\d-]+)\/slide_0*(\d+)\./);
+  if (m && LECTURES[m[1]]) return `<a class="slidelink" href="lectures.html#${m[1]}/${m[2]}" onclick="event.stopPropagation()">📖 ดูสไลด์ ${LECTURES[m[1]].code} #${m[2]} ในเลคเชอร์</a>`;
+  const d = c.deck.match(/^(l\d+)_/);
+  if (d && LECTURES[d[1]]) return `<a class="slidelink" href="lectures.html#${d[1]}" onclick="event.stopPropagation()">📖 เปิดเลคเชอร์ ${LECTURES[d[1]].code}</a>`;
+  return "";
+}
 const KEY = "flashcards-progress-v1";
 let known = {};
 try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
@@ -184,7 +197,7 @@ function render() {
   $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">${badge}
       <div class="side-label">${vig ? "Clinical vignette" : "Keyword / Question"}</div><div class="front">${c.front}</div>
       <div class="back"><div class="side-label">Answer</div>${c.back}
-        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" title="Tap to enlarge" onclick="event.stopPropagation(); window.open(this.src, '_blank')">` : ""}</div>
+        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" title="Tap to enlarge" onclick="event.stopPropagation(); window.open(this.src, '_blank')">` : ""}${slideLink(c)}</div>
       <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
   $("card").onclick = flip;
 }
@@ -194,7 +207,7 @@ function renderMcq(c, badge) {
       <div class="choices">${c.choices.map(([k, t]) =>
         `<button class="choice" data-k="${k}"><span class="k">${k}</span><span>${t}</span></button>`).join("")}</div>
       <div class="back"><div class="verdict" id="verdict"></div>${c.back}
-        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" title="Tap to enlarge" onclick="event.stopPropagation(); window.open(this.src, '_blank')">` : ""}</div>
+        ${c.image ? `<img src="${c.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" title="Tap to enlarge" onclick="event.stopPropagation(); window.open(this.src, '_blank')">` : ""}${slideLink(c)}</div>
       <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
   $("card").querySelectorAll(".choice").forEach(b => b.onclick = () => choose(b.dataset.k));
 }

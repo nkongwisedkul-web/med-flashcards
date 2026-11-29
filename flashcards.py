@@ -37,6 +37,9 @@ ROOT = Path(__file__).resolve().parent
 DECKS = ROOT / "decks"
 DIST = ROOT / "dist"
 TEMPLATE = ROOT / "template.html"
+LECTURES = ROOT / "lectures"
+LECTURE_INDEX = LECTURES / "lectures.json"
+LECTURE_TEMPLATE = ROOT / "lectures_template.html"
 FIELDS = ["front", "back", "tags", "image"]
 
 
@@ -162,13 +165,48 @@ def build() -> None:
             })
         write_anki(deck, cards)
 
+    lectures = build_lectures()
+    lec_ids = {L["id"]: {"code": L["code"], "slides": L["slides"]} for L in lectures}
     page = TEMPLATE.read_text(encoding="utf-8").replace(
-        "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False))
+        "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
+        "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")
     print(f"  -> {DIST / 'index.html'}  (open in any browser)")
+    if lectures:
+        print(f"  -> {DIST / 'lectures.html'}  ({len(lectures)} lecture(s), "
+              f"{sum(L['slides'] for L in lectures)} slides)")
     print(f"  -> {DIST / 'anki'}/*.txt   (Anki: File > Import)")
+
+
+def load_lectures() -> list[dict]:
+    """lectures/lectures.json: [{id, code, title, by, slides, w, h, text: [per-slide text]}]."""
+    if not LECTURE_INDEX.is_file():
+        return []
+    return json.loads(LECTURE_INDEX.read_text(encoding="utf-8"))
+
+
+def build_lectures() -> list[dict]:
+    """Copy slide pictures to dist/lectures/ and write dist/lectures.html."""
+    lectures = load_lectures()
+    if not lectures or not LECTURE_TEMPLATE.is_file():
+        return []
+    for L in lectures:
+        out = DIST / "lectures" / L["id"]
+        out.mkdir(parents=True, exist_ok=True)
+        for n in range(1, L["slides"] + 1):
+            p = LECTURES / L["id"] / f"slide_{n:03d}.jpg"
+            if not p.is_file():
+                print(f"  ! slide missing: {p.relative_to(ROOT)}", file=sys.stderr)
+                continue
+            dst = out / p.name
+            if not dst.exists() or dst.stat().st_mtime < p.stat().st_mtime:
+                shutil.copy2(p, dst)
+    page = LECTURE_TEMPLATE.read_text(encoding="utf-8").replace(
+        "/*__LECTURES__*/[]", json.dumps(lectures, ensure_ascii=False))
+    (DIST / "lectures.html").write_text(page, encoding="utf-8")
+    return lectures
 
 
 def write_anki(deck: str, cards: list[dict]) -> None:

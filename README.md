@@ -31,6 +31,21 @@ You write cards in simple **CSV files** (editable in Excel, Google Sheets, Numbe
 
 No packages to install, just Python 3.9 or newer.
 
+
+## 📖 Lecture slides
+
+The site also has a **Lectures** page (`lectures.html`, button at the top of the flashcard app):
+
+- Pick a lecture (L1, L2, L3, L4, L5.1, L5.2, L6, …) from the row of chips.
+- Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
+- **Search** finds a word on any slide of any lecture; tap a result to open that slide.
+- Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
+- Cards built from a slide show **📖 ดูสไลด์ … ในเลคเชอร์**, which opens that exact slide; other cards link to their lecture.
+- The page remembers the lecture and slide you were on. Links like `lectures.html#l6/26` open a slide directly.
+
+Slides live in `lectures/<id>/slide_001.jpg …` (rendered from the lecture PDF, numbered as in the PDF), and
+`lectures/lectures.json` lists each lecture's code, title, lecturer, slide count and the text of every slide (used for search).
+
 ---
 
 ## Quick start
@@ -158,6 +173,8 @@ decks/clinical/        USMLE-style vignette cards
 images/                optional pictures used by cards
 flashcards.py          build / add / new / list / validate
 template.html          design of the study app
+lectures/              lecture slides (pictures) + lectures.json
+lectures_template.html design of the Lectures page
 tests/                 automatic checks (python -m unittest discover -s tests)
 .github/workflows/     GitHub Actions: validate, test, publish to Pages
 dist/                  generated output (not committed)
