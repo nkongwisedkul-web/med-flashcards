@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#7e1a9b;
+          --good:#18824f; --bad:#d40e0e; --line:#e3e1dc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17161a; --card:#232227; --ink:#f1f0f3; --muted:#a09fa6; --line:#38363d; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 18px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  header h1 { font-size:18px; margin:0 12px 0 0; }
+  select, button { font:inherit; padding:7px 12px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  main { max-width:760px; margin:24px auto; padding:0 16px; }
+  .meta { display:flex; justify-content:space-between; color:var(--muted); font-size:14px; margin-bottom:8px; }
+  .bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:14px; }
+  .bar > div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  nav.tabs { display:flex; gap:8px; justify-content:center; padding:14px 16px 0; flex-wrap:wrap; }
+  nav.tabs button { border-radius:99px; padding:8px 18px; font-weight:600; }
+  nav.tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .sec-desc { text-align:center; color:var(--muted); font-size:14px; margin:8px 0 0; }
+  .card.vignette .front { font-size:17px; font-weight:400; line-height:1.6; }
+  .card.vignette .front b { color:var(--ink); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; min-height:300px; padding:32px 28px;
+          box-shadow:0 2px 12px rgba(0,0,0,.06); cursor:pointer; display:flex; flex-direction:column; justify-content:center; }
+  .side-label { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .front { font-size:22px; font-weight:600; }
+  .back { margin-top:18px; padding-top:18px; border-top:1px dashed var(--line); font-size:18px; display:none; }
+  .card.flipped .back { display:block; }
+  .back img { max-width:100%; margin-top:12px; border-radius:8px; }
+  .tags { margin-top:16px; display:flex; gap:6px; flex-wrap:wrap; }
+  .tag { font-size:12px; background:var(--line); border-radius:99px; padding:2px 9px; color:var(--muted); }
+  .controls { display:flex; gap:10px; justify-content:center; margin-top:16px; flex-wrap:wrap; }
+  .again { border-color:var(--bad); color:var(--bad); }
+  .good { border-color:var(--good); color:var(--good); }
+  .hint { text-align:center; color:var(--muted); font-size:13px; margin-top:14px; }
+  .empty { text-align:center; padding:60px 0; color:var(--muted); }
+  b { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧠 Flashcards</h1>
+  <select id="deck"></select>
+  <select id="tag"></select>
+  <select id="mode">
+    <option value="due">Study: not yet known</option>
+    <option value="all">Study: all cards</option>
+  </select>
+  <button id="shuffle">🔀 Shuffle</button>
+  <button id="reset" title="Forget all progress for these cards">↺ Reset progress</button>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<p class="sec-desc" id="secdesc"></p>
+<main>
+  <div class="meta"><span id="pos"></span><span id="score"></span></div>
+  <div class="bar"><div id="progress"></div></div>
+  <div id="stage"></div>
+  <div class="controls">
+    <button id="prev">← Prev</button>
+    <button id="again" class="again">✗ Again (1)</button>
+    <button id="good" class="good">✓ Know it (2)</button>
+    <button id="next">Next →</button>
+  </div>
+  <p class="hint">Click card or press <b>Space</b> to flip · <b>←/→</b> move · <b>1</b> again · <b>2</b> know it</p>
+</main>
+<script>
+const CARDS = /*__CARDS__*/[];
+const KEY = "flashcards-progress-v1";
+let known = {};
+try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} };
+
+const $ = id => document.getElementById(id);
+let queue = [], i = 0;
+const SECTION_INFO = {
+  memorize: ["🔑 Memorization", "See the keyword → recall the answer fast."],
+  clinical: ["🩺 Clinically applied", "USMLE-style vignettes: read the case, answer, then flip for the reasoning."],
+  general:  ["📚 General", ""],
+};
+const sections = [...new Set(CARDS.map(c => c.section))]
+  .sort((a, b) => Object.keys(SECTION_INFO).indexOf(a) - Object.keys(SECTION_INFO).indexOf(b));
+let section = sections[0] || "";
+const secName = s => (SECTION_INFO[s] || [s.charAt(0).toUpperCase() + s.slice(1)])[0];
+function drawTabs() {
+  $("tabs").innerHTML = sections.map(s =>
+    `<button data-s="${s}" class="${s === section ? "on" : ""}">${secName(s)}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => {
+    section = b.dataset.s; drawTabs(); fillFilters(); rebuild(); });
+  $("secdesc").textContent = (SECTION_INFO[section] || ["", ""])[1];
+}
+
+function fillSelect(el, label, values) {
+  el.innerHTML = `<option value="">${label}</option>` +
+    values.map(v => `<option value="${v}">${v}</option>`).join("");
+}
+function fillFilters() {
+  const inSec = CARDS.filter(c => c.section === section);
+  fillSelect($("deck"), "All decks", [...new Set(inSec.map(c => c.deck))]);
+  fillSelect($("tag"), "All tags", [...new Set(inSec.flatMap(c => c.tags))].sort());
+}
+
+function pool() {
+  return CARDS.filter(c => c.section === section &&
+    (!$("deck").value || c.deck === $("deck").value) &&
+    (!$("tag").value || c.tags.includes($("tag").value)));
+}
+function rebuild(shuffle = false) {
+  queue = pool().filter(c => $("mode").value === "all" || !known[c.id]);
+  if (shuffle) for (let k = queue.length - 1; k > 0; k--) {
+    const j = Math.floor(Math.random() * (k + 1)); [queue[k], queue[j]] = [queue[j], queue[k]];
+  }
+  i = 0; render();
+}
+function render() {
+  const p = pool(), done = p.filter(c => known[c.id]).length;
+  $("score").textContent = `Known ${done} / ${p.length}`;
+  $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
+  if (!queue.length) {
+    $("pos").textContent = "";
+    $("stage").innerHTML = `<div class="card"><div class="empty">🎉 Nothing left here.<br>
+      Switch to “all cards”, pick another tag, or reset progress.</div></div>`;
+    return;
+  }
+  const c = queue[i];
+  $("pos").textContent = `Card ${i + 1} of ${queue.length} · ${c.deck}`;
+  const vig = c.section === "clinical";
+  $("stage").innerHTML = `<div class="card${vig ? " vignette" : ""}" id="card">
+      <div class="side-label">${vig ? "Clinical vignette" : "Keyword / Question"}</div><div class="front">${c.front}</div>
+      <div class="back"><div class="side-label">Answer</div>${c.back}
+        ${c.image ? `<img src="${c.image}" alt="">` : ""}</div>
+      <div class="tags">${c.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
+  $("card").onclick = flip;
+}
+const flip = () => { const el = $("card"); if (el) el.classList.toggle("flipped"); };
+const move = d => { if (queue.length) { i = (i + d + queue.length) % queue.length; render(); } };
+function mark(ok) {
+  if (!queue.length) return;
+  const c = queue[i];
+  if (ok) known[c.id] = Date.now(); else delete known[c.id];
+  save();
+  if (ok && $("mode").value === "due") { queue.splice(i, 1); if (i >= queue.length) i = 0; render(); }
+  else move(1);
+}
+
+$("deck").onchange = $("tag").onchange = $("mode").onchange = () => rebuild();
+$("shuffle").onclick = () => rebuild(true);
+$("reset").onclick = () => {
+  if (!confirm("Reset progress for the cards shown?")) return;
+  pool().forEach(c => delete known[c.id]); save(); rebuild();
+};
+$("prev").onclick = () => move(-1);
+$("next").onclick = () => move(1);
+$("again").onclick = () => mark(false);
+$("good").onclick = () => mark(true);
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT") return;
+  if (e.key === " ") { e.preventDefault(); flip(); }
+  else if (e.key === "ArrowRight") move(1);
+  else if (e.key === "ArrowLeft") move(-1);
+  else if (e.key === "1") mark(false);
+  else if (e.key === "2") mark(true);
+});
+drawTabs(); fillFilters(); rebuild();
+</script>
+</body>
+</html>
