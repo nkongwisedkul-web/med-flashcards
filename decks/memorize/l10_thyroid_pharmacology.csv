@@ -1,0 +1,41 @@
+"front","back","tags","image"
+"Thyroid hormone synthesis → where each drug acts","**Iodide trapping (NIS)** ← thiocyanates, perchlorates, excess iodide (also cabbage, smoking, nitroprusside)
+**Oxidation / organification / coupling (TPO)** ← **thioamides**, iodides
+**Hormone release** ← **iodides**
+**Peripheral T4 → T3** ← **PTU, propranolol**, amiodarone, corticosteroids, radiocontrast
+**Destroys gland** ← **radioactive I-131**","synthesis high-yield","images/l10/slide_04.jpg"
+"Levothyroxine vs liothyronine","**Levothyroxine (T4)**: **first-line** for hypothyroidism; oral or IV; long half-life
+**Liothyronine (T3)**: **faster onset, shorter action, more potent** → **myxedema coma**, patients who **can't convert T4 → T3**","thyroid-hormone high-yield","images/l10/slide_05.jpg"
+"Thyroid hormone replacement: adverse effects","**Iatrogenic hyperthyroidism**; **angina, arrhythmia, heart failure** (T3 > T4); **bone resorption → osteoporosis**","thyroid-hormone high-yield","images/l10/slide_05.jpg"
+"Thyroid hormone drug interactions","**↓ absorption**: **calcium, iron**, raloxifene, soy, high fiber → separate doses
+**↑ metabolism**: CYP450 inducers — **phenytoin, carbamazepine, rifampin**
+Thyroid hormone → **↓ warfarin dose**, ↑ insulin/oral hypoglycemic need, potentiates **sympathomimetics**","thyroid-hormone high-yield","images/l10/slide_05.jpg"
+"β-blockers in thyrotoxicosis","**Symptom relief only** (palpitation, tachycardia, tremor, heat intolerance, hyperdefecation)
+**Propranolol** (non-selective): also **↓ T4 → T3**; little in breast milk → OK when breastfeeding
+Avoid **ISA** β-blockers (**pindolol, acebutolol**) — partial agonists","beta-blocker high-yield","images/l10/slide_06.jpg"
+"Thioamides: drugs + mechanism + onset","**Methimazole** (active), **carbimazole** (prodrug of MMI; not used in Thailand), **PTU**
+Inhibit **thyroid peroxidase** → block **organification + coupling**; **PTU also blocks T4 → T3**
+**Slow onset** (weeks) — stored hormone must be used up","thioamides high-yield","images/l10/slide_07.jpg"
+"MMI vs PTU: kinetics + choice","**MMI**: higher bioavailability, **more potent, longer half-life** → **once daily** → **preferred / first-line**
+**PTU**: **1st trimester** of pregnancy and breastfeeding (lecture)
+Teratogenic potential **MMI > PTU**; both cross placenta equally","thioamides high-yield","images/l10/slide_07.jpg"
+"Thioamides: indications","Control thyrotoxicosis; **induce remission in Graves** (long course, at least a year); **prepare for surgery** of toxic goiter; bridge while waiting for I-131","thioamides","images/l10/slide_08.jpg"
+"Thioamide adverse effects (common → serious)","**Common**: pruritic rash (antihistamine), maculopapular rash with fever
+**Serious**: **agranulocytosis** (fever, sore throat, mouth ulcers; **cross-reacts** MMI↔PTU), **hepatotoxicity** (no cross-reactivity), **vasculitis** (**PTU > MMI**), lupus-like
+**MMI only**: altered taste & smell
+Serious → **stop** and switch to **I-131 or surgery**","thioamides high-yield","images/l10/slide_08.jpg"
+"Iodides (Lugol / SSKI): mechanism","**Block hormone release** (inhibit thyroglobulin proteolysis) — **fastest** acting
+Also ↓ organification (Wolff–Chaikoff)
+**↓ gland vascularity and size**","iodides high-yield","images/l10/slide_09.jpg"
+"Iodides: indications + key caution","**Pre-op** for thyroidectomy; **thyroid storm** (with thioamide + β-blocker); **radiation accident** (block radioiodine uptake)
+**Stop before I-131** therapy/uptake tests","iodides high-yield","images/l10/slide_09.jpg"
+"Iodides: adverse effects","**Iodism**: metallic/burning mouth, gum/teeth pain, salivary gland pain, lacrimation, cold-like symptoms
+Hypersensitivity: **angioedema/laryngeal edema**, rash, serum sickness","iodides","images/l10/slide_09.jpg"
+"Radioactive I-131: mechanism + indications","**β (cell-killing) + γ** radiation, cytotoxic only to **thyroid follicular cells**; slow onset (months)
+Uses: **first-line for hyperthyroidism** (Graves, toxic multinodular goiter), relapse after drugs/surgery, **thyroid cancer**, thyroid function test","radioiodine high-yield","images/l10/slide_10.jpg"
+"Radioactive I-131: cautions + adverse effects","**Contraindicated in pregnancy & breastfeeding**
+**Thioamides ↓ its efficacy**; bridge with thioamides, iodides, β-blockers
+AE: transient **hyperthyroidism (radiation thyroiditis)**, **permanent hypothyroidism**","radioiodine high-yield","images/l10/slide_10.jpg"
+"Elderly / cardiac hypothyroid patient: how to start levothyroxine","**Start low, go slow** — avoid angina/arrhythmia
+Take on **empty stomach**, apart from **iron/calcium**
+Recheck **TSH after several weeks** (long T4 half-life → steady state slow)","cases high-yield","images/l10/slide_14.jpg"
