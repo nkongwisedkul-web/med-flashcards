@@ -42,7 +42,10 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
-- Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**, which opens the slide the card is about. A card with a slide picture links to that slide;
+- Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**. It opens the slide the card is about **on top of the card** (← → for neighbouring slides);
+  **← กลับไปที่ flashcard** closes it and the card is still there, answered, so you just press Next.
+- The flashcard page remembers your section, deck, filters and card, so reloading or coming back from the Lectures page resumes where you were.
+- Which slide: a card with a slide picture links to that slide;
   for the others, `build` finds the slide whose text best matches the card's question and answer (works for decks named `l<N>_…`).
   If a card points to the wrong slide, add a `slide` column to its CSV and type the right slide number there (it overrides the match).
 - The page remembers the lecture and slide you were on. Links like `lectures.html#l6/26` open a slide directly.
