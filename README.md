@@ -53,6 +53,23 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 Slides live in `lectures/<id>/slide_001.jpg …` (rendered from the lecture PDF, numbered as in the PDF), and
 `lectures/lectures.json` lists each lecture's code, title, lecturer, slide count and the text of every slide (used for search).
 
+
+## 📝 Summary notes
+
+The **Notes** page (`notes.html`, button at the top of the flashcard app) shows your summary notes for each lecture,
+page by page exactly as designed (tables, colours, figures):
+
+- Pick a lecture, scroll the pages or use **▦ Grid**, **search** words across all notes, tap a page for full screen + **Zoom**.
+- Every card of a lecture that has notes shows **📝 อ่านในสรุป L4 หน้า N**: it opens the notes page that best matches the card,
+  on top of the card, with **← กลับไปที่ flashcard** to continue where you were.
+
+| Lecture | Notes |
+| --- | --- |
+| L4 Physiology & Functions of the Endocrine System | 52 pages (L4 + textbook) |
+
+Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + page text for search). To add a lecture's notes:
+`python tools/add_notes.py NOTES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Summary notes"` then `python flashcards.py build`.
+
 ---
 
 ## Quick start
@@ -185,7 +202,9 @@ images/                optional pictures used by cards
 flashcards.py          build / add / new / list / validate
 template.html          design of the study app
 lectures/              lecture slides (pictures) + lectures.json
-lectures_template.html design of the Lectures page
+lectures_template.html design of the Lectures and Notes pages
+notes/                 summary notes (page pictures) + notes.json
+tools/add_notes.py     turn a notes PDF into Notes pages
 tests/                 automatic checks (python -m unittest discover -s tests)
 .github/workflows/     GitHub Actions: validate, test, publish to Pages
 dist/                  generated output (not committed)

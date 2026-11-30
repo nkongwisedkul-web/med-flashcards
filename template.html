@@ -62,6 +62,9 @@
   #sv .goback { background:var(--accent); border-color:var(--accent); font-weight:700; }
   #svpane { flex:1; overflow:auto; display:flex; }
   #svpane img { margin:auto; max-width:100%; max-height:100%; object-fit:contain; background:#fff; }
+  #sv.portrait #svpane img { max-height:none; width:min(100%, 900px); margin:0 auto; }
+  #sv.portrait #svpane.zoom img { width:200%; max-width:none; }
+  .slidelinks { display:flex; flex-wrap:wrap; gap:6px 16px; }
   #svpane.zoom img { max-width:none; max-height:none; width:220%; }
   #sv .nav { display:flex; justify-content:center; gap:12px; padding:10px 10px 16px; }
   #sv .nav button { min-width:110px; }
@@ -73,6 +76,7 @@
 <header>
   <h1>🧠 Flashcards</h1>
   <a class="leclink" id="leclink" href="lectures.html" hidden>📖 Lectures</a>
+  <a class="leclink" id="notelink" href="notes.html" hidden>📝 Notes</a>
   <select id="deck"></select>
   <select id="tag"></select>
   <select id="mode">
@@ -110,14 +114,21 @@
 <script>
 const CARDS = /*__CARDS__*/[];
 const LECTURES = /*__LECTURES__*/{};
+const NOTES = /*__NOTES__*/{};
 if (Object.keys(LECTURES).length) document.getElementById("leclink").hidden = false;
+if (Object.keys(NOTES).length) document.getElementById("notelink").hidden = false;
+// where each viewer's pictures live
+const KINDS = { lec: { dir: "lectures", file: "slide", unit: "Slide", th: "สไลด์", page: "lectures.html", src: LECTURES },
+                notes: { dir: "notes", file: "page", unit: "Page", th: "หน้า", page: "notes.html", src: NOTES } };
 // "📖 slide N" link: the slide this card is about (matched at build time), else the lecture
 function slideLink(c) {
-  const L = c.lec && LECTURES[c.lec];
-  if (!L) return "";
-  return c.slide
+  const L = c.lec && LECTURES[c.lec], N = c.nid && NOTES[c.nid];
+  let out = "";
+  if (L) out += c.slide
     ? `<a class="slidelink" href="lectures.html#${c.lec}/${c.slide}" onclick="return openSlide(event, '${c.lec}', ${c.slide})">📖 ดูสไลด์ ${L.code} #${c.slide} ในเลคเชอร์</a>`
     : `<a class="slidelink" href="lectures.html#${c.lec}" onclick="return openSlide(event, '${c.lec}', 1)">📖 เปิดเลคเชอร์ ${L.code}</a>`;
+  if (N) out += `<a class="slidelink" href="notes.html#${c.nid}/${c.npage}" onclick="return openSlide(event, '${c.nid}', ${c.npage}, 'notes')">📝 อ่านในสรุป ${N.code} หน้า ${c.npage}</a>`;
+  return out ? `<div class="slidelinks">${out}</div>` : "";
 }
 const KEY = "flashcards-progress-v1";
 let known = {};
@@ -275,21 +286,25 @@ $("next").onclick = () => move(1);
 $("again").onclick = () => mark(false);
 $("good").onclick = () => mark(true);
 // Slide viewer on top of the card: closing it leaves the card exactly as it was.
-let sv = null, svFrom = null;
-function openSlide(e, lec, n) {
+let sv = null, svFrom = null, svKind = "lec";
+function openSlide(e, lec, n, kind = "lec") {
   if (e) { e.preventDefault(); e.stopPropagation(); }
-  const L = LECTURES[lec]; if (!L) return false;
+  svKind = kind;
+  const L = KINDS[kind].src[lec]; if (!L) return false;
+  $("sv").classList.toggle("portrait", kind === "notes");
   svFrom = n; showSlide(lec, n); $("sv").classList.add("open");
   document.body.style.overflow = "hidden";
   return false;
 }
 function showSlide(lec, n) {
-  const L = LECTURES[lec]; n = Math.min(Math.max(1, n), L.slides); sv = { lec, n };
-  $("svimg").src = `lectures/${lec}/slide_${String(n).padStart(3, "0")}.jpg`;
-  $("svt").textContent = `${L.code} · Slide ${n} / ${L.slides}`;
-  $("svhere").textContent = n === svFrom ? "สไลด์ของข้อนี้" : `เลื่อนจากสไลด์ของข้อนี้ (#${svFrom})`;
-  $("svfull").href = `lectures.html#${lec}/${n}`;
-  $("svpane").classList.remove("zoom");
+  const K = KINDS[svKind], L = K.src[lec]; n = Math.min(Math.max(1, n), L.slides); sv = { lec, n };
+  $("svimg").src = `${K.dir}/${lec}/${K.file}_${String(n).padStart(3, "0")}.jpg`;
+  $("svt").textContent = `${L.code} · ${K.unit} ${n} / ${L.slides}`;
+  $("svhere").textContent = n === svFrom ? `${K.th}ของข้อนี้` : `เลื่อนจาก${K.th}ของข้อนี้ (#${svFrom})`;
+  $("svfull").href = `${K.page}#${lec}/${n}`;
+  $("svfull").textContent = svKind === "notes" ? "เปิดในหน้า Notes" : "เปิดในหน้า Lectures";
+  $("svprev").textContent = `← ${K.th}ก่อน`; $("svnext").textContent = `${K.th}ถัดไป →`;
+  $("svpane").classList.remove("zoom"); $("svpane").scrollTop = 0;
 }
 function closeSlide() { $("sv").classList.remove("open"); document.body.style.overflow = ""; sv = null; }
 $("svback").onclick = closeSlide;
@@ -323,6 +338,7 @@ function restoreView() {
 window.addEventListener("pagehide", saveView);
 document.addEventListener("visibilitychange", () => { if (document.hidden) saveView(); });
 $("leclink").addEventListener("click", saveView);
+$("notelink").addEventListener("click", saveView);
 
 document.addEventListener("keydown", e => {
   if (sv) {

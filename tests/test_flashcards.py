@@ -62,6 +62,10 @@ class FlashcardTests(unittest.TestCase):
                                        "mcq/l3_anat", mm), ("l3", 2))
         self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": ""}, "mcq/l9_x", mm), ("", 0))
 
+    def test_words_keep_text_between_lt_and_gt(self):
+        self.assertIn("inject", fc._words("<10% free; digested → must inject; >99% bound"))
+        self.assertNotIn("span", fc._words('<span class="x">TSH</span>'))
+
     def test_mcq_is_parsed(self):
         m = fc.parse_mcq("Stem line\n\n**Q?**\nA. one\nB. two\nC. three", "**B. two**\nwhy")
         self.assertEqual(m["stem"], "Stem line\n\n**Q?**")

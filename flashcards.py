@@ -40,6 +40,17 @@ TEMPLATE = ROOT / "template.html"
 LECTURES = ROOT / "lectures"
 LECTURE_INDEX = LECTURES / "lectures.json"
 LECTURE_TEMPLATE = ROOT / "lectures_template.html"
+NOTES = ROOT / "notes"            # summary notes: notes/<id>/page_001.jpg … + notes/notes.json
+NOTES_INDEX = NOTES / "notes.json"
+# The lectures page design is reused for the notes page; this tells it which one it is.
+VIEWERS = {
+    "lectures": {"kind": "lec", "dir": "lectures", "file": "slide", "unit": "Slide", "unitTh": "สไลด์",
+                 "title": "📖 Lectures", "other": ["notes.html", "📝 Notes"],
+                 "search": "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT"},
+    "notes": {"kind": "notes", "dir": "notes", "file": "page", "unit": "Page", "unitTh": "หน้า",
+              "title": "📝 Summary notes", "other": ["lectures.html", "📖 Lectures"],
+              "search": "ค้นหาคำในสรุปทุกบท เช่น cortisol, feedback, IGF-1"},
+}
 FIELDS = ["front", "back", "tags", "image"]
 
 
@@ -148,12 +159,19 @@ def build() -> None:
 
     lectures = build_lectures()
     matchers = {L["id"]: SlideMatcher(L["text"]) for L in lectures}
+    notes = build_viewer("notes", NOTES, NOTES_INDEX)
+    note_matchers = {N["id"]: SlideMatcher(N["text"], bm25=True) for N in notes}
     payload = []
     for deck, cards in decks.items():
         for c in cards:
             mcq = parse_mcq(c["front"], c["back"])
             lec, slide = card_slide(dict(c, front=mcq["stem"]) if mcq else c, deck, matchers)
             extra = {"lec": lec, "slide": slide} if lec else {}
+            nid = deck_lecture(deck, note_matchers)
+            if nid:  # summary-notes page that best matches this card
+                q = dict(c, front=mcq["stem"]) if mcq else c
+                extra["npage"] = note_matchers[nid].best(q["front"], q["back"]) or 1
+                extra["nid"] = nid
             if mcq:
                 extra |= {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
                          "answer": mcq["answer"]}
@@ -172,7 +190,8 @@ def build() -> None:
     lec_ids = {L["id"]: {"code": L["code"], "slides": L["slides"]} for L in lectures}
     page = TEMPLATE.read_text(encoding="utf-8").replace(
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
-        "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False))
+        "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
+        "/*__NOTES__*/{}", json.dumps({N["id"]: {"code": N["code"], "slides": N["slides"]} for N in notes}))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")
@@ -180,6 +199,8 @@ def build() -> None:
     if lectures:
         print(f"  -> {DIST / 'lectures.html'}  ({len(lectures)} lecture(s), "
               f"{sum(L['slides'] for L in lectures)} slides)")
+    if notes:
+        print(f"  -> {DIST / 'notes.html'}  ({len(notes)} lecture(s), {sum(N['slides'] for N in notes)} pages)")
     print(f"  -> {DIST / 'anki'}/*.txt   (Anki: File > Import)")
 
 
@@ -191,11 +212,12 @@ following true false best likely answer question patient year old man woman pres
 correct option options next step which diagnosis is of to in an by or on at as be no it if we do up so
 my me he us vs eg ie""".split())
 # slides that summarize the whole lecture attract every card; never pick them
-OVERVIEW = re.compile(r"\b(outline|learning objectives?|objectives|references?|contents|thank you|questions\?)\b", re.I)
+OVERVIEW = re.compile(r"\b(outline|learning objectives?|objectives|references?|contents|thank you|questions\?|exam review)\b", re.I)
 
 
 def _words(text: str) -> list[str]:
-    text = re.sub(r"<[^>]+>", " ", text.lower())
+    # strip real HTML tags only — "<10% … >99%" in slide text is not a tag
+    text = re.sub(r"</?[a-z][a-z0-9]*(?:\s[^<>]*)?/?>", " ", text.lower())
     return [w for w in re.findall(r"[a-z][a-z0-9]+|\d+[a-z]+", text)
             if len(w) > 1 and w not in STOP]
 
@@ -203,10 +225,20 @@ def _words(text: str) -> list[str]:
 class SlideMatcher:
     """Finds the slide whose text best matches a card (TF-IDF cosine, stdlib only)."""
 
-    def __init__(self, texts: list[str]):
+    def __init__(self, texts: list[str], bm25: bool = False):
         import math
         self.math = math
         docs = [_words(t) for t in texts]
+        # BM25 suits long, dense pages (summary notes); cosine suits short slides
+        self.bm25 = bm25
+        self.docs_tf = []
+        for d in docs:
+            tf: dict[str, int] = {}
+            for w in d:
+                tf[w] = tf.get(w, 0) + 1
+            self.docs_tf.append(tf)
+        self.lens = [len(d) for d in docs]
+        self.avg = (sum(self.lens) / len(docs)) if docs else 1
         df: dict[str, int] = {}
         for d in docs:
             for w in set(d):
@@ -215,7 +247,7 @@ class SlideMatcher:
         self.idf = {w: math.log((n + 1) / (c + 0.5)) for w, c in df.items()}
         self.vecs = [self._vec(d) for d in docs]
         self.skip = {k for k, t in enumerate(texts)
-                     if k == 0 or len(docs[k]) < 4 or OVERVIEW.search(t[:80])}
+                     if (k == 0 and not bm25) or len(docs[k]) < 4 or OVERVIEW.search(t[:80])}
 
     def _vec(self, words: list[str]) -> dict[str, float]:
         tf: dict[str, int] = {}
@@ -229,7 +261,22 @@ class SlideMatcher:
         """1-based slide number, or 0 when nothing matches."""
         # the answer says what the card is about: weigh the back, and its first line most
         head = back.strip().split("\n")[0]
-        q = self._vec(_words(front) + _words(back) * 2 + _words(head) * 2)
+        words = _words(front) + _words(back) * 2 + _words(head) * 2
+        if self.bm25:
+            qw: dict[str, int] = {}
+            for w in words:
+                qw[w] = qw.get(w, 0) + 1
+            k1, b = 1.2, 0.75
+            scores = []
+            for k, tf in enumerate(self.docs_tf):
+                if k in self.skip:
+                    scores.append(0.0); continue
+                norm = k1 * (1 - b + b * self.lens[k] / self.avg)
+                scores.append(sum(self.idf.get(w, 0) * c * tf[w] * (k1 + 1) / (tf[w] + norm)
+                                  for w, c in qw.items() if w in tf))
+            top = max(range(len(scores)), key=scores.__getitem__, default=-1)
+            return top + 1 if top >= 0 and scores[top] > 0 else 0
+        q = self._vec(words)
         scores = [0.0 if k in self.skip else sum(x * s.get(w, 0.0) for w, x in q.items())
                   for k, s in enumerate(self.vecs)]
         top = max(range(len(scores)), key=scores.__getitem__, default=-1)
@@ -262,33 +309,52 @@ def card_slide(card: dict, deck: str, matchers: dict[str, SlideMatcher]) -> tupl
     return lec, matchers[lec].best(card["front"], card["back"])
 
 
+def load_index(path: Path) -> list[dict]:
+    """lectures.json / notes.json: [{id, code, title, by, slides, w, h, text: [per-page text]}]."""
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def load_lectures() -> list[dict]:
-    """lectures/lectures.json: [{id, code, title, by, slides, w, h, text: [per-slide text]}]."""
-    if not LECTURE_INDEX.is_file():
-        return []
-    return json.loads(LECTURE_INDEX.read_text(encoding="utf-8"))
+    return load_index(LECTURE_INDEX)
 
 
-def build_lectures() -> list[dict]:
-    """Copy slide pictures to dist/lectures/ and write dist/lectures.html."""
-    lectures = load_lectures()
-    if not lectures or not LECTURE_TEMPLATE.is_file():
+def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
+    """Copy page pictures to dist/<dir>/ and write dist/<name>.html (lectures or notes)."""
+    cfg = VIEWERS[name]
+    items = load_index(index)
+    if not items or not LECTURE_TEMPLATE.is_file():
         return []
-    for L in lectures:
-        out = DIST / "lectures" / L["id"]
+    for L in items:
+        out = DIST / cfg["dir"] / L["id"]
         out.mkdir(parents=True, exist_ok=True)
         for n in range(1, L["slides"] + 1):
-            p = LECTURES / L["id"] / f"slide_{n:03d}.jpg"
+            p = folder / L["id"] / f"{cfg['file']}_{n:03d}.jpg"
             if not p.is_file():
-                print(f"  ! slide missing: {p.relative_to(ROOT)}", file=sys.stderr)
+                print(f"  ! picture missing: {p.relative_to(ROOT)}", file=sys.stderr)
                 continue
             dst = out / p.name
             if not dst.exists() or dst.stat().st_mtime < p.stat().st_mtime:
                 shutil.copy2(p, dst)
-    page = LECTURE_TEMPLATE.read_text(encoding="utf-8").replace(
-        "/*__LECTURES__*/[]", json.dumps(lectures, ensure_ascii=False))
-    (DIST / "lectures.html").write_text(page, encoding="utf-8")
-    return lectures
+    page = (LECTURE_TEMPLATE.read_text(encoding="utf-8")
+            .replace("/*__LECTURES__*/[]", json.dumps(items, ensure_ascii=False))
+            .replace("/*__TITLE__*/", cfg["title"].split(" ", 1)[1]))
+    page = _swap_config(page, cfg)
+    (DIST / f"{name}.html").write_text(page, encoding="utf-8")
+    return items
+
+
+def _swap_config(page: str, cfg: dict) -> str:
+    """Replace the template's default `const CFG = /*__CONFIG__*/{…};` with this page's config."""
+    marker = "const CFG = /*__CONFIG__*/"
+    a = page.index(marker) + len(marker)
+    b = page.index("};", a) + 1
+    return page[:a] + json.dumps(cfg, ensure_ascii=False) + page[b:]
+
+
+def build_lectures() -> list[dict]:
+    return build_viewer("lectures", LECTURES, LECTURE_INDEX)
 
 
 def write_anki(deck: str, cards: list[dict]) -> None:

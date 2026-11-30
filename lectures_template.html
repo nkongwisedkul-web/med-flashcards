@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lectures · Med Flashcards</title>
+<title>/*__TITLE__*/ · Med Flashcards</title>
 <style>
   :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#7e1a9b;
           --line:#e3e1dc; --hl:rgba(255,214,0,.45); }
@@ -53,6 +53,9 @@
   #viewer .bar button { background:#2b2a30; color:#fff; border-color:#444; }
   #pane { flex:1; overflow:auto; display:flex; touch-action:pan-x pan-y pinch-zoom; }
   #pane img { margin:auto; max-width:100%; max-height:100%; object-fit:contain; background:#fff; }
+  body.portrait #pane img { max-height:none; width:min(100%, 900px); margin:0 auto; }
+  body.portrait #pane.zoom img { width:200%; }
+  body.portrait #slides:not(.grid) { max-width:820px; margin:0 auto; }
   #pane.zoom img { max-width:none; max-height:none; width:220%; }
   #viewer .nav { display:flex; justify-content:center; gap:12px; padding:10px; }
   #viewer .nav button { background:#2b2a30; color:#fff; border-color:#444; min-width:110px; }
@@ -62,12 +65,13 @@
 <body>
 <header>
   <div class="top">
-    <h1>📖 Lectures</h1>
+    <h1 id="h1"></h1>
+    <a class="back" id="other" href="#"></a>
     <a class="back" href="index.html">← กลับไปที่ flashcard</a>
   </div>
   <div class="tools">
-    <input id="q" type="search" placeholder="🔍 ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT">
-    <input id="goto" type="number" min="1" placeholder="สไลด์ #" title="ไปที่สไลด์">
+    <input id="q" type="search" placeholder="">
+    <input id="goto" type="number" min="1" placeholder="#" title="ไปที่หน้า">
     <button id="view" title="สลับมุมมอง">▦ Grid</button>
   </div>
 </header>
@@ -84,30 +88,38 @@
 </div>
 <script>
 const LECTURES = /*__LECTURES__*/[];
+// one page design for both lecture slides and summary notes
+const CFG = /*__CONFIG__*/{ kind: "lec", dir: "lectures", file: "slide", unit: "Slide", unitTh: "สไลด์",
+  title: "📖 Lectures", other: ["notes.html", "📝 Notes"], search: "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT" };
+document.getElementById("h1").textContent = CFG.title;
+if (CFG.kind === "notes") document.body.classList.add("portrait");
+document.getElementById("other").href = CFG.other[0]; document.getElementById("other").textContent = CFG.other[1];
+document.getElementById("q").placeholder = "🔍 " + CFG.search;
+document.getElementById("goto").placeholder = CFG.unitTh + " #";
 const $ = id => document.getElementById(id);
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
                 set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const pad = n => String(n).padStart(3, "0");
-const src = (L, n) => `lectures/${L.id}/slide_${pad(n)}.jpg`;
+const src = (L, n) => `${CFG.dir}/${L.id}/${CFG.file}_${pad(n)}.jpg`;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-let cur = LECTURES[0], grid = store.get("lec-grid", false), vn = 1;
+let cur = LECTURES[0], grid = store.get(CFG.kind + "-grid", false), vn = 1;
 
 function drawNav() {
   $("lecs").innerHTML = LECTURES.map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
-    <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.slides} slides</span><span class="t">${esc(L.title)}</span></button>`).join("");
+    <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.slides} ${CFG.unit.toLowerCase()}s</span><span class="t">${esc(L.title)}</span></button>`).join("");
   $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
   const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
 }
 function open(id, slide) {
   cur = LECTURES.find(L => L.id === id) || LECTURES[0];
-  store.set("lec-last", cur.id);
+  store.set(CFG.kind + "-last", cur.id);
   drawNav();
   $("title").textContent = `${cur.code} ${cur.title}`;
-  $("sub").textContent = `${cur.by} · ${cur.slides} slides · แตะสไลด์เพื่อดูเต็มจอ`;
+  $("sub").textContent = `${cur.by} · ${cur.slides} ${CFG.unit.toLowerCase()}s · แตะ${CFG.unitTh}เพื่อดูเต็มจอ`;
   $("slides").className = grid ? "grid" : "";
   $("slides").innerHTML = Array.from({ length: cur.slides }, (_, k) => k + 1).map(n =>
-    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="Slide ${n}" data-n="${n}">
-     <div class="n"><span>Slide ${n}</span><span>${cur.code}</span></div></div>`).join("");
+    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="${CFG.unit} ${n}" data-n="${n}">
+     <div class="n"><span>${CFG.unit} ${n}</span><span>${cur.code}</span></div></div>`).join("");
   $("slides").querySelectorAll("img").forEach(im => im.onclick = () => view(+im.dataset.n));
   $("goto").max = cur.slides;
   history.replaceState(null, "", `#${cur.id}` + (slide ? `/${slide}` : ""));
@@ -132,9 +144,9 @@ function search() {
   const re = new RegExp("(" + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
   const snip = t => { const p = Math.max(0, t.toLowerCase().indexOf(words[0]) - 60);
     return (p ? "…" : "") + esc(t.slice(p, p + 180)).replace(re, "<mark>$1</mark>") + "…"; };
-  $("results").innerHTML = `<p class="count">พบ ${hits.length} สไลด์${hits.length > 60 ? " (แสดง 60 แรก)" : ""}</p>` +
+  $("results").innerHTML = `<p class="count">พบ ${hits.length} ${CFG.unitTh}${hits.length > 60 ? " (แสดง 60 แรก)" : ""}</p>` +
     hits.slice(0, 60).map(([L, n, t]) => `<div class="res" data-id="${L.id}" data-n="${n}">
-      <img src="${src(L, n)}" loading="lazy" alt=""><div><div class="where">${L.code} · Slide ${n}</div><div class="snip">${snip(t)}</div></div></div>`).join("");
+      <img src="${src(L, n)}" loading="lazy" alt=""><div><div class="where">${L.code} · ${CFG.unit} ${n}</div><div class="snip">${snip(t)}</div></div></div>`).join("");
   $("results").querySelectorAll(".res").forEach(r => r.onclick = () => view(+r.dataset.n, r.dataset.id));
 }
 
@@ -142,8 +154,8 @@ function search() {
 function view(n, id) {
   if (id && id !== cur.id) open(id, n);
   vn = Math.min(Math.max(1, n), cur.slides);
-  $("vimg").src = src(cur, vn);
-  $("vtitle").textContent = `${cur.code} · Slide ${vn} / ${cur.slides}`;
+  $("vimg").src = src(cur, vn); $("pane").scrollTop = 0;
+  $("vtitle").textContent = `${cur.code} · ${CFG.unit} ${vn} / ${cur.slides}`;
   $("viewer").classList.add("open"); $("pane").classList.remove("zoom");
   history.replaceState(null, "", `#${cur.id}/${vn}`);
   [vn - 1, vn + 1].filter(k => k >= 1 && k <= cur.slides).forEach(k => { new Image().src = src(cur, k); });
@@ -168,13 +180,13 @@ document.addEventListener("keydown", e => {
 let timer; $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 200); };
 $("goto").onchange = () => { const n = +$("goto").value; if (n >= 1 && n <= cur.slides) scrollToSlide(n); };
 const setViewLabel = () => $("view").textContent = grid ? "☰ List" : "▦ Grid";
-$("view").onclick = () => { grid = !grid; store.set("lec-grid", grid); $("slides").className = grid ? "grid" : ""; setViewLabel(); };
+$("view").onclick = () => { grid = !grid; store.set(CFG.kind + "-grid", grid); $("slides").className = grid ? "grid" : ""; setViewLabel(); };
 setViewLabel();
 
 // remember position per lecture
 let st; window.addEventListener("scroll", () => { clearTimeout(st); st = setTimeout(() => {
   const s = [...document.querySelectorAll(".slide")].find(el => el.getBoundingClientRect().bottom > 160);
-  if (s) { const pos = store.get("lec-pos", {}); pos[cur.id] = +s.id.slice(1); store.set("lec-pos", pos); }
+  if (s) { const pos = store.get(CFG.kind + "-pos", {}); pos[cur.id] = +s.id.slice(1); store.set(CFG.kind + "-pos", pos); }
 }, 300); }, { passive: true });
 
 function fromHash() {
@@ -184,8 +196,8 @@ function fromHash() {
 }
 window.addEventListener("hashchange", fromHash);
 if (!fromHash() && LECTURES.length) {
-  const last = store.get("lec-last", LECTURES[0].id);
-  open(last, store.get("lec-pos", {})[last] > 1 ? store.get("lec-pos", {})[last] : 0);
+  const last = store.get(CFG.kind + "-last", LECTURES[0].id);
+  open(last, store.get(CFG.kind + "-pos", {})[last] > 1 ? store.get(CFG.kind + "-pos", {})[last] : 0);
 }
 </script>
 </body>
