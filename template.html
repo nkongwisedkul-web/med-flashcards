@@ -118,6 +118,8 @@ const NOTES = /*__NOTES__*/{};
 if (Object.keys(LECTURES).length) document.getElementById("leclink").hidden = false;
 if (Object.keys(NOTES).length) document.getElementById("notelink").hidden = false;
 // where each viewer's pictures live
+// notes spreads hold 2 PDF pages: picture 3 = pages 5–6
+const pageLabel = (L, n) => L.spread ? `${2 * n - 1}${2 * n <= L.pdfPages ? "–" + 2 * n : ""}` : `${n}`;
 const KINDS = { lec: { dir: "lectures", file: "slide", unit: "Slide", th: "สไลด์", page: "lectures.html", src: LECTURES },
                 notes: { dir: "notes", file: "page", unit: "Page", th: "หน้า", page: "notes.html", src: NOTES } };
 // "📖 slide N" link: the slide this card is about (matched at build time), else the lecture
@@ -127,7 +129,7 @@ function slideLink(c) {
   if (L) out += c.slide
     ? `<a class="slidelink" href="lectures.html#${c.lec}/${c.slide}" onclick="return openSlide(event, '${c.lec}', ${c.slide})">📖 ดูสไลด์ ${L.code} #${c.slide} ในเลคเชอร์</a>`
     : `<a class="slidelink" href="lectures.html#${c.lec}" onclick="return openSlide(event, '${c.lec}', 1)">📖 เปิดเลคเชอร์ ${L.code}</a>`;
-  if (N) out += `<a class="slidelink" href="notes.html#${c.nid}/${c.npage}" onclick="return openSlide(event, '${c.nid}', ${c.npage}, 'notes')">📝 อ่านในสรุป ${N.code} หน้า ${c.npage}</a>`;
+  if (N) out += `<a class="slidelink" href="notes.html#${c.nid}/${c.npage}" onclick="return openSlide(event, '${c.nid}', ${c.npage}, 'notes')">📝 อ่านในสรุป ${N.code} หน้า ${pageLabel(N, c.npage)}</a>`;
   return out ? `<div class="slidelinks">${out}</div>` : "";
 }
 const KEY = "flashcards-progress-v1";
@@ -291,7 +293,7 @@ function openSlide(e, lec, n, kind = "lec") {
   if (e) { e.preventDefault(); e.stopPropagation(); }
   svKind = kind;
   const L = KINDS[kind].src[lec]; if (!L) return false;
-  $("sv").classList.toggle("portrait", kind === "notes");
+  $("sv").classList.toggle("portrait", L.h > L.w);
   svFrom = n; showSlide(lec, n); $("sv").classList.add("open");
   document.body.style.overflow = "hidden";
   return false;
@@ -299,8 +301,8 @@ function openSlide(e, lec, n, kind = "lec") {
 function showSlide(lec, n) {
   const K = KINDS[svKind], L = K.src[lec]; n = Math.min(Math.max(1, n), L.slides); sv = { lec, n };
   $("svimg").src = `${K.dir}/${lec}/${K.file}_${String(n).padStart(3, "0")}.jpg`;
-  $("svt").textContent = `${L.code} · ${K.unit} ${n} / ${L.slides}`;
-  $("svhere").textContent = n === svFrom ? `${K.th}ของข้อนี้` : `เลื่อนจาก${K.th}ของข้อนี้ (#${svFrom})`;
+  $("svt").textContent = `${L.code} · ${K.unit} ${pageLabel(L, n)} / ${L.pdfPages || L.slides}`;
+  $("svhere").textContent = n === svFrom ? `${K.th}ของข้อนี้` : `เลื่อนจาก${K.th}ของข้อนี้ (${pageLabel(L, svFrom)})`;
   $("svfull").href = `${K.page}#${lec}/${n}`;
   $("svfull").textContent = svKind === "notes" ? "เปิดในหน้า Notes" : "เปิดในหน้า Lectures";
   $("svprev").textContent = `← ${K.th}ก่อน`; $("svnext").textContent = `${K.th}ถัดไป →`;

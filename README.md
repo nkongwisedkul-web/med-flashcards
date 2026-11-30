@@ -57,7 +57,7 @@ Slides live in `lectures/<id>/slide_001.jpg …` (rendered from the lecture PDF,
 ## 📝 Summary notes
 
 The **Notes** page (`notes.html`, button at the top of the flashcard app) shows your summary notes for each lecture,
-page by page exactly as designed (tables, colours, figures):
+two pages side by side (landscape), exactly as designed (tables, colours, figures):
 
 - Pick a lecture, scroll the pages or use **▦ Grid**, **search** words across all notes, tap a page for full screen + **Zoom**.
 - Every card of a lecture that has notes shows **📝 อ่านในสรุป L4 หน้า N**: it opens the notes page that best matches the card,
@@ -65,10 +65,14 @@ page by page exactly as designed (tables, colours, figures):
 
 | Lecture | Notes |
 | --- | --- |
+| L1 Endocrine System | 34 pages |
 | L4 Physiology & Functions of the Endocrine System | 52 pages (L4 + textbook) |
+| L6 Histology & Pathology (disease tables) | 10 pages |
+| L7 Protein-Energy Malnutrition & Vitamin/Mineral | 25 pages |
+| L8 Calcium Disorders | 37 pages |
 
 Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + page text for search). To add a lecture's notes:
-`python tools/add_notes.py NOTES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Summary notes"` then `python flashcards.py build`.
+`python tools/add_notes.py NOTES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Summary notes"` (2 pages per picture; add `--single` for one) then `python flashcards.py build`.
 
 ---
 

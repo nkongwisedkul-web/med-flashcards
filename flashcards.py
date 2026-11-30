@@ -191,7 +191,8 @@ def build() -> None:
     page = TEMPLATE.read_text(encoding="utf-8").replace(
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
         "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
-        "/*__NOTES__*/{}", json.dumps({N["id"]: {"code": N["code"], "slides": N["slides"]} for N in notes}))
+        "/*__NOTES__*/{}", json.dumps({N["id"]: {k: N[k] for k in ("code", "slides", "w", "h", "spread", "pdfPages")
+                                                  if k in N} for N in notes}))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")

@@ -92,7 +92,9 @@ const LECTURES = /*__LECTURES__*/[];
 const CFG = /*__CONFIG__*/{ kind: "lec", dir: "lectures", file: "slide", unit: "Slide", unitTh: "สไลด์",
   title: "📖 Lectures", other: ["notes.html", "📝 Notes"], search: "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT" };
 document.getElementById("h1").textContent = CFG.title;
-if (CFG.kind === "notes") document.body.classList.add("portrait");
+// notes made of 2-page spreads: show the real page numbers ("Page 5–6"), and let "#" jump to a PDF page
+const lab = (L, n) => L.spread ? `${2 * n - 1}${2 * n <= L.pdfPages ? "–" + 2 * n : ""}` : `${n}`;
+const toPic = (L, page) => L.spread ? Math.ceil(page / 2) : page;
 document.getElementById("other").href = CFG.other[0]; document.getElementById("other").textContent = CFG.other[1];
 document.getElementById("q").placeholder = "🔍 " + CFG.search;
 document.getElementById("goto").placeholder = CFG.unitTh + " #";
@@ -106,7 +108,7 @@ let cur = LECTURES[0], grid = store.get(CFG.kind + "-grid", false), vn = 1;
 
 function drawNav() {
   $("lecs").innerHTML = LECTURES.map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
-    <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.slides} ${CFG.unit.toLowerCase()}s</span><span class="t">${esc(L.title)}</span></button>`).join("");
+    <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.pdfPages || L.slides} ${CFG.unit.toLowerCase()}s</span><span class="t">${esc(L.title)}</span></button>`).join("");
   $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
   const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
 }
@@ -115,13 +117,14 @@ function open(id, slide) {
   store.set(CFG.kind + "-last", cur.id);
   drawNav();
   $("title").textContent = `${cur.code} ${cur.title}`;
-  $("sub").textContent = `${cur.by} · ${cur.slides} ${CFG.unit.toLowerCase()}s · แตะ${CFG.unitTh}เพื่อดูเต็มจอ`;
+  $("sub").textContent = `${cur.by} · ${cur.pdfPages || cur.slides} ${CFG.unit.toLowerCase()}s${cur.spread ? " (2 หน้าต่อภาพ)" : ""} · แตะ${CFG.unitTh}เพื่อดูเต็มจอ`;
   $("slides").className = grid ? "grid" : "";
   $("slides").innerHTML = Array.from({ length: cur.slides }, (_, k) => k + 1).map(n =>
-    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="${CFG.unit} ${n}" data-n="${n}">
-     <div class="n"><span>${CFG.unit} ${n}</span><span>${cur.code}</span></div></div>`).join("");
+    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="${CFG.unit} ${lab(cur, n)}" data-n="${n}">
+     <div class="n"><span>${CFG.unit} ${lab(cur, n)}</span><span>${cur.code}</span></div></div>`).join("");
   $("slides").querySelectorAll("img").forEach(im => im.onclick = () => view(+im.dataset.n));
-  $("goto").max = cur.slides;
+  $("goto").max = cur.pdfPages || cur.slides;
+  document.body.classList.toggle("portrait", cur.h > cur.w);
   history.replaceState(null, "", `#${cur.id}` + (slide ? `/${slide}` : ""));
   if (slide) scrollToSlide(slide); else window.scrollTo(0, 0);
 }
@@ -146,7 +149,7 @@ function search() {
     return (p ? "…" : "") + esc(t.slice(p, p + 180)).replace(re, "<mark>$1</mark>") + "…"; };
   $("results").innerHTML = `<p class="count">พบ ${hits.length} ${CFG.unitTh}${hits.length > 60 ? " (แสดง 60 แรก)" : ""}</p>` +
     hits.slice(0, 60).map(([L, n, t]) => `<div class="res" data-id="${L.id}" data-n="${n}">
-      <img src="${src(L, n)}" loading="lazy" alt=""><div><div class="where">${L.code} · ${CFG.unit} ${n}</div><div class="snip">${snip(t)}</div></div></div>`).join("");
+      <img src="${src(L, n)}" loading="lazy" alt=""><div><div class="where">${L.code} · ${CFG.unit} ${lab(L, n)}</div><div class="snip">${snip(t)}</div></div></div>`).join("");
   $("results").querySelectorAll(".res").forEach(r => r.onclick = () => view(+r.dataset.n, r.dataset.id));
 }
 
@@ -155,7 +158,7 @@ function view(n, id) {
   if (id && id !== cur.id) open(id, n);
   vn = Math.min(Math.max(1, n), cur.slides);
   $("vimg").src = src(cur, vn); $("pane").scrollTop = 0;
-  $("vtitle").textContent = `${cur.code} · ${CFG.unit} ${vn} / ${cur.slides}`;
+  $("vtitle").textContent = `${cur.code} · ${CFG.unit} ${lab(cur, vn)} / ${cur.pdfPages || cur.slides}`;
   $("viewer").classList.add("open"); $("pane").classList.remove("zoom");
   history.replaceState(null, "", `#${cur.id}/${vn}`);
   [vn - 1, vn + 1].filter(k => k >= 1 && k <= cur.slides).forEach(k => { new Image().src = src(cur, k); });
@@ -178,7 +181,7 @@ document.addEventListener("keydown", e => {
 });
 
 let timer; $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 200); };
-$("goto").onchange = () => { const n = +$("goto").value; if (n >= 1 && n <= cur.slides) scrollToSlide(n); };
+$("goto").onchange = () => { const n = toPic(cur, +$("goto").value); if (n >= 1 && n <= cur.slides) scrollToSlide(n); };
 const setViewLabel = () => $("view").textContent = grid ? "☰ List" : "▦ Grid";
 $("view").onclick = () => { grid = !grid; store.set(CFG.kind + "-grid", grid); $("slides").className = grid ? "grid" : ""; setViewLabel(); };
 setViewLabel();
