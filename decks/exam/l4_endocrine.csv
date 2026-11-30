@@ -104,3 +104,108 @@ C. ↑ PTH secretion
 D. ↓ Serum albumin
 E. ↑ Phosphate level","**A. ↓ Ionized calcium**
 Respiratory alkalosis → more Ca²⁺ binds albumin → ↓ ionized Ca²⁺ while total Ca is unchanged.","exam mechanism",""
+"A patient on long-term prednisolone asks how the drug is cleared from her body. How are steroid hormones mainly made ready for excretion?
+A. Endocytosis and lysosomal breakdown of hormone–receptor complexes
+B. Cleavage by DPP-4 in plasma
+C. Oxidation then glucuronide or sulfate conjugation in the liver
+D. Filtration unchanged by the kidney
+E. Degradation by Kupffer cells into peptide fragments","**C. Oxidation then glucuronide or sulfate conjugation in the liver**
+Steroids are lipophilic. The liver inactivates them by oxidation, then conjugates them to glucuronide or sulfate so they dissolve in water and leave in urine/bile. A describes peptide hormones; E describes PTH.",exam general,
+"A man with episodic headache, sweating and palpitations is tested for a catecholamine-secreting tumour. Why is a urine test of metabolites useful?
+A. Catecholamines circulate tightly bound to SHBG
+B. Catecholamines are inactivated by intracellular enzymes and the inactive products are excreted in urine
+C. Catecholamines have a half-life of several hours
+D. Catecholamines are stored in the colloid
+E. Catecholamines are cleared only by the liver Kupffer cells","**B. Catecholamines are inactivated by intracellular enzymes and the inactive products are excreted in urine**
+Catecholamines last only a few minutes. They are inactivated by enzymes inside cells, and the inactive forms diffuse out and are excreted in the urine, so urine metabolites reflect total secretion.",exam general,
+"A woman in active labour has strong uterine contractions that increase as the baby's head stretches the birth canal. Which hormone and pathway are responsible?
+A. Prolactin from lactotrophs
+B. ADH acting on arteriolar smooth muscle
+C. LH from gonadotrophs
+D. Cortisol after ACTH release
+E. Oxytocin from the posterior pituitary via a neuroendocrine reflex","**E. Oxytocin from the posterior pituitary via a neuroendocrine reflex**
+Stretch of the birth canal sends a nerve signal to the hypothalamus, which releases oxytocin from the posterior pituitary to contract uterine smooth muscle (a neuroendocrine reflex).",exam pituitary,
+"A patient in septic shock remains hypotensive despite fluids. An infusion of vasopressin raises his blood pressure. What action explains this?
+A. Contraction of arteriolar smooth muscle
+B. Increased water reabsorption alone
+C. Stimulation of cortisol secretion
+D. Increased heart rate via β1 receptors
+E. Release of renin from the kidney","**A. Contraction of arteriolar smooth muscle**
+Besides conserving water in the kidney, ADH (vasopressin) contracts arteriolar smooth muscle, causing vasoconstriction and raising blood pressure.",exam pituitary,
+"A woman with a firm goiter and hypothyroidism has destruction of her thyroid follicles. Which antibodies are typically found?
+A. Antibodies that stimulate the TSH receptor
+B. Antibodies to the insulin receptor
+C. Antibodies to thyroid peroxidase and thyroglobulin
+D. Antibodies to the Na⁺/I⁻ symporter only
+E. Antibodies to MC2R","**C. Antibodies to thyroid peroxidase and thyroglobulin**
+Hashimoto thyroiditis is autoimmune follicle destruction. Thyroglobulin leaks into the circulation and the body makes autoantibodies against TPO and thyroglobulin. TSH-receptor–stimulating antibodies are Graves.",exam thyroid,
+"Within minutes of a TSH injection, the thyroid releases more T4 and T3. Which event happens first?
+A. Hypertrophy and hyperplasia of follicular cells
+B. Pinocytosis of colloid droplets and proteolysis of thyroglobulin
+C. New synthesis of NIS protein
+D. Conversion of T4 to rT3 by D3
+E. Increased calcitonin release","**B. Pinocytosis of colloid droplets and proteolysis of thyroglobulin**
+TSH's immediate actions are pinocytosis of colloid and proteolysis of thyroglobulin to release T4/T3. New NIS, TG and TPO protein take hours–days; goiter needs sustained TSH.",exam thyroid,
+"A pathologist points to cells lying between the thyroid follicles. Which hormone do these cells secrete?
+A. Thyroxine
+B. Thyroglobulin
+C. Parathyroid hormone
+D. Calcitonin
+E. Thyrotropin","**D. Calcitonin**
+The parafollicular (C) cells make calcitonin, a polypeptide involved in calcium metabolism. Follicular cells make thyroid hormone; TG is stored in the colloid.",exam thyroid,
+"Most T3 in the circulation is not secreted by the thyroid but made in peripheral tissues. Which enzyme and site supply this circulating T3?
+A. Type 2 deiodinase in brown adipose tissue
+B. Type 3 deiodinase in placenta
+C. Thyroid peroxidase in the liver
+D. Type 2 deiodinase in the anterior pituitary
+E. Type 1 deiodinase in the liver and kidney","**E. Type 1 deiodinase in the liver and kidney**
+D1 is found in tissues with high blood flow and rapid exchange with plasma (liver, kidney) and supplies basal circulating T3. D2 makes T3 locally (CNS, pituitary, brown fat); D3 makes inactive rT3.",exam thyroid,
+"A man with advanced kidney failure has high measured PTH, partly from accumulated inactive fragments. Which statement about PTH handling explains this?
+A. PTH is cleaved by liver Kupffer cells and its fragments are cleared by the kidney
+B. PTH has a half-life of several days
+C. PTH circulates bound to albumin
+D. PTH is stored in the colloid
+E. PTH is converted to calcitriol in the kidney","**A. PTH is cleaved by liver Kupffer cells and its fragments are cleared by the kidney**
+Intact PTH (84 aa) has a half-life of 5–8 min. Kupffer cells cleave it into inactive fragments, which the kidney clears, so they build up in renal failure.",exam calcium,
+"A patient with long-standing CKD has very high PTH that no longer falls when his calcium and calcitriol are corrected. What change in the parathyroid explains this?
+A. Increased expression of the calcium-sensing receptor
+B. Loss of PTH receptors on osteoblasts
+C. Reduced vitamin D receptor and Ca²⁺-sensing receptor expression in the gland
+D. Increased degradation of stored PTH
+E. Autoantibodies that block the PTH receptor","**C. Reduced vitamin D receptor and Ca²⁺-sensing receptor expression in the gland**
+Late in secondary hyperparathyroidism, the parathyroid expresses fewer vitamin D and Ca²⁺ receptors, so it becomes resistant to their negative feedback and keeps secreting PTH.",exam calcium,
+"Insulin from the pancreas reaches a higher concentration in the liver than in skeletal muscle. Why?
+A. The liver expresses GLUT4
+B. Pancreatic hormones drain into the hepatic portal vein and reach the liver first
+C. Insulin is carried on a binding protein made in the liver
+D. Muscle degrades insulin before it arrives
+E. Insulin is released only during fasting","**B. Pancreatic hormones drain into the hepatic portal vein and reach the liver first**
+Islet hormones enter the hepatic portal vein, so the liver is exposed first (and is the principal target and site of degradation) before hormone reaches the systemic circulation.",exam pancreas,
+"Besides insulin and C-peptide, which peptide is co-released from β-cell secretory granules?
+A. Amylin
+B. Glucagon
+C. Somatostatin
+D. Pancreatic polypeptide
+E. GLP-1","**A. Amylin**
+β cells release equal amounts of insulin and C-peptide, plus amylin and a small amount of proinsulin. Glucagon (α), somatostatin (δ), PP (F) and GLP-1 (gut L cells) come from other cells.",exam pancreas,
+"After a fatty meal, insulin helps adipose tissue take up fatty acids from circulating triglycerides. Which action is responsible?
+A. Activation of hormone-sensitive lipase
+B. Inhibition of acetyl-CoA carboxylase
+C. Stimulation of β-oxidation in adipocytes
+D. Increased ketone body production
+E. Increased synthesis of lipoprotein lipase, exported to capillary endothelium","**E. Increased synthesis of lipoprotein lipase, exported to capillary endothelium**
+Insulin promotes LPL synthesis; LPL is exported to endothelial cells, where it breaks down triglycerides to fatty acids for uptake and storage. Insulin inhibits HSL, so stored fat is not broken down.",exam pancreas,
+"After a meal, a peptide from the periphery of the islets is released and reduces pancreatic enzyme and bicarbonate secretion and gallbladder contraction. Which hormone is this?
+A. Somatostatin
+B. Glucagon
+C. Pancreatic polypeptide
+D. Insulin
+E. Amylin","**C. Pancreatic polypeptide**
+Pancreatic polypeptide (36 aa, F cells at the islet periphery) is released after meals, exercise and vagal stimulation. It inhibits exocrine pancreatic secretion and gallbladder contraction and modulates gastric acid.",exam pancreas,
+"A 50-year-old man with type 2 diabetes starts brisk walking daily and his glucose control improves. What is the main physiological reason?
+A. Exercise increases glucagon secretion
+B. Exercise destroys insulin antibodies
+C. Exercise increases hepatic gluconeogenesis
+D. Exercise increases glucose transport in skeletal muscle and lowers insulin resistance
+E. Exercise stimulates somatostatin release","**D. Exercise increases glucose transport in skeletal muscle and lowers insulin resistance**
+Exercise increases glucose transport into skeletal muscle and decreases insulin resistance in type 2 DM.",exam pancreas,

@@ -60,6 +60,7 @@ A separate section (`decks/exam/`) with **15 new practice questions per lecture*
 asks questions in past Formative/Summative papers: short "Which…/except" recall (L1–L3), physiology-mechanism stems
 (L4), applied POCT scenarios (L5.1, L5.2), clinical vignette → histology/diagnosis (L6), "Which nutrient deficiency…"
 cases (L7), cases with lab values + reference ranges (L8, L9), and drug-choice / adverse-effect questions (L10).
+L4 has 30 (15 + 15 more covering hormone clearance, posterior pituitary, thyroid C cells & deiodinases, PTH clearance, CKD, and islet hormones).
 
 ## 📝 Summary notes
 
