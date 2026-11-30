@@ -1,235 +1,301 @@
 "front","back","tags","image"
-"**Which drug blocks iodide trapping into the thyroid?**
-A. Methimazole
-B. Propranolol
-C. Perchlorate
-D. Radioactive iodine
-E. Levothyroxine","**C. Perchlorate**
-Also thiocyanates and excess iodide.
-*Lecture slide 4*","synthesis","images/l10/slide_04.jpg"
-"**Which drug inhibits both thyroid peroxidase and peripheral T4 → T3 conversion?**
-A. Potassium iodide
-B. Methimazole
-C. Propylthiouracil
-D. Atenolol
-E. Carbimazole","**C. Propylthiouracil**
-*Lecture slide 7*","synthesis","images/l10/slide_07.jpg"
-"**Which drug destroys thyroid tissue?**
-A. Lugol solution
-B. Propranolol
-C. Radioactive iodine-131
-D. PTU
-E. Liothyronine","**C. Radioactive iodine-131**
-*Lecture slide 4*","synthesis","images/l10/slide_04.jpg"
-"**First-line drug for long-term treatment of primary hypothyroidism?**
-A. Desiccated thyroid
-B. Potassium iodide
-C. Methimazole
-D. Liothyronine
-E. Levothyroxine","**E. Levothyroxine**
-*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"**Compared with levothyroxine, liothyronine has:**
-A. Faster onset, shorter action
-B. Only IV use
-C. No cardiac effects
-D. Slower onset, longer action
-E. Same kinetics","**A. Faster onset, shorter action**
-Useful in myxedema coma; more cardiotoxic.
-*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"A patient who cannot convert T4 to T3 needs thyroid replacement.
+"A 20-year-old woman presents with a 3-week history of palpitations, heat intolerance, fine hand tremor, and a 4-kg unintentional weight loss after taking an unregulated weight-loss supplement. Physical examination reveals a pulse of 106/min and a normal-sized, non-tender thyroid gland without exophthalmos.
 
-**Best drug?**
-A. Levothyroxine
-B. PTU
-C. Calcitonin
-D. Iodide
+**Which of the following serum laboratory findings is most likely elevated?**
+A. TSH
+B. TRH
+C. Free T4
+D. Calcitonin
+E. Thyroglobulin","**C. Free T4**
+Excess exogenous thyroid hormone → iatrogenic hyperthyroidism: ↑ free T4 with feedback suppression of TRH/TSH. Thyroglobulin is low (gland is suppressed), which separates it from thyroiditis or Graves.
+*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
+"A 34-year-old woman with primary hypothyroidism has had a normal TSH on a stable dose of levothyroxine for 2 years. Three months ago she was started on ferrous sulfate for iron-deficiency anemia and calcium carbonate for bone health, taken together with her morning levothyroxine. Serum TSH is now 9.8 mIU/L (normal: 0.4–4.0).
+
+**Which of the following is the most likely mechanism of her rising TSH?**
+A. Induction of hepatic CYP450 enzymes
+B. Decreased intestinal absorption of levothyroxine
+C. Inhibition of thyroid peroxidase
+D. Increased renal clearance of T4
+E. Blockade of the TSH receptor","**B. Decreased intestinal absorption of levothyroxine**
+Iron and calcium bind levothyroxine in the gut and ↓ its absorption → under-replacement → ↑ TSH.
+*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
+"A 45-year-old woman with hypothyroidism has been euthyroid on levothyroxine for several years. She is started on carbamazepine for trigeminal neuralgia. Two months later she reports fatigue and cold intolerance, and serum TSH is elevated. She takes levothyroxine correctly on an empty stomach.
+
+**Which of the following best explains this interaction?**
+A. Decreased levothyroxine absorption
+B. Inhibition of 5′-deiodinase
+C. Increased hepatic metabolism of levothyroxine
+D. Destruction of thyroid follicular cells
+E. Increased synthesis of TSH-receptor antibodies","**C. Increased hepatic metabolism of levothyroxine**
+Carbamazepine (like phenytoin and rifampin) induces CYP450 → ↑ metabolism of thyroid hormone → dose may need to increase.
+*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
+"A 74-year-old woman with long-standing untreated hypothyroidism is brought to the emergency department with stupor, hypothermia (temperature 34.0°C), bradycardia, and hypoventilation. Serum TSH is markedly elevated and free T4 is very low.
+
+**Which thyroid hormone preparation has the fastest onset but shortest duration of action and is used in this emergency?**
+A. Levothyroxine tablets
+B. Liothyronine
+C. Methimazole
+D. Potassium iodide
+E. Propylthiouracil","**B. Liothyronine**
+Myxedema coma is an acute emergency. Liothyronine (T3) has a faster onset and shorter duration of action than levothyroxine (T4).
+*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
+"A 50-year-old woman with primary hypothyroidism remains symptomatic despite adherence to levothyroxine. Further evaluation shows that she has impaired peripheral conversion of T4 to T3.
+
+**Which of the following agents is most appropriate for her thyroid replacement?**
+A. Propylthiouracil
+B. Potassium iodide
+C. Higher-dose levothyroxine
+D. Propranolol
 E. Liothyronine","**E. Liothyronine**
+Liothyronine (T3) is preferred in patients who are unable to convert T4 to T3, since it bypasses deiodination.
 *Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"**Which drug reduces levothyroxine absorption?**
-A. Paracetamol
-B. Metformin
-C. Calcium carbonate
-D. Omeprazole only IV
-E. Amoxicillin","**C. Calcium carbonate**
-Iron, raloxifene, soy and fiber also ↓ absorption.
-*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"**Which drug increases levothyroxine metabolism?**
-A. Metoprolol
-B. Aspirin
-C. Carbamazepine
-D. Atorvastatin
-E. Furosemide","**C. Carbamazepine**
-CYP450 inducer (also phenytoin, rifampin).
-*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"**Most serious cardiac risk of excess thyroid hormone replacement?**
-A. Heart block
-B. Bradycardia
-C. Angina and arrhythmia
+"A 68-year-old man with stable ischemic heart disease and a prior myocardial infarction presents with fatigue, cold intolerance, weight gain, and constipation for 6 months. Pulse is 54/min. Deep tendon reflexes show a delayed relaxation phase. Serum TSH is 42.0 mIU/L and free T4 is 0.4 ng/dL (normal: 0.8–1.8).
+
+**Which of the following is the most appropriate initial treatment strategy?**
+A. Liothyronine at full replacement dose
+B. Intravenous levothyroxine
+C. Full replacement dose of levothyroxine from day 1
+D. Low-dose levothyroxine, titrated up slowly
+E. Observation and repeat TSH","**D. Low-dose levothyroxine, titrated up slowly**
+Levothyroxine is the drug of choice, but in elderly patients with ischemic heart disease start low and go slow — thyroid hormone ↑ myocardial O₂ demand and can precipitate angina or arrhythmia.
+*Lecture slide 14*","cases","images/l10/slide_14.jpg"
+"A 68-year-old man with newly diagnosed primary hypothyroidism is started on levothyroxine. His current medications include aspirin, atorvastatin, ferrous sulfate, and calcium carbonate.
+
+**Which of the following instructions about taking levothyroxine is most appropriate?**
+A. On an empty stomach, separated by several hours from iron and calcium
+B. With breakfast, together with the iron and calcium
+C. At bedtime, together with the calcium carbonate
+D. Only with a high-fiber meal
+E. With soy milk to improve absorption","**A. On an empty stomach, separated by several hours from iron and calcium**
+Food, iron, calcium, soy and fiber ↓ levothyroxine absorption — take it on an empty stomach and space it apart from these supplements.
+*Lecture slide 14*","cases","images/l10/slide_14.jpg"
+"A 70-year-old woman has been taking an excessive dose of levothyroxine for years; her serum TSH is persistently <0.01 mIU/L. She now presents with episodes of palpitations and exertional chest discomfort.
+
+**Which of the following adverse effects is she at greatest risk of developing?**
+A. Complete heart block
+B. Sinus bradycardia
+C. Atrial fibrillation
 D. Pericarditis
-E. Hypotension","**C. Angina and arrhythmia** (± heart failure)
-Greater with liothyronine.
+E. Hypotension","**C. Atrial fibrillation**
+Over-replacement → iatrogenic hyperthyroidism: angina, cardiac dysrhythmias (e.g., AF) and even heart failure. Risk is higher with liothyronine.
 *Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
-"**Role of β-blockers in thyrotoxicosis?**
-A. Destroy thyroid tissue
-B. Cure Graves disease
-C. Replace thyroid hormone
-D. Symptom relief only
-E. Block iodide uptake","**D. Symptom relief only**
+"A 66-year-old postmenopausal woman has been over-replaced with levothyroxine for many years, with a persistently suppressed TSH. Bone densitometry shows a T-score of −2.9 at the lumbar spine.
+
+**Which of the following mechanisms most likely explains her bone loss?**
+A. Increased bone resorption
+B. Decreased intestinal calcium absorption
+C. Increased renal calcium reabsorption
+D. Decreased PTH secretion only
+E. Increased calcitonin secretion","**A. Increased bone resorption**
+Excess thyroid hormone ↑ bone turnover with net ↑ bone resorption → osteoporosis.
+*Lecture slide 5*","thyroid-hormone","images/l10/slide_05.jpg"
+"A 25-year-old woman presents with a 2-week history of palpitations, diaphoresis, diarrhea, and a 4-kg weight loss. She has no history of asthma or heart disease. Pulse is 124/min and blood pressure is 132/76 mm Hg. Laboratory studies show a serum TSH of <0.01 mIU/L, elevated free T4, and elevated free T3.
+
+**Which of the following medications is most appropriate to rapidly control her heart rate?**
+A. Verapamil
+B. Nifedipine
+C. Methimazole
+D. Propranolol
+E. Lugol's solution","**D. Propranolol**
+β-blockers give rapid symptomatic relief (palpitations, tachycardia, tremor). Methimazole takes weeks to work. β-blockers relieve symptoms only and do not treat the underlying cause.
 *Lecture slide 6*","beta-blocker","images/l10/slide_06.jpg"
-"**Which β-blocker should be avoided in thyrotoxicosis?**
+"A 29-year-old woman who is exclusively breastfeeding her 2-month-old infant develops palpitations, tremor, and heat intolerance. Pulse is 116/min. Laboratory studies confirm thyrotoxicosis.
+
+**Which β-blocker is most appropriate for symptom control, given its minimal excretion in breast milk?**
 A. Atenolol
 B. Metoprolol
-C. Esmolol
-D. Propranolol
-E. Pindolol","**E. Pindolol** — intrinsic sympathomimetic activity
+C. Pindolol
+D. Acebutolol
+E. Propranolol","**E. Propranolol**
+Propranolol has minimal excretion in breast milk → suitable during breastfeeding. Pindolol and acebutolol have ISA and should be avoided.
 *Lecture slide 6*","beta-blocker","images/l10/slide_06.jpg"
-"**Extra benefit of propranolol over atenolol in thyrotoxicosis?**
-A. Inhibits TPO
-B. Blocks hormone release
-C. Lowers TRAb
-D. Shrinks the goiter
-E. Inhibits peripheral T4 → T3 conversion","**E. Inhibits peripheral T4 → T3 conversion**
+"A 38-year-old man with Graves' disease has a pulse of 118/min and a fine tremor. His physician plans to add a β-blocker while methimazole takes effect.
+
+**Which of the following β-blockers should be avoided because of intrinsic sympathomimetic activity?**
+A. Pindolol
+B. Propranolol
+C. Atenolol
+D. Metoprolol
+E. Esmolol","**A. Pindolol**
+Pindolol and acebutolol are partial β-agonists (ISA) → can partially stimulate β1 receptors and worsen tachycardia; not safe for the heart in thyrotoxicosis.
 *Lecture slide 6*","beta-blocker","images/l10/slide_06.jpg"
-"**Main mechanism of thioamides?**
-A. Destroy follicular cells
-B. Inhibit thyroid peroxidase
-C. Block TSH receptor
-D. Block Na⁺/I⁻ symporter
-E. Block hormone release","**B. Inhibit thyroid peroxidase**
-↓ organification and coupling.
+"A 31-year-old woman with thyrotoxicosis is started on high-dose propranolol. In addition to improvement in her tachycardia and tremor, her serum free T3 decreases modestly within days, although free T4 is unchanged.
+
+**Which of the following mechanisms best explains the fall in free T3?**
+A. Inhibition of thyroid peroxidase
+B. Inhibition of peripheral 5′-deiodinase
+C. Inhibition of thyroglobulin proteolysis
+D. Blockade of the Na⁺/I⁻ symporter
+E. Destruction of thyroid follicular cells","**B. Inhibition of peripheral 5′-deiodinase**
+Propranolol (at high doses) also inhibits 5′-monodeiodinase → ↓ peripheral conversion of T4 to T3.
+*Lecture slide 6*","beta-blocker","images/l10/slide_06.jpg"
+"A 35-year-old woman with newly diagnosed Graves' disease is started on methimazole.
+
+**Which of the following is the primary mechanism of action of this drug?**
+A. Blockade of the Na⁺/I⁻ symporter
+B. Inhibition of thyroglobulin proteolysis
+C. Blockade of the TSH receptor
+D. Inhibition of thyroid peroxidase
+E. Destruction of thyroid follicular cells","**D. Inhibition of thyroid peroxidase**
+Thioamides inhibit thyroid peroxidase → ↓ iodination of tyrosine (organification) and ↓ coupling of iodotyrosines.
 *Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
-"**Why do thioamides take weeks to work?**
-A. They need hepatic activation
-B. Poor oral absorption
-C. They are renally retained
-D. Stored thyroid hormone must be depleted
-E. They act on TSH","**D. Stored thyroid hormone must be depleted**
+"A 33-year-old woman with Graves' disease started methimazole 1 week ago. She returns complaining that her palpitations and heat intolerance have not improved, and her free T4 is essentially unchanged. She has been taking the drug as prescribed.
+
+**Which of the following best explains the lack of response?**
+A. The drug requires renal activation
+B. The drug is poorly absorbed orally
+C. She has developed drug resistance
+D. The drug does not concentrate in the thyroid
+E. Preformed hormone stored in the gland must first be depleted","**E. Preformed hormone stored in the gland must first be depleted**
+Thioamides block synthesis, not release — the onset of effect is 2–3 weeks while stored thyroglobulin-bound hormone is depleted. Add a β-blocker meanwhile.
 *Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
-"**Carbimazole is:**
-A. A prodrug of methimazole
-B. A β-blocker
-C. An iodide
-D. A T3 analogue
-E. A prodrug of PTU","**A. A prodrug of methimazole**
-*Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
-"**Main reason methimazole is the preferred thioamide?**
-A. Once-daily dosing
-B. Blocks T4 → T3
-C. Fastest onset of all antithyroid drugs
-D. Fewer side effects of every type
-E. Doesn't cross the placenta","**A. Once-daily dosing**
-Higher potency and longer half-life.
-*Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
-"**Thioamide preferred in the first trimester of pregnancy?**
+"A 30-year-old primigravida at 8 weeks' gestation presents with a 3-week history of palpitations, heat intolerance, and a 3-kg unintentional weight loss. Physical examination reveals a pulse of 102/min, fine hand tremor, and a diffuse, non-tender goiter. Laboratory studies show a serum TSH of <0.01 mIU/L, free T4 of 2.9 ng/dL (normal: 0.8–1.4), and positive TSH-receptor stimulating antibodies.
+
+**Which of the following agents is most appropriate to initiate therapy?**
 A. Methimazole
-B. Propylthiouracil
-C. Radioactive iodine
-D. Carbimazole
-E. None — all contraindicated","**B. Propylthiouracil**
-MMI has greater teratogenic potential.
+B. Propranolol
+C. Propylthiouracil
+D. Sodium iodide I-131
+E. Lugol's iodine solution","**C. Propylthiouracil**
+PTU is preferred in the first trimester because methimazole has greater teratogenic potential. I-131 is contraindicated in pregnancy. Propranolol only relieves symptoms.
 *Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
-"A patient on PTU develops fever and sore throat.
+"A 28-year-old woman with Graves' disease was started on propylthiouracil at 8 weeks' gestation. She is now at 16 weeks' gestation, her symptoms have improved, and her free T4 is at the upper limit of the reference range.
 
-**First test?**
-A. TSH
-B. White blood cell count with differential
-C. Chest X-ray only
-D. Thyroid scan
-E. Liver enzymes","**B. White blood cell count with differential**
-Rule out agranulocytosis.
-*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
-"**Which thioamide adverse effect cross-reacts between MMI and PTU?**
-A. Maculopapular rash with fever
-B. Pruritic rash
-C. Altered taste
-D. Agranulocytosis
-E. Hepatotoxicity","**D. Agranulocytosis**
-Hepatotoxicity does not cross-react.
-*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
-"**Which adverse effect is more common with PTU than MMI?**
-A. Vasculitis
-B. Long half-life
-C. Teratogenicity
-D. Dose-dependent agranulocytosis
-E. Altered taste and smell","**A. Vasculitis**
-*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
-"A patient on methimazole develops severe hepatitis.
+**Which of the following is the most appropriate adjustment to her antithyroid regimen?**
+A. Continue propylthiouracil until delivery
+B. Switch to methimazole
+C. Stop all antithyroid drugs
+D. Add radioactive iodine I-131
+E. Add Lugol's solution long term","**B. Switch to methimazole**
+After the first trimester, switch PTU → methimazole (lower hepatotoxicity risk; teratogenic window has passed). Monitor for agranulocytosis and hepatotoxicity with both drugs.
+*Lecture slide 12*","cases","images/l10/slide_12.jpg"
+"A 40-year-old man is newly diagnosed with Graves' disease. He is not pregnant or breastfeeding, has no liver disease, and prefers a once-daily medication.
 
-**Next step?**
-A. Halve the dose
-B. Add antihistamine
-C. Switch to PTU
-D. Stop and switch to I-131 or surgery
-E. Add prednisolone and continue","**D. Stop and switch to I-131 or surgery**
-Serious side effects → stop antithyroid drugs.
-*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
-"**Fastest-acting drug to block thyroid hormone release?**
+**Which of the following is the preferred antithyroid drug for this patient?**
 A. Methimazole
 B. Potassium iodide
-C. Propranolol
-D. Levothyroxine
-E. Radioactive iodine","**B. Potassium iodide**
-Inhibits thyroglobulin proteolysis.
-*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
-"**Why are iodides given before thyroidectomy?**
-A. Stimulate TSH
-B. Increase gland size
-C. Replace thyroid hormone
-D. Prevent hypocalcemia
-E. Reduce gland vascularity and size","**E. Reduce gland vascularity and size**
-*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
-"A patient taking SSKI has a metallic taste, sore gums and swollen salivary glands.
+C. Radioactive iodine I-131
+D. Propylthiouracil
+E. Liothyronine","**A. Methimazole**
+Methimazole is first-line: once-daily dosing, higher potency and longer half-life than PTU. Treatment for at least 1 year is needed to induce remission.
+*Lecture slide 7*","thioamides","images/l10/slide_07.jpg"
+"A 27-year-old woman who started methimazole for Graves' disease 6 weeks ago presents with fever (38.9°C), sore throat, and painful oral ulcers.
 
-**This is:**
-A. Thyroid storm
-B. Iodism
-C. Lupus-like reaction
-D. Myxedema
-E. Agranulocytosis","**B. Iodism**
-*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
-"**Which must be stopped before radioactive iodine therapy?**
-A. Iodides
-B. Vitamin D
-C. Propranolol
-D. Paracetamol
-E. Levothyroxine for unrelated reason","**A. Iodides** — block uptake of the isotope
-*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
-"**Radioactive I-131 kills thyroid cells mainly by:**
-A. Immune activation
-B. Blocking TSH
-C. TPO inhibition
-D. Alpha particles
-E. Beta radiation","**E. Beta radiation**
-Short range → restricted to follicular cells.
-*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
-"**Absolute contraindication to radioactive iodine?**
-A. Pregnancy
-B. Toxic multinodular goiter
-C. Age over 60
-D. Relapse after thioamides
-E. Thyroid cancer","**A. Pregnancy** (also breastfeeding)
-*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
-"**Most common long-term outcome after radioactive iodine for Graves disease?**
+**Which of the following is the most appropriate next step?**
+A. Continue methimazole and start antibiotics
+B. Switch to propylthiouracil
+C. Stop methimazole and obtain a CBC with differential
+D. Add an antihistamine
+E. Order a thyroid scan","**C. Stop methimazole and obtain a CBC with differential**
+Fever, sore throat and oral ulcers suggest agranulocytosis → stop the drug and check the WBC/ANC. Treat with antibiotics ± G-CSF if confirmed.
+*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
+"A 32-year-old woman with Graves' disease developed agranulocytosis on methimazole, which resolved after the drug was stopped. Her physician considers switching her to propylthiouracil.
+
+**Why is switching to propylthiouracil inappropriate?**
+A. Propylthiouracil is ineffective in Graves' disease
+B. Propylthiouracil has a longer half-life
+C. Propylthiouracil is contraindicated in women
+D. Propylthiouracil requires hepatic activation
+E. Agranulocytosis shows cross-reactivity between the thioamides","**E. Agranulocytosis shows cross-reactivity between the thioamides**
+Agranulocytosis cross-reacts between MMI and PTU. Serious adverse effects → stop antithyroid drugs and switch to I-131 or thyroidectomy.
+*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
+"A 36-year-old woman taking methimazole for Graves' disease develops a mild, itchy rash on her forearms 3 weeks after starting therapy. She is afebrile and has no mucosal involvement. CBC and liver enzymes are normal.
+
+**Which of the following is the most appropriate management?**
+A. Stop methimazole and refer for thyroidectomy
+B. Continue methimazole and add an antihistamine
+C. Switch to radioactive iodine immediately
+D. Add propylthiouracil
+E. Start high-dose systemic glucocorticoids","**B. Continue methimazole and add an antihistamine**
+Pruritic rash is a common, minor thioamide side effect → treat with an antihistamine and continue the drug.
+*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
+"A 45-year-old woman taking propylthiouracil for 2 years develops a purpuric skin rash, skin ulcerations, arthritis, hemoptysis, and rising serum creatinine. Antineutrophil cytoplasmic antibodies (ANCA) are positive.
+
+**Which adverse drug reaction is most likely?**
 A. Agranulocytosis
-B. Thyroid cancer
-C. Hyperparathyroidism
-D. Permanent hypothyroidism
-E. Vasculitis","**D. Permanent hypothyroidism**
-*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
-"**Which drug reduces the efficacy of radioactive iodine?**
+B. Lupus-like reaction
+C. Cholestatic jaundice
+D. Vasculitis
+E. Iodism","**D. Vasculitis**
+Vasculitis (PTU > MMI): acute renal dysfunction, arthritis, skin ulcers, vasculitic rash, sinusitis, hemoptysis.
+*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
+"A 39-year-old man taking methimazole for Graves' disease presents with jaundice, malaise, and markedly elevated aminotransferases. Viral hepatitis serologies are negative.
+
+**Which of the following is the most appropriate management?**
+A. Halve the dose of methimazole
+B. Switch to propylthiouracil
+C. Add prednisolone and continue methimazole
+D. Add an antihistamine
+E. Stop methimazole and plan radioactive iodine or thyroidectomy","**E. Stop methimazole and plan radioactive iodine or thyroidectomy**
+Hepatotoxicity is a serious side effect → discontinue the antithyroid drug and switch to definitive therapy (I-131 or surgery).
+*Lecture slide 8*","thioamides","images/l10/slide_08.jpg"
+"A 60-year-old man with Graves' disease rendered euthyroid with methimazole is scheduled for total thyroidectomy in 10 days.
+
+**Which of the following agents should be added preoperatively to decrease thyroid gland vascularity and intraoperative blood loss?**
 A. Propranolol
 B. Methimazole
-C. Paracetamol
-D. Calcium
-E. Levothyroxine","**B. Methimazole** (thioamides)
-*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
-"A 68-year-old with ischemic heart disease starts levothyroxine.
+C. Prednisolone
+D. Lugol's solution
+E. Sodium iodide I-131","**D. Lugol's solution**
+Iodides (Lugol's solution, SSKI) markedly reduce the vascularity and size of the gland → used to prepare hyperthyroid patients for surgery.
+*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
+"A 42-year-old woman with known Graves' disease is admitted with fever, agitation, vomiting, and a pulse of 150/min (thyroid storm). She is started on propylthiouracil and propranolol.
 
-**Best approach?**
-A. Liothyronine instead
-B. IV levothyroxine
-C. Full replacement dose from day 1
-D. Low dose, slowly increased
-E. Recheck TSH after 1 week","**D. Low dose, slowly increased**
-Avoid angina/arrhythmia; recheck TSH after several weeks.
-*Lecture slide 14*","cases","images/l10/slide_14.jpg"
+**Which additional agent acts within 24 hours to block the release of preformed thyroid hormone by inhibiting thyroglobulin proteolysis?**
+A. Methimazole
+B. Atenolol
+C. Potassium iodide
+D. Radioactive iodine I-131
+E. Levothyroxine","**C. Potassium iodide**
+Iodides inhibit hormone release (↓ thyroglobulin proteolysis) within 24 h and ↓ organification. In thyroid storm they are combined with thioamides and β-blockers.
+*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
+"A 34-year-old woman has been taking a saturated solution of potassium iodide (SSKI) for 3 weeks. She now complains of a burning sensation in the mouth, pain in the teeth and gums, painful swelling of the salivary glands, excessive lacrimation, and cold-like symptoms.
+
+**Which of the following is the most likely diagnosis?**
+A. Thyroid storm
+B. Agranulocytosis
+C. Lupus-like reaction
+D. Myxedema
+E. Iodism","**E. Iodism**
+Iodism: mouth burning, teeth and gum pain, salivary gland pain, lacrimation, conjunctivitis and a cold-like syndrome.
+*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
+"A 48-year-old woman with Graves' disease is scheduled to receive radioactive iodine (I-131) therapy. Her current medications include potassium iodide and propranolol.
+
+**Which of her medications should be discontinued before I-131 therapy?**
+A. Potassium iodide
+B. Propranolol
+C. Both medications
+D. Neither medication
+E. Propranolol only if she is older than 60","**A. Potassium iodide**
+Iodides block the trapping and uptake of radioactive iodine into thyroid cells → must be stopped before I-131. Thioamides also reduce I-131 efficacy.
+*Lecture slide 9*","iodides","images/l10/slide_09.jpg"
+"A 32-year-old woman with relapsed Graves' disease after a course of methimazole wants definitive therapy. She is currently breastfeeding her 4-month-old infant.
+
+**Which of the following treatments is contraindicated?**
+A. Propranolol
+B. Methimazole
+C. Total thyroidectomy
+D. Radioactive iodine I-131
+E. Propylthiouracil","**D. Radioactive iodine I-131**
+Radioactive iodine should not be used in pregnancy or during breastfeeding.
+*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
+"A 47-year-old woman received radioactive iodine (I-131) for Graves' disease 2 weeks ago. She now reports worsening palpitations and tremor, and her free T4 is higher than before treatment.
+
+**Which of the following is the most appropriate management while awaiting the full effect of I-131?**
+A. Propranolol
+B. Repeat I-131 immediately
+C. Levothyroxine
+D. Emergency thyroidectomy
+E. Liothyronine","**A. Propranolol**
+Radiation thyroiditis can transiently worsen hyperthyroidism (release of stored hormone). The cytotoxic effect takes 1–2 months, so bridge with β-blockers (± thioamides or iodides).
+*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
+"A 52-year-old woman was treated with radioactive iodine (I-131) for Graves' disease 6 months ago. She now has fatigue, cold intolerance, constipation, and weight gain. Serum TSH is 28 mIU/L and free T4 is low.
+
+**Which of the following is the most appropriate treatment?**
+A. Methimazole
+B. Levothyroxine
+C. Repeat radioactive iodine
+D. Potassium iodide
+E. Propranolol","**B. Levothyroxine**
+Permanent hypothyroidism is the most common long-term outcome of I-131 (similar to surgery) → lifelong levothyroxine.
+*Lecture slide 10*","radioiodine","images/l10/slide_10.jpg"
