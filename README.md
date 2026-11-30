@@ -70,6 +70,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L6 Histology & Pathology (disease tables) | 10 pages |
 | L7 Protein-Energy Malnutrition & Vitamin/Mineral | 25 pages |
 | L8 Calcium Disorders | 37 pages |
+| L10 Pharmacological Treatment of Thyroid Disease | 1 page (drug summary table) |
 
 Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + page text for search). To add a lecture's notes:
 `python tools/add_notes.py NOTES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Summary notes"` (2 pages per picture; add `--single` for one) then `python flashcards.py build`.
