@@ -54,6 +54,13 @@ Slides live in `lectures/<id>/slide_001.jpg …` (rendered from the lecture PDF,
 `lectures/lectures.json` lists each lecture's code, title, lecturer, slide count and the text of every slide (used for search).
 
 
+## 🎓 Exam-style MCQ
+
+A separate section (`decks/exam/`) with **15 new practice questions per lecture**, written to match how each lecturer
+asks questions in past Formative/Summative papers: short "Which…/except" recall (L1–L3), physiology-mechanism stems
+(L4), applied POCT scenarios (L5.1, L5.2), clinical vignette → histology/diagnosis (L6), "Which nutrient deficiency…"
+cases (L7), cases with lab values + reference ranges (L8, L9), and drug-choice / adverse-effect questions (L10).
+
 ## 📝 Summary notes
 
 The **Notes** page (`notes.html`, button at the top of the flashcard app) shows your summary notes for each lecture,

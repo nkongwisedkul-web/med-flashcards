@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"Which event directly triggers exocytosis of insulin granules from β-cells after a meal?
+A. Influx of Ca²⁺ through voltage-gated channels
+B. Closure of GLUT2
+C. Inhibition of glucokinase
+D. Opening of K⁺-ATP channels
+E. Activation of α2-adrenergic receptors","**A. Influx of Ca²⁺ through voltage-gated channels**
+Glucose → ATP → K⁺-ATP closes → depolarization → voltage-gated Ca²⁺ influx → granule exocytosis.","exam mechanism",""
+"A 75-year-old man with type 2 DM on glibenclamide is found confused with low blood glucose. What is the mechanism of his drug?
+A. Inhibits DPP-4
+B. Activates GLP-1 receptor
+C. Increases GLUT4 in muscle
+D. Decreases hepatic gluconeogenesis
+E. Closes K⁺-ATP channels in β-cells","**E. Closes K⁺-ATP channels in β-cells**
+Sulfonylureas close K⁺-ATP channels → insulin secretion independent of glucose → hypoglycemia risk.","exam mechanism",""
+"A nurse without diabetes has recurrent hypoglycemia. Surreptitious insulin injection is suspected. Which laboratory pattern would be expected?
+A. ↓ Insulin, ↓ C-peptide
+B. ↑ Insulin, ↑ C-peptide
+C. ↓ Insulin, ↑ C-peptide
+D. ↑ Insulin, ↓ C-peptide
+E. Normal insulin, ↑ proinsulin","**D. ↑ Insulin, ↓ C-peptide**
+Commercial insulin has no C-peptide, and endogenous secretion is suppressed. Insulinoma gives ↑ both.","exam mechanism",""
+"After head trauma, a man's pituitary stalk is transected. Which anterior pituitary hormone would be expected to increase?
+A. GH
+B. LH
+C. Prolactin
+D. TSH
+E. ACTH","**C. Prolactin**
+Prolactin is under tonic dopamine inhibition; cutting the stalk removes dopamine → ↑ prolactin, while others fall.","exam mechanism",""
+"A man with prostate cancer receives a continuous long-acting GnRH agonist. Which change would be expected after several weeks?
+A. ↑ LH and ↓ FSH
+B. ↑ FSH and ↑ inhibin
+C. ↑ LH and ↑ testosterone
+D. ↓ LH and ↓ testosterone
+E. ↓ LH and ↑ testosterone","**D. ↓ LH and ↓ testosterone**
+Continuous GnRH desensitizes gonadotrophs → ↓ LH/FSH → ↓ testosterone. Pulsatile GnRH stimulates.","exam mechanism",""
+"A patient receives a large dose of potassium iodide. Thyroid hormone synthesis falls, then recovers after several days. Which mechanism explains the recovery?
+A. ↑ TPO expression
+B. ↓ NIS expression
+C. ↑ Pendrin activity
+D. ↑ Deiodinase type 3
+E. ↑ TSH receptor expression","**B. ↓ NIS expression**
+Wolff–Chaikoff effect: excess iodide blocks organification; escape occurs as NIS is down-regulated, lowering intracellular iodide.","exam mechanism",""
+"A child has congenital hearing loss and a goiter. A defect of the apical iodide transporter is suspected. Which protein is affected?
+A. NIS
+B. TPO
+C. MCT8
+D. DUOX
+E. Pendrin","**E. Pendrin**
+Pendrin moves iodide across the apical membrane into the colloid. NIS is basolateral.","exam mechanism",""
+"Which deiodinase converts T4 to T3 in the pituitary to mediate negative feedback on TSH?
+A. Type 1
+B. Type 3
+C. Dual oxidase
+D. Thyroid peroxidase
+E. Type 2","**E. Type 2**
+D2 is in pituitary, brain and brown fat. D3 inactivates T4 → reverse T3.","exam mechanism",""
+"A woman with low cortisol has hyperpigmentation of her palmar creases and gums. What causes the skin finding?
+A. Low aldosterone
+B. High angiotensin II
+C. High ACTH acting on MC1R
+D. Low cortisol acting on MC2R
+E. High CRH acting on melanocytes","**C. High ACTH acting on MC1R**
+Primary adrenal failure → no feedback → ↑ POMC/ACTH → MC1R on melanocytes → pigmentation.","exam mechanism",""
+"Which cell in bone does not express PTH receptors?
+A. Osteocyte
+B. Osteoclast
+C. Osteoblast
+D. Stromal cell
+E. Bone lining cell","**B. Osteoclast**
+PTH acts on osteoblasts → ↑ RANKL (↓ OPG) → osteoclast activation indirectly.","exam mechanism",""
+"During acute stress, insulin secretion is suppressed even though glucose rises. Which receptor mediates this effect?
+A. Nicotinic
+B. α2-adrenergic
+C. β1-adrenergic
+D. β2-adrenergic
+E. Muscarinic M3","**B. α2-adrenergic**
+Catecholamines on α2 (Gi) → ↓ cAMP → ↓ insulin. ACh on M3 (Gq) stimulates insulin.","exam mechanism",""
+"An oral glucose load produces more insulin than the same amount of glucose given intravenously. Which factor explains this?
+A. Glucagon
+B. Somatostatin
+C. Amylin from β-cells
+D. GLP-1 from intestinal L cells
+E. Pancreatic polypeptide","**D. GLP-1 from intestinal L cells**
+Incretin effect: GLP-1 (and GIP) released by oral nutrients → Gs → ↑ cAMP → ↑ insulin. DPP-4 degrades GLP-1.","exam mechanism",""
+"During fasting, glucagon raises blood glucose but does not break down glycogen in skeletal muscle. Why?
+A. Muscle lacks glucagon receptors
+B. Muscle lacks GLUT4
+C. Muscle lacks glucokinase
+D. Muscle glycogen is bound to insulin
+E. Muscle lacks glycogen phosphorylase","**A. Muscle lacks glucagon receptors**
+Glucagon acts mainly on liver via Gs → cAMP → PKA; skeletal muscle has no glucagon receptor.","exam mechanism",""
+"A short 8-year-old boy has a mutation that inactivates the growth hormone receptor. Which laboratory finding would be expected?
+A. ↓ GH, ↓ IGF-1
+B. ↓ GH, ↑ IGF-1
+C. ↑ GH, ↓ IGF-1
+D. ↑ GH, ↑ IGF-1
+E. Normal GH, normal IGF-1","**C. ↑ GH, ↓ IGF-1**
+GH can't signal (JAK–STAT) → liver doesn't make IGF-1 → no feedback → GH high (GH insensitivity).","exam mechanism",""
+"A man hyperventilates during a panic attack and develops carpal spasm. Which change explains this?
+A. ↓ Ionized calcium
+B. ↓ Total calcium
+C. ↑ PTH secretion
+D. ↓ Serum albumin
+E. ↑ Phosphate level","**A. ↓ Ionized calcium**
+Respiratory alkalosis → more Ca²⁺ binds albumin → ↓ ionized Ca²⁺ while total Ca is unchanged.","exam mechanism",""

@@ -448,7 +448,7 @@ def validate() -> int:
             if key in seen:
                 print(f"{where}: duplicate of line {seen[key]}"); problems += 1
             seen.setdefault(key, c["line"])
-            if section_of(deck) == "mcq":
+            if section_of(deck) in ("mcq", "exam"):
                 mcq = parse_mcq(c["front"], c["back"])
                 if not mcq or len(mcq["choices"]) < 2:
                     print(f"{where}: MCQ needs at least 2 options (lines like 'A. ...')"); problems += 1

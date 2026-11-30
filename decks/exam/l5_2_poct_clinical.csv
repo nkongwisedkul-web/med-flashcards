@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"A patient on warfarin checks his own INR at home and adjusts his dose using a written protocol. Which model is this?
+A. Clinic-based testing
+B. Hospital ward testing
+C. Patient self-testing (PST)
+D. Central laboratory monitoring
+E. Patient self-management (PSM)","**E. Patient self-management (PSM)**
+PSM: patient tests and adjusts dose. PST: patient tests, clinician adjusts.","exam applied",""
+"A patient tests her INR at home and phones the result to her doctor, who changes the warfarin dose. Which model is this?
+A. Pharmacy testing
+B. Clinic-based testing
+C. Patient self-management (PSM)
+D. Patient self-testing (PST)
+E. Central laboratory monitoring","**D. Patient self-testing (PST)**
+PST = patient tests, clinician decides the dose.","exam applied",""
+"A POCT troponin from whole blood is negative in a patient with chest pain. Why should the result be compared with the central laboratory?
+A. POCT troponin needs 24 hours
+B. POCT cannot detect troponin T
+C. Cut-off values were set for plasma, not whole blood
+D. Troponin is unstable in whole blood
+E. Whole blood troponin is always falsely high","**C. Cut-off values were set for plasma, not whole blood**
+POCT troponin limitation: cut-offs come from plasma assays.","exam applied",""
+"In the emergency department, POCT lactate is most useful for which condition?
+A. Severe sepsis
+B. Stable angina
+C. Hypothyroidism
+D. Hyperlipidemia
+E. Iron deficiency","**A. Severe sepsis**
+Lactate reflects tissue hypoperfusion; used with blood gas and electrolytes in ED/ICU/OR.","exam applied",""
+"Thirty minutes after a meal, a patient's CGM reading is lower than his fingerstick glucose. What is the reason?
+A. Physiologic lag of interstitial glucose
+B. CGM is broken
+C. Hematocrit interference
+D. Fingerstick is falsely high
+E. Insulin degrades the sensor","**A. Physiologic lag of interstitial glucose**
+Glucose diffuses from capillary to interstitial fluid, so CGM trails blood glucose during rapid changes.","exam applied",""
+"Which specimen and method is the gold standard for glucose measurement?
+A. Urine, dipstick
+B. Venous plasma, enzymatic laboratory method
+C. Interstitial fluid, CGM
+D. Arterial blood, blood gas
+E. Capillary whole blood, meter","**B. Venous plasma, enzymatic laboratory method**
+Hospital lab venous plasma (enzymatic) is the reference method.","exam applied",""
+"An alert, well-looking patient has a POCT glucose reading far below expected. What is the first step?
+A. Ignore the result
+B. Discharge the patient
+C. Change the insulin dose
+D. Assess the patient clinically
+E. Give IV dextrose immediately","**D. Assess the patient clinically**
+Unexpected result: assess the patient → check pre-analytics → confirm in central lab → adjust therapy after confirmation.","exam applied",""
+"Which CGM metric describes the percentage of time glucose stays within the target range?
+A. HbA1c
+B. Time in range
+C. Fructosamine
+D. Fasting glucose
+E. Glycated albumin","**B. Time in range**
+CGM gives the 'movie': time in range, variability and postprandial spikes.","exam applied",""
+"Which is a main clinical advantage of POCT?
+A. Lower cost per test
+B. No need for training
+C. Automatic HIS integration
+D. Better precision than the central lab
+E. Shorter therapeutic turnaround time","**E. Shorter therapeutic turnaround time**
+Rapid results → faster clinical decisions, especially in critical care.","exam applied",""
+"Which is a major concern about POCT?
+A. Slow turnaround
+B. Operator-dependent quality
+C. Large sample volume
+D. Need for specimen transport
+E. Results only in the next day","**B. Operator-dependent quality**
+Non-lab staff, interference, imprecision, cost and poor HIS integration are concerns.","exam applied",""
+"After clinical assessment and checking technique, an unexpected POCT glucose is still doubtful. What is the next step?
+A. Stop monitoring
+B. Adjust therapy now
+C. Confirm with the central laboratory
+D. Repeat the next week
+E. Use a urine dipstick","**C. Confirm with the central laboratory**
+Confirm first, then adjust therapy.","exam applied",""
+"A rural hospital without a full laboratory receives a patient with suspected acute coronary syndrome. Which POCT is most useful?
+A. Troponin
+B. TSH
+C. HbA1c
+D. Urine hCG
+E. Lipid profile","**A. Troponin**
+POCT cardiac markers (troponin, BNP) help ACS decisions in ED or remote settings.","exam applied",""
+"A fingerstick glucose meter measures glucose in which specimen?
+A. Serum
+B. Urine
+C. Venous plasma
+D. Capillary whole blood
+E. Interstitial fluid","**D. Capillary whole blood**
+Fingerstick = capillary whole blood; lab = venous plasma; CGM = interstitial fluid.","exam applied",""
+"Compared with a single fasting glucose, what extra information does CGM mainly provide?
+A. C-peptide level
+B. Renal threshold
+C. Glycemic variability
+D. Diagnosis of type 1 DM
+E. Insulin antibody level","**C. Glycemic variability**
+CGM = 'movie' (variability, TIR, spikes) vs fasting 'snapshot'.","exam applied",""
+"An ICU patient's POCT potassium is very high but the ECG is normal. When should treatment be changed?
+A. Never
+B. Only if the patient asks
+C. After 24 hours regardless
+D. Immediately, based on POCT
+E. After confirmation in the central laboratory","**E. After confirmation in the central laboratory**
+When a POCT result doesn't fit the clinical picture, check pre-analytics, confirm, then adjust therapy.","exam applied",""

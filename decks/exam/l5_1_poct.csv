@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"A glucose meter has a measuring interval of 20–600 mg/dL. A patient's reading shows ""HI"". What should be done next?
+A. Report 600 mg/dL
+B. Send venous plasma to the central laboratory
+C. Repeat with the same meter
+D. Report the result as normal
+E. Dilute the fingerstick sample","**B. Send venous plasma to the central laboratory**
+Outside the measuring interval the meter cannot give a reportable value; confirm in the central lab.","exam applied",""
+"A patient with severe anemia (low hematocrit) is monitored with a fingerstick glucose meter. How is the result affected?
+A. Falsely low
+B. Not affected
+C. Falsely high
+D. Cannot be read
+E. Becomes a critical value","**C. Falsely high**
+Low Hct → falsely high POCT glucose; high Hct → falsely low.","exam applied",""
+"Which of the following can falsely increase a POCT glucose result?
+A. Fasting sample
+B. High-dose vitamin C
+C. High hematocrit
+D. Low triglyceride
+E. Wiping the first drop","**B. High-dose vitamin C**
+Ascorbic acid, galactose and very high triglycerides can falsely raise meter glucose.","exam applied",""
+"A POCT glucose control is out of range on repeat testing. What is the first step?
+A. Stop using all meters
+B. Send the meter to the company
+C. Recalibrate with patient blood
+D. Change to a new QC lot
+E. Report patient results as usual","**D. Change to a new QC lot**
+New QC lot → if still failing, notify the POCT coordinator and compare with another device → if still failing, stop using the device.","exam applied",""
+"What is the minimum number of quality-control levels required for a quantitative POCT device?
+A. 2
+B. 1
+C. 3
+D. 4
+E. 5","**A. 2**
+At least two levels (low and high) with known values.","exam applied",""
+"Why should the first drop of blood be wiped away in fingerstick glucose testing?
+A. It is always hemolyzed
+B. It is diluted by tissue fluid
+C. It contains alcohol only
+D. It has too many platelets
+E. It contains too much glucose","**B. It is diluted by tissue fluid**
+The first drop is mixed with tissue fluid; use the side of the middle or ring fingertip.","exam applied",""
+"A nurse tests the wrong patient because the identity was not checked. In which phase did this error occur?
+A. Analytical
+B. Calibration
+C. Post-analytical
+D. Quality control
+E. Pre-analytical","**E. Pre-analytical**
+Wrong ID, wrong test, clotted sample, bubbles, delay and too little sample are pre-analytical — the most common phase for errors.","exam applied",""
+"Which is an appropriate use of a capillary POCT glucose meter?
+A. Monitoring blood glucose
+B. Replacing HbA1c
+C. Diagnosing diabetes
+D. Diagnosing hypoglycemia disorders
+E. Screening for gestational diabetes","**A. Monitoring blood glucose**
+POCT glucose is for monitoring; diabetes is diagnosed with laboratory plasma glucose.","exam applied",""
+"A continuous glucose monitor measures glucose in which specimen?
+A. Saliva
+B. Venous plasma
+C. Arterial blood
+D. Interstitial fluid
+E. Capillary whole blood","**D. Interstitial fluid**
+CGM sensors sit in subcutaneous interstitial fluid and give continuous real-time readings.","exam applied",""
+"A POCT result is far outside normal and puts the patient at immediate risk. What should the operator do?
+A. Record it and wait
+B. Discard the result
+C. Report to the physician urgently
+D. Repeat the next day
+E. Run QC before reporting","**C. Report to the physician urgently**
+This is a critical value: report immediately so treatment can start.","exam applied",""
+"A urine hCG strip read by eye belongs to which POCT category?
+A. Continuous sensor
+B. Bench-top analyzer
+C. Single-use qualitative strip
+D. Multiple-use quantitative cartridge
+E. Single-use quantitative strip with reader","**C. Single-use qualitative strip**
+Category 1: single-use qualitative/semi-quantitative (urine dipstick, rapid antigen, hCG).","exam applied",""
+"A glucose meter in which glucose dehydrogenase transfers electrons to an electrode uses which principle?
+A. Colorimetry
+B. Turbidimetry
+C. Fluorescence
+D. Refractometry
+E. Amperometry","**E. Amperometry**
+Electrochemical (amperometric) biosensor: current ∝ glucose. Colorimetric meters use glucose oxidase–peroxidase.","exam applied",""
+"A critical POCT glucose was measured correctly but never reported to the doctor. This is which type of error?
+A. Analytical
+B. Calibration
+C. Interference
+D. Pre-analytical
+E. Post-analytical","**E. Post-analytical**
+Unreported critical values, misread results and wrong units are post-analytical errors.","exam applied",""
+"A bedside blood gas analyzer that runs many samples on one cartridge belongs to which category?
+A. Manual dipstick
+B. Single-use qualitative strip
+C. Continuous monitoring sensor
+D. Multiple-use quantitative cartridge
+E. Single-use quantitative strip","**D. Multiple-use quantitative cartridge**
+Category 3: multiple-use quantitative cartridge / bench-top devices.","exam applied",""
+"Which statement best defines point-of-care testing?
+A. Testing near the patient, often by non-laboratory staff
+B. Testing only in the central laboratory
+C. Testing that never needs quality control
+D. Testing that replaces all laboratory methods
+E. Testing performed only by laboratory scientists","**A. Testing near the patient, often by non-laboratory staff**
+POCT = testing close to the patient, outside the central lab, by staff or the patient.","exam applied",""
