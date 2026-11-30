@@ -92,13 +92,13 @@
 const CARDS = /*__CARDS__*/[];
 const LECTURES = /*__LECTURES__*/{};
 if (Object.keys(LECTURES).length) document.getElementById("leclink").hidden = false;
-// "📖 slide N" link: from the card's slide picture (images/l6/slide_26.jpg), else the deck's lecture
+// "📖 slide N" link: the slide this card is about (matched at build time), else the lecture
 function slideLink(c) {
-  const m = (c.image || "").match(/images\/(l[\d-]+)\/slide_0*(\d+)\./);
-  if (m && LECTURES[m[1]]) return `<a class="slidelink" href="lectures.html#${m[1]}/${m[2]}" onclick="event.stopPropagation()">📖 ดูสไลด์ ${LECTURES[m[1]].code} #${m[2]} ในเลคเชอร์</a>`;
-  const d = c.deck.match(/^(l\d+)_/);
-  if (d && LECTURES[d[1]]) return `<a class="slidelink" href="lectures.html#${d[1]}" onclick="event.stopPropagation()">📖 เปิดเลคเชอร์ ${LECTURES[d[1]].code}</a>`;
-  return "";
+  const L = c.lec && LECTURES[c.lec];
+  if (!L) return "";
+  return c.slide
+    ? `<a class="slidelink" href="lectures.html#${c.lec}/${c.slide}" onclick="event.stopPropagation()">📖 ดูสไลด์ ${L.code} #${c.slide} ในเลคเชอร์</a>`
+    : `<a class="slidelink" href="lectures.html#${c.lec}" onclick="event.stopPropagation()">📖 เปิดเลคเชอร์ ${L.code}</a>`;
 }
 const KEY = "flashcards-progress-v1";
 let known = {};

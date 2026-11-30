@@ -40,7 +40,9 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
-- Cards built from a slide show **📖 ดูสไลด์ … ในเลคเชอร์**, which opens that exact slide; other cards link to their lecture.
+- Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**, which opens the slide the card is about. A card with a slide picture links to that slide;
+  for the others, `build` finds the slide whose text best matches the card's question and answer (works for decks named `l<N>_…`).
+  If a card points to the wrong slide, add a `slide` column to its CSV and type the right slide number there (it overrides the match).
 - The page remembers the lecture and slide you were on. Links like `lectures.html#l6/26` open a slide directly.
 
 Slides live in `lectures/<id>/slide_001.jpg …` (rendered from the lecture PDF, numbered as in the PDF), and

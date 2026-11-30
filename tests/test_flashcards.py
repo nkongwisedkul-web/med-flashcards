@@ -49,6 +49,19 @@ class FlashcardTests(unittest.TestCase):
         self.assertIn("TSH receptor", (fc.DIST / "lectures.html").read_text(encoding="utf-8"))
         self.assertIn('{"l9": {"code": "L9", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
 
+    def test_card_links_to_matching_slide(self):
+        m = fc.SlideMatcher(["Title slide", "Outline: insulin glucagon thyroid adrenal",
+                             "Thyroid gland follicles colloid thyroglobulin TSH",
+                             "Adrenal cortex zona glomerulosa aldosterone"])
+        self.assertEqual(m.best("Hormone of zona glomerulosa?", "**Aldosterone**"), 4)
+        self.assertEqual(m.best("Colloid is made of", "Thyroglobulin"), 3)
+        mm = {"l3": m}
+        self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": "images/l3/slide_07.jpg"},
+                                       "mcq/l3_anat", mm), ("l3", 7))
+        self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": "", "slide": "2"},
+                                       "mcq/l3_anat", mm), ("l3", 2))
+        self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": ""}, "mcq/l9_x", mm), ("", 0))
+
     def test_mcq_is_parsed(self):
         m = fc.parse_mcq("Stem line\n\n**Q?**\nA. one\nB. two\nC. three", "**B. two**\nwhy")
         self.assertEqual(m["stem"], "Stem line\n\n**Q?**")

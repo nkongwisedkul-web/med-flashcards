@@ -71,6 +71,7 @@ def read_deck(path: Path) -> list[dict]:
         cards = []
         for line, row in enumerate(reader, start=2):
             card = {k: (row.get(k) or "").strip() for k in FIELDS}
+            card["slide"] = (row.get("slide") or "").strip()  # optional manual slide number
             if not card["front"] and not card["back"]:
                 continue  # skip blank rows
             card["line"] = line
@@ -145,13 +146,16 @@ def build() -> None:
     DIST.mkdir(exist_ok=True)
     (DIST / "anki").mkdir(exist_ok=True)
 
+    lectures = build_lectures()
+    matchers = {L["id"]: SlideMatcher(L["text"]) for L in lectures}
     payload = []
     for deck, cards in decks.items():
         for c in cards:
             mcq = parse_mcq(c["front"], c["back"])
-            extra = {}
+            lec, slide = card_slide(dict(c, front=mcq["stem"]) if mcq else c, deck, matchers)
+            extra = {"lec": lec, "slide": slide} if lec else {}
             if mcq:
-                extra = {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
+                extra |= {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
                          "answer": mcq["answer"]}
             payload.append({
                 "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
@@ -165,7 +169,6 @@ def build() -> None:
             })
         write_anki(deck, cards)
 
-    lectures = build_lectures()
     lec_ids = {L["id"]: {"code": L["code"], "slides": L["slides"]} for L in lectures}
     page = TEMPLATE.read_text(encoding="utf-8").replace(
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
@@ -178,6 +181,77 @@ def build() -> None:
         print(f"  -> {DIST / 'lectures.html'}  ({len(lectures)} lecture(s), "
               f"{sum(L['slides'] for L in lectures)} slides)")
     print(f"  -> {DIST / 'anki'}/*.txt   (Anki: File > Import)")
+
+
+STOP = set("""the and for with that this from are was were has have had not but its into than then
+also can may will which what when who whom how why most more less all any each other such only
+both same some very their there these those they them our your his her him she you about after
+before during between over under above below out per via due used use using usually often seen
+following true false best likely answer question patient year old man woman presents shows
+correct option options next step which diagnosis is of to in an by or on at as be no it if we do up so
+my me he us vs eg ie""".split())
+# slides that summarize the whole lecture attract every card; never pick them
+OVERVIEW = re.compile(r"\b(outline|learning objectives?|objectives|references?|contents|thank you|questions\?)\b", re.I)
+
+
+def _words(text: str) -> list[str]:
+    text = re.sub(r"<[^>]+>", " ", text.lower())
+    return [w for w in re.findall(r"[a-z][a-z0-9]+|\d+[a-z]+", text)
+            if len(w) > 1 and w not in STOP]
+
+
+class SlideMatcher:
+    """Finds the slide whose text best matches a card (TF-IDF cosine, stdlib only)."""
+
+    def __init__(self, texts: list[str]):
+        import math
+        self.math = math
+        docs = [_words(t) for t in texts]
+        df: dict[str, int] = {}
+        for d in docs:
+            for w in set(d):
+                df[w] = df.get(w, 0) + 1
+        n = len(docs)
+        self.idf = {w: math.log((n + 1) / (c + 0.5)) for w, c in df.items()}
+        self.vecs = [self._vec(d) for d in docs]
+        self.skip = {k for k, t in enumerate(texts)
+                     if k == 0 or len(docs[k]) < 4 or OVERVIEW.search(t[:80])}
+
+    def _vec(self, words: list[str]) -> dict[str, float]:
+        tf: dict[str, int] = {}
+        for w in words:
+            tf[w] = tf.get(w, 0) + 1
+        v = {w: (1 + self.math.log(c)) * self.idf[w] for w, c in tf.items() if w in self.idf}
+        norm = self.math.sqrt(sum(x * x for x in v.values())) or 1.0
+        return {w: x / norm for w, x in v.items()}
+
+    def best(self, front: str, back: str) -> int:
+        """1-based slide number, or 0 when nothing matches."""
+        # the answer says what the card is about: weigh the back, and its first line most
+        head = back.strip().split("\n")[0]
+        q = self._vec(_words(front) + _words(back) * 2 + _words(head) * 2)
+        scores = [0.0 if k in self.skip else sum(x * s.get(w, 0.0) for w, x in q.items())
+                  for k, s in enumerate(self.vecs)]
+        top = max(range(len(scores)), key=scores.__getitem__, default=-1)
+        return top + 1 if top >= 0 and scores[top] > 0.05 else 0
+
+
+SLIDE_IMAGE = re.compile(r"images/(l[\d-]+)/slide_0*(\d+)\.")
+
+
+def card_slide(card: dict, deck: str, matchers: dict[str, SlideMatcher]) -> tuple[str, int]:
+    """(lecture id, slide number) a card should link to; slide 0 = lecture start."""
+    if card.get("slide", "").strip().isdigit():          # manual override column
+        lec = re.match(r"(l\d+)_", deck.split("/")[-1])
+        if lec and lec.group(1) in matchers:
+            return lec.group(1), int(card["slide"])
+    m = SLIDE_IMAGE.search(card.get("image", ""))
+    if m and m.group(1) in matchers:
+        return m.group(1), int(m.group(2))
+    lec = re.match(r"(l\d+)_", deck.split("/")[-1])
+    if not lec or lec.group(1) not in matchers:
+        return "", 0
+    return lec.group(1), matchers[lec.group(1)].best(card["front"], card["back"])
 
 
 def load_lectures() -> list[dict]:
