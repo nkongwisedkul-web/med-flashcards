@@ -1,0 +1,38 @@
+"front","back","tags","image"
+"POCT: definition","Lab testing **close to the patient**, done by **non-lab staff or the patient** (self-testing) — **outside the central lab**
+*Lecture slide 2*","definition high-yield","lectures/l5-1/slide_002.jpg"
+"Other names for POCT","**Bedside, near-patient, decentralized, alternate-site, extralaboratory, physician's-office** testing
+*Lecture slide 2*","definition","lectures/l5-1/slide_002.jpg"
+"POCT workflow vs central lab","Skips **specimen transport/storage**; adds **docking / transfer of results** to the record
+*Lecture slide 5*","workflow high-yield","lectures/l5-1/slide_005.jpg"
+"4 uses of POCT","**Screening, diagnosis, monitoring, management** (adjusting treatment)
+*Lecture slide 6*","indication","lectures/l5-1/slide_006.jpg"
+"POCT categories (3)","1. **Single-use qualitative/semi-quantitative** strip (urine dipstick, rapid Ag, hCG)
+2. **Single-use quantitative strip + reader** (glucose meter)
+3. **Multiple-use quantitative cartridge / bench-top** (blood gas analyzer)
+*Lecture slide 10*","category high-yield","lectures/l5-1/slide_010.jpg"
+"CGM measures glucose in","**Interstitial fluid** — continuous, real-time; can drive an **insulin pump**
+*Lecture slide 13*","cgm high-yield","lectures/l5-1/slide_013.jpg"
+"Glucose meter principles","**Amperometry / electrochemical biosensor** (glucose dehydrogenase, electrons ∝ glucose) — e.g. Accu-Chek Inform II
+**Colorimetry** (glucose oxidase–peroxidase → coloured product) — e.g. Medisafe FIT
+*Lecture slide 15*","analysis-principle high-yield","lectures/l5-1/slide_015.jpg"
+"Measuring interval","Range in which a result is **reliable** (= **test limitation**) → outside it, **the value cannot be reported**
+*Lecture slide 17*","measuring-interval","lectures/l5-1/slide_017.jpg"
+"Critical value","An abnormal result that puts the patient at **high risk of harm** without prompt treatment → **report to the physician urgently**
+*Lecture slide 18*","critical-value high-yield","lectures/l5-1/slide_018.jpg"
+"Minimum QC levels","At least **2 levels** of control with known values (**control low + control high**)
+*Lecture slide 19*","quality-control high-yield","lectures/l5-1/slide_019.jpg"
+"QC fails on repeat → first step","**Change to a new QC lot** → still failing: notify the POCT coordinator, compare with another device → still failing: **stop using the device** until the cause is found
+*Lecture slide 22*","quality-control","lectures/l5-1/slide_022.jpg"
+"Hematocrit effect on POCT glucose","**Low Hct → falsely high**; **high Hct → falsely low**
+*Lecture slide 24*","interference high-yield","lectures/l5-1/slide_024.jpg"
+"Substances that falsely raise POCT glucose","Very high **triglyceride**, **galactose**, **ascorbic acid** (vitamin C)
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"Can POCT glucose diagnose diabetes?","**No** — for monitoring only; diagnose with **lab plasma glucose**
+*Lecture slide 23*","standards high-yield","lectures/l5-1/slide_023.jpg"
+"Fingerstick: puncture site & first drop","**Middle or ring finger**, side of the fingertip; **wipe away the first drop** (tissue fluid dilutes it)
+*Lecture slide 27*","procedure high-yield","lectures/l5-1/slide_027.jpg"
+"Errors by phase","**Pre-analytical** (most): wrong ID, wrong test, clotted blood, bubbles, delay, too little sample
+**Analytical**: device / operator errors
+**Post-analytical**: critical value not reported, misread result, wrong units, no QC
+*Lecture slide 28*","errors high-yield","lectures/l5-1/slide_028.jpg"

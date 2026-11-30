@@ -1,0 +1,27 @@
+"front","back","tags","image"
+"Main advantages of POCT (clinical)","**Critical care**; **rapid results → faster decisions**, shorter therapeutic turnaround; **fewer pre/post-analytical errors**; **small sample**; frequent serial whole-blood testing
+*Lecture slide 2*","advantages high-yield","lectures/l5-2/slide_002.jpg"
+"Main concerns about POCT","**Analyzer inaccuracy**, imprecision/**interference**, poorly trained non-lab staff, **high cost**, **operator-dependent** quality, poor **HIS integration**
+*Lecture slide 3*","concerns high-yield","lectures/l5-2/slide_003.jpg"
+"POC INR models","**PSM**: patient tests **and adjusts** dose by protocol
+**PST**: patient tests, **clinician adjusts**
+**Clinic-based**: tested in the anticoagulation clinic
+*Lecture slide 7*","inr high-yield","lectures/l5-2/slide_007.jpg"
+"POCT cardiac markers","**Troponin I/T, BNP** — ACS in **ED, rural or remote** settings
+Limit: troponin cut-offs were made for **plasma**, not whole blood → compare with central lab
+*Lecture slide 8*","cardiac","lectures/l5-2/slide_008.jpg"
+"POCT lactate is used for","**Severe sepsis** (tissue hypoperfusion) — with blood gas & electrolytes in ED/ICU/OR
+*Lecture slide 9*","blood-gas high-yield","lectures/l5-2/slide_009.jpg"
+"Hospital lab vs fingerstick vs CGM: specimen","Lab: **venous plasma** (enzymatic, gold standard)
+Fingerstick: **capillary whole blood**
+CGM: **interstitial fluid** (trend analysis)
+*Lecture slide 17*","cgm high-yield","lectures/l5-2/slide_017.jpg"
+"CGM lag time","Glucose must diffuse capillary → interstitial fluid → **CGM trails blood glucose** during rapid changes (e.g. after a meal)
+*Lecture slide 17*","cgm high-yield","lectures/l5-2/slide_017.jpg"
+"CGM key metrics","**Glycemic variability, time in range (TIR), postprandial spikes** — the ""movie"" vs the fasting ""snapshot""
+*Lecture slide 15*","cgm","lectures/l5-2/slide_015.jpg"
+"Unexpected POCT result: 4 steps","1. **Assess the patient** (clinical signs)
+2. **Check pre-analytics** (technique, interference)
+3. **Confirm in the central lab**
+4. **Adjust therapy** after confirmation
+*Lecture slide 23*","unexpected-result high-yield","lectures/l5-2/slide_023.jpg"

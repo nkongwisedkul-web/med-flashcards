@@ -1,0 +1,70 @@
+"front","back","tags","image"
+"A ward nurse checks a diabetic patient's glucose with a handheld meter at the bedside, and the result appears in the hospital record automatically.
+
+**Which workflow step makes this possible, and which central-lab step was skipped?**","**Docking / transfer of the result** to the information system; **specimen transport/storage** is skipped
+*Lecture slide 5*","workflow","lectures/l5-1/slide_005.jpg"
+"A clinic uses a rapid antigen test that shows a coloured line for positive and nothing for negative.
+
+**Which POCT category is this?**","**Single-use qualitative (or semi-quantitative) cartridge/strip test** — read by eye, no reader device
+*Lecture slide 10*","category","lectures/l5-1/slide_010.jpg"
+"An ICU analyzer measures pH, blood gases, electrolytes and bilirubin from many samples a day using a reusable cartridge.
+
+**Which POCT category?**","**Multiple-use quantitative cartridge / bench-top device** (e.g. GEM Premier blood gas analyzer)
+*Lecture slide 12*","category","lectures/l5-1/slide_012.jpg"
+"A man with type 1 diabetes wears a sensor that streams glucose to his phone and tells his insulin pump to deliver more insulin when glucose rises.
+
+**What fluid does the sensor sample?**","**Interstitial fluid** — continuous glucose monitoring (CGM) in real time
+*Lecture slide 13*","cgm","lectures/l5-1/slide_013.jpg"
+"A glucose meter strip uses glucose dehydrogenase; electrons pass through ferricyanide to a palladium electrode and the current is converted to a reading.
+
+**Analysis principle?**","**Amperometry / electrochemical biosensor** — the current is proportional to glucose
+*Lecture slide 15*","analysis-principle","lectures/l5-1/slide_015.jpg"
+"A patient in DKA has a very high glucose and the meter shows ""HI"" instead of a number.
+
+**Why no number, and what next?**","The result is **above the device's measuring interval**, so it **cannot be reported** → send **venous plasma to the central lab**
+*Lecture slide 17*","measuring-interval","lectures/l5-1/slide_017.jpg"
+"A POCT glucose result is dangerously low in a drowsy patient.
+
+**What must the operator do with this result?**","It is a **critical value** → **notify the responsible physician immediately** (and treat per protocol)
+*Lecture slide 18*","critical-value","lectures/l5-1/slide_018.jpg"
+"Today's high control for the glucose meter reads **far above** its allowed range.
+
+**May the meter be used for patients?**","**No — QC fails.** Repeat QC; if still out, change the QC lot, then escalate; patient testing waits until QC passes
+*Lecture slide 21*","quality-control","lectures/l5-1/slide_021.jpg"
+"QC keeps failing after repeating it, changing the control lot and comparing with another meter.
+
+**Next step?**","**Stop using the device** until the cause is found (then check results / recalibrate)
+*Lecture slide 22*","quality-control","lectures/l5-1/slide_022.jpg"
+"A severely anemic patient's fingerstick glucose is much higher than her lab plasma glucose.
+
+**Likely reason?**","**Low hematocrit → POCT glucose reads falsely high**
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"A polycythemic newborn's fingerstick glucose is low, but lab plasma glucose is normal.
+
+**Explanation?**","**High hematocrit → POCT glucose reads falsely low**
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"A patient on high-dose IV vitamin C has a fingerstick glucose that doesn't match the lab.
+
+**Why?**","**Ascorbic acid interferes** with the meter → POCT glucose falsely high; confirm in the lab
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"A clinic wants to screen and diagnose diabetes with its fingerstick meter to save time.
+
+**Is this appropriate?**","**No — POCT glucose cannot be used to diagnose DM**; confirm with lab plasma glucose
+*Lecture slide 23*","standards","lectures/l5-1/slide_023.jpg"
+"A newly hired ward assistant wants to start doing bedside glucose tests.
+
+**What must happen first?**","Must become an **authorized user**: training by test complexity, **competence assessment**, continuing education
+*Lecture slide 25*","operator","lectures/l5-1/slide_025.jpg"
+"A nurse squeezes the fingertip hard and uses the first drop of blood; the result is unexpectedly low.
+
+**What went wrong?**","**Pre-analytical error** — the first drop and squeezing add **tissue fluid** (dilution). Wipe off the first drop; don't milk the finger
+*Lecture slide 27*","procedure","lectures/l5-1/slide_027.jpg"
+"A critical POCT potassium was recorded in the chart but nobody told the doctor.
+
+**Which phase of error?**","**Post-analytical** — failure to promptly communicate a **critical value**
+*Lecture slide 28*","errors","lectures/l5-1/slide_028.jpg"
+"A hospital is deciding whether to expand POCT.
+
+**Two main benefits and two main drawbacks?**","**Pros:** faster turnaround → earlier treatment, shorter stay, less traumatic sampling, satisfaction
+**Cons:** **higher cost**, more regulation/QC oversight, extra work for staff, **more error-prone**, may **not match the central lab**
+*Lecture slide 29*","pros-cons","lectures/l5-1/slide_029.jpg"

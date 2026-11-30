@@ -6,6 +6,8 @@ Flashcards for medical school lectures:
 - **L2 Development & Anatomy of Pituitary and Pineal Glands** (parts, cell types & hormones, blood supply, embryology, congenital anomalies, pineal)
 - **L3 Anatomy of Endocrine System II** (pancreas, adrenal, thyroid, parathyroid, adipose — gross, histology, embryology)
 - **L4 Physiology & Functions of the Endocrine System (MD3 2569)**
+- **L5.1 Point of Care Testing (POCT)** (definition & workflow, categories, CGM, analysis principles, measuring interval, critical value, QC, glucose interference, operator, procedure, errors, pros & cons)
+- **L5.2 POCT in Clinical Application** (advantages & concerns, Hb, PT/INR self-testing models, cardiac markers, blood gas & lactate, infectious disease, urinalysis, CGM vs fingerstick vs lab, cases, managing unexpected results)
 - **L6 Histology & Pathology of the Endocrine System** (pituitary apoplexy, Sheehan, PitNET, craniopharyngioma; thyroiditis, Graves, goiter, thyroid adenomas & carcinomas; parathyroid hyperplasia vs adenoma)
 - **L7 Protein-Energy Malnutrition & Vitamin/Mineral Deficiency and Toxicity** (nutritional assessment, SAM, marasmus vs kwashiorkor, refeeding syndrome, vitamins A–K & B, zinc, copper, vitamin toxicity)
 - **L8 Calcium Disorders** (calcium homeostasis, PTH & vitamin D; hypocalcemia: causes, approach, treatment; hypercalcemia: PHPT, FHH, malignancy, vitamin D/granulomas, milk-alkali, treatment)
@@ -14,11 +16,11 @@ Flashcards for medical school lectures:
 
 Each lecture has up to three sections:
 
-| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards | L6 cards | L7 cards | L8 cards | L9 cards | L10 cards |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 72 | 32 | 33 | 26 | 15 |
-| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 44 | 41 | 39 | 37 | 29 |
-| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 + 50 | 30 | 30 | 30 | 30 | 30 |
+| Section | Folder | Style | L1 cards | L2 cards | L3 cards | L4 cards | L5.1 cards | L5.2 cards | L6 cards | L7 cards | L8 cards | L9 cards | L10 cards |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🔑 **Memorization** | `decks/memorize/` | Keyword → answer ("if you see ↑TSH + ↑T4 → think TSH adenoma") | 151 | 80 | 173 | 131 | 16 | 9 | 72 | 32 | 33 | 26 | 15 |
+| 🩺 **Clinically applied** | `decks/clinical/` | USMLE-style vignette + question → answer + reasoning | 41 | 40 | 52 | 51 | 17 | 14 | 44 | 41 | 39 | 37 | 29 |
+| ✅ **MCQ** | `decks/mcq/` | Clinical multiple choice (A–E): tap an answer, see right/wrong + explanation | 30 | 30 | 30 | 30 + 50 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
 
 L4 also has a second MCQ deck, `decks/mcq/l4_endocrine_50_clinical.csv`: the full 50-question clinical exam (Q1–15 pituitary, Q16–35 thyroid/Ca²⁺, Q36–50 pancreas), numbered as in the PDF.
 
@@ -36,7 +38,7 @@ No packages to install, just Python 3.9 or newer.
 
 The site also has a **Lectures** page (`lectures.html`, button at the top of the flashcard app):
 
-- Pick a lecture (L1, L2, L3, L4, L5.1, L5.2, L6, …) from the row of chips.
+- Pick a lecture (L1–L4, L5.1, L5.2, L6–L10) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
@@ -82,6 +84,10 @@ decks/memorize/l3_endocrine_anatomy.csv  keyword cards (L3)
 decks/clinical/l3_endocrine_anatomy.csv   vignette cards (L3)
 decks/memorize/l4_endocrine.csv          keyword cards (L4)
 decks/clinical/l4_endocrine.csv          vignette cards (L4)
+decks/memorize/l5_1_poct.csv             keyword cards (L5.1)
+decks/clinical/l5_1_poct.csv             vignette cards (L5.1)
+decks/memorize/l5_2_poct_clinical.csv    keyword cards (L5.2)
+decks/clinical/l5_2_poct_clinical.csv    vignette cards (L5.2)
 decks/memorize/l6_endocrine_histology.csv keyword cards (L6)
 decks/clinical/l6_endocrine_histology.csv vignette cards (L6)
 decks/memorize/l7_malnutrition_vitamins.csv keyword cards (L7)

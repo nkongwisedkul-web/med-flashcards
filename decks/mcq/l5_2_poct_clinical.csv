@@ -1,0 +1,251 @@
+"front","back","tags","image"
+"**Which is an advantage of POCT in critical care?**
+A. Higher cost per test
+B. Shorter door-to-clinical-decision time
+C. Slower data availability
+D. More transport steps
+E. Needs large samples","**B. Shorter door-to-clinical-decision time**
+
+*Lecture slide 2*","advantages","lectures/l5-2/slide_002.jpg"
+"**POCT reduces which errors?**
+A. Operator errors only
+B. Pre-analytical and post-analytical
+C. All errors entirely
+D. Analytical only
+E. None","**B. Pre-analytical and post-analytical**
+No transport, immediate reporting.
+*Lecture slide 2*","advantages","lectures/l5-2/slide_002.jpg"
+"**Which is a concern about POCT?**
+A. Operator-dependent quality of testing
+B. Small sample volume
+C. Rapid results
+D. Serial whole-blood testing
+E. Patient-centric care","**A. Operator-dependent quality of testing**
+
+*Lecture slide 3*","concerns","lectures/l5-2/slide_003.jpg"
+"**Which is NOT a concern about POCT?**
+A. Analyzer inaccuracy
+B. Rapid turnaround time
+C. Integration with HIS
+D. High cost of tests
+E. Interfering substances","**B. Rapid turnaround time**
+Fast turnaround is an advantage.
+*Lecture slide 3*","concerns","lectures/l5-2/slide_003.jpg"
+"**POCT hemoglobin (HemoCue) uses which sample container?**
+A. Swab
+B. Microcuvette
+C. Dried blood card
+D. Vacutainer tube
+E. Urine cup","**B. Microcuvette**
+Capillary, venous or arterial whole blood.
+*Lecture slide 6*","hematology","lectures/l5-2/slide_006.jpg"
+"**Which is an application of POCT hemoglobin?**
+A. Diagnosing myocardial infarction
+B. Measuring lactate
+C. Drug screening
+D. Blood donor screening
+E. Monitoring warfarin","**D. Blood donor screening**
+Also anemia screening, primary care.
+*Lecture slide 6*","hematology","lectures/l5-2/slide_006.jpg"
+"**Patients who most need POC INR monitoring take:**
+A. Metformin
+B. Aspirin
+C. Warfarin (vitamin K antagonist)
+D. Insulin
+E. Heparin","**C. Warfarin (vitamin K antagonist)**
+For stroke/AF and DVT prevention.
+*Lecture slide 7*","inr","lectures/l5-2/slide_007.jpg"
+"A patient tests her INR at home and adjusts her own warfarin dose using a protocol.
+
+**This is:**
+A. Patient self-management
+B. Reference testing
+C. Patient self-testing
+D. Clinic-based POCT
+E. Central lab testing","**A. Patient self-management**
+
+*Lecture slide 7*","inr","lectures/l5-2/slide_007.jpg"
+"A patient tests INR at home; the clinician adjusts the dose.
+
+**This is:**
+A. Not POCT
+B. Patient self-management
+C. Clinic-based POCT
+D. Anticoagulation clinic referral
+E. Patient self-testing","**E. Patient self-testing**
+
+*Lecture slide 22*","inr","lectures/l5-2/slide_022.jpg"
+"**A concern with POC INR testing is:**
+A. It measures troponin
+B. Discrepancies with the central lab and interference
+C. It can't be done at home
+D. It needs a venous sample
+E. It is used only in ICU","**B. Discrepancies with the central lab and interference**
+
+*Lecture slide 7*","inr","lectures/l5-2/slide_007.jpg"
+"**Which POCT cardiac markers are used for acute coronary syndrome?**
+A. HbA1c and glucose
+B. Lactate and pH
+C. INR and PT
+D. Troponin I/T and BNP
+E. Creatinine and urea","**D. Troponin I/T and BNP**
+
+*Lecture slide 8*","cardiac","lectures/l5-2/slide_008.jpg"
+"**Limitation of POCT troponin?**
+A. Requires urine
+B. Troponin levels were validated in plasma, not whole blood
+C. Needs 24 hours
+D. Cannot be used in the ED
+E. Only measures BNP","**B. Troponin levels were validated in plasma, not whole blood**
+Compare results with the central lab.
+*Lecture slide 8*","cardiac","lectures/l5-2/slide_008.jpg"
+"**Where is POCT troponin especially useful?**
+A. Pharmacies only
+B. Rural/remote settings and the ED
+C. Only research labs
+D. Dental clinics
+E. Blood banks","**B. Rural/remote settings and the ED**
+
+*Lecture slide 8*","cardiac","lectures/l5-2/slide_008.jpg"
+"A 65-year-old man with fever, hypotension and confusion is suspected to have septic shock.
+
+**Most appropriate POCT for hypoperfusion and acid–base status?**
+A. HbA1c
+B. Blood gas analysis with lactate measurement
+C. Urine dipstick for protein
+D. PT/INR
+E. Cardiac troponin I","**B. Blood gas analysis with lactate measurement**
+
+*Lecture slide 25*","blood-gas","lectures/l5-2/slide_025.jpg"
+"**Which is an indication for rapid POCT blood gas analysis?**
+A. Annual check-up
+B. Pregnancy test
+C. Diabetes screening
+D. Cardiopulmonary resuscitation
+E. Drug screening","**D. Cardiopulmonary resuscitation**
+Also hypoxemia, suspected acidosis, cardiogenic shock, arrhythmias, ventilator control.
+*Lecture slide 9*","blood-gas","lectures/l5-2/slide_009.jpg"
+"**Which statement about POCT blood gases is correct?**
+A. It is slower than the lab
+B. It measures HbA1c
+C. It may not entirely replace central lab testing but changes emergency/critical care practice
+D. It is never used pre-hospital
+E. It entirely replaces the central lab","**C. It may not entirely replace central lab testing but changes emergency/critical care practice**
+
+*Lecture slide 9*","blood-gas","lectures/l5-2/slide_009.jpg"
+"**Benefit of POCT for infectious diseases?**
+A. More appropriate use of antimicrobials
+B. Longer hospital stay
+C. More tests per patient
+D. More unnecessary antibiotic prescriptions
+E. Higher transmission","**A. More appropriate use of antimicrobials**
+
+*Lecture slide 10*","infectious","lectures/l5-2/slide_010.jpg"
+"**POCT urinalysis can detect all EXCEPT:**
+A. Cells and exosomes
+B. Arterial pO₂
+C. Metabolites and drugs
+D. Infectious diseases
+E. Protein biomarkers","**B. Arterial pO₂**
+
+*Lecture slide 12*","urinalysis","lectures/l5-2/slide_012.jpg"
+"**Gold-standard specimen for diagnosing diabetes:**
+A. Saliva
+B. Capillary whole blood
+C. Urine
+D. Venous plasma
+E. Interstitial fluid","**D. Venous plasma**
+Enzymatic (hexokinase) assay on automated analyzers.
+*Lecture slide 17*","cgm","lectures/l5-2/slide_017.jpg"
+"**What does a fingerstick glucose meter measure?**
+A. Urine glucose
+B. Capillary whole blood glucose
+C. Interstitial fluid glucose
+D. Venous plasma glucose by hexokinase
+E. HbA1c","**B. Capillary whole blood glucose**
+
+*Lecture slide 17*","cgm","lectures/l5-2/slide_017.jpg"
+"**CGM uses which method?**
+A. Subcutaneous enzymatic sensor in interstitial fluid
+B. Hexokinase on automated analyzers
+C. Colorimetric urine strip
+D. Electrochemical strip on capillary blood
+E. Immunoassay","**A. Subcutaneous enzymatic sensor in interstitial fluid**
+
+*Lecture slide 17*","cgm","lectures/l5-2/slide_017.jpg"
+"**Why does CGM lag behind blood glucose after a meal?**
+A. Sensor battery delay
+B. CGM measures venous plasma
+C. CGM measures HbA1c
+D. Insulin destroys the sensor
+E. Glucose must diffuse from capillaries into interstitial fluid","**E. Glucose must diffuse from capillaries into interstitial fluid**
+
+*Lecture slide 20*","cgm","lectures/l5-2/slide_020.jpg"
+"**Which is a CGM key metric?**
+A. Time in range
+B. INR
+C. Troponin
+D. Hemoglobin
+E. Serum creatinine","**A. Time in range**
+Also glycemic variability and postprandial spikes.
+*Lecture slide 15*","cgm","lectures/l5-2/slide_015.jpg"
+"A man without diabetes uses CGM; it shows postprandial excursions; fasting venous plasma glucose is normal.
+
+**Most accurate statement?**
+A. CGM should replace lab plasma glucose to diagnose DM
+B. CGM directly measures venous plasma glucose
+C. CGM measures interstitial fluid glucose and shows trends and variability
+D. CGM always reflects blood glucose without delay
+E. CGM measures HbA1c continuously","**C. CGM measures interstitial fluid glucose and shows trends and variability**
+
+*Lecture slide 27*","cgm-case","lectures/l5-2/slide_027.jpg"
+"**The ""snapshot"" vs ""movie"" comparison means:**
+A. Snapshots are more accurate for trends
+B. HbA1c is a movie
+C. Fasting glucose is a single point; CGM shows the whole day's pattern
+D. CGM is less informative
+E. CGM shows only one value","**C. Fasting glucose is a single point; CGM shows the whole day's pattern**
+
+*Lecture slide 16*","cgm","lectures/l5-2/slide_016.jpg"
+"A woman on warfarin has POC INR much higher than a lab INR done at the same time; no bleeding.
+
+**Best interpretation?**
+A. Discrepancies may come from interference or testing errors and need investigation
+B. POCT INR is unsuitable for warfarin users
+C. The POCT result is more accurate because it is immediate
+D. Both are interchangeable without evaluation
+E. The lab result is wrong because POCT is at the bedside","**A. Discrepancies may come from interference or testing errors and need investigation**
+
+*Lecture slide 26*","inr-case","lectures/l5-2/slide_026.jpg"
+"**First step when a POCT result is unexpected?**
+A. Discard the device
+B. Change therapy immediately
+C. Assess the patient and correlate with clinical signs
+D. Ignore it
+E. Repeat until normal","**C. Assess the patient and correlate with clinical signs**
+Then check pre-analytics, confirm in the lab, then adjust therapy.
+*Lecture slide 23*","unexpected-result","lectures/l5-2/slide_023.jpg"
+"**When should therapy be changed after a discordant POCT result?**
+A. After confirmation in the central lab
+B. Only if the patient asks
+C. After the next QC
+D. Never
+E. Immediately","**A. After confirmation in the central lab**
+
+*Lecture slide 23*","unexpected-result","lectures/l5-2/slide_023.jpg"
+"**Checking pre-analytics for an unexpected POCT result means checking:**
+A. Technique and interfering factors
+B. The analyzer's colour
+C. The patient's insurance
+D. The billing record
+E. The ward's temperature only","**A. Technique and interfering factors**
+
+*Lecture slide 23*","unexpected-result","lectures/l5-2/slide_023.jpg"
+"**Which is a POCT application listed in the lecture?**
+A. Bone marrow biopsy
+B. Karyotype
+C. Flow cytometry
+D. HbA1c
+E. Histopathology","**D. HbA1c**
+Also glucose, hematology, PT/INR, cardiac markers, blood gases, infectious diseases, urinalysis, drug screening, creatinine.
+*Lecture slide 13*","applications","lectures/l5-2/slide_013.jpg"

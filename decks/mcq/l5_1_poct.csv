@@ -1,0 +1,251 @@
+"front","back","tags","image"
+"**POCT is best defined as testing that is:**
+A. Only performed by the patient at home
+B. Done only for research
+C. Done only in the central laboratory
+D. Always quantitative
+E. Performed near the patient, often by non-laboratory staff","**E. Performed near the patient, often by non-laboratory staff**
+Outside the core lab, by clinical staff or the patient.
+*Lecture slide 2*","definition","lectures/l5-1/slide_002.jpg"
+"**Which is NOT another name for POCT?**
+A. Near-patient testing
+B. Reference laboratory testing
+C. Alternate-site testing
+D. Decentralized testing
+E. Bedside testing","**B. Reference laboratory testing**
+Reference labs are the opposite of decentralized testing.
+*Lecture slide 2*","definition","lectures/l5-1/slide_002.jpg"
+"**Which step of the central-lab workflow is usually absent in POCT?**
+A. Report
+B. Billing and record
+C. Specimen transport/storage
+D. Test order
+E. Specimen collection","**C. Specimen transport/storage**
+The sample is analysed where it is collected.
+*Lecture slide 5*","workflow","lectures/l5-1/slide_005.jpg"
+"**Which step is added in the POCT workflow?**
+A. Docking / transfer of results to the information system
+B. Second verification by a pathologist
+C. Aliquoting
+D. Specimen courier
+E. Centrifugation","**A. Docking / transfer of results to the information system**
+
+*Lecture slide 5*","workflow","lectures/l5-1/slide_005.jpg"
+"**Which belongs to the pre-analytical phase?**
+A. Billing
+B. Collecting and transporting the specimen
+C. Reporting the result
+D. Analysing the specimen
+E. Interpreting the result","**B. Collecting and transporting the specimen**
+Pre-analytical = ordering, collecting, transporting, checking and preparing the specimen.
+*Lecture slide 3*","workflow","lectures/l5-1/slide_003.jpg"
+"**Using POCT INR results to change a warfarin dose is an example of which POCT use?**
+A. Monitoring/management
+B. Quality control
+C. Diagnosis
+D. Screening
+E. Research","**A. Monitoring/management**
+
+*Lecture slide 6*","indication","lectures/l5-1/slide_006.jpg"
+"**Main utility of POCT?**
+A. No need for QC
+B. Better precision than the central lab
+C. No need for trained staff
+D. Lower cost per test
+E. Decreased turnaround time","**E. Decreased turnaround time**
+Faster decisions, shorter stay, fewer complications.
+*Lecture slide 6*","indication","lectures/l5-1/slide_006.jpg"
+"**Which is a desirable feature of a POCT device?**
+A. Results in several hours
+B. Needs refrigerated reagents
+C. Needs venous plasma only
+D. Large and fixed
+E. Has calibration and QC system","**E. Has calibration and QC system**
+Also portable, rapid, easy to use, easy sampling, room-temperature storage, connectivity.
+*Lecture slide 7*","device-features","lectures/l5-1/slide_007.jpg"
+"**A urine dipstick is which POCT category?**
+A. Continuous monitor
+B. Single-use qualitative/semi-quantitative strip
+C. Central lab analyzer
+D. Single-use quantitative strip with reader
+E. Multiple-use bench-top device","**B. Single-use qualitative/semi-quantitative strip**
+
+*Lecture slide 10*","category","lectures/l5-1/slide_010.jpg"
+"**A handheld glucose meter with strips is which category?**
+A. Multiple-use bench-top device
+B. Immunoassay platform
+C. Reference method
+D. Single-use qualitative strip
+E. Single-use quantitative strip with a reader device","**E. Single-use quantitative strip with a reader device**
+
+*Lecture slide 11*","category","lectures/l5-1/slide_011.jpg"
+"**A blood gas analyzer such as GEM Premier is which category?**
+A. Single-use qualitative
+B. Wearable sensor
+C. Multiple-use quantitative cartridge / bench-top
+D. Self-test kit
+E. Single-use quantitative with reader","**C. Multiple-use quantitative cartridge / bench-top**
+
+*Lecture slide 12*","category","lectures/l5-1/slide_012.jpg"
+"A type 1 diabetic wears a CGM linked to an insulin pump.
+
+**What does the CGM measure?**
+A. Capillary whole-blood glucose
+B. HbA1c
+C. Interstitial fluid glucose
+D. Urine glucose
+E. Venous plasma glucose","**C. Interstitial fluid glucose**
+
+*Lecture slide 13*","cgm","lectures/l5-1/slide_013.jpg"
+"**Accu-Chek Inform II measures glucose by:**
+A. Amperometry / electrochemical biosensor
+B. Immunoassay
+C. Colorimetry
+D. Refractometry
+E. Fluorescence","**A. Amperometry / electrochemical biosensor**
+Glucose dehydrogenase → electrons → electrode current.
+*Lecture slide 15*","analysis-principle","lectures/l5-1/slide_015.jpg"
+"**Glucose oxidase + peroxidase producing a coloured product is the principle of:**
+A. Immunoassay
+B. Colorimetry
+C. Amperometry
+D. Potentiometry
+E. Microchip technology","**B. Colorimetry**
+Used by Medisafe FIT.
+*Lecture slide 16*","analysis-principle","lectures/l5-1/slide_016.jpg"
+"**Measuring pH with an electrode uses which principle?**
+A. Reflectance
+B. Fluorescence
+C. Colorimetry
+D. Absorbance
+E. Potentiometry","**E. Potentiometry**
+Electrical potential.
+*Lecture slide 14*","analysis-principle","lectures/l5-1/slide_014.jpg"
+"A meter shows ""HI"" for a patient in hyperglycemic crisis.
+
+**Best interpretation?**
+A. The patient's glucose is normal
+B. The meter needs a new battery
+C. Repeat on the same meter until a number appears
+D. The result is above the measuring interval and cannot be reported — send a lab sample
+E. The strip is fine; report the maximum value","**D. The result is above the measuring interval and cannot be reported — send a lab sample**
+
+*Lecture slide 17*","measuring-interval","lectures/l5-1/slide_017.jpg"
+"**A critical value is a result that:**
+A. Failed QC
+B. Is outside the reference interval by any amount
+C. Was measured twice
+D. Is outside the measuring interval
+E. Signals immediate danger to the patient and must be reported urgently","**E. Signals immediate danger to the patient and must be reported urgently**
+
+*Lecture slide 18*","critical-value","lectures/l5-1/slide_018.jpg"
+"**Minimum number of control levels for POCT QC?**
+A. Five
+B. Two (low and high)
+C. One
+D. None if the device is new
+E. Only when the patient result is abnormal","**B. Two (low and high)**
+
+*Lecture slide 19*","quality-control","lectures/l5-1/slide_019.jpg"
+"A glucose meter's high control reads outside its stated range.
+
+**What should happen?**
+A. Throw the device away immediately
+B. Use the low control only
+C. Report patient results anyway
+D. QC fails — don't test patients; repeat QC and troubleshoot
+E. Adjust patient results by the difference","**D. QC fails — don't test patients; repeat QC and troubleshoot**
+
+*Lecture slide 21*","quality-control","lectures/l5-1/slide_021.jpg"
+"QC still fails after repeating it and changing to a new control lot, and the device disagrees with another device.
+
+**Next step?**
+A. Halve all results
+B. Continue testing
+C. Change the patient
+D. Stop using the device until the cause is found
+E. Only test outpatients","**D. Stop using the device until the cause is found**
+
+*Lecture slide 22*","quality-control","lectures/l5-1/slide_022.jpg"
+"**Under Thailand's national POCT guideline, internal QC should be done:**
+A. Only yearly
+B. Only after an error
+C. Never
+D. Only by the central lab
+E. As the manufacturer specifies, or at least every testing day","**E. As the manufacturer specifies, or at least every testing day**
+
+*Lecture slide 20*","quality-control","lectures/l5-1/slide_020.jpg"
+"**Which statement about POCT glucose is correct?**
+A. It is for monitoring, not for diagnosing diabetes
+B. It is not affected by hematocrit
+C. It equals venous plasma glucose
+D. It can diagnose diabetes
+E. It needs no QC","**A. It is for monitoring, not for diagnosing diabetes**
+
+*Lecture slide 23*","standards","lectures/l5-1/slide_023.jpg"
+"A severely anemic patient's fingerstick glucose is higher than expected.
+
+**Why?**
+A. Low triglyceride
+B. Using the middle finger
+C. Hypothermia
+D. High hematocrit
+E. Low hematocrit falsely raises POCT glucose","**E. Low hematocrit falsely raises POCT glucose**
+
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"**Which substance can falsely raise POCT glucose?**
+A. Ascorbic acid
+B. Sodium
+C. Potassium
+D. Albumin
+E. Urea","**A. Ascorbic acid**
+Also very high triglyceride and galactose.
+*Lecture slide 24*","interference","lectures/l5-1/slide_024.jpg"
+"**Who may perform POCT on patients?**
+A. Only the patient's relatives
+B. Only the manufacturer
+C. Anyone in the ward
+D. Only pathologists
+E. An authorized user who has been trained and assessed for competence","**E. An authorized user who has been trained and assessed for competence**
+Qualification depends on test complexity.
+*Lecture slide 25*","operator","lectures/l5-1/slide_025.jpg"
+"**Which is NOT usually found in a POCT device's user manual?**
+A. Patient's diagnosis
+B. Storage conditions
+C. Test principle
+D. Measuring interval
+E. Specimen type","**A. Patient's diagnosis**
+
+*Lecture slide 26*","procedure","lectures/l5-1/slide_026.jpg"
+"**Correct fingerstick technique?**
+A. Use the thumb and keep the first drop
+B. Use the middle or ring finger and wipe off the first drop
+C. Puncture the centre pad of the fingertip
+D. Skip cleaning to save time
+E. Squeeze the finger hard","**B. Use the middle or ring finger and wipe off the first drop**
+First drop contains tissue fluid.
+*Lecture slide 27*","procedure","lectures/l5-1/slide_027.jpg"
+"**A clotted sample or air bubble in the cartridge is which type of error?**
+A. Post-analytical
+B. Analytical
+C. Not an error
+D. Calibration
+E. Pre-analytical","**E. Pre-analytical**
+Most POCT errors are pre-analytical.
+*Lecture slide 28*","errors","lectures/l5-1/slide_028.jpg"
+"**Reporting a POCT result in the wrong units is a:**
+A. Device error
+B. Post-analytical error
+C. QC error
+D. Pre-analytical error
+E. Analytical error","**B. Post-analytical error**
+
+*Lecture slide 28*","errors","lectures/l5-1/slide_028.jpg"
+"**Which is a disadvantage of POCT?**
+A. Better patient satisfaction
+B. Less traumatic sampling
+C. Shorter turnaround time
+D. Higher cost and greater potential for error
+E. Shorter length of stay","**D. Higher cost and greater potential for error**
+
+*Lecture slide 29*","pros-cons","lectures/l5-1/slide_029.jpg"

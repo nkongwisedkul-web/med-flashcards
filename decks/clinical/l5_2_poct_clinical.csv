@@ -1,0 +1,57 @@
+"front","back","tags","image"
+"A trauma patient in the ED needs a hemoglobin result in minutes from a capillary drop.
+
+**Which POCT, and what sample does it use?**","**POCT hemoglobin (e.g. HemoCue)** — **microcuvette** filled with capillary, venous or arterial whole blood; result in minutes
+*Lecture slide 6*","hematology","lectures/l5-2/slide_006.jpg"
+"A blood bank screens donors for anemia before donation.
+
+**Which POCT fits?**","**POCT hemoglobin** — used for **blood donors**, anemia screening and primary care
+*Lecture slide 6*","hematology","lectures/l5-2/slide_006.jpg"
+"A man with atrial fibrillation on warfarin tests his INR at home and changes his own dose by a written protocol.
+
+**Which POC INR model?**","**Patient self-management (PSM)**
+*Lecture slide 7*","inr","lectures/l5-2/slide_007.jpg"
+"A woman on warfarin tests her INR at home and phones the result to her doctor, who changes the dose.
+
+**Which model?**","**Patient self-testing (PST)**
+*Lecture slide 22*","inr","lectures/l5-2/slide_022.jpg"
+"A rural hospital without a central lab sees a man with chest pain and a non-diagnostic ECG.
+
+**Which POCT helps, and what is its limitation?**","**POCT cardiac troponin I/T** (± BNP) for ACS. Limitation: troponin levels were validated in **plasma, not whole blood** → compare with the central lab
+*Lecture slide 8*","cardiac","lectures/l5-2/slide_008.jpg"
+"A septic, hypotensive patient arrives in the ED.
+
+**Which bedside test assesses tissue hypoperfusion and acid–base status?**","**Blood gas analysis with lactate** (and electrolytes)
+*Lecture slide 9*","blood-gas","lectures/l5-2/slide_009.jpg"
+"During CPR the team wants blood gases every few minutes.
+
+**Why POCT, and can it replace the central lab?**","Rapid bedside results → **better decisions in life-threatening changes**; it **may not entirely replace** central lab testing
+*Lecture slide 9*","blood-gas","lectures/l5-2/slide_009.jpg"
+"A clinic uses a POCT test for influenza instead of sending swabs to the lab.
+
+**Two benefits from the lecture?**","**More appropriate antimicrobial use**, faster diagnosis/treatment, fewer admissions, better infection control, less transmission
+*Lecture slide 10*","infectious","lectures/l5-2/slide_010.jpg"
+"A healthy 45-year-old man's CGM reads lower than his fingerstick meter 15 minutes after a sugary drink.
+
+**Mechanism?**","**Physiological lag**: glucose must diffuse from **capillaries into interstitial fluid**, so CGM **trails blood glucose** during rapid rises
+*Lecture slide 20*","cgm-case","lectures/l5-2/slide_020.jpg"
+"The same man asks whether his CGM spikes mean he has diabetes.
+
+**Answer?**","**No — CGM can't diagnose DM.** Diagnosis uses **venous plasma glucose** in the lab (gold standard); CGM shows trends and variability
+*Lecture slide 19*","cgm-case","lectures/l5-2/slide_019.jpg"
+"A healthy person wants a CGM to see how meals and stress affect glucose.
+
+**Which metrics does CGM add over a fasting glucose?**","**Glycemic variability, time in range, postprandial spikes** — the ""movie"" vs the ""snapshot""
+*Lecture slide 16*","cgm","lectures/l5-2/slide_016.jpg"
+"A 69-year-old woman on warfarin has a high home POC INR but no bleeding; the central lab INR is in range.
+
+**Why might they differ, and what next?**","POC vs lab **discrepancy from interference or testing error** → **assess the patient, check technique, confirm in the central lab**, then adjust warfarin
+*Lecture slide 21*","inr-case","lectures/l5-2/slide_021.jpg"
+"A nurse wants to double the insulin because a single bedside glucose doesn't fit the patient's clinical picture.
+
+**Correct approach?**","**Assess patient → check pre-analytics → confirm in the lab → only then adjust therapy**
+*Lecture slide 23*","unexpected-result","lectures/l5-2/slide_023.jpg"
+"A hospital worries that bedside glucose results aren't appearing in the electronic record.
+
+**Which POCT concern is this?**","**Difficulty integrating results with the hospital information system (HIS)**
+*Lecture slide 3*","concerns","lectures/l5-2/slide_003.jpg"

@@ -236,22 +236,30 @@ class SlideMatcher:
         return top + 1 if top >= 0 and scores[top] > 0.05 else 0
 
 
-SLIDE_IMAGE = re.compile(r"images/(l[\d-]+)/slide_0*(\d+)\.")
+SLIDE_IMAGE = re.compile(r"(?:images|lectures)/(l[\d-]+)/slide_0*(\d+)\.")
+
+
+def deck_lecture(deck: str, lectures) -> str:
+    """Lecture id for a deck name: l9_thyroid -> l9, l5_1_poct -> l5-1 (if that lecture exists)."""
+    m = re.match(r"l(\d+)(?:_(\d+))?_", deck.split("/")[-1])
+    if not m:
+        return ""
+    if m.group(2) and f"l{m.group(1)}-{m.group(2)}" in lectures:
+        return f"l{m.group(1)}-{m.group(2)}"
+    return f"l{m.group(1)}" if f"l{m.group(1)}" in lectures else ""
 
 
 def card_slide(card: dict, deck: str, matchers: dict[str, SlideMatcher]) -> tuple[str, int]:
     """(lecture id, slide number) a card should link to; slide 0 = lecture start."""
-    if card.get("slide", "").strip().isdigit():          # manual override column
-        lec = re.match(r"(l\d+)_", deck.split("/")[-1])
-        if lec and lec.group(1) in matchers:
-            return lec.group(1), int(card["slide"])
+    lec = deck_lecture(deck, matchers)
+    if lec and card.get("slide", "").strip().isdigit():   # manual override column
+        return lec, int(card["slide"])
     m = SLIDE_IMAGE.search(card.get("image", ""))
     if m and m.group(1) in matchers:
         return m.group(1), int(m.group(2))
-    lec = re.match(r"(l\d+)_", deck.split("/")[-1])
-    if not lec or lec.group(1) not in matchers:
+    if not lec:
         return "", 0
-    return lec.group(1), matchers[lec.group(1)].best(card["front"], card["back"])
+    return lec, matchers[lec].best(card["front"], card["back"])
 
 
 def load_lectures() -> list[dict]:
