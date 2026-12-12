@@ -1,0 +1,104 @@
+"front","back","tags","image"
+"A 28-year-old man has LDL-C 310 mg/dL. Exam shows thickened Achilles tendons and nodules over the hand extensor tendons. His father died of MI at 45.
+
+**Diagnosis, most likely gene, and the sign that scores highest on exam?**","**Heterozygous familial hypercholesterolemia** — **LDLR** variant (most common)
+Tendon xanthoma = the most specific physical sign (6 points on Dutch criteria).","genetic-fh","lectures/l16/slide_030.jpg"
+"A 10-year-old boy has LDL-C > 600 mg/dL, xanthomas on the knees and buttocks, and angina. Both parents have high LDL-C.
+
+**Diagnosis and mechanism?**","**Homozygous FH** — **biallelic LDLR variants** → almost no functional LDL receptors → LDL not cleared → severe premature atherosclerosis and early death if untreated.","genetic-fh","lectures/l16/slide_036.jpg"
+"A patient with an FH phenotype has a normal LDLR gene. Sequencing shows a gain-of-function variant in a protein that sends the LDL receptor to the lysosome.
+
+**Which gene, and which drug class targets it?**","**PCSK9** gain of function → ↓LDLR recycling → ↑LDL-C
+Target: **PCSK9 inhibitors** (evolocumab, alirocumab, inclisiran).","genetic-fh","lectures/l16/slide_037.jpg"
+"A 35-year-old woman is diagnosed with genetically confirmed FH (LDLR variant).
+
+**What should be offered to her family, and to whom first?**","**Cascade genetic testing** for the same variant → **all first-degree relatives** first, then second-degree, then the extended family (Class I).","genetic-fh","lectures/l16/slide_045.jpg"
+"A 52-year-old man has orange-yellow discolouration of his palmar creases and tuberoeruptive xanthomas on the elbows. Cholesterol and TG are both markedly raised; the standing tube is cloudy with a faint creamy top.
+
+**Diagnosis and genotype?**","**Familial dysbetalipoproteinemia** (Fredrickson **type III**, ↑IDL/remnants)
+Usually **Apo E2/E2** → remnants not cleared by the liver.","classification","lectures/l16/slide_016.jpg"
+"A 46-year-old man who drinks heavily and has poorly controlled diabetes presents with epigastric pain radiating to the back. His serum is milky; TG is 2,100 mg/dL. Fundoscopy shows creamy-white retinal vessels and there are yellow papules on his buttocks.
+
+**Diagnosis and the retinal / skin findings?**","**Acute pancreatitis due to severe hypertriglyceridemia**
+Retina = **lipemia retinalis**; skin = **eruptive xanthomas**.
+TG ≥ 500 → **fibrate** + treat secondary causes (alcohol, glucose).","secondary","lectures/l16/slide_031.jpg"
+"A 6-week-old infant has recurrent abdominal pain and failure to thrive. Plasma looks like cream; after standing overnight at 4 °C a thick creamy layer floats over clear plasma.
+
+**Lipoprotein raised, Fredrickson type, and likely enzyme defect?**","**Chylomicrons — type I** (familial chylomicronemia syndrome)
+Defect: **lipoprotein lipase** or its cofactor **Apo C-II** → chylomicron TG cannot be hydrolysed.","classification","lectures/l16/slide_015.jpg"
+"A 40-year-old woman with new fatigue, weight gain, constipation and cold intolerance has LDL-C 220 mg/dL.
+
+**Next step before starting a statin?**","Check **TSH** — **hypothyroidism** is a secondary cause of ↑LDL (↓LDL receptor activity). Treating it can normalise LDL; statin myopathy risk is also higher while hypothyroid.","secondary","lectures/l16/slide_048.jpg"
+"A 30-year-old man has periorbital and leg oedema, urine protein 4+, low albumin and LDL-C 260 mg/dL.
+
+**Cause of the lipid abnormality?**","**Nephrotic syndrome** → liver ↑ lipoprotein synthesis in response to low oncotic pressure → **↑LDL-C** (often ↑TG too).","secondary","lectures/l16/slide_048.jpg"
+"A 24-year-old woman starts a combined oral contraceptive. Three months later her fasting TG has doubled.
+
+**Why?**","**Oral estrogen** ↑ hepatic VLDL production → **↑TG**. Other TG-raising drugs: tamoxifen, retinoids, steroids, β-blockers, thiazides, bile acid sequestrants.","secondary","lectures/l16/slide_049.jpg"
+"A patient with high LDL-C is given cholestyramine. LDL falls, but TG rises sharply.
+
+**Mechanism, and when should this drug be avoided?**","Bile acid sequestrant → liver uses cholesterol for bile acids (↑LDLR → ↓LDL) but ↑VLDL production → **↑TG**.
+Avoid in **hypertriglyceridemia**.","management","lectures/l16/slide_049.jpg"
+"A 55-year-old man with type 2 diabetes and central obesity has TG 280, HDL-C 34, LDL-C 118 mg/dL. ApoB is high.
+
+**Name this pattern and why ApoB is high despite modest LDL-C.**","**Atherogenic dyslipidemia of insulin resistance**: ↑TG, ↓HDL, **↑small dense LDL**.
+Same LDL-C spread over **more, smaller particles** → ApoB (particle number) ↑ → ↑ASCVD risk.","lipoproteins","lectures/l16/slide_010.jpg"
+"A diabetic patient: TC 230, HDL-C 45, TG 320 mg/dL.
+
+**Calculate the best target marker here and explain the choice.**","**Non-HDL-C = TC − HDL-C = 185 mg/dL**
+With high TG, DM or obesity, non-HDL-C reflects all atherogenic (ApoB) particles better than LDL-C.","diagnosis","lectures/l16/slide_057.jpg"
+"A patient's non-fasting lipid panel shows TG 520 mg/dL. The lab reports a calculated LDL-C.
+
+**Problem, and what should be done?**","Friedewald (TG/5) is **invalid when TG ≥ 400** → order **direct LDL-C** and repeat the panel **fasting 10–12 h**.","diagnosis","lectures/l16/slide_058.jpg"
+"A 38-year-old man with no symptoms asks whether he needs a lipid test; his BP is 150/95.
+
+**Does he meet Thai CPG screening criteria?**","**Yes** — age **≥ 35 y** and an ASCVD risk factor (hypertension). Screen with TC, TG, HDL-C (LDL by Friedewald). Non-fasting is fine for initial risk assessment.","diagnosis","lectures/l16/slide_056.jpg"
+"A 60-year-old man is admitted with an acute STEMI. LDL-C is 145 mg/dL; he takes no lipid drugs.
+
+**Statin choice and LDL target (Thai CPG 2024)?**","**High-intensity statin as soon as possible** (atorvastatin 40–80 or rosuvastatin 20)
+Target **LDL-C < 55 mg/dL and ≥ 50% reduction**; not at goal in 4–6 wk → + ezetimibe → consider PCSK9i.","management","lectures/l16/slide_066.jpg"
+"A 66-year-old woman with stable angina (chronic coronary syndrome) is on atorvastatin 80 mg; LDL-C is 92 mg/dL after 12 weeks.
+
+**Next step?**","Target for CCS is **LDL-C < 70** (consider < 55). Continue max-dose statin and **add ezetimibe**; if still not at goal after 4–12 wk → consider **PCSK9 inhibitor**.","management","lectures/l16/slide_066.jpg"
+"A 76-year-old woman with recent ACS develops muscle aches on atorvastatin 80 mg.
+
+**What does Thai CPG allow?**","**Moderate-intensity statin** in patients **> 75 y** or those who cannot tolerate high-dose, high-intensity statin, then add **ezetimibe** if LDL goal not reached.","management","lectures/l16/slide_066.jpg"
+"A 45-year-old man (no DM, no CKD) has LDL-C 205 mg/dL and no signs of FH.
+
+**Thai CPG primary prevention plan?**","Adult **≥ 21 y with LDL-C ≥ 190** → **moderate-intensity statin**, target **LDL-C < 100 and ≥ 50% reduction**; goal not achieved → high-intensity statin.","management","lectures/l16/slide_063.jpg"
+"A man taking simvastatin 40 mg is prescribed clarithromycin for pneumonia and develops severe myalgia with dark urine.
+
+**What happened?**","**Rhabdomyolysis** — clarithromycin inhibits **CYP3A4** → ↑simvastatin levels.
+No simvastatin (any dose) with azoles, macrolides, protease inhibitors, gemfibrozil, cyclosporine, danazol.","management","lectures/l16/slide_078.jpg"
+"A patient with statin-associated muscle symptoms still needs more LDL lowering on ezetimibe. The doctor picks a prodrug that is activated only in the liver.
+
+**Drug and why it spares muscle?**","**Bempedoic acid** — inhibits **ATP-citrate lyase** (upstream of HMG-CoA reductase).
+The activating enzyme (ACSVL1) is **present in liver, not skeletal muscle** → no myotoxicity.","management","lectures/l16/slide_082.jpg"
+"A patient with HeFH and prior MI has LDL-C 98 mg/dL on max statin + ezetimibe + bempedoic acid. He prefers an injection only twice a year.
+
+**Which agent and how does it work?**","**Inclisiran** — **siRNA** against PCSK9 mRNA → ↓PCSK9 production → ↑LDLR recycling.
+(mAbs evolocumab/alirocumab bind circulating PCSK9; given every 2–4 weeks.)","management","lectures/l16/slide_087.jpg"
+"A patient with clinical ASCVD has Lp(a) 190 nmol/L and LDL-C 85 mg/dL on maximally tolerated statin.
+
+**Recommended approach (2026 ACC/AHA)?**","Lp(a) ≥ 125 nmol/L = elevated. With clinical ASCVD and **not at LDL-C/non-HDL-C goal on max statin → add PCSK9 mAb** (lowers both LDL and Lp(a)).","lipoproteins","lectures/l16/slide_012.jpg"
+"A 50-year-old man has fasting TG 780 mg/dL and LDL-C 110 mg/dL after 3 months of diet and alcohol cessation.
+
+**Drug of choice and the main goal?**","**Fibrate** (e.g. fenofibrate) — severe hyperTG (≥ 500) → main goal = **prevent acute pancreatitis**.","management","lectures/l16/slide_094.jpg"
+"A diabetic on atorvastatin needs a fibrate for persistent TG > 500 mg/dL.
+
+**Which fibrate should be avoided with a statin, and why?**","**Gemfibrozil** — inhibits statin glucuronidation → ↑statin levels → **myopathy/rhabdomyolysis**. Use **fenofibrate** if a combination is needed; adjust for eGFR.","management","lectures/l16/slide_096.jpg"
+"A patient on fibrate therapy presents with right upper quadrant pain after fatty meals.
+
+**Likely complication and mechanism?**","**Cholesterol gallstones** — fibrates ↓ **7α-hydroxylase** → less cholesterol converted to bile acids → more cholesterol in bile.","management","lectures/l16/slide_097.jpg"
+"A patient with established ASCVD has LDL-C at target on statin, but TG remains 210 mg/dL.
+
+**Which add-on has CV outcome benefit here?**","**Icosapent ethyl** (purified EPA) — add when LDL-C is at target but TG 135/150–499 mg/dL in high-risk patients.","management","lectures/l16/slide_098.jpg"
+"A 42-year-old man with low CV risk has TG 260 mg/dL.
+
+**Initial management?**","Mild–moderate hyperTG (150–499) + **low CV risk** → look for secondary causes and **continue lifestyle**: stop alcohol, limit simple sugars and carbs, weight loss, aerobic exercise. Statin only if risk is intermediate/high.","management","lectures/l16/slide_098.jpg"
+"A woman with familial chylomicronemia syndrome asks what diet to follow.
+
+**Key dietary advice?**","**Very low total fat** (about 10–15 g/day), no alcohol, limit simple sugars; **medium-chain triglyceride (MCT) oil** can be used because it is absorbed without forming chylomicrons.","management","lectures/l16/slide_070.jpg"
+"A 7-year-old boy has fatty stools, failure to thrive, progressive ataxia and acanthocytes. Plasma cholesterol and TG are extremely low; ApoB is absent.
+
+**Diagnosis and defective protein?**","**Abetalipoproteinemia** — defective **MTP** → cannot assemble ApoB lipoproteins (chylomicron, VLDL) → fat-soluble vitamin (E) deficiency.","genetic-fh","lectures/l16/slide_022.jpg"

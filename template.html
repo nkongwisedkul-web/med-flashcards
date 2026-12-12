@@ -19,6 +19,12 @@
   .meta { display:flex; justify-content:space-between; color:var(--muted); font-size:14px; margin-bottom:8px; }
   .bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:14px; }
   .bar > div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  nav.groups { display:flex; justify-content:center; padding:16px 16px 0; }
+  nav.groups .seg { display:inline-flex; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--card); }
+  nav.groups button { border:0; border-radius:0; padding:9px 20px; font-weight:700; background:transparent; }
+  nav.groups button + button { border-left:1px solid var(--line); }
+  nav.groups button.on { background:var(--ink); color:var(--bg); }
+  nav.groups button .n { font-weight:400; font-size:12px; opacity:.75; margin-left:6px; }
   nav.tabs { display:flex; gap:8px; justify-content:center; padding:14px 16px 0; flex-wrap:wrap; }
   nav.tabs button { border-radius:99px; padding:8px 18px; font-weight:600; }
   nav.tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
@@ -86,6 +92,7 @@
   <button id="shuffle">🔀 Shuffle</button>
   <button id="reset" title="Forget all progress for these cards">↺ Reset progress</button>
 </header>
+<nav class="groups" id="groups" hidden></nav>
 <nav class="tabs" id="tabs"></nav>
 <p class="sec-desc" id="secdesc"></p>
 <main>
@@ -115,6 +122,7 @@
 const CARDS = /*__CARDS__*/[];
 const LECTURES = /*__LECTURES__*/{};
 const NOTES = /*__NOTES__*/{};
+const GROUPS = /*__GROUPS__*/[];   // exam groups, e.g. ["Summative 1", "Summative 2"]
 if (Object.keys(LECTURES).length) document.getElementById("leclink").hidden = false;
 if (Object.keys(NOTES).length) document.getElementById("notelink").hidden = false;
 // where each viewer's pictures live
@@ -156,9 +164,25 @@ const SECTION_INFO = {
   exam:     ["🎓 Exam-style MCQ", "New practice questions (15 per lecture) written in the style of each lecturer's past Formative/Summative questions."],
   general:  ["📚 General", ""],
 };
-const sections = [...new Set(CARDS.map(c => c.section))]
-  .sort((a, b) => Object.keys(SECTION_INFO).indexOf(a) - Object.keys(SECTION_INFO).indexOf(b));
-let section = sections[0] || "";
+// Summative switch: only show the cards of one exam group at a time
+const groups = GROUPS.filter(g => CARDS.some(c => c.group === g));
+let group = groups[groups.length - 1] || "";
+const inGroup = c => !group || c.group === group;
+const order = s => { const k = Object.keys(SECTION_INFO).indexOf(s); return k < 0 ? 99 : k; };
+let sections = [], section = "";
+function setGroup(g) {
+  group = g;
+  sections = [...new Set(CARDS.filter(inGroup).map(c => c.section))].sort((a, b) => order(a) - order(b));
+  if (!sections.includes(section)) section = sections[0] || "";
+}
+function drawGroups() {
+  $("groups").hidden = groups.length < 2;
+  $("groups").innerHTML = `<div class="seg">` + groups.map(g =>
+    `<button data-g="${g}" class="${g === group ? "on" : ""}">${g}<span class="n">${new Set(CARDS.filter(c => c.group === g && c.lec).map(c => c.lec)).size} lectures</span></button>`).join("") + `</div>`;
+  $("groups").querySelectorAll("button").forEach(b => b.onclick = () => {
+    setGroup(b.dataset.g); drawGroups(); drawTabs(); fillFilters(); rebuild(); });
+}
+setGroup(group);
 const secName = s => (SECTION_INFO[s] || [s.charAt(0).toUpperCase() + s.slice(1)])[0];
 function drawTabs() {
   $("tabs").innerHTML = sections.map(s =>
@@ -173,13 +197,13 @@ function fillSelect(el, label, values) {
     values.map(v => `<option value="${v}">${v}</option>`).join("");
 }
 function fillFilters() {
-  const inSec = CARDS.filter(c => c.section === section);
+  const inSec = CARDS.filter(c => inGroup(c) && c.section === section);
   fillSelect($("deck"), "All decks", [...new Set(inSec.map(c => c.deck))]);
   fillSelect($("tag"), "All tags", [...new Set(inSec.flatMap(c => c.tags))].sort());
   fillParts();
 }
 function fillParts() {
-  const inDeck = CARDS.filter(c => c.section === section && (!$("deck").value || c.deck === $("deck").value));
+  const inDeck = CARDS.filter(c => inGroup(c) && c.section === section && (!$("deck").value || c.deck === $("deck").value));
   const parts = [...new Map(inDeck.map(c => [c.part, c])).values()];
   const many = !$("deck").value && new Set(inDeck.map(c => c.deck)).size > 1;
   $("part").innerHTML = `<option value="">All parts</option>` + parts.map(c =>
@@ -199,7 +223,7 @@ function jumpTo(id) {
 }
 
 function pool() {
-  return CARDS.filter(c => c.section === section &&
+  return CARDS.filter(c => inGroup(c) && c.section === section &&
     (!$("deck").value || c.deck === $("deck").value) &&
     (!$("part").value || c.part === $("part").value) &&
     (!$("tag").value || c.tags.includes($("tag").value)));
@@ -325,17 +349,20 @@ $("svpane").addEventListener("touchend", e => { if (svx === null || !sv) return;
 const VIEW = "flashcards-view-v1";
 function saveView() {
   const c = queue[i];
-  try { localStorage.setItem(VIEW, JSON.stringify({ section, deck: $("deck").value, part: $("part").value,
+  try { localStorage.setItem(VIEW, JSON.stringify({ group, section, deck: $("deck").value, part: $("part").value,
     tag: $("tag").value, mode: $("mode").value, id: c ? c.id : "" })); } catch (e) {}
 }
 function restoreView() {
   let v = null; try { v = JSON.parse(localStorage.getItem(VIEW)); } catch (e) {}
-  if (!v || !sections.includes(v.section)) return false;
-  section = v.section; drawTabs(); fillFilters();
+  if (!v) return false;
+  if (groups.includes(v.group)) setGroup(v.group);
+  else if (!v.group && groups.length) setGroup(groups[0]);   // saved before groups existed
+  if (!sections.includes(v.section)) return false;
+  section = v.section; drawGroups(); drawTabs(); fillFilters();
   const set = (el, val) => { if ([...el.options].some(o => o.value === val)) el.value = val; };
   set($("deck"), v.deck); fillParts(); set($("part"), v.part); set($("tag"), v.tag); set($("mode"), v.mode);
   rebuild();
-  if (v.id && CARDS.some(c => c.id === v.id && c.section === section)) jumpTo(v.id);
+  if (v.id && CARDS.some(c => c.id === v.id && c.section === section && inGroup(c))) jumpTo(v.id);
   return true;
 }
 window.addEventListener("pagehide", saveView);
@@ -358,7 +385,7 @@ document.addEventListener("keydown", e => {
   else if (e.key === "2") mark(true);
   else if (/^[a-h]$/i.test(e.key)) choose(e.key.toUpperCase());
 });
-if (!restoreView()) { drawTabs(); fillFilters(); rebuild(); }
+if (!restoreView()) { setGroup(group); drawGroups(); drawTabs(); fillFilters(); rebuild(); }
 </script>
 </body>
 </html>

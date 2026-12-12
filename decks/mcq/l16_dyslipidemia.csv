@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"A 32-year-old man has LDL-C 290 mg/dL and Achilles tendon thickening. His brother has the same findings. Which protein is most likely defective?
+A. Lipoprotein lipase
+B. LDL receptor
+C. Apo C-II
+D. ABCA1
+E. Microsomal triglyceride transfer protein","**B. LDL receptor**
+FH: LDLR is the most commonly affected gene (others: APOB, PCSK9). LPL/Apo C-II → chylomicronemia; ABCA1 → Tangier; MTP → abetalipoproteinemia.","genetic-fh","lectures/l16/slide_035.jpg"
+"Which physical finding is most specific for familial hypercholesterolemia?
+A. Xanthelasma
+B. Eruptive xanthoma
+C. Tendon xanthoma
+D. Lipemia retinalis
+E. Palmar crease xanthoma","**C. Tendon xanthoma**
+Xanthelasma is non-specific; eruptive xanthoma and lipemia retinalis → severe ↑TG; palmar crease xanthoma → dysbetalipoproteinemia.","genetic-fh","lectures/l16/slide_030.jpg"
+"A 40-year-old woman has LDL-C 260 mg/dL, a sister with tendon xanthomas, and no DNA testing. Using the Simon Broome criteria, how is she classified?
+A. Unlikely FH
+B. Possible FH
+C. Definite FH
+D. Homozygous FH
+E. Polygenic hypercholesterolemia","**C. Definite FH**
+Simon Broome: definite = criterion 1 (LDL-C > 190 in adult) **+ 2** (tendon xanthoma in patient or 1st/2nd-degree relative), or a DNA mutation.","genetic-fh","lectures/l16/slide_042.jpg"
+"After FH is confirmed by genetic testing in a proband, what is the recommended next step for the family?
+A. Lipid profile only in children
+B. Cascade genetic testing of first-degree relatives
+C. Coronary angiography of siblings
+D. No testing unless relatives have symptoms
+E. Whole-genome sequencing of the extended family","**B. Cascade genetic testing of first-degree relatives**
+Then second-degree and the extended family until all at-risk relatives are screened.","genetic-fh","lectures/l16/slide_045.jpg"
+"A 55-year-old man has palmar crease xanthomas. Cholesterol and TG are both about 400 mg/dL. Which apolipoprotein genotype is most likely?
+A. Apo E3/E3
+B. Apo E4/E4
+C. Apo E2/E2
+D. Apo A-I deficiency
+E. Apo B-100 defect","**C. Apo E2/E2**
+Familial dysbetalipoproteinemia (type III): Apo E2 binds receptors poorly → IDL/remnants accumulate.","classification","lectures/l16/slide_016.jpg"
+"Blood is left standing at 4 °C overnight. The tube shows a creamy top layer above clear plasma. Which Fredrickson phenotype fits best?
+A. Type I
+B. Type IIa
+C. Type IIb
+D. Type IV
+E. Type V","**A. Type I**
+Creamy top = chylomicrons; clear below = normal VLDL. Type V = creamy top **over cloudy** plasma (VLDL too).","classification","lectures/l16/slide_015.jpg"
+"Which Fredrickson phenotype has raised LDL only, with normal triglycerides?
+A. Type I
+B. Type IIa
+C. Type IIb
+D. Type III
+E. Type IV","**B. Type IIa**
+IIb = LDL + VLDL; III = IDL; IV = VLDL; I = chylomicrons.","classification","lectures/l16/slide_013.jpg"
+"Which apolipoprotein is the main structural protein of chylomicrons?
+A. Apo A-I
+B. Apo B-100
+C. Apo B-48
+D. Apo C-II
+E. Apo E","**C. Apo B-48**
+Made in the intestine. Apo B-100 is on liver-derived VLDL/IDL/LDL.","lipoproteins","lectures/l16/slide_007.jpg"
+"A patient has LDL-C 130 mg/dL and ApoB 120 mg/dL. Another has LDL-C 130 and ApoB 80. Why does the first have higher atherogenic risk?
+A. Larger LDL particles
+B. More, smaller atherogenic particles
+C. Higher HDL-C
+D. Lower Lp(a)
+E. Less VLDL","**B. More, smaller atherogenic particles**
+Each atherogenic particle carries one ApoB → ApoB = particle number. Same LDL-C in more, small dense particles → ↑risk.","lipoproteins","lectures/l16/slide_010.jpg"
+"Which lipoprotein carries one Apo B-100 linked to apo(a) and is about six times more atherogenic per particle than LDL?
+A. IDL
+B. VLDL
+C. HDL
+D. Lp(a)
+E. Chylomicron remnant","**D. Lp(a)**
+Genetically determined; elevated ≥ 125 nmol/L (preferred unit) or ≥ 50 mg/dL.","lipoproteins","lectures/l16/slide_011.jpg"
+"A child has recurrent pancreatitis and plasma TG > 2,000 mg/dL. Deficiency of which cofactor would produce this picture?
+A. Apo A-I
+B. Apo B-100
+C. Apo C-II
+D. Apo E
+E. Apo(a)","**C. Apo C-II**
+Apo C-II activates lipoprotein lipase. Its deficiency (like LPL deficiency) → familial chylomicronemia.","metabolism","lectures/l16/slide_019.jpg"
+"Ezetimibe lowers LDL-C mainly by inhibiting which transporter?
+A. ABCA1
+B. ABCG5/8
+C. NPC1L1
+D. SR-B1
+E. CETP","**C. NPC1L1**
+Blocks intestinal cholesterol absorption → ↓hepatic cholesterol → ↑LDLR. ABCG5/8 pumps sterols back into the gut lumen.","management","lectures/l16/slide_080.jpg"
+"Which enzyme transfers cholesteryl esters from HDL to ApoB-containing lipoproteins?
+A. LCAT
+B. CETP
+C. Hepatic lipase
+D. Lipoprotein lipase
+E. HMG-CoA reductase","**B. CETP**
+LCAT esterifies cholesterol within HDL; SR-B1 takes HDL cholesterol into the liver.","metabolism","lectures/l16/slide_027.jpg"
+"Monoclonal antibodies against PCSK9 lower LDL-C because they:
+A. Inhibit hepatic cholesterol synthesis
+B. Block intestinal absorption of cholesterol
+C. Prevent LDL receptor degradation, increasing receptor recycling
+D. Activate PPAR-α
+E. Bind bile acids in the gut","**C. Prevent LDL receptor degradation, increasing receptor recycling**
+More LDLR on hepatocytes → ↑LDL clearance.","management","lectures/l16/slide_084.jpg"
+"Inclisiran differs from evolocumab because it:
+A. Is taken orally
+B. Silences PCSK9 mRNA in hepatocytes
+C. Inhibits ATP-citrate lyase
+D. Binds circulating PCSK9 in plasma
+E. Inhibits MTP","**B. Silences PCSK9 mRNA in hepatocytes**
+siRNA → ↓PCSK9 production. Evolocumab/alirocumab are mAbs that bind circulating PCSK9.","management","lectures/l16/slide_087.jpg"
+"A patient with statin myopathy is started on bempedoic acid. Why does it rarely cause muscle symptoms?
+A. It acts only in the intestine
+B. It is activated by an enzyme present in liver but not skeletal muscle
+C. It is excreted unchanged in bile
+D. It does not lower LDL-C
+E. It increases CoQ10 in muscle","**B. It is activated by an enzyme present in liver but not skeletal muscle**
+Prodrug activated by ACSVL1 in liver → inhibits ATP-citrate lyase.","management","lectures/l16/slide_082.jpg"
+"Which condition causes a marked rise in LDL-C rather than TG?
+A. Excess alcohol
+B. Type 2 diabetes mellitus
+C. Hypothyroidism
+D. Lipodystrophy
+E. HIV infection","**C. Hypothyroidism**
+Also nephrotic syndrome, anorexia, OSA. Alcohol, DM, lipodystrophy, HIV → ↑TG, ↓HDL.","secondary","lectures/l16/slide_048.jpg"
+"Which drug is LEAST likely to raise triglycerides?
+A. Oral estrogen
+B. Isotretinoin
+C. Atenolol
+D. Fenofibrate
+E. Hydrochlorothiazide","**D. Fenofibrate**
+Fibrates lower TG. Oral estrogen, retinoids, β-blockers and thiazides raise TG.","secondary","lectures/l16/slide_049.jpg"
+"A 50-year-old woman has TC 240, HDL-C 50 and TG 150 mg/dL. What is her calculated LDL-C (Friedewald)?
+A. 160 mg/dL
+B. 170 mg/dL
+C. 180 mg/dL
+D. 190 mg/dL
+E. 200 mg/dL","**A. 160 mg/dL**
+LDL-C = TC − HDL-C − TG/5 = 240 − 50 − 30 = 160.","diagnosis","lectures/l16/slide_057.jpg"
+"In which situation must the lipid profile be drawn after a 10–12 h fast?
+A. First CV risk screening
+B. Follow-up on statin therapy
+C. Measuring non-HDL-C
+D. Non-fasting TG above 400 mg/dL
+E. Routine annual check in a healthy adult","**D. Non-fasting TG above 400 mg/dL**
+Also before starting drugs in primary prevention and when genetic dyslipidemia is suspected.","diagnosis","lectures/l16/slide_058.jpg"
+"According to the 2024 Thai CPG, which person should be screened for dyslipidemia?
+A. A 25-year-old healthy man
+B. A 30-year-old woman with no risk factors
+C. A 36-year-old healthy man
+D. A 20-year-old athlete
+E. A 28-year-old with seasonal allergies","**C. A 36-year-old healthy man**
+Screen everyone ≥ 35 y, plus anyone with ASCVD, CV risk factors, or signs of genetic dyslipidemia.","diagnosis","lectures/l16/slide_056.jpg"
+"A 62-year-old man is admitted with acute coronary syndrome. LDL-C is 150 mg/dL. What is the most appropriate statin?
+A. Simvastatin 10 mg
+B. Pravastatin 20 mg
+C. Rosuvastatin 20 mg
+D. Fluvastatin 40 mg
+E. Pitavastatin 1 mg","**C. Rosuvastatin 20 mg**
+ACS → high-intensity statin ASAP (atorvastatin 40–80 or rosuvastatin 20). The others are low/moderate intensity.","management","lectures/l16/slide_078.jpg"
+"What is the Thai CPG 2024 LDL-C target after acute coronary syndrome?
+A. < 116 mg/dL
+B. < 100 mg/dL
+C. < 70 mg/dL
+D. < 55 mg/dL and ≥ 50% reduction
+E. No target, statin dose only","**D. < 55 mg/dL and ≥ 50% reduction**
+Chronic coronary syndrome: < 70 (consider < 55).","management","lectures/l16/slide_066.jpg"
+"A patient on simvastatin is started on a drug for atrial fibrillation and develops myopathy. Which drug limits simvastatin to ≤ 20 mg/day?
+A. Metoprolol
+B. Amiodarone
+C. Digoxin
+D. Apixaban
+E. Warfarin","**B. Amiodarone**
+(Also amlodipine, ranolazine.) Verapamil/diltiazem → ≤ 10 mg; azoles, macrolides, protease inhibitors, gemfibrozil, cyclosporine, danazol → no simvastatin.","management","lectures/l16/slide_078.jpg"
+"A patient with clinical ASCVD has LDL-C above target on the maximum tolerated statin. What is the next step in the high-LDL algorithm?
+A. Stop the statin and start fibrate
+B. Add ezetimibe
+C. Add niacin
+D. LDL apheresis
+E. Add icosapent ethyl","**B. Add ezetimibe**
+Then bempedoic acid → PCSK9 inhibitor → others (bile acid sequestrant, niacin, apheresis).","management","lectures/l16/slide_090.jpg"
+"Fibrates lower triglycerides mainly through:
+A. Inhibition of HMG-CoA reductase
+B. PPAR-α activation, increasing lipoprotein lipase activity
+C. Blocking NPC1L1
+D. Antisense inhibition of Apo C-III
+E. Binding bile acids","**B. PPAR-α activation, increasing lipoprotein lipase activity**
+→ ↓TG, ↑HDL.","management","lectures/l16/slide_095.jpg"
+"Which combination should be avoided because of a high risk of rhabdomyolysis?
+A. Atorvastatin + ezetimibe
+B. Rosuvastatin + fenofibrate
+C. Simvastatin + gemfibrozil
+D. Atorvastatin + icosapent ethyl
+E. Rosuvastatin + bempedoic acid","**C. Simvastatin + gemfibrozil**
+Gemfibrozil raises statin levels; use fenofibrate if a statin–fibrate combination is needed.","management","lectures/l16/slide_096.jpg"
+"A patient with fasting TG 650 mg/dL after lifestyle change has LDL-C at goal. What is the main reason to start a fibrate?
+A. Raise HDL-C
+B. Prevent acute pancreatitis
+C. Lower Lp(a)
+D. Treat xanthelasma
+E. Reduce LDL-C","**B. Prevent acute pancreatitis**
+Severe hyperTG (≥ 500 mg/dL) → start fibrate.","management","lectures/l16/slide_094.jpg"
+"A high-risk patient on statin has LDL-C at target but TG 250 mg/dL. Which add-on has proven cardiovascular benefit?
+A. Gemfibrozil
+B. Niacin
+C. Icosapent ethyl
+D. Over-the-counter fish oil (EPA+DHA)
+E. Cholestyramine","**C. Icosapent ethyl**
+Purified EPA (REDUCE-IT). Dietary supplements without proven LDL-lowering are not recommended (ESC Class III).","management","lectures/l16/slide_099.jpg"
+"Which drug lowers LDL-C but can raise TG and should be avoided in hypertriglyceridemia?
+A. Ezetimibe
+B. Cholestyramine
+C. Fenofibrate
+D. Evolocumab
+E. Rosuvastatin","**B. Cholestyramine**
+Bile acid sequestrant: ↓LDL but ↑TG.","management","lectures/l16/slide_103.jpg"

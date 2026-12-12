@@ -42,6 +42,9 @@ LECTURE_INDEX = LECTURES / "lectures.json"
 LECTURE_TEMPLATE = ROOT / "lectures_template.html"
 NOTES = ROOT / "notes"            # summary notes: notes/<id>/page_001.jpg … + notes/notes.json
 NOTES_INDEX = NOTES / "notes.json"
+# Exam groups ("Summative 1", "Summative 2", …): which lectures belong to which exam.
+# A lecture not listed goes into the last group, so new lectures land in the newest exam.
+GROUPS_FILE = ROOT / "summatives.json"
 # The lectures page design is reused for the notes page; this tells it which one it is.
 VIEWERS = {
     "lectures": {"kind": "lec", "dir": "lectures", "file": "slide", "unit": "Slide", "unitTh": "สไลด์",
@@ -95,6 +98,23 @@ def load_all() -> dict[str, list[dict]]:
         sys.exit("No decks/ folder found.")
     files = sorted(DECKS.glob("*.csv")) + sorted(DECKS.glob("*/*.csv"))
     return {deck_id(p): read_deck(p) for p in files}
+
+
+def load_groups() -> list[dict]:
+    """[{name, lectures: [ids]}] from summatives.json ([] when the file is missing)."""
+    if not GROUPS_FILE.is_file():
+        return []
+    return json.loads(GROUPS_FILE.read_text(encoding="utf-8"))
+
+
+def group_of(lec: str, groups: list[dict]) -> str:
+    """Exam group of a lecture id; unlisted (or no lecture) -> the last group."""
+    if not groups:
+        return ""
+    for g in groups:
+        if lec in g["lectures"]:
+            return g["name"]
+    return groups[-1]["name"]
 
 
 # ---------------------------------------------------------------- rendering
@@ -157,7 +177,9 @@ def build() -> None:
     DIST.mkdir(exist_ok=True)
     (DIST / "anki").mkdir(exist_ok=True)
 
+    groups = load_groups()
     lectures = build_lectures()
+    lec_all = {L["id"] for L in lectures}
     matchers = {L["id"]: SlideMatcher(L["text"]) for L in lectures}
     notes = build_viewer("notes", NOTES, NOTES_INDEX)
     note_matchers = {N["id"]: SlideMatcher(N["text"], bm25=True) for N in notes}
@@ -179,6 +201,7 @@ def build() -> None:
                 "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
                 "deck": deck.split("/")[-1],
                 "section": section_of(deck),
+                "group": group_of(lec or deck_lecture(deck, lec_all), groups),
                 "front": to_html(mcq["stem"] if mcq else c["front"]),
                 **extra,
                 "back": to_html(c["back"]),
@@ -192,7 +215,8 @@ def build() -> None:
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
         "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
         "/*__NOTES__*/{}", json.dumps({N["id"]: {k: N[k] for k in ("code", "slides", "w", "h", "spread", "pdfPages")
-                                                  if k in N} for N in notes}))
+                                                  if k in N} for N in notes})).replace(
+        "/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")
@@ -327,6 +351,9 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
     items = load_index(index)
     if not items or not LECTURE_TEMPLATE.is_file():
         return []
+    groups = load_groups()
+    for L in items:
+        L["group"] = group_of(L["id"], groups)
     for L in items:
         out = DIST / cfg["dir"] / L["id"]
         out.mkdir(parents=True, exist_ok=True)
@@ -340,6 +367,7 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
                 shutil.copy2(p, dst)
     page = (LECTURE_TEMPLATE.read_text(encoding="utf-8")
             .replace("/*__LECTURES__*/[]", json.dumps(items, ensure_ascii=False))
+            .replace("/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False))
             .replace("/*__TITLE__*/", cfg["title"].split(" ", 1)[1]))
     page = _swap_config(page, cfg)
     (DIST / f"{name}.html").write_text(page, encoding="utf-8")

@@ -19,6 +19,13 @@ class FlashcardTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_group_of_lecture(self):
+        groups = [{"name": "Summative 1", "lectures": ["l1"]}, {"name": "Summative 2", "lectures": ["l16"]}]
+        self.assertEqual(fc.group_of("l1", groups), "Summative 1")
+        self.assertEqual(fc.group_of("l16", groups), "Summative 2")
+        self.assertEqual(fc.group_of("l99", groups), "Summative 2")  # unlisted -> newest exam
+        self.assertEqual(fc.group_of("l1", []), "")
+
     def test_markup_is_escaped_then_formatted(self):
         self.assertEqual(fc.to_html("<b> **x**\ny"), "&lt;b&gt; <b>x</b><br>y")
 

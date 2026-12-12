@@ -1,6 +1,8 @@
 # 🧠 Med Flashcards
 
-Flashcards for medical school lectures:
+Flashcards for medical school lectures.
+
+**Summative 1**
 
 - **L1 Endocrine System** (overview: hormones, receptors, regulation, glands & disorders)
 - **L2 Development & Anatomy of Pituitary and Pineal Glands** (parts, cell types & hormones, blood supply, embryology, congenital anomalies, pineal)
@@ -13,6 +15,16 @@ Flashcards for medical school lectures:
 - **L8 Calcium Disorders** (calcium homeostasis, PTH & vitamin D; hypocalcemia: causes, approach, treatment; hypercalcemia: PHPT, FHH, malignancy, vitamin D/granulomas, milk-alkali, treatment)
 - **L9 Clinical Correlation of Thyroid Diseases** (TFTs & TBG, scan/RAIU, autoantibodies; thyrotoxicosis: Graves, toxic nodules, thyroiditis, treatment; hypothyroidism: Hashimoto, central, levothyroxine; thyroid nodules & cancer; non-thyroidal illness)
 - **L10 Pharmacological Treatment of Thyroid Disease** (levothyroxine/liothyronine & interactions, β-blockers, thioamides MMI/PTU, iodides, radioactive iodine-131)
+
+**Summative 2**
+
+- **L16 Clinical Correlation in Dyslipidemia** (lipoproteins & apolipoproteins, LDL-C/non-HDL-C/ApoB, Lp(a), Fredrickson & standing tube, exogenous/endogenous/HDL pathways, PCSK9, FH & diagnostic criteria, secondary causes & drugs, screening, LDL-C goals, statins → ezetimibe → bempedoic acid → PCSK9i, hypertriglyceridemia & fibrates) — 18 memorization, 30 clinical, 30 MCQ + the 10-question lecture quiz (`decks/mcq/l16_dyslipidemia_lecture_quiz.csv`)
+
+## 🗂️ Summative 1 / Summative 2
+
+The flashcard, Lectures and Notes pages have a **Summative 1 | Summative 2** switch at the top; each shows only that exam's lectures and cards.
+Which lecture belongs to which exam is set in **`summatives.json`**. A lecture that isn't listed there goes into the last group,
+so a new lecture shows up under the newest Summative automatically; to start Summative 3, add a new entry at the end.
 
 Each lecture has up to three sections:
 
@@ -78,6 +90,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L6 Histology & Pathology (disease tables) | 10 pages |
 | L7 Protein-Energy Malnutrition & Vitamin/Mineral | 25 pages |
 | L8 Calcium Disorders | 37 pages |
+| L16 Clinical Correlation in Dyslipidemia | 22 pages |
 | L10 Pharmacological Treatment of Thyroid Disease | 1 page (drug summary table) |
 
 Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + page text for search). To add a lecture's notes:

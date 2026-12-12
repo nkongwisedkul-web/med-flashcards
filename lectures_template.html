@@ -22,6 +22,12 @@
   #q { flex:1 1 220px; min-width:0; }
   #goto { width:84px; }
   @media (max-width:600px) { #q { flex-basis:100%; } #goto, #view { flex:1; } }
+  nav.groups { display:flex; gap:0; max-width:1000px; margin:12px auto 0; padding:0 16px; }
+  nav.groups .seg { display:inline-flex; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--card); }
+  nav.groups button { border:0; border-radius:0; padding:8px 18px; font-weight:700; background:transparent; }
+  nav.groups button + button { border-left:1px solid var(--line); }
+  nav.groups button.on { background:var(--ink); color:var(--bg); }
+  nav.groups button .n { font-weight:400; font-size:12px; opacity:.75; margin-left:6px; }
   nav.lecs { display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px; max-width:1032px; margin:0 auto; scrollbar-width:thin; }
   nav.lecs button { flex:0 0 auto; border-radius:12px; text-align:left; padding:8px 12px; max-width:240px; }
   nav.lecs button .c { font-weight:800; color:var(--accent); }
@@ -75,6 +81,7 @@
     <button id="view" title="สลับมุมมอง">▦ Grid</button>
   </div>
 </header>
+<nav class="groups" id="groups" hidden></nav>
 <nav class="lecs" id="lecs"></nav>
 <div id="results"></div>
 <main>
@@ -88,6 +95,7 @@
 </div>
 <script>
 const LECTURES = /*__LECTURES__*/[];
+const GROUPS = /*__GROUPS__*/[].filter(g => LECTURES.some(L => L.group === g));   // "Summative 1", "Summative 2", …
 // one page design for both lecture slides and summary notes
 const CFG = /*__CONFIG__*/{ kind: "lec", dir: "lectures", file: "slide", unit: "Slide", unitTh: "สไลด์",
   title: "📖 Lectures", other: ["notes.html", "📝 Notes"], search: "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT" };
@@ -106,8 +114,20 @@ const src = (L, n) => `${CFG.dir}/${L.id}/${CFG.file}_${pad(n)}.jpg`;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 let cur = LECTURES[0], grid = store.get(CFG.kind + "-grid", false), vn = 1;
 
+let group = "";
+function drawGroups() {
+  $("groups").hidden = GROUPS.length < 2;
+  $("groups").innerHTML = `<div class="seg">` + GROUPS.map(g => `<button data-g="${esc(g)}" class="${g === group ? "on" : ""}">${esc(g)}<span class="n">${LECTURES.filter(L => L.group === g).length}</span></button>`).join("") + `</div>`;
+  $("groups").querySelectorAll("button").forEach(b => b.onclick = () => {
+    if (b.dataset.g === group) return;
+    const pos = store.get(CFG.kind + "-pos", {}), last = store.get(CFG.kind + "-last-" + b.dataset.g, "");
+    const L = LECTURES.find(x => x.id === last && x.group === b.dataset.g) || LECTURES.find(x => x.group === b.dataset.g);
+    open(L.id, pos[L.id] > 1 ? pos[L.id] : 0);
+  });
+}
 function drawNav() {
-  $("lecs").innerHTML = LECTURES.map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
+  if (cur.group !== group) { group = cur.group || ""; drawGroups(); }
+  $("lecs").innerHTML = LECTURES.filter(L => !group || L.group === group).map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
     <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.pdfPages || L.slides} ${CFG.unit.toLowerCase()}s</span><span class="t">${esc(L.title)}</span></button>`).join("");
   $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
   const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
@@ -115,6 +135,7 @@ function drawNav() {
 function open(id, slide) {
   cur = LECTURES.find(L => L.id === id) || LECTURES[0];
   store.set(CFG.kind + "-last", cur.id);
+  if (cur.group) store.set(CFG.kind + "-last-" + cur.group, cur.id);
   drawNav();
   $("title").textContent = `${cur.code} ${cur.title}`;
   $("sub").textContent = `${cur.by} · ${cur.pdfPages || cur.slides} ${CFG.unit.toLowerCase()}s${cur.spread ? " (2 หน้าต่อภาพ)" : ""} · แตะ${CFG.unitTh}เพื่อดูเต็มจอ`;

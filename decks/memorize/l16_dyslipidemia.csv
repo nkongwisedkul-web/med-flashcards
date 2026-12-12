@@ -1,0 +1,39 @@
+"front","back","tags","image"
+"Apo B-48 vs Apo B-100","**Apo B-48** → chylomicron (intestine)
+**Apo B-100** → VLDL, IDL, LDL, Lp(a) (liver)
+LDL binds the **LDL receptor via Apo B-100**","lipoproteins high-yield","lectures/l16/slide_007.jpg"
+"Apo C-II / Apo E / Apo A-I — job of each","**Apo C-II** → activates **lipoprotein lipase** (TG → FFA)
+**Apo E** → remnant / IDL uptake by liver
+**Apo A-I** → HDL; activates **LCAT**","lipoproteins high-yield","lectures/l16/slide_007.jpg"
+"LDL-C vs non-HDL-C vs ApoB","**LDL-C** = cholesterol in LDL only
+**Non-HDL-C** = TC − HDL-C (all atherogenic particles)
+**ApoB** = **number** of atherogenic particles (1 ApoB = 1 particle)","lipoproteins high-yield","lectures/l16/slide_010.jpg"
+"Lp(a) — what is it?","**LDL-like particle + apo(a)**, made in liver, genetically determined
+Per particle **more atherogenic than LDL**
+Raised + clinical ASCVD, not at goal on max statin → **add PCSK9 mAb**","lipoproteins","lectures/l16/slide_012.jpg"
+"Standing tube test (4 °C overnight)","**Creamy top layer** → chylomicrons (type I, V)
+**Cloudy plasma** → ↑VLDL (IIb, IV)
+**Clear plasma** → ↑LDL or HDL (IIa)","classification high-yield","lectures/l16/slide_014.jpg"
+"Palmar crease xanthoma (xanthoma striata palmaris)","**Pathognomonic** → **familial dysbetalipoproteinemia** (Fredrickson type III, ↑IDL/remnants, Apo E2/E2)","classification high-yield","lectures/l16/slide_016.jpg"
+"Rate-limiting step of cholesterol synthesis","**HMG-CoA reductase** (HMG-CoA → mevalonate) → blocked by **statins**","metabolism high-yield","lectures/l16/slide_022.jpg"
+"PCSK9 — what does it do?","Binds the **LDL receptor** → receptor goes to the **lysosome** instead of recycling → **↓LDLR** → **↑LDL-C**
+Gain of function → FH; loss of function → low LDL","metabolism high-yield","lectures/l16/slide_025.jpg"
+"HDL pathway — key players","**ABCA1/ABCG1** (cholesterol efflux from macrophage) → **LCAT** (esterify) → **SR-B1** (liver uptake) / **CETP** (CE → ApoB particles)
+= **reverse cholesterol transport**","metabolism","lectures/l16/slide_027.jpg"
+"Skin signs: ↑LDL vs ↑TG","**↑LDL**: **tendon xanthoma** (Achilles, hand extensors), tuberous xanthoma, xanthelasma, **corneal arcus before 45 y**
+**↑TG**: **eruptive xanthoma**, **lipemia retinalis**","genetic-fh high-yield","lectures/l16/slide_030.jpg"
+"Familial hypercholesterolemia — genes & inheritance","**Autosomal codominant**
+HeFH: one variant in **LDLR (most common)**, APOB or PCSK9
+HoFH: biallelic, usually LDLR","genetic-fh high-yield","lectures/l16/slide_035.jpg"
+"When to suspect monogenic dyslipidemia","**Severe** lipids · **young** age · **specific signs** (xanthoma) · **family history** of dyslipidemia / early ASCVD · **no secondary cause**","genetic-fh","lectures/l16/slide_032.jpg"
+"Secondary causes of isolated ↑LDL","**Hypothyroidism, nephrotic syndrome, anorexia, OSA** (+ high saturated/trans fat)
+vs DM, insulin resistance, CKD, Cushing, HIV → **↑TG, ↓HDL**","secondary high-yield","lectures/l16/slide_048.jpg"
+"Drugs that raise TG","**Oral estrogen**, tamoxifen, raloxifene, retinoids, glucocorticoids, cyclosporin/tacrolimus/sirolimus, **β-blockers**, thiazides, atypical antipsychotics, **bile acid sequestrants**, L-asparaginase","secondary","lectures/l16/slide_049.jpg"
+"Friedewald formula — and when not to use it","**LDL-C = TC − HDL-C − TG/5**
+Use **direct LDL-C** when **TG ≥ 400** or LDL-C < 50 mg/dL","diagnosis high-yield","lectures/l16/slide_057.jpg"
+"High-intensity statins","**Atorvastatin 40–80 mg** or **Rosuvastatin 20 mg** (↓LDL > 50%)
+Moderate: atorva 10–20, rosuva 5–10, simva 20–40, pitava 2–4…","management high-yield","lectures/l16/slide_078.jpg"
+"LDL-lowering add-on order after max statin","Statin (max tolerated) → **+ ezetimibe** → **+ bempedoic acid** → **+ PCSK9 inhibitor** → others (bile acid sequestrant, niacin, LDL-apheresis)","management high-yield","lectures/l16/slide_090.jpg"
+"Mechanism: ezetimibe / bempedoic acid / fibrate","**Ezetimibe** → blocks **NPC1L1** (gut cholesterol absorption)
+**Bempedoic acid** → inhibits **ATP-citrate lyase**; prodrug activated only in liver → no myotoxicity
+**Fibrate** → **PPAR-α agonist** → ↑LPL → ↓TG, ↑HDL","management high-yield","lectures/l16/slide_103.jpg"
