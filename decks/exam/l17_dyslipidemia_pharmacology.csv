@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"Which drug inhibits ATP-citrate lyase?
+A. Atorvastatin
+B. Lomitapide
+C. Bempedoic acid
+D. Ezetimibe
+E. Gemfibrozil","**C. Bempedoic acid**
+Bempedoic acid is a prodrug activated in the liver; ACL is upstream of HMG-CoA reductase.","exam drug acl","lectures/l17/slide_025.jpg"
+"Which drug is an MTP inhibitor used for homozygous familial hypercholesterolemia?
+A. Lomitapide
+B. Niacin
+C. Fenofibrate
+D. Evolocumab
+E. Colesevelam","**A. Lomitapide**
+Lomitapide blocks VLDL and chylomicron assembly.","exam drug mtp","lectures/l17/slide_024.jpg"
+"Which drug is a monoclonal antibody against PCSK9?
+A. Bempedoic acid
+B. Colestipol
+C. Lomitapide
+D. Alirocumab
+E. Ezetimibe","**D. Alirocumab**
+Alirocumab and evolocumab are anti-PCSK9 antibodies given by injection.","exam drug pcsk9","lectures/l17/slide_020.jpg"
+"Which of the following is NOT a bile acid sequestrant?
+A. Ezetimibe
+B. Cholestyramine
+C. Colestipol
+D. Colesevelam
+E. None of these — all are resins","**A. Ezetimibe**
+Ezetimibe blocks NPC1L1; the other three are bile acid-binding resins.","exam drug bile-acid-sequestrants","lectures/l17/slide_016.jpg"
+"Which drug class acts as a PPAR-α agonist?
+A. Statins
+B. Omega-3 fatty acids
+C. Bile acid sequestrants
+D. Niacin
+E. Fibrates","**E. Fibrates**
+Fibrates (gemfibrozil, clofibrate, bezafibrate, fenofibrate) activate PPAR-α.","exam drug fibrates","lectures/l17/slide_018.jpg"
+"Which fibrate is uricosuric?
+A. None of the fibrates
+B. Bezafibrate
+C. Fenofibrate
+D. Gemfibrozil
+E. Clofibrate","**C. Fenofibrate**
+Fenofibrate lowers uric acid, helpful in gout.","exam drug fibrates","lectures/l17/slide_018.jpg"
+"Which is NOT an adverse effect of niacin?
+A. Gallstones
+B. Gastric irritation
+C. Hepatotoxicity
+D. Flushing
+E. Hyperglycemia","**A. Gallstones**
+Gallstones are a fibrate adverse effect.","exam drug niacin","lectures/l17/slide_028.jpg"
+"Which drug is used for phytosterolemia?
+A. Gemfibrozil
+B. Niacin
+C. Evolocumab
+D. Ezetimibe
+E. Lomitapide","**D. Ezetimibe**
+Ezetimibe blocks absorption of plant sterols as well as cholesterol.","exam drug ezetimibe","lectures/l17/slide_017.jpg"
+"Bile acid-binding resins can be used for all of the following EXCEPT:
+A. Pruritus from partial biliary obstruction
+B. Hypertriglyceridemia
+C. Bile acid diarrhoea
+D. Digitalis toxicity
+E. Elevated LDL","**B. Hypertriglyceridemia**
+Resins do not lower TG (they can raise it).","exam drug bile-acid-sequestrants","lectures/l17/slide_017.jpg"
+"Which drug's absorption is reduced by cholestyramine?
+A. Inhaled salbutamol
+B. Evolocumab
+C. IV heparin
+D. Alirocumab
+E. Thyroxine","**E. Thyroxine**
+Resins bind oral drugs such as thyroxine, digitalis, thiazides, warfarin, tetracycline, pravastatin and fluvastatin.","exam drug bile-acid-sequestrants","lectures/l17/slide_016.jpg"
+"Which combination carries the highest risk of rhabdomyolysis?
+A. Statin + ezetimibe
+B. Statin + omega-3
+C. Statin + gemfibrozil
+D. Ezetimibe + bempedoic acid
+E. Statin + colesevelam","**C. Statin + gemfibrozil**
+Gemfibrozil with a statin markedly increases myopathy risk.","exam drug statins","lectures/l17/slide_014.jpg"
+"Why does bempedoic acid cause little myopathy?
+A. It is activated by an enzyme present in liver but not skeletal muscle
+B. It is given by injection
+C. It blocks PCSK9
+D. It acts only in the intestine
+E. It is not absorbed","**A. It is activated by an enzyme present in liver but not skeletal muscle**
+ACSVL1 activates the prodrug in liver only.","exam drug acl","lectures/l17/slide_026.jpg"
+"Which is the main adverse effect of omega-3-acid ethyl esters?
+A. Injection-site reaction
+B. Constipation from resin effect
+C. Hyperuricemia
+D. GI distress such as fishy taste and burping
+E. Rhabdomyolysis","**D. GI distress such as fishy taste and burping**
+Omega-3 ADR: nausea, fishy taste, burping, indigestion.","exam drug omega-3","lectures/l17/slide_021.jpg"
+"Which drug class is first-line for lowering LDL-C?
+A. Niacin
+B. Statins
+C. Fibrates
+D. MTP inhibitors
+E. Omega-3 fatty acids","**B. Statins**
+Statins lower LDL most effectively among oral drugs and reduce CV events.","exam drug statins","lectures/l17/slide_013.jpg"
+"Which drug lowers lipoprotein production rather than increasing LDL-receptor activity?
+A. Colestipol
+B. Bempedoic acid
+C. Evolocumab
+D. Atorvastatin
+E. Lomitapide","**E. Lomitapide**
+MTP inhibition stops apo B lipoprotein assembly; the others all raise LDL receptors.","exam drug mtp","lectures/l17/slide_029.jpg"
