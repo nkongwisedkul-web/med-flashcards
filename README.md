@@ -19,7 +19,7 @@ Flashcards for medical school lectures.
 **Summative 2**
 
 - **L16 Clinical Correlation in Dyslipidemia** (lipoproteins & apolipoproteins, LDL-C/non-HDL-C/ApoB, Lp(a), Fredrickson & standing tube, exogenous/endogenous/HDL pathways, PCSK9, FH & diagnostic criteria, secondary causes & drugs, screening, LDL-C goals, statins → ezetimibe → bempedoic acid → PCSK9i, hypertriglyceridemia & fibrates) — 18 memorization, 30 clinical, 30 MCQ + the 10-question lecture quiz (`decks/mcq/l16_dyslipidemia_lecture_quiz.csv`)
-- **L17 Pharmacological Treatment of Dyslipidemia** (statins, bile acid sequestrants, ezetimibe, fibrates, niacin, PCSK9 inhibitors, omega-3, MTP inhibitor lomitapide, ACL inhibitor bempedoic acid) — lecture slides + 1-page drug summary table in Notes
+- **L17 Pharmacological Treatment of Dyslipidemia** (statins, bile acid sequestrants, ezetimibe, fibrates, niacin, PCSK9 inhibitors, omega-3, MTP inhibitor lomitapide, ACL inhibitor bempedoic acid) — 10 memorization, 25 clinical, 30 MCQ + 1-page drug summary table in Notes
 
 ## 🗂️ Summative 1 / Summative 2
 

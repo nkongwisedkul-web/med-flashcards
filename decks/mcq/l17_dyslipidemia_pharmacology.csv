@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"Statins lower plasma LDL mainly by:
+A. Upregulating hepatic LDL receptors after inhibiting HMG-CoA reductase
+B. Activating PPAR-α
+C. Inhibiting NPC1L1
+D. Binding bile acids in the gut
+E. Inhibiting MTP","**A. Upregulating hepatic LDL receptors after inhibiting HMG-CoA reductase**
+Statins block the rate-limiting enzyme of cholesterol synthesis; lower intracellular cholesterol increases LDL-receptor expression and LDL clearance.","statins","lectures/l17/slide_013.jpg"
+"A 62-year-old man on atorvastatin has muscle weakness, brown urine and very high CK. Which drug added recently most likely caused this?
+A. Ezetimibe
+B. Gemfibrozil
+C. Alirocumab
+D. Omega-3 ethyl esters
+E. Colesevelam","**B. Gemfibrozil**
+Gemfibrozil + statin markedly raises the risk of myopathy/rhabdomyolysis.","statins fibrates","lectures/l17/slide_014.jpg"
+"Which pair is the main adverse-effect profile of statins?
+A. Gallstones and gout
+B. Constipation and vitamin malabsorption
+C. Myopathy and hepatotoxicity
+D. Flushing and hyperglycemia
+E. Injection-site reaction and URI","**C. Myopathy and hepatotoxicity**
+Statins: myopathy (myalgia → myositis → rhabdomyolysis) and hepatotoxicity.","statins","lectures/l17/slide_014.jpg"
+"Statin-associated muscle symptoms with raised CK but without marked CK rise or renal injury are best called:
+A. Myasthenia
+B. Myalgia
+C. Rhabdomyolysis
+D. Myositis
+E. Polymyalgia","**D. Myositis**
+Myalgia = symptoms, no CK rise; myositis = symptoms + ↑ CK; rhabdomyolysis = marked CK rise with creatinine rise / myoglobinuria.","statins","lectures/l17/slide_014.jpg"
+"A patient taking cholestyramine has a falling INR on warfarin. The best explanation is:
+A. ↑ renal excretion of warfarin
+B. Induction of CYP450
+C. Displacement of warfarin from albumin
+D. ↑ vitamin K absorption
+E. Binding of warfarin in the gut, reducing its absorption","**E. Binding of warfarin in the gut, reducing its absorption**
+Bile acid resins bind many drugs in the gut (warfarin, digitalis, thiazides, thyroxine, tetracycline, pravastatin, fluvastatin) — space the doses.","bile-acid-sequestrants","lectures/l17/slide_016.jpg"
+"Which lipid-lowering drug is also used for pruritus from partial biliary obstruction?
+A. Cholestyramine
+B. Niacin
+C. Fenofibrate
+D. Lomitapide
+E. Ezetimibe","**A. Cholestyramine**
+Bile acid-binding resins remove bile acids that cause itching; also used in bile acid diarrhoea and digitalis toxicity.","bile-acid-sequestrants","lectures/l17/slide_017.jpg"
+"Most common adverse effect of bile acid sequestrants:
+A. Flushing
+B. Constipation
+C. Gallstones
+D. Hyperuricemia
+E. Hepatotoxicity","**B. Constipation**
+Resins are not absorbed: constipation and bloating, plus reduced absorption of fat-soluble vitamins and drugs.","bile-acid-sequestrants","lectures/l17/slide_016.jpg"
+"Ezetimibe acts on which target?
+A. Lipoprotein lipase
+B. HMG-CoA reductase
+C. NPC1L1 at the intestinal brush border
+D. ATP-citrate lyase
+E. PCSK9","**C. NPC1L1 at the intestinal brush border**
+Ezetimibe blocks the sterol transporter NPC1L1 → ↓ absorption of dietary and biliary cholesterol.","ezetimibe","lectures/l17/slide_017.jpg"
+"A patient on high-intensity statin still has LDL-C above target. The usual first oral add-on is:
+A. Lomitapide
+B. Fenofibrate
+C. Niacin
+D. Ezetimibe
+E. Omega-3 ethyl esters","**D. Ezetimibe**
+Ezetimibe is added when the statin response is inadequate (or used when statins are contraindicated).","ezetimibe","lectures/l17/slide_017.jpg"
+"Ezetimibe is also used for which rare condition?
+A. Dysbetalipoproteinemia
+B. Abetalipoproteinemia
+C. LPL deficiency
+D. Tangier disease
+E. Phytosterolemia","**E. Phytosterolemia**
+By blocking sterol absorption, ezetimibe lowers plant sterols in phytosterolemia.","ezetimibe","lectures/l17/slide_017.jpg"
+"Fibrates act by:
+A. Activating PPAR-α
+B. Binding bile acids
+C. Inhibiting HMG-CoA reductase
+D. Blocking PCSK9
+E. Inhibiting MTP","**A. Activating PPAR-α**
+PPAR-α activation → ↑ LPL, ↑ apo A-I/A-II, ↓ apo C-III → ↓ VLDL/TG, ↑ HDL.","fibrates","lectures/l17/slide_018.jpg"
+"A 50-year-old man has very high TG, low HDL and normal LDL-C. Best drug class?
+A. Ezetimibe
+B. Fibrate
+C. Bile acid sequestrant
+D. PCSK9 inhibitor
+E. Bempedoic acid","**B. Fibrate**
+Fibrates have the largest TG-lowering effect and raise HDL. Resins can raise TG.","fibrates","lectures/l17/slide_018.jpg"
+"A patient has mixed dyslipidemia and gout. Which drug may help both?
+A. Bempedoic acid
+B. Lomitapide
+C. Fenofibrate
+D. Niacin
+E. Cholestyramine","**C. Fenofibrate**
+Fenofibrate is uricosuric. Niacin and bempedoic acid raise uric acid.","fibrates","lectures/l17/slide_018.jpg"
+"Which adverse effect is characteristic of fibrates?
+A. Fishy taste
+B. Altered taste and smell
+C. Flushing
+D. Gallstones
+E. Injection-site reaction","**D. Gallstones**
+Fibrates increase cholesterol excretion into bile → gallstones; also myopathy.","fibrates","lectures/l17/slide_028.jpg"
+"A patient develops flushing and itching about 30 minutes after each dose of a lipid drug. Which drug?
+A. Gemfibrozil
+B. Ezetimibe
+C. Atorvastatin
+D. Evolocumab
+E. Niacin","**E. Niacin**
+Niacin causes cutaneous vasodilation (flushing); also gastric irritation and ↓ glucose tolerance.","niacin","lectures/l17/slide_019.jpg"
+"Niacin should be used cautiously in a diabetic patient mainly because it:
+A. Worsens glucose tolerance
+B. Causes pancreatitis
+C. Causes hypoglycemia
+D. Blocks insulin secretion completely
+E. Causes ketoacidosis","**A. Worsens glucose tolerance**
+Niacin can raise blood glucose (↓ glucose tolerance / hyperglycemia).","niacin","lectures/l17/slide_028.jpg"
+"Which drug has the greatest HDL-raising effect and also lowers Lp(a)?
+A. Ezetimibe
+B. Niacin
+C. Omega-3 fatty acids
+D. Bile acid sequestrant
+E. Statin","**B. Niacin**
+Niacin ↓ apo A-I catabolism (↑ HDL) and ↓ VLDL secretion (↓ LDL, TG, Lp(a)).","niacin","lectures/l17/slide_019.jpg"
+"Niacin reduces VLDL production mainly by:
+A. Binding apo B-100
+B. Blocking NPC1L1
+C. Inhibiting adipose-tissue lipolysis, so less FFA reaches the liver
+D. Inhibiting hepatic HMG-CoA reductase
+E. Activating LPL","**C. Inhibiting adipose-tissue lipolysis, so less FFA reaches the liver**
+Less FFA delivery → less hepatic TG synthesis → less VLDL secretion.","niacin","lectures/l17/slide_019.jpg"
+"Evolocumab lowers LDL-C by:
+A. Increasing bile acid excretion
+B. Inhibiting cholesterol synthesis
+C. Activating PPAR-α
+D. Binding PCSK9 so LDL receptors are not degraded
+E. Inhibiting ATP-citrate lyase","**D. Binding PCSK9 so LDL receptors are not degraded**
+Anti-PCSK9 antibody prevents PCSK9 from binding the LDL receptor → receptor recycles to the surface.","pcsk9","lectures/l17/slide_020.jpg"
+"Most common adverse effect of alirocumab:
+A. Gallstones
+B. Flushing
+C. Rhabdomyolysis
+D. Gout
+E. Injection-site reaction","**E. Injection-site reaction**
+PCSK9 mAbs are injected subcutaneously; injection-site reactions, flu-like illness, nasopharyngitis and URI are most common.","pcsk9","lectures/l17/slide_020.jpg"
+"Why does adding a PCSK9 inhibitor to a statin lower LDL more than either alone?
+A. Statins ↑ LDL-receptor synthesis and PCSK9 inhibitors stop their degradation
+B. Both inhibit HMG-CoA reductase
+C. Both activate LPL
+D. PCSK9 inhibitors block cholesterol absorption
+E. Statins inhibit PCSK9 directly","**A. Statins ↑ LDL-receptor synthesis and PCSK9 inhibitors stop their degradation**
+More receptors made + fewer destroyed → more receptors on the hepatocyte surface.","pcsk9 statins","lectures/l17/slide_020.jpg"
+"Omega-3-acid ethyl esters mainly lower:
+A. LDL
+B. TG
+C. HDL
+D. Apo A-I
+E. Lp(a)","**B. TG**
+They reduce FFA delivery to the liver and TG-synthesizing enzymes → ↓ hepatic TG synthesis.","omega-3","lectures/l17/slide_021.jpg"
+"A patient on fish-oil capsules complains most likely of:
+A. Facial flushing
+B. Muscle cramps
+C. Fishy taste and burping
+D. Constipation
+E. Gout","**C. Fishy taste and burping**
+Omega-3: GI distress — nausea, fishy taste, burping, indigestion.","omega-3","lectures/l17/slide_021.jpg"
+"Lomitapide lowers LDL by inhibiting:
+A. NPC1L1
+B. ATP-citrate lyase
+C. Lipoprotein lipase
+D. Microsomal triglyceride transfer protein
+E. PCSK9","**D. Microsomal triglyceride transfer protein**
+MTP loads lipid onto apo B-100 (liver) and apo B-48 (intestine); blocking it ↓ VLDL and chylomicron secretion.","mtp","lectures/l17/slide_024.jpg"
+"A 12-year-old with homozygous FH responds poorly to a statin and PCSK9 inhibitor. Which oral drug works without needing LDL receptors?
+A. Fenofibrate
+B. Colesevelam
+C. Bempedoic acid
+D. Ezetimibe
+E. Lomitapide","**E. Lomitapide**
+Lomitapide reduces lipoprotein production rather than increasing LDL-receptor clearance, so it works in HoFH.","mtp","lectures/l17/slide_024.jpg"
+"Bempedoic acid inhibits which enzyme?
+A. ATP-citrate lyase
+B. Acyl-CoA cholesterol acyltransferase
+C. HMG-CoA reductase
+D. 7α-hydroxylase
+E. Lipoprotein lipase","**A. ATP-citrate lyase**
+ACL is upstream of HMG-CoA reductase in the cholesterol synthesis pathway.","acl","lectures/l17/slide_025.jpg"
+"Why does bempedoic acid cause less muscle toxicity than statins?
+A. It is not absorbed from the gut
+B. It is a prodrug activated by ACSVL1, present in liver but not skeletal muscle
+C. It is given by injection
+D. It does not lower cholesterol synthesis
+E. It acts only in the intestine","**B. It is a prodrug activated by ACSVL1, present in liver but not skeletal muscle**
+Liver-specific activation → little effect in muscle; good for statin-intolerant patients.","acl","lectures/l17/slide_026.jpg"
+"A statin-intolerant patient starts bempedoic acid. Which adverse effect should be monitored?
+A. Gallstones
+B. Constipation
+C. Hyperuricemia and gout
+D. Flushing
+E. Hypoglycemia","**C. Hyperuricemia and gout**
+Bempedoic acid: hyperuricemia/gout, muscle spasms, hypersensitivity.","acl","lectures/l17/slide_028.jpg"
+"Which drug does NOT lower LDL mainly by increasing hepatic LDL-receptor activity?
+A. Evolocumab
+B. Colestipol
+C. Atorvastatin
+D. Lomitapide
+E. Bempedoic acid","**D. Lomitapide**
+Lomitapide ↓ production of VLDL/chylomicrons (MTP). The others all end up ↑ LDL receptors.","overview","lectures/l17/slide_029.jpg"
+"Match: a drug that acts in the intestine to block cholesterol absorption, and one that acts in the liver to block cholesterol synthesis upstream of HMG-CoA reductase.
+A. Ezetimibe; bempedoic acid
+B. Cholestyramine; niacin
+C. Ezetimibe; fenofibrate
+D. Lomitapide; statin
+E. Colesevelam; evolocumab","**A. Ezetimibe; bempedoic acid**
+Ezetimibe → NPC1L1 (intestine); bempedoic acid → ATP-citrate lyase (liver).","overview acl ezetimibe","lectures/l17/slide_027.jpg"
