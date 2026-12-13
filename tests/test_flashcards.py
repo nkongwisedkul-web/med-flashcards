@@ -69,6 +69,14 @@ class FlashcardTests(unittest.TestCase):
                                        "mcq/l3_anat", mm), ("l3", 2))
         self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": ""}, "mcq/l9_x", mm), ("", 0))
 
+    def test_lab_deck_maps_to_lab_lecture(self):
+        lecs = {"lab-sum2": None, "l12": None}
+        self.assertEqual(fc.deck_lecture("mcq/lab_sum2_endocrine_labs", lecs), "lab-sum2")
+        self.assertEqual(fc.deck_lecture("mcq/lab_sum9_x", lecs), "")
+        m = fc.SlideMatcher(["a", "b"])
+        self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": "lectures/lab-sum2/slide_002.jpg"},
+                                       "mcq/lab_sum2_x", {"lab-sum2": m}), ("lab-sum2", 2))
+
     def test_words_keep_text_between_lt_and_gt(self):
         self.assertIn("inject", fc._words("<10% free; digested → must inject; >99% bound"))
         self.assertNotIn("span", fc._words('<span class="x">TSH</span>'))

@@ -1,0 +1,241 @@
+"front","back","tags","image","slide","show"
+"A surgeon needs to know during the operation whether a nodule removed from the neck is parathyroid tissue. How should the specimen be sent?
+A. In 10% formalin for permanent section
+B. Fresh, without fixative, for frozen section
+C. In 95% alcohol for cytology
+D. Air-dried on a slide for Giemsa
+E. In glutaraldehyde for electron microscopy","**B. Fresh, without fixative, for frozen section**
+Frozen section uses **fresh** tissue (formalin ruins it). Tissue confirmation of parathyroid is a classic indication.
+*Lab slide 6*","lab6 frozen","","6",""
+"Which specimen is LEAST suitable for frozen section?
+A. Sentinel lymph node in breast cancer
+B. Skin margin in Mohs surgery
+C. Ovarian cyst: benign or malignant
+D. Lymph node from a patient with suspected tuberculosis
+E. Possible parathyroid nodule","**D. Lymph node from a patient with suspected tuberculosis**
+Infectious tissue (TB, HIV) contaminates the cryostat → biohazard. Fat and bone also cut poorly.
+*Lab slide 6*","lab6 frozen","","6",""
+"A large uterus is placed intact into a pot with formalin equal to its own volume. Which outcome is most likely?
+A. Over-fixation of the surface only
+B. Autolysis of the center
+C. Freezing artifact
+D. Loss of nuclear detail from alcohol
+E. Better antigen preservation","**B. Autolysis of the center**
+Formalin penetrates ≈1 mm/hr and needs 10–20× volume; big organs must be opened first.
+*Lab slide 4*","lab6","lectures/lab-sum2/slide_004.jpg","4",""
+"Pleural fluid smears are air-dried. Which stain will be used and what does it show best?
+A. Papanicolaou – nuclear detail
+B. Giemsa – cytoplasm and background
+C. H&E – architecture
+D. Oil Red O – lipid
+E. Congo red – amyloid","**B. Giemsa – cytoplasm and background**
+Air-dried → **Giemsa** (Romanowsky); 95% alcohol-fixed → **PAP** (nucleus).
+*Lab slide 13*","lab6 cytology","lectures/lab-sum2/slide_013.jpg","13",""
+"A pathologist wants to show fat droplets in a tumor. The tissue has already been processed into a paraffin block. What is the problem?
+A. Oil Red O needs fresh/frozen tissue; lipid was dissolved
+B. Paraffin blocks cannot be stained
+C. Fat is only seen by EM
+D. Lipid requires Congo red
+E. No problem; Oil Red O works on paraffin","**A. Oil Red O needs fresh/frozen tissue; lipid was dissolved**
+Processing alcohols/xylene dissolve lipid → request **Oil Red O on fresh tissue** upfront.
+*Lab slide 17*","lab6 stains","lectures/lab-sum2/slide_017.jpg","17",""
+"An IHC slide shows ER antibody staining the **cytoplasm** of tumor cells, while internal controls are negative. Best interpretation?
+A. Strongly ER-positive tumor
+B. ER-negative tumor
+C. Technical artifact — repeat with valid controls
+D. Membranous HER2 expression
+E. Tumor is a lymphoma","**C. Technical artifact — repeat with valid controls**
+ER is a **nuclear** marker; aberrant localization + failed controls = artifact.
+*Lab slide 27*","lab6 IHC","lectures/lab-sum2/slide_027.jpg","27",""
+"Metastatic adenocarcinoma in the liver is **CK7 negative, CK20 positive, CDX2 positive**. The primary is most likely:
+A. Lung
+B. Breast
+C. Colorectum
+D. Urothelium
+E. Prostate","**C. Colorectum**
+CK7−/CK20+ with CDX2 = **colorectal**. Lung/breast CK7+/CK20−; urothelial CK7+/CK20+; prostate CK7−/CK20− (NKX3.1).
+*Lab slide 29*","lab6 IHC","lectures/lab-sum2/slide_029.jpg","29",""
+"Which fixative is required for electron microscopy?
+A. 10% formalin
+B. 95% alcohol
+C. Glutaraldehyde
+D. OCT compound
+E. Bouin solution","**C. Glutaraldehyde**
+EM = **glutaraldehyde**; immunofluorescence = fresh tissue.
+*Lab slide 32*","lab6 ancillary","","32",""
+"A 56-year-old woman with a painless firm goiter and TSH 14 mU/L has this thyroid histology. Which complication is she at increased risk for?
+A. Anaplastic carcinoma
+B. Primary thyroid B-cell (MALT) lymphoma
+C. Medullary carcinoma
+D. Parathyroid adenoma
+E. Riedel thyroiditis","**B. Primary thyroid B-cell (MALT) lymphoma**
+Hashimoto (lymphoid follicles + Hürthle cells) ↑ risk of **thyroid MALT lymphoma**.
+*Lab slide 43*","lab7 thyroid usmle","lectures/lab-sum2/slide_043.jpg","43","front"
+"Which finding best distinguishes Graves disease from Hashimoto thyroiditis on histology?
+A. Lymphocytic infiltrate
+B. Tall columnar cells with papillary infolding and scalloped colloid
+C. Fibrosis
+D. Psammoma bodies
+E. Granulomas with giant cells","**B. Tall columnar cells with papillary infolding and scalloped colloid**
+Graves = diffuse hyperplasia (tall cells, infolding, scalloping). Lymphocytes can be seen in both.
+*Lab slide 62*","lab7 thyroid","lectures/lab-sum2/slide_062.jpg","62",""
+"A 57-year-old woman has proptosis and pretibial plaques. Which antibody causes her thyroid disease?
+A. Anti-thyroid peroxidase
+B. Anti-thyroglobulin
+C. Thyroid-stimulating immunoglobulin (TSH-receptor agonist)
+D. Anti-TSH receptor blocking antibody
+E. Anti-microsomal IgE","**C. Thyroid-stimulating immunoglobulin (TSH-receptor agonist)**
+Graves = type II hypersensitivity with a **stimulating** TSI; TSH-R on orbital/dermal fibroblasts → GAGs.
+*Lab slide 57*","lab7 thyroid usmle","lectures/lab-sum2/slide_057.jpg","57",""
+"Three weeks after an upper respiratory infection, a 35-year-old woman has a very tender thyroid, ↑ ESR and low radioiodine uptake. Expected histology?
+A. Germinal centers and Hürthle cells
+B. Multinucleated giant cells around colloid with granulomas
+C. Dense fibrosis extending into neck muscles
+D. Papillae with fibrovascular cores
+E. Amyloid stroma","**B. Multinucleated giant cells around colloid with granulomas**
+**Subacute granulomatous (de Quervain)** thyroiditis.
+*Lab slide 65*","lab7 thyroid","lectures/lab-sum2/slide_065.jpg","65",""
+"Which gross feature of a thyroid nodule should most raise concern for carcinoma rather than a goiter nodule?
+A. Glistening colloid
+B. Old hemorrhage
+C. Multiple nodules in both lobes
+D. A partially encapsulated nodule with calcification
+E. Cystic change","**D. A partially encapsulated nodule with calcification**
+Goiter: hemorrhage common, calcification less so; a capsule/calcification needs exclusion of carcinoma (the lab's case 3 note: think papillary Ca).
+*Lab slide 47*","lab7 thyroid","lectures/lab-sum2/slide_047.jpg","47",""
+"FNA of a solitary nodule shows overlapping cells with clear chromatin, nuclear grooves and intranuclear inclusions. Which is TRUE about this tumor?
+A. Spreads mainly hematogenously to bone
+B. Diagnosis requires capsular invasion
+C. Associated with BRAF V600E and childhood radiation
+D. Secretes calcitonin
+E. Usually fatal within a year","**C. Associated with BRAF V600E and childhood radiation**
+**Papillary carcinoma** — nuclear features diagnostic on FNA; lymphatic spread; excellent prognosis. Capsular invasion = follicular Ca.
+*Lab slide 73*","lab7 thyroid usmle","lectures/lab-sum2/slide_073.jpg","73","front"
+"A hemodialysis patient undergoes parathyroidectomy. Which finding is expected?
+A. Single enlarged gland with rim of normal parathyroid
+B. All four glands enlarged, no compressed normal rim
+C. Parathyroid carcinoma invading the thyroid
+D. Atrophic parathyroids
+E. Amyloid in the glands","**B. All four glands enlarged, no compressed normal rim**
+**Secondary hyperplasia** from CKD — all 4 glands, chief cell hyperplasia.
+*Lab slide 81*","lab8 parathyroid","lectures/lab-sum2/slide_081.jpg","81",""
+"A 60-year-old woman has Ca 11.6 mg/dL, phosphate 2.1 mg/dL and ↑ PTH. Sestamibi shows one hot gland. The resected gland most likely shows:
+A. Chief cells with abundant fat
+B. Chief-cell nodule with a rim of compressed normal parathyroid
+C. Diffuse hyperplasia of all glands
+D. Granulomas
+E. Metastatic carcinoma","**B. Chief-cell nodule with a rim of compressed normal parathyroid**
+**Parathyroid adenoma** = most common cause of primary hyperparathyroidism.
+*Lab slide 86*","lab8 parathyroid","lectures/lab-sum2/slide_086.jpg","86",""
+"A 43-year-old woman with amenorrhea, galactorrhea and bitemporal hemianopia has a sellar mass. First-line treatment?
+A. Transsphenoidal surgery for all
+B. Cabergoline
+C. Octreotide
+D. Radiotherapy
+E. Levothyroxine","**B. Cabergoline**
+Prolactin-secreting PitNET → **dopamine agonist (cabergoline)** even if large.
+*Lab slide 91*","lab8 pituitary usmle","lectures/lab-sum2/slide_091.jpg","91",""
+"Which feature helps a pathologist confirm a pituitary adenoma rather than normal anterior pituitary on a small biopsy?
+A. Mixed acidophils, basophils and chromophobes
+B. Loss of the reticulin (acinar) network on special stain
+C. Psammoma bodies
+D. Wet keratin
+E. Herring bodies","**B. Loss of the reticulin (acinar) network on special stain**
+PitNET = monomorphic cells, **disrupted reticulin**; normal gland has mixed cells in reticulin-bound acini.
+*Lab slide 98*","lab8 pituitary","lectures/lab-sum2/slide_098.jpg","98",""
+"A woman with a known pituitary macroadenoma develops sudden severe headache, ophthalmoplegia and hypotension. The most urgent treatment is:
+A. IV hydrocortisone
+B. Cabergoline
+C. Levothyroxine
+D. Desmopressin
+E. Lumbar puncture","**A. IV hydrocortisone**
+**Pituitary apoplexy** → acute secondary adrenal insufficiency; steroids first, then surgical decompression.
+*Lab slide 101*","lab8 pituitary","lectures/lab-sum2/slide_101.jpg","101",""
+"A 9-year-old with short stature and visual field defects has a calcified suprasellar cyst with ‘machine-oil’ fluid. Histology will show:
+A. Monomorphic cells with salt-and-pepper chromatin
+B. Squamous nests with peripheral palisading and wet keratin
+C. Psammoma bodies and whorls
+D. Rosenthal fibers
+E. Small round blue cells with Homer-Wright rosettes","**B. Squamous nests with peripheral palisading and wet keratin**
+**Adamantinomatous craniopharyngioma** (Rathke pouch).
+*Lab slide 104*","lab8 pituitary","lectures/lab-sum2/slide_104.jpg","104",""
+"Which islet change is characteristic of type 1 diabetes?
+A. Islet amyloid
+B. Insulitis with T lymphocytes and islet atrophy
+C. Islet hyperplasia
+D. Hemosiderin in islets
+E. Giant islets","**B. Insulitis with T lymphocytes and islet atrophy**
+T1DM = **insulitis** (T cells) + atrophy; T2DM = **amyloid (amylin)**.
+*Lab slide 111*","lab9 diabetes","lectures/lab-sum2/slide_111.jpg","111",""
+"Congo red staining of islets from a patient with long-standing T2DM shows salmon-pink deposits. Under polarized light they will appear:
+A. Maltese crosses
+B. Apple-green birefringent
+C. Black
+D. Blue granules
+E. Non-refractile","**B. Apple-green birefringent**
+Amyloid (amylin) = **apple-green birefringence**.
+*Lab slide 116*","lab9 diabetes","lectures/lab-sum2/slide_116.jpg","116",""
+"A man has fasting hypoglycemia with high insulin and **low C-peptide**. Most likely cause?
+A. Insulinoma
+B. Sulfonylurea use
+C. Exogenous insulin injection
+D. Nesidioblastosis
+E. Adrenal insufficiency","**C. Exogenous insulin injection**
+Insulin given by injection has no C-peptide. Insulinoma and sulfonylureas → ↑ C-peptide.
+*Lab slide 128*","lab9 NEN usmle","","128",""
+"A pancreatic NET has 3 mitoses/10 HPF and a Ki-67 index of 25%. Its grade is:
+A. G1
+B. G2
+C. G3
+D. NEC
+E. Cannot be graded without functional status","**C. G3**
+Use the index that gives the **higher grade**: Ki-67 > 20% → **G3 NET** (well-differentiated morphology).
+*Lab slide 120*","lab9 NEN","lectures/lab-sum2/slide_120.jpg","120",""
+"Which histologic feature best separates small cell carcinoma from large cell neuroendocrine carcinoma?
+A. Necrosis
+B. High mitotic rate
+C. Prominent nucleoli and abundant cytoplasm
+D. Synaptophysin positivity
+E. Organoid pattern","**C. Prominent nucleoli and abundant cytoplasm**
+Large cell NEC: big cells, **prominent nucleoli**, rosettes. Small cell: scant cytoplasm, **no nucleoli**, molding. Both have necrosis/mitoses.
+*Lab slide 138*","lab9 NEN","lectures/lab-sum2/slide_138.jpg","138",""
+"A 70-year-old smoker has hyponatremia and a central lung mass of small cells with nuclear molding and DNA encrustation of vessel walls. The vessel finding is called:
+A. Homer-Wright rosette
+B. Azzopardi effect
+C. Zellballen
+D. Psammoma body
+E. Call-Exner body","**B. Azzopardi effect**
+**Azzopardi effect** = crushed DNA on vessels in **small cell carcinoma**.
+*Lab slide 143*","lab9 NEN","lectures/lab-sum2/slide_143.jpg","143",""
+"A teenager with meningococcal sepsis develops purpura and refractory hypotension. Autopsy will most likely show:
+A. Bilateral adrenal cortical atrophy
+B. Massive bilateral adrenal hemorrhage
+C. Adrenocortical adenoma
+D. Caseating granulomas in adrenals
+E. Pheochromocytoma","**B. Massive bilateral adrenal hemorrhage**
+**Waterhouse–Friderichsen** syndrome (primary acute adrenal insufficiency).
+*Lab slide 148*","lab10 adrenal","lectures/lab-sum2/slide_148.jpg","148",""
+"Which lab pattern fits primary (vs secondary) adrenal insufficiency?
+A. Low ACTH, normal aldosterone
+B. High ACTH, low aldosterone, hyperkalemia
+C. Low ACTH, low aldosterone
+D. High ACTH, high cortisol
+E. Normal ACTH, high renin, low potassium","**B. High ACTH, low aldosterone, hyperkalemia**
+Adrenal destroyed → ↑ ACTH (hyperpigmentation), ↓ aldosterone (hyperK, salt craving). Secondary (Sheehan, apoplexy): ↓ ACTH, aldosterone OK.
+*Lab slide 150*","lab10 adrenal usmle","","150",""
+"An adrenal tumor shows nests of polygonal cells outlined by S100-positive spindle cells. Before surgery the patient must receive:
+A. β-blocker alone
+B. α-blocker first, then β-blocker
+C. Spironolactone
+D. Mitotane
+E. Hydrocortisone only","**B. α-blocker first, then β-blocker**
+**Pheochromocytoma** (zellballen + sustentacular cells). β-blocker alone → unopposed α → hypertensive crisis.
+*Lab slide 166*","lab10 adrenal","lectures/lab-sum2/slide_166.jpg","166","front"
+"Which finding most strongly favors adrenocortical carcinoma over adenoma?
+A. Yellow cut surface
+B. Size 3 cm
+C. Lipid-rich clear cells
+D. Large variegated mass with necrosis, vascular invasion and atypical mitoses
+E. Cushing syndrome","**D. Large variegated mass with necrosis, vascular invasion and atypical mitoses**
+ACC: large, variegated, necrosis, invasion (adrenal vein/IVC), atypical mitoses (Weiss). Both may be functional.
+*Lab slide 171*","lab10 adrenal","lectures/lab-sum2/slide_171.jpg","171",""

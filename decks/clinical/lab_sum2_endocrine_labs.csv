@@ -1,0 +1,93 @@
+"front","back","tags","image","slide","show"
+"A surgeon sends a breast lumpectomy in a pot with two untagged sutures and writes only “breast mass” on the form.
+
+**What is wrong with this request, and what is the convention for sutures?**","Missing **laterality**, operation type, and what the sutures mean → pathologist can't orient margins.
+Convention: **short suture = superior, long suture = lateral**.","lab6","lectures/lab-sum2/slide_002.jpg","2",""
+"A large spleen is dropped whole into a small pot of formalin and examined 3 days later. The center is autolysed.
+
+**What 2 handling errors occurred?**","Formalin penetrates only **≈1 mm/hr** → large specimens must be **opened/sliced** before fixation; and volume should be **10–20×** the specimen.","lab6","lectures/lab-sum2/slide_004.jpg","4",""
+"During mastectomy, the surgeon sends the sentinel node for frozen section: “no tumor.” Two days later the permanent section shows a **micrometastasis**.
+
+**Why?**","**Sampling limitation** of frozen section (only a few levels cut) + freezing artifact → **false negative**; permanent sections are the gold standard.","lab6 frozen","lectures/lab-sum2/slide_011.jpg","11",""
+"A patient with suspected **TB** lymphadenitis is in the OR; the surgeon requests a frozen section.
+
+**Should the lab do it?**","**No** — infectious tissue (TB, HIV) contaminates the cryostat and creates aerosol risk. Send in formalin for permanent sections (+ AFB stain/PCR).","lab6 frozen","","6",""
+"Breast core biopsy sat on the bench for 3 hours before formalin. ER/PR come back negative; on re-biopsy they are strongly positive.
+
+**Explain.**","**Pre-analytical error**: cold ischemia > 1 h degrades labile hormone receptors → **false-negative IHC** → patient could be denied endocrine therapy.","lab6 IHC","lectures/lab-sum2/slide_026.jpg","26",""
+"An undifferentiated tumor in a lymph node is **pan-cytokeratin −, CD45 −, S100 +, SOX10 +**.
+
+**Diagnosis?**","**Melanoma** (S100, SOX10, Melan-A, HMB-45).","lab6 IHC","lectures/lab-sum2/slide_028.jpg","28",""
+"A 56-year-old woman has a diffusely enlarged, firm, painless goiter and fatigue. The resected gland looks like this.
+
+**Diagnosis and expected antibodies?**","**Hashimoto thyroiditis** — pale-tan homogeneous cut surface, no mass. **Anti-TPO / anti-thyroglobulin**; most common cause of hypothyroidism.","lab7 thyroid","lectures/lab-sum2/slide_038.jpg","38","front"
+"Thyroidectomy from a hypothyroid woman: high-power view shown.
+
+**Name the two key features.**","**Lymphoid follicle with germinal center** + **oncocytic (Hürthle) cells** (big pink granular cytoplasm) in atrophic follicles → **Hashimoto**.
+The oncocytic change is __not tumor__.","lab7 thyroid","lectures/lab-sum2/slide_043.jpg","43",""
+"A 57-year-old woman with exophthalmos and weight loss has a diffuse, symmetric, **beefy red** goiter.
+
+**Mechanism of the hyperthyroidism and the eye disease?**","**Graves disease**: TSI (Ab) stimulates the **TSH receptor** → ↑T3/T4 + growth. Orbit fibroblasts also express TSH-R → **glycosaminoglycans** + lymphocytes → exophthalmos.","lab7 thyroid","lectures/lab-sum2/slide_057.jpg","57","front"
+"Total thyroidectomy in a man with known Graves disease. Histology is shown.
+
+**What are the 3 features?**","① **Papillary infolding** (diffuse hyperplasia, no fibrovascular core) ② **tall columnar** cells ③ **scalloped colloid**.","lab7 thyroid","lectures/lab-sum2/slide_062.jpg","62",""
+"A 35-year-old woman recovered from a bad cold 3 weeks ago; now her anterior neck is **painful and tender**. Biopsy shown.
+
+**Diagnosis, lab pattern and treatment?**","**Subacute granulomatous (de Quervain) thyroiditis**: giant cells + granulomas.
+**↑ ESR, ↓ RAI uptake**, transient hyperthyroid → hypo → recovery. Tx NSAIDs/steroids, β-blocker.","lab7 thyroid","lectures/lab-sum2/slide_065.jpg","65",""
+"A 57-year-old woman has an asymmetric multinodular neck mass, euthyroid. Cut surface shown.
+
+**Diagnosis and the secondary changes you expect?**","**Thyroid follicular nodular disease (multinodular goiter)**: colloid nodules, glistening; **hemorrhage, fibrosis, cystic change**, ± calcification.","lab7 thyroid","lectures/lab-sum2/slide_046.jpg","46","front"
+"A 45-year-old woman has a solitary thyroid nodule. The resection shows this at high power.
+
+**Diagnosis and how it spreads?**","**Papillary thyroid carcinoma** — overlapping clear (Orphan Annie) nuclei, grooves, pseudoinclusions.
+Spreads via **lymphatics** → cervical LN; excellent prognosis.","lab7 thyroid","lectures/lab-sum2/slide_073.jpg","73","front"
+"A 72-year-old on hemodialysis has bone pain; at parathyroidectomy **all four glands** are enlarged.
+
+**Diagnosis and mechanism?**","**Secondary parathyroid hyperplasia** (chief cell, no normal rim): CKD → ↓ calcitriol, ↑ phosphate → ↓ Ca → chronic ↑ PTH.","lab8 parathyroid","lectures/lab-sum2/slide_078.jpg","78",""
+"A 60-year-old woman has kidney stones, Ca 11.8 mg/dL and ↑ PTH. One enlarged gland is removed (shown); the others are small.
+
+**Diagnosis? Why are the others small?**","**Parathyroid adenoma** (primary HPT). High Ca → **negative feedback** suppresses the normal glands.","lab8 parathyroid","lectures/lab-sum2/slide_083.jpg","83","front"
+"A parathyroid nodule shows sheets of chief cells with almost no fat and, at one edge, a rim of fat-containing parathyroid tissue.
+
+**What does the rim tell you?**","It is **compressed normal parathyroid** → favors **adenoma** over hyperplasia (hyperplasia lacks a normal rim).","lab8 parathyroid","lectures/lab-sum2/slide_086.jpg","86",""
+"A 43-year-old woman has headaches and **bitemporal hemianopia**. Gross/histology show a soft sellar mass of uniform round cells in sheets with stippled chromatin.
+
+**Diagnosis and which special stain helps?**","**PitNET (pituitary adenoma)** compressing the optic chiasm. **Reticulin** stain: loss of the normal acinar reticulin network.","lab8 pituitary","lectures/lab-sum2/slide_097.jpg","97",""
+"A 50-year-old woman with an undiagnosed pituitary mass has a sudden **thunderclap headache**, diplopia and hypotension.
+
+**Diagnosis and first drug?**","**Pituitary apoplexy** (hemorrhage/necrosis of an adenoma) → acute ACTH loss → **IV hydrocortisone**, then urgent decompression.","lab8 pituitary","lectures/lab-sum2/slide_100.jpg","100",""
+"A 22-year-old man has a **suprasellar cystic, calcified** mass. Histology shown.
+
+**Diagnosis and origin?**","**Adamantinomatous craniopharyngioma** — squamous nests, palisading, stellate reticulum, **wet keratin**, calcification.
+From **Rathke pouch** remnants; CTNNB1 (β-catenin).","lab8 pituitary","lectures/lab-sum2/slide_104.jpg","104","front"
+"Autopsy of a 70-year-old with long-standing type 2 DM: islets contain pink amorphous material that is salmon-pink with Congo red.
+
+**Protein and polarized-light finding?**","**Amylin (IAPP) amyloid** → **apple-green birefringence**.","lab9 diabetes","lectures/lab-sum2/slide_115.jpg","115","front"
+"A 22-year-old man has episodic sweating, confusion and glucose 38 mg/dL that improves with juice. Insulin and **C-peptide are high**. A small, well-demarcated tail mass is shown.
+
+**Diagnosis and confirming stain?**","**Insulinoma** (Whipple triad) — ‘giant islets’, cords of monotonous cells, amyloid. **IHC insulin +**.","lab9 NEN","lectures/lab-sum2/slide_122.jpg","122","front"
+"A 48-year-old with years of dyspepsia labelled ‘IBS’ has a small cystic pancreatic tail lesion. Histology: trabecular nests of monotonous cells with salt-and-pepper chromatin, rare necrosis. Ki-67 = 2%.
+
+**Diagnosis and grade?**","**Well-differentiated NET, G1, non-functioning** (Ki-67 < 3%).","lab9 NEN","lectures/lab-sum2/slide_132.jpg","132","front"
+"A 74-year-old smoker's peripheral lung tumor (biopsy: ‘carcinoid’) is resected: large cells with prominent nucleoli, rosettes, geographic necrosis, many mitoses.
+
+**Diagnosis?**","**Large cell neuroendocrine carcinoma** (poorly differentiated NEC) — biopsy under-sampled; aggressive.","lab9 NEN","lectures/lab-sum2/slide_136.jpg","136","front"
+"A 71-year-old man has a bulky bladder tumor and Na⁺ 122 mmol/L. Biopsy shown.
+
+**Diagnosis, cause of hyponatremia, and treatment?**","**Small cell neuroendocrine carcinoma** (nuclear molding, crush/Azzopardi, necrosis) → **SIADH** (paraneoplastic).
+Tx: **platinum + etoposide** chemo ± RT.","lab9 NEN","lectures/lab-sum2/slide_140.jpg","140","front"
+"A 16-year-old girl has fever, **shock** and a spreading **purpuric rash**; she dies within hours. Adrenals shown.
+
+**Syndrome, organism, triad?**","**Waterhouse–Friderichsen** — bilateral adrenal hemorrhage from ***N. meningitidis*** sepsis.
+Triad: shock + **DIC** (purpura) + acute adrenal insufficiency → give **hydrocortisone**.","lab10 adrenal","lectures/lab-sum2/slide_148.jpg","148","front"
+"A 70-year-old man with Cushing syndrome has a 3.5 cm yellow, encapsulated adrenal nodule. Histology shown.
+
+**Diagnosis and the expected state of the opposite adrenal?**","**Adrenocortical adenoma** (lipid-rich clear cells, no atypia/mitoses). Cortisol suppresses ACTH → **atrophy of the other adrenal** (and normal cortex).","lab10 adrenal","lectures/lab-sum2/slide_158.jpg","158","front"
+"A 50-year-old man has palpitations, headache, sweating and BP 170/100. Adrenal mass histology shown.
+
+**Diagnosis, best test, and pre-op drug order?**","**Pheochromocytoma** — zellballen + S100+ sustentacular cells.
+**Plasma free / urine metanephrines**. **α-blocker (phenoxybenzamine) first**, then β-blocker, then surgery.","lab10 adrenal","lectures/lab-sum2/slide_166.jpg","166","front"
+"A 61-year-old woman with back pain has a **huge** adrenal mass displacing kidney, spleen and pancreas. Cut surface shown.
+
+**Diagnosis and features of malignancy?**","**Adrenocortical carcinoma**: large, variegated, necrosis/hemorrhage, invasion (adrenal vein/IVC), atypical mitoses (Weiss criteria).","lab10 adrenal","lectures/lab-sum2/slide_169.jpg","169","front"

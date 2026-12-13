@@ -4,7 +4,7 @@ Usage: python tools/add_notes.py NOTES.pdf l4 L4 "Physiology & Functions of the 
        add --single to keep one page per picture.
 Needs pdftoppm/pdftotext (poppler) and Pillow. Then run: python flashcards.py build
 """
-import json, subprocess, sys, tempfile, glob
+import json, re, subprocess, sys, tempfile, glob
 from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw
 
@@ -60,7 +60,8 @@ idx = ROOT / "notes" / "notes.json"
 man = [m for m in (json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []) if m["id"] != lid]
 man.append({"id": lid, "code": code, "title": title, "by": source, "slides": len(groups),
             "pdfPages": len(pages), "spread": spread, "w": w, "h": h, "text": spread_texts})
-man.sort(key=lambda m: [float(x) for x in m["code"][1:].split(".")])
+man.sort(key=lambda m: (0, [float(x) for x in m["code"][1:].split(".")]) if re.fullmatch(r"L[\d.]+", m["code"])
+         else (1, [0.0]))
 idx.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
 print(lid, len(pages), "pages ->", len(groups), "pictures", (w, h),
       sum(p.stat().st_size for p in out.glob("*.jpg")) // 1024, "KB")

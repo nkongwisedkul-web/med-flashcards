@@ -86,6 +86,8 @@ def read_deck(path: Path) -> list[dict]:
         for line, row in enumerate(reader, start=2):
             card = {k: (row.get(k) or "").strip() for k in FIELDS}
             card["slide"] = (row.get("slide") or "").strip()  # optional manual slide number
+            # optional: "front" = show the picture with the question (e.g. "identify this histology")
+            card["show"] = (row.get("show") or "").strip().lower()
             if not card["front"] and not card["back"]:
                 continue  # skip blank rows
             card["line"] = line
@@ -207,6 +209,7 @@ def build() -> None:
                 "back": to_html(c["back"]),
                 "tags": c["tags"].split(),
                 "image": embed_image(c["image"]),
+                **({"fimg": 1} if c.get("show") == "front" and c["image"] else {}),
             })
         write_anki(deck, cards)
 
@@ -308,11 +311,14 @@ class SlideMatcher:
         return top + 1 if top >= 0 and scores[top] > 0.05 else 0
 
 
-SLIDE_IMAGE = re.compile(r"(?:images|lectures)/(l[\d-]+)/slide_0*(\d+)\.")
+SLIDE_IMAGE = re.compile(r"(?:images|lectures)/(l[\d-]+|lab-[a-z0-9-]+)/slide_0*(\d+)\.")
 
 
 def deck_lecture(deck: str, lectures) -> str:
-    """Lecture id for a deck name: l9_thyroid -> l9, l5_1_poct -> l5-1 (if that lecture exists)."""
+    """Lecture id for a deck name: l9_thyroid -> l9, l5_1_poct -> l5-1, lab_sum2_x -> lab-sum2 (if it exists)."""
+    lab = re.match(r"lab_([a-z0-9]+)_", deck.split("/")[-1])
+    if lab:
+        return f"lab-{lab.group(1)}" if f"lab-{lab.group(1)}" in lectures else ""
     m = re.match(r"l(\d+)(?:_(\d+))?_", deck.split("/")[-1])
     if not m:
         return ""
