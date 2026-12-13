@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"A 19-year-old is brought in drowsy with deep rapid breathing. Glucose 520, Na 132, Cl 96, HCO₃ 8, pH 7.08, K 5.6. What is the anion gap and the cause of his hyperkalemia?
+A. AG 12; renal failure
+B. AG 28; transcellular shift from insulin deficiency + acidosis
+C. AG 28; total body K⁺ excess
+D. AG 12; hemolysis
+E. AG 40; rhabdomyolysis","**B. AG 28; transcellular shift from insulin deficiency + acidosis**
+AG = 132 − (96 + 8) = 28. Serum K high but total body K is depleted → K will fall with insulin.","exam DKA","lectures/l14/slide_064.jpg"
+"A 70-year-old woman with T2DM: glucose 1,080, Na 150, BUN 56. Calculate effective osmolality (2Na + glu/18) and choose the diagnosis.
+A. 300; DKA
+B. 360; HHS
+C. 330; mild DKA
+D. 280; hypoglycemia
+E. 400; diabetes insipidus","**B. 360; HHS**
+2×150 + 1080/18 = 300 + 60 = 360 → HHS (>320).","exam HHS","lectures/l14/slide_064.jpg"
+"A man with T2DM is started on a drug and 2 weeks later presents with perineal pain, fever and necrotizing infection. Which drug?
+A. Metformin
+B. Dapagliflozin
+C. Sitagliptin
+D. Glipizide
+E. Pioglitazone","**B. Dapagliflozin**
+SGLT2i: Fournier gangrene, genital infection, euglycemic DKA.","exam drugs","lectures/l14/slide_053.jpg"
+"A 50-year-old with T2DM, A1c 8.2% on metformin, BMI 35 and previous ischemic stroke. Best add-on?
+A. Glibenclamide
+B. Pioglitazone
+C. Semaglutide
+D. Acarbose
+E. Repaglinide","**C. Semaglutide**
+GLP-1 RA: ↓MACE and large weight loss.","exam treatment","lectures/l14/slide_058.jpg"
+"A woman with type 1 DM has A1c 6.1% but CGM TIR 55%, TBR 12%. Best interpretation?
+A. Excellent control
+B. A1c falsely high
+C. Low A1c is due to frequent hypoglycemia; reduce insulin
+D. Needs more insulin
+E. Switch to sulfonylurea","**C. Low A1c is due to frequent hypoglycemia; reduce insulin**
+A1c averages highs and lows; TBR >4% is unsafe.","exam CGM","lectures/l14/slide_051.jpg"
+"Which patient most needs an OGTT rather than A1c for diagnosis?
+A. 45-year-old obese man
+B. Pregnant woman at 26 weeks
+C. 60-year-old smoker
+D. 35-year-old with HT
+E. Man with PCOS sister","**B. Pregnant woman at 26 weeks**
+OGTT preferred for GDM; A1c unreliable in pregnancy (hemodilution, ↑RBC turnover).","exam diagnosis","lectures/l14/slide_024.jpg"
+"A 72-year-old with eGFR 25 is on metformin, glibenclamide and atenolol and has repeated night-time lows without symptoms. Which is the MOST appropriate change?
+A. Increase glibenclamide
+B. Stop glibenclamide and metformin; consider DPP-4i (linagliptin)
+C. Add pioglitazone
+D. Add basal insulin
+E. Add acarbose","**B. Stop glibenclamide and metformin; consider DPP-4i (linagliptin)**
+Glibenclamide (renal, long-acting) → prolonged hypo; metformin CI at eGFR <30; β-blocker masks symptoms. Linagliptin needs no renal adjustment.","exam hypoglycemia","lectures/l14/slide_053.jpg"
+"A patient on acarbose + insulin is hypoglycemic and alert. Which treatment works best?
+A. Table sugar (sucrose)
+B. Starchy crackers
+C. Glucose tablets
+D. Milk
+E. Fruit with fiber","**C. Glucose tablets**
+α-glucosidase inhibitors block breakdown of sucrose/starch → use pure glucose.","exam hypoglycemia","lectures/l14/slide_053.jpg"
+"During DKA therapy a 9-year-old develops headache, bradycardia and falling GCS 6 h into treatment. Most likely cause?
+A. Hypokalemia
+B. Cerebral edema from rapid osmolar shift
+C. Hypoglycemia only
+D. Stroke
+E. Sepsis","**B. Cerebral edema from rapid osmolar shift**
+Rapid fall in osmolality in children → cerebral edema; give mannitol/hypertonic saline.","exam DKA","lectures/l14/slide_065.jpg"
+"A 45-year-old with 8 years of T2DM has UACR 450 mg/g, eGFR 55, BP 150/90 on no medication. Best initial regimen besides metformin?
+A. Amlodipine only
+B. ACE inhibitor/ARB + SGLT2 inhibitor
+C. Thiazide + β-blocker
+D. Spironolactone + ACEi + ARB
+E. Loop diuretic","**B. ACE inhibitor/ARB + SGLT2 inhibitor**
+Albuminuric DKD: RAS blockade + SGLT2i slow progression.","exam DKD","lectures/l14/slide_070.jpg"
+"Which pathway converts glucose to sorbitol, contributing to cataract and neuropathy in DM?
+A. Hexosamine
+B. Polyol (aldose reductase)
+C. PKC
+D. Pentose phosphate
+E. Glycogen synthase","**B. Polyol (aldose reductase)**
+Aldose reductase → sorbitol accumulates → osmotic damage (lens, Schwann cells).","exam pathophysiology","lectures/l14/slide_070.jpg"
+"A patient with T2DM had a 'normal' A1c 5.9% after receiving 3 units of PRBC last month for GI bleeding. Best next step?
+A. Stop all drugs
+B. Repeat A1c in 3 months or use glucose/fructosamine now
+C. Diagnose remission
+D. Start insulin
+E. Order OGTT immediately","**B. Repeat A1c in 3 months or use glucose/fructosamine now**
+Transfusion → falsely low A1c; remission needs ≥3 months off drugs.","exam HbA1c","lectures/l14/slide_027.jpg"
+"A 38-year-old woman (BMI 31, prior GDM, PCOS) has FPG 104 and A1c 6.0%. Best management?
+A. Diagnose T2DM and start insulin
+B. Prediabetes: intensive lifestyle, wt loss ≥7%, retest yearly (± metformin)
+C. Normal; retest in 5 years
+D. Start sulfonylurea
+E. OGTT not needed ever","**B. Prediabetes: intensive lifestyle, wt loss ≥7%, retest yearly (± metformin)**
+IFG + A1c 5.7–6.4% = prediabetes → lifestyle, annual testing.","exam prediabetes","lectures/l14/slide_035.jpg"
+"A diabetic on NPH at bedtime has night sweats and nightmares at 3 am, fasting CBG is fine. Best change?
+A. Increase NPH
+B. Switch NPH to long-acting analog (glargine/degludec)
+C. Add sulfonylurea
+D. Move NPH to morning only and double it
+E. Add late-night regular insulin","**B. Switch NPH to long-acting analog (glargine/degludec)**
+NPH peaks 4–8 h → nocturnal hypo; peakless analogs reduce it.","exam insulin","lectures/l14/slide_057.jpg"
+"Which patient with T2DM is the BEST candidate for remission by lifestyle?
+A. Dx 12 years, on insulin, A1c 10%
+B. Dx 2 years, BMI 30, on metformin, A1c 7.6%, eGFR 90
+C. Dx 1 year, BMI 21, GAD65+
+D. Recent MI 2 months ago
+E. eGFR 30, A1c 9.5%","**B. Dx 2 years, BMI 30, on metformin, A1c 7.6%, eGFR 90**
+Criteria: T2, Dx <5 y, BMI >23, no insulin, A1c <9%, eGFR >45, no recent CVD.","exam remission","lectures/l14/slide_080.jpg"

@@ -1,0 +1,17 @@
+"front","back","tags","image"
+"DM diagnostic cut-offs (A1c / FPG / 2-h OGTT / random)","**≥6.5% / ≥126 / ≥200 / ≥200 + classic Sx**
+Prediabetes: 5.7–6.4% / 100–125 (IFG) / 140–199 (IGT)","diagnosis high-yield","lectures/l14/slide_022.jpg"
+"Asymptomatic patient — how many abnormal tests to diagnose DM?","**2 abnormal results** (same sample or 2 different days). Classic Sx + random ≥200 → 1 is enough","diagnosis","lectures/l14/slide_023.jpg"
+"Falsely HIGH vs falsely LOW HbA1c","**High** (old RBCs): iron/B12 deficiency, splenectomy, aplastic anemia, alcohol
+**Low** (young RBCs): hemolysis, transfusion, EPO, pregnancy, CKD/dialysis, cirrhosis","HbA1c high-yield","lectures/l14/slide_027.jpg"
+"Alternatives when HbA1c unreliable","**Fructosamine / glycated albumin** (2–3 wk), **1,5-AG** (48 h–2 wk, ↓ when glucose high), CGM","HbA1c","lectures/l14/slide_028.jpg"
+"HbA1c target for most adults / frail elderly","**<7%** most; <6.5% young low-risk; <8% intermediate health; **no A1c goal** in poor health — avoid hypo","targets","lectures/l14/slide_048.jpg"
+"CGM targets (TIR / TAR / TBR)","**TIR 70–180 ≥70%** · TAR >180 ≤25% · **TBR <70 <4%, <54 <1%** (TIR 70% ≈ A1c 7%)","targets CGM","lectures/l14/slide_051.jpg"
+"Thai CPG: when to start insulin at diagnosis","**FPG ≥300 or A1c ≥10% + hyperglycemic Sx** → insulin. A1c ≥9% → consider 2 drugs; ≥8% → metformin","treatment","lectures/l14/slide_057.jpg"
+"Basal insulin start dose & titration","**NPH 0.1–0.2 U/kg/day** bedtime, ↑2–4 U q3–7 days by fasting CBG; nocturnal hypo → switch to long-acting analog","insulin","lectures/l14/slide_057.jpg"
+"Comorbidity → drug (ASCVD / HF / CKD / obesity)","ASCVD → **GLP-1 RA or SGLT2i** · HF → **SGLT2i** · CKD → **SGLT2i** · obesity → **GLP-1 RA**","treatment high-yield","lectures/l14/slide_058.jpg"
+"DKA vs HHS lab criteria","**DKA:** glucose ≥200, pH <7.3, HCO₃ <18, ketones + 
+**HHS:** glucose ≥600, osm >320, pH ≥7.3, HCO₃ ≥18, ketones ±","DKA HHS high-yield","lectures/l14/slide_064.jpg"
+"Hypoglycemia levels","L1 **<70 & ≥54** · L2 **<54** · L3 = severe, needs another person's help","hypoglycemia","lectures/l14/slide_067.jpg"
+"Complication screening timing (T1 vs T2)","**T2DM: at diagnosis**; **T1DM: 5 y after Dx** (retinopathy within 5 y); then **yearly**; foot exam all, yearly","complications screening high-yield","lectures/l14/slide_078.jpg"
+"DM remission definition","**A1c <6.5%** (or FPG <126) **≥3 months off** glucose-lowering drugs; ≥15% wt loss → ~80–90% remission","remission","lectures/l14/slide_080.jpg"

@@ -21,6 +21,7 @@ Flashcards for medical school lectures.
 - **L11 Clinical Correlation of Pituitary Diseases** (prolactinoma, acromegaly, Cushing's disease, non-functioning adenoma, hypopituitarism & replacement, DI vs SIADH, approach & imaging) — 13 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 13-page Siewing notes
 - **L12 Histology & Pathology of the Endocrine System II** (islets in T1DM/T2DM, islet hyperplasia; PanNEN grading, PanNET, insulinoma, gastrinoma/ZES, small & large cell NEC; adrenocortical hyperplasia, adenoma, carcinoma, Waterhouse-Friderichsen, pheochromocytoma; MEN-1/2A/2B/4) — 16 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 11-page disease-table notes
 - **L13 Hypothalamic & Pituitary Hormones and Drugs** (somatropin, mecasermin, octreotide/lanreotide, pegvisomant, FSH/LH analogs & hCG, GnRH agonists vs antagonists, dopamine agonists, oxytocin & atosiban, desmopressin/vasopressin, conivaptan/tolvaptan) — 12 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 1-page drug summary table in Notes
+- **L14 Clinical Correlation of Diabetes Treatment & Diabetes-related Complications** (insulin/glucagon physiology, T1/T2/LADA/KPD/GDM/type 3c, diagnosis & HbA1c pitfalls, screening, glycemic & CGM targets, Thai CPG T2DM algorithm & drug choice by comorbidity, basal insulin start, DKA vs HHS & management, hypoglycemia, retinopathy/DKD/neuropathy/macrovascular/diabetic foot, screening timing, remission) — 13 memorization, 27 clinical, 30 MCQ, 15 exam-style + 81 slides + 20-page Siewing notes
 - **L15 Pharmacological Treatment of Diabetes Mellitus** (insulin types & ADRs, metformin, sulfonylureas, meglitinides, GLP-1 RAs, DPP-4 inhibitors, TZDs, α-glucosidase inhibitors, SGLT2 inhibitors) — 11 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 1-page drug summary table in Notes
 - **L16 Clinical Correlation in Dyslipidemia** (lipoproteins & apolipoproteins, LDL-C/non-HDL-C/ApoB, Lp(a), Fredrickson & standing tube, exogenous/endogenous/HDL pathways, PCSK9, FH & diagnostic criteria, secondary causes & drugs, screening, LDL-C goals, statins → ezetimibe → bempedoic acid → PCSK9i, hypertriglyceridemia & fibrates) — 18 memorization, 30 clinical, 30 MCQ + the 10-question lecture quiz (`decks/mcq/l16_dyslipidemia_lecture_quiz.csv`)
 - **L17 Pharmacological Treatment of Dyslipidemia** (statins, bile acid sequestrants, ezetimibe, fibrates, niacin, PCSK9 inhibitors, omega-3, MTP inhibitor lomitapide, ACL inhibitor bempedoic acid) — 10 memorization, 25 clinical, 30 MCQ, 15 exam-style + slides + 1-page drug summary table in Notes
@@ -58,7 +59,7 @@ No packages to install, just Python 3.9 or newer.
 
 The site also has a **Lectures** page (`lectures.html`, button at the top of the flashcard app):
 
-- Pick a lecture (L1–L4, L5.1, L5.2, L6–L13, L15–L18, L20) from the row of chips.
+- Pick a lecture (L1–L4, L5.1, L5.2, L6–L18, L20) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - Tap **🖨️ พิมพ์** to print the open lecture as a handout, or choose *Save as PDF* in the print dialog. The menu next to it sets how many per A4 sheet (1, 2, 4, 6 or 9; default 9 slides). The Notes page has the same button (default 2 spreads per sheet); paper orientation is picked automatically so pictures come out as big as possible.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
@@ -104,6 +105,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L11 Clinical Correlation of Pituitary Diseases | 13 pages (Siewing notes) |
 | L12 Pancreas & Adrenal Pathology (disease tables) | 11 pages |
 | L13 Hypothalamic & Pituitary Hormones and Drugs | 1 page (drug summary table) |
+| L14 Clinical Correlation of DM & Complications | 20 pages (Siewing notes) |
 | L15 Pharmacological Treatment of Diabetes Mellitus | 1 page (drug summary table) |
 | L17 Pharmacological Treatment of Dyslipidemia | 1 page (drug summary table) |
 | L18 Obesity and Metabolic Syndrome | 21 pages (Siewing notes) |

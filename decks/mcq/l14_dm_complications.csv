@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"Which step directly triggers insulin exocytosis from β-cells?
+A. Opening of K⁺ATP channels
+B. Hyperpolarization of the membrane
+C. Ca²⁺ influx via voltage-gated channels
+D. Decreased ATP/ADP ratio
+E. GLUT4 translocation","**C. Ca²⁺ influx via voltage-gated channels**
+↑ATP/ADP closes K⁺ATP → depolarization → voltage-gated Ca²⁺ influx → exocytosis.","physiology","lectures/l14/slide_005.jpg"
+"The earliest β-cell secretory defect in the development of type 2 DM is:
+A. Loss of 2nd-phase insulin
+B. Loss of 1st-phase insulin
+C. Hyperglucagonemia only
+D. Absolute insulin deficiency
+E. Autoantibody formation","**B. Loss of 1st-phase insulin**
+Loss of 1st-phase insulin → post-prandial hyperglycemia (IGT) before fasting rises.","pathophysiology","lectures/l14/slide_015.jpg"
+"A 25-year-old with ketoacidosis has undetectable C-peptide and anti-GAD65 positive. Best classification?
+A. Type 2 DM
+B. Ketosis-prone T2DM
+C. Type 1 DM
+D. MODY
+E. Type 3c DM","**C. Type 1 DM**
+Autoimmune absolute insulin deficiency, low C-peptide = T1DM.","classification","lectures/l14/slide_012.jpg"
+"An obese 42-year-old presents in DKA; GAD65 negative; 3 months later stays well off insulin on metformin. Diagnosis?
+A. LADA
+B. Type 1 DM
+C. Ketosis-prone type 2 DM
+D. GDM
+E. Drug-induced DM","**C. Ketosis-prone type 2 DM**
+Ketosis-prone T2DM: DKA at onset, Ab negative, β-cell recovers.","classification","lectures/l14/slide_011.jpg"
+"Pancreatogenic (type 3c) DM differs from T2DM mainly by:
+A. Strong insulin resistance
+B. Positive islet antibodies
+C. Loss of glucagon → risk of hypoglycemia
+D. Always presents with HHS
+E. Requires no insulin","**C. Loss of glucagon → risk of hypoglycemia**
+Destruction of α-cells too → brittle glucose with hypoglycemia; also exocrine insufficiency.","classification","lectures/l14/slide_014.jpg"
+"Which value alone, without symptoms, is diagnostic of prediabetes (IGT)?
+A. FPG 118 mg/dL
+B. 2-h OGTT 165 mg/dL
+C. A1c 6.6%
+D. Random PG 210
+E. FPG 128","**B. 2-h OGTT 165 mg/dL**
+IGT = 2-h PG 140–199. FPG 100–125 is IFG (A is IFG).","diagnosis","lectures/l14/slide_022.jpg"
+"A patient with polyuria, polydipsia and weight loss has random PG 260 mg/dL. Next step?
+A. Repeat random PG another day
+B. Perform OGTT
+C. Diagnose DM
+D. Check A1c before diagnosis
+E. Check C-peptide","**C. Diagnose DM**
+Classic Sx + random PG ≥200 is diagnostic with a single test.","diagnosis","lectures/l14/slide_023.jpg"
+"Which test detects the most cases of diabetes and is preferred for GDM?
+A. FPG
+B. HbA1c
+C. Random PG
+D. 75-g OGTT
+E. Fructosamine","**D. 75-g OGTT**
+OGTT has highest sensitivity.","diagnosis","lectures/l14/slide_024.jpg"
+"Which condition gives a FALSELY LOW HbA1c?
+A. Iron deficiency anemia
+B. Splenectomy
+C. Recent blood transfusion
+D. Vitamin B12 deficiency
+E. Aplastic anemia","**C. Recent blood transfusion**
+Transfused (younger, non-glycated) RBCs ↓ A1c. Others ↑ RBC age → falsely high.","HbA1c","lectures/l14/slide_027.jpg"
+"In a hemodialysis patient, which marker best reflects average glucose over the last 2–3 weeks?
+A. HbA1c
+B. Glycated albumin
+C. C-peptide
+D. Insulin level
+E. Urine glucose","**B. Glycated albumin**
+Glycated albumin / fructosamine are independent of RBC lifespan.","HbA1c","lectures/l14/slide_028.jpg"
+"Per Thai CPG, which adult should be screened for DM even though younger than 35?
+A. BMI 22, no risk
+B. BMI 27 with mother with T2DM
+C. Smoker only
+D. Single high-salt diet
+E. Previous appendicitis","**B. BMI 27 with mother with T2DM**
+Obesity + 1st-degree FHx is a screening indication.","screening","lectures/l14/slide_031.jpg"
+"Appropriate HbA1c target for an 82-year-old with dementia, ESRD and frailty:
+A. <6.5%
+B. <7%
+C. 7.0–7.5%
+D. No A1c goal; avoid hypoglycemia and hyperglycemic symptoms
+E. <5.7%","**D. No A1c goal; avoid hypoglycemia and hyperglycemic symptoms**
+Poor health/limited life expectancy → individualized, focus on avoiding hypo.","targets","lectures/l14/slide_049.jpg"
+"Which factor favors a LESS stringent A1c goal?
+A. Short diabetes duration
+B. Low hypoglycemia risk
+C. Established CV complications
+D. Few comorbidities
+E. Use of drugs with CV benefit","**C. Established CV complications**
+Long duration, hypo risk, CVD, severe comorbidities → less stringent.","targets","lectures/l14/slide_049.jpg"
+"CGM target time-in-range (70–180 mg/dL) for most adults:
+A. >50%
+B. >60%
+C. >70%
+D. >90%
+E. >25%","**C. >70%**
+TIR >70% ≈ A1c ~7%; TBR <4%, TAR <25%.","CGM","lectures/l14/slide_051.jpg"
+"New T2DM, A1c 9.4%, asymptomatic, no comorbidity. Thai CPG suggests:
+A. Lifestyle alone for 3 months
+B. Metformin alone only
+C. Consider combination of 2 oral drugs from start
+D. Basal-bolus insulin
+E. Bariatric surgery first","**C. Consider combination of 2 oral drugs from start**
+A1c ≥9% (FPG ≥200) → consider 2 drugs initially.","treatment","lectures/l14/slide_057.jpg"
+"Drug that lowers glucose by closing β-cell K⁺ATP channels:
+A. Metformin
+B. Pioglitazone
+C. Gliclazide
+D. Sitagliptin
+E. Acarbose","**C. Gliclazide**
+Sulfonylureas bind SUR1 → ↑insulin → hypoglycemia, weight gain.","drugs","lectures/l14/slide_053.jpg"
+"Which drug's main action is to decrease hepatic gluconeogenesis?
+A. Glipizide
+B. Metformin
+C. Dapagliflozin
+D. Acarbose
+E. Liraglutide","**B. Metformin**
+Metformin (biguanide): ↓hepatic glucose output, ↑insulin sensitivity.","drugs","lectures/l14/slide_053.jpg"
+"Which adverse effect is classic for SGLT2 inhibitors?
+A. Weight gain
+B. Genital mycotic infection
+C. Lactic acidosis
+D. Edema
+E. Hypoglycemia as monotherapy","**B. Genital mycotic infection**
+Glucosuria → genital infections, UTI, volume depletion, euglycemic DKA.","drugs","lectures/l14/slide_053.jpg"
+"GLP-1 receptor agonists are contraindicated in a patient with:
+A. Obesity
+B. Prior MI
+C. Family history of medullary thyroid carcinoma / MEN2
+D. CKD stage 3
+E. Hypertension","**C. Family history of medullary thyroid carcinoma / MEN2**
+Thyroid C-cell tumor risk in rodents → avoid in MTC/MEN2.","drugs","lectures/l14/slide_053.jpg"
+"T2DM with HFrEF: which drug should be AVOIDED?
+A. Empagliflozin
+B. Metformin (eGFR 70)
+C. Pioglitazone
+D. Linagliptin
+E. Insulin glargine","**C. Pioglitazone**
+TZDs cause fluid retention → HF exacerbation.","drugs HF","lectures/l14/slide_053.jpg"
+"Recommended starting basal insulin per Thai CPG:
+A. Regular insulin 0.5 U/kg before meals
+B. NPH 0.1–0.2 U/kg/day at bedtime
+C. Glargine 1 U/kg/day
+D. Lispro 0.1 U/kg each meal
+E. Premixed 1 U/kg/day","**B. NPH 0.1–0.2 U/kg/day at bedtime**
+Titrate 2–4 U q3–7 days by fasting CBG; nocturnal hypo → switch to long-acting analog.","insulin","lectures/l14/slide_057.jpg"
+"Which DKA criterion is CORRECT (ADA 2024)?
+A. Glucose ≥600 mg/dL required
+B. pH <7.3 or HCO₃ <18
+C. Effective osmolality >320 required
+D. Ketones absent
+E. Normal anion gap","**B. pH <7.3 or HCO₃ <18**
+DKA: glucose ≥200 (or known DM), ketonemia, pH <7.3 and/or HCO₃ <18.","DKA","lectures/l14/slide_064.jpg"
+"In DKA with K⁺ 3.0 mEq/L, the correct action is:
+A. Start insulin 0.1 U/kg/h immediately
+B. Give bicarbonate
+C. Replace potassium and delay insulin until K ≥3.5
+D. Give phosphate only
+E. Stop IV fluids","**C. Replace potassium and delay insulin until K ≥3.5**
+Insulin shifts K into cells → severe hypokalemia/arrhythmia.","DKA management","lectures/l14/slide_065.jpg"
+"Which feature best distinguishes HHS from DKA?
+A. Polyuria
+B. Infection as trigger
+C. Effective osmolality >320 without significant ketoacidosis
+D. Dehydration
+E. Hyperglycemia >200","**C. Effective osmolality >320 without significant ketoacidosis**
+HHS: glucose ≥600, osm >320, pH ≥7.3, HCO₃ ≥18, ketones mild/absent.","HHS","lectures/l14/slide_064.jpg"
+"Level 2 hypoglycemia is defined as glucose:
+A. <80 mg/dL
+B. <70 and ≥54
+C. <54 mg/dL
+D. Any level needing assistance
+E. <40 only","**C. <54 mg/dL**
+L1 <70–54; L2 <54; L3 severe needing assistance.","hypoglycemia","lectures/l14/slide_067.jpg"
+"Earliest clinical marker of diabetic kidney disease:
+A. Rising creatinine
+B. Dipstick proteinuria
+C. Moderately increased albuminuria (UACR 30–299 mg/g)
+D. Hematuria
+E. Hyperkalemia","**C. Moderately increased albuminuria (UACR 30–299 mg/g)**
+Microalbuminuria precedes overt proteinuria and eGFR fall.","DKD","lectures/l14/slide_070.jpg"
+"Neovascularization of the retina defines:
+A. Mild NPDR
+B. Moderate NPDR
+C. Severe NPDR
+D. Proliferative DR
+E. Diabetic macular edema","**D. Proliferative DR**
+PDR → vitreous hemorrhage, tractional detachment; treat PRP/anti-VEGF.","retinopathy","lectures/l14/slide_070.jpg"
+"Retinopathy screening in T1DM should begin:
+A. At diagnosis
+B. Within 5 years of diagnosis
+C. At age 40
+D. Only when vision drops
+E. After 10 years","**B. Within 5 years of diagnosis**
+T1DM: within 5 y; T2DM: at diagnosis; then generally yearly.","screening complications","lectures/l14/slide_078.jpg"
+"Which test assesses loss of protective sensation in the foot?
+A. Ankle-brachial index
+B. 10-g monofilament
+C. Capillary refill
+D. Doppler of DP
+E. Babinski sign","**B. 10-g monofilament**
+Monofilament (+128-Hz tuning fork, Ipswich touch). ABI assesses PAD.","foot","lectures/l14/slide_077.jpg"
+"Which statement about DM remission is TRUE?
+A. Defined as A1c <5.7% for 1 month
+B. Requires drug use
+C. A1c <6.5% for ≥3 months without glucose-lowering drugs
+D. Only possible in T1DM
+E. Weight loss has no effect","**C. A1c <6.5% for ≥3 months without glucose-lowering drugs**
+International consensus 2021; best with ≥15% weight loss, Dx <5 y.","remission","lectures/l14/slide_080.jpg"

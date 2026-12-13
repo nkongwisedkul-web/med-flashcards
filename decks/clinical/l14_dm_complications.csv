@@ -1,0 +1,82 @@
+"front","back","tags","image"
+"A 13-year-old girl has 3 weeks of polyuria, polydipsia and 4 kg weight loss. Today she vomits, breathes deeply and her breath smells fruity. Glucose 480, pH 7.12, HCO₃ 9, serum β-hydroxybutyrate 6 mmol/L.
+
+**Diagnosis and the hormonal reason it happened?**","**DKA – new-onset T1DM.** Absolute insulin deficiency + ↑glucagon → lipolysis → FFA → hepatic β-oxidation → ketones (high-AG acidosis). Kussmaul = respiratory compensation.","DKA T1DM","lectures/l14/slide_063.jpg"
+"Same patient: K⁺ 3.1 mEq/L, BP 95/60.
+
+**What are the first two steps, in order?**","**1) IV 0.9% NaCl 1–1.5 L in first hour. 2) Replace K⁺ and HOLD insulin until K ≥3.5** — insulin drives K into cells → fatal arrhythmia.","DKA management","lectures/l14/slide_065.jpg"
+"During DKA treatment glucose falls to 230 mg/dL but HCO₃ is still 12 and ketones remain high.
+
+**Next step?**","**Add 5–10% dextrose and continue the insulin infusion.** Insulin is for clearing ketones; don't stop until pH ≥7.3, HCO₃ ≥18, ketone <0.6.","DKA management","lectures/l14/slide_065.jpg"
+"A 78-year-old woman with T2DM is found confused after a week of poor intake with a UTI. Glucose 940, Na 148, BUN 60, pH 7.36, HCO₃ 22, ketones trace.
+
+**Diagnosis and key physiological reason no ketoacidosis?**","**HHS.** Residual insulin is enough to suppress lipolysis/ketogenesis but not hyperglycemia → osmotic diuresis → profound dehydration, osm >320 → altered mental status.","HHS","lectures/l14/slide_064.jpg"
+"A 55-year-old man with T2DM on metformin + empagliflozin is admitted with vomiting after 3 days of a keto diet. Glucose 190, pH 7.18, HCO₃ 10, β-OHB 5.
+
+**Diagnosis?**","**Euglycemic DKA (SGLT2 inhibitor)** — glucosuria keeps glucose <250 while insulin ↓/glucagon ↑ → ketosis. Stop SGLT2i; treat as DKA with dextrose + insulin.","DKA SGLT2","lectures/l14/slide_053.jpg"
+"A 40-year-old asymptomatic obese man has FPG 132 mg/dL on a check-up.
+
+**Does he have diabetes?**","**Not yet — needs a 2nd abnormal test** (repeat FPG or A1c from same/different sample). Asymptomatic → 2 abnormal results required.","diagnosis","lectures/l14/slide_023.jpg"
+"A 30-year-old woman with sickle cell disease has HbA1c 5.4% but FPG 160 and 172 on two days.
+
+**Explain the discrepancy and how to monitor?**","**Falsely low A1c** (↓RBC lifespan / hemolysis). She has DM by FPG. Monitor with glucose/CGM or **fructosamine / glycated albumin**.","HbA1c pitfall","lectures/l14/slide_027.jpg"
+"A 45-year-old woman with heavy menses and iron-deficiency anemia has A1c 6.8% but FPG 92, 2-h OGTT 128.
+
+**Interpretation?**","**Falsely high A1c from iron deficiency** (older RBCs). OGTT/FPG normal → not DM. Recheck A1c after iron repletion.","HbA1c pitfall","lectures/l14/slide_027.jpg"
+"A 36-year-old thin man diagnosed with 'T2DM' 1 year ago fails metformin + gliclazide. BMI 21, no FHx. C-peptide low.
+
+**Test and likely diagnosis?**","**GAD65 (islet) autoantibodies → LADA** (slowly evolving immune-mediated DM of adults). Needs insulin.","classification LADA","lectures/l14/slide_011.jpg"
+"A 50-year-old man with alcoholic chronic pancreatitis (calcifications), steatorrhea and new DM has recurrent severe hypoglycemia on small insulin doses.
+
+**Type of DM and why brittle?**","**Type 3c (pancreatogenic) DM** — loss of β-cells AND α-cells → no glucagon counter-regulation. Also give pancreatic enzyme replacement.","classification type3c","lectures/l14/slide_014.jpg"
+"Pregnant woman at 26 weeks has 75-g OGTT abnormal. No DM before pregnancy.
+
+**Mechanism and long-term risk?**","**GDM:** placental hPL, placental GH, progesterone, cortisol → insulin resistance; β-cells can't compensate. Resolves after delivery but **↑future T2DM** → screen every 1–3 y.","GDM","lectures/l14/slide_013.jpg"
+"A newly diagnosed 52-year-old with A1c 7.6%, BMI 26, no CVD/CKD.
+
+**Thai CPG first step?**","**Lifestyle modification (≤3 months)** since A1c <8% → add **metformin** if not at goal. (Many guidelines start metformin at Dx.)","treatment algorithm","lectures/l14/slide_057.jpg"
+"New T2DM: A1c 11.5%, FPG 330, polyuria and 6 kg weight loss.
+
+**Best initial therapy?**","**Insulin (basal ± oral)** — symptomatic, catabolic, glucotoxicity. Start NPH 0.1–0.2 U/kg bedtime, titrate.","treatment insulin","lectures/l14/slide_057.jpg"
+"A 64-year-old with T2DM, A1c 7.4% on metformin, had an MI 1 year ago, BMI 33.
+
+**Add which drug class?**","**GLP-1 RA** (e.g. semaglutide, liraglutide, dulaglutide) — proven ↓MACE + weight loss. SGLT2i is alternative. Give regardless of A1c.","treatment ASCVD","lectures/l14/slide_058.jpg"
+"T2DM patient on metformin with HFrEF (EF 30%) and eGFR 50, UACR 400 mg/g.
+
+**Best add-on, and which drug must be avoided?**","**SGLT2 inhibitor** (↓HF hospitalization, ↓CKD progression). **Avoid pioglitazone** (fluid retention → worsens HF).","treatment HF CKD","lectures/l14/slide_058.jpg"
+"A 76-year-old with CKD (eGFR 25) on glibenclamide is found drowsy; glucose 38. Recovers with D50 but drops again 3 h later.
+
+**Why, and what to do?**","**Sulfonylurea-induced hypoglycemia** — long-acting, renally cleared → prolonged. Admit, dextrose infusion (± octreotide), stop glibenclamide.","hypoglycemia SU","lectures/l14/slide_067.jpg"
+"Patient with T2DM due for CT with IV contrast; eGFR 28 on metformin.
+
+**Concern?**","**Lactic acidosis** — metformin contraindicated at eGFR <30; hold around iodinated contrast.","drugs metformin","lectures/l14/slide_053.jpg"
+"A 60-year-old on metformin for 10 years has numb feet, glossitis and MCV 110.
+
+**Cause?**","**Vitamin B12 deficiency from long-term metformin** — can mimic/worsen diabetic neuropathy. Check B12.","drugs metformin","lectures/l14/slide_053.jpg"
+"A man with T1DM on insulin has had several lows found only on CGM without any sweating or tremor.
+
+**Problem and management?**","**Hypoglycemia unawareness** (recurrent hypo / autonomic neuropathy). Strictly avoid hypo for 2–3 wk, relax target, CGM with alarms, glucagon for family.","hypoglycemia","lectures/l14/slide_068.jpg"
+"Insulin-treated patient is sweaty and confused but can swallow; CBG 52.
+
+**Management?**","**15 g fast-acting glucose** (3–4 tablets / ½ cup juice) → recheck in 15 min → repeat if <70 → then meal/snack. Unconscious → glucagon 1 mg IM or IV 50% dextrose 25 g.","hypoglycemia","lectures/l14/slide_068.jpg"
+"Newly diagnosed T2DM 48-year-old asks when his eyes and kidneys should be checked.
+
+**Answer?**","**Now (at diagnosis)** — T2DM is present years before Dx. Then yearly: fundus, UACR + eGFR, neuropathy, foot exam. (T1DM: start 5 y after Dx.)","screening complications","lectures/l14/slide_078.jpg"
+"Fundoscopy of a diabetic: new fragile vessels at the disc and a vitreous hemorrhage.
+
+**Stage and treatment?**","**Proliferative DR** — ischemia → VEGF → neovascularization. **Panretinal photocoagulation ± anti-VEGF.**","retinopathy","lectures/l14/slide_070.jpg"
+"T2DM 5 years, dipstick protein negative, UACR 120 mg/g on 2 of 3 samples over 3 months, eGFR 85.
+
+**Diagnosis and drug?**","**DKD stage A2 (moderately increased albuminuria)** — earliest sign. Start **ACEi/ARB** + **SGLT2i**, BP <130/80.","DKD","lectures/l14/slide_070.jpg"
+"Long-standing T1DM: early satiety, postprandial vomiting, unpredictable post-meal hypoglycemia; also lightheaded on standing.
+
+**Diagnosis?**","**Diabetic autonomic neuropathy** — gastroparesis (delayed food absorption → mismatch with prandial insulin) + orthostatic hypotension.","neuropathy","lectures/l14/slide_070.jpg"
+"A diabetic with burning feet cannot feel the 10-g monofilament at 2 of 3 attempts on several sites; DP pulse weak, ABI 0.8.
+
+**Findings and risk?**","**LOPS (peripheral neuropathy) + PAD** → high risk for diabetic foot ulcer & amputation. Foot care education, proper shoes, vascular referral.","foot","lectures/l14/slide_077.jpg"
+"A 58-year-old diabetic has exertional dyspnea only; no chest pain. ECG: Q waves in II, III, aVF.
+
+**Explain.**","**Silent MI** — diabetic autonomic neuropathy blunts anginal pain. Diabetics have atypical presentations → low threshold to screen.","macrovascular","lectures/l14/slide_072.jpg"
+"T2DM 2 years, BMI 32, A1c 7.8% on metformin, not on insulin, eGFR 80, wants to stop drugs.
+
+**Best route to remission?**","**Intensive weight loss ≥15% (~80–90% remission)** via low-energy diet + exercise ± GLP-1 RA or bariatric surgery. Remission = A1c <6.5% ≥3 mo off drugs.","remission","lectures/l14/slide_080.jpg"
