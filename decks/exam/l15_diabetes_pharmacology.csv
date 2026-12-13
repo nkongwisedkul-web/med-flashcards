@@ -1,0 +1,106 @@
+"front","back","tags","image"
+"Which drug is a biguanide?
+A. Metformin
+B. Gliclazide
+C. Pioglitazone
+D. Sitagliptin
+E. Acarbose","**A. Metformin**
+Metformin is the only biguanide in use.","exam drug","lectures/l15/slide_012.jpg"
+"Which drug is a second-generation sulfonylurea?
+A. Nateglinide
+B. Repaglinide
+C. Chlorpropamide
+D. Glimepiride
+E. Tolbutamide","**D. Glimepiride**
+2nd gen: glimepiride, gliclazide, glipizide, glibenclamide; tolbutamide and chlorpropamide are 1st gen.","exam drug","lectures/l15/slide_014.jpg"
+"Which drug is NOT a GLP-1 receptor agonist?
+A. Dulaglutide
+B. Sitagliptin
+C. Liraglutide
+D. Exenatide
+E. Semaglutide","**B. Sitagliptin**
+Sitagliptin is a DPP-4 inhibitor.","exam drug","lectures/l15/slide_022.jpg"
+"Which drug is a meglitinide?
+A. Glipizide
+B. Canagliflozin
+C. Rosiglitazone
+D. Linagliptin
+E. Nateglinide","**E. Nateglinide**
+Repaglinide and nateglinide are glinides.","exam drug","lectures/l15/slide_016.jpg"
+"Which drug is an SGLT2 inhibitor?
+A. Saxagliptin
+B. Voglibose
+C. Empagliflozin
+D. Pioglitazone
+E. Lixisenatide","**C. Empagliflozin**
+Gliflozins: dapagliflozin, empagliflozin, canagliflozin.","exam drug","lectures/l15/slide_025.jpg"
+"Which drug is an α-glucosidase inhibitor?
+A. Voglibose
+B. Metformin
+C. Dapagliflozin
+D. Glimepiride
+E. Vildagliptin","**A. Voglibose**
+Acarbose and voglibose.","exam drug","lectures/l15/slide_024.jpg"
+"The molecular target of pioglitazone is:
+A. PPAR-α
+B. K-ATP channel
+C. DPP-4
+D. PPAR-γ
+E. SGLT2","**D. PPAR-γ**
+PPAR-α is the fibrate target.","exam drug","lectures/l15/slide_023.jpg"
+"Which antidiabetic drug carries a black-box warning for heart failure?
+A. Metformin
+B. Rosiglitazone
+C. Acarbose
+D. Sitagliptin
+E. Liraglutide","**B. Rosiglitazone**
+TZDs cause fluid retention.","exam drug","lectures/l15/slide_023.jpg"
+"Which is NOT an adverse effect of insulin?
+A. Lipohypertrophy
+B. Hypoglycemia
+C. Weight gain
+D. Hypokalemia
+E. Lactic acidosis","**E. Lactic acidosis**
+Lactic acidosis is the metformin toxicity.","exam drug","lectures/l15/slide_010.jpg"
+"Which drug is transported by OCT1/OCT2 and excreted unchanged in urine?
+A. Glibenclamide
+B. Acarbose
+C. Metformin
+D. Pioglitazone
+E. Repaglinide","**C. Metformin**
+This is why renal impairment raises metformin levels.","exam drug","lectures/l15/slide_012.jpg"
+"Which drug inhibits sulfonylurea metabolism via CYP2C9?
+A. Fluconazole
+B. Metformin
+C. Phenobarbital
+D. Rifampin
+E. Carbamazepine","**A. Fluconazole**
+Also miconazole, co-trimoxazole, clarithromycin, chloramphenicol.","exam drug","lectures/l15/slide_015.jpg"
+"Which drug is taken orally as well as by SC injection?
+A. Exenatide
+B. Insulin glargine
+C. Liraglutide
+D. Semaglutide
+E. Dulaglutide","**D. Semaglutide**
+Semaglutide has SC and oral forms.","exam drug","lectures/l15/slide_018.jpg"
+"Which GLP-1 RA should be avoided if eGFR is very low?
+A. Semaglutide
+B. Exenatide
+C. Dulaglutide
+D. Liraglutide
+E. Tirzepatide","**B. Exenatide**
+Most GLP-1 RAs need no renal dose adjustment; exenatide is the exception.","exam drug","lectures/l15/slide_021.jpg"
+"Combination product of an SGLT2 inhibitor + metformin:
+A. Janumet
+B. Galvus Met
+C. Qtern
+D. Glyxambi
+E. Xigduo XR","**E. Xigduo XR**
+Qtern and Glyxambi are SGLT2i + DPP-4i; Janumet and Galvus Met contain DPP-4i + metformin.","exam drug","lectures/l15/slide_025.jpg"
+"Which drug does NOT stimulate insulin secretion?
+A. Repaglinide
+B. Sitagliptin
+C. Pioglitazone
+D. Liraglutide
+E. Glibenclamide","**C. Pioglitazone**
+TZDs are sensitizers, not secretagogues.","exam drug","lectures/l15/slide_023.jpg"

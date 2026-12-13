@@ -1,0 +1,22 @@
+"front","back","tags","image"
+"Insulin — most common & most serious ADR","**Hypoglycemia**
+Others: weight gain, hypokalemia, lipohypertrophy (rotate sites), insulin edema","insulin high-yield","lectures/l15/slide_010.jpg"
+"Rapid-acting vs long-acting insulins","Rapid: **aspart, lispro, glulisine** (regular = short)
+Intermediate: **NPH**
+Long (minimal peak): **glargine, detemir, degludec**","insulin","lectures/l15/slide_008.jpg"
+"Metformin — main action","Activates **AMPK** → **↓ hepatic gluconeogenesis**, ↑ insulin sensitivity
+No hypoglycemia alone; weight neutral","metformin high-yield","lectures/l15/slide_012.jpg"
+"Metformin — major toxicity","**Lactic acidosis** (rare, fatal) — CI in renal impairment, acidosis, unstable CHF, hypoxemia, liver disease
+Also GI upset, ↓ vitamin B12","metformin high-yield","lectures/l15/slide_013.jpg"
+"Glibenclamide, glipizide, gliclazide, glimepiride","**Sulfonylureas** — block K-ATP channel → insulin release
+ADR: hypoglycemia, weight gain","su high-yield","lectures/l15/slide_014.jpg"
+"Repaglinide, nateglinide","**Meglitinides** — like SU but rapid & short → take **before meals**; good for irregular meals","glinides","lectures/l15/slide_016.jpg"
+"Liraglutide, semaglutide, exenatide","**GLP-1 receptor agonists** → glucose-dependent ↑ insulin, ↓ glucagon, slow gastric emptying, satiety
+CI: MTC/MEN2, pancreatitis","glp1 high-yield","lectures/l15/slide_019.jpg"
+"Sitagliptin (gliptins)","**DPP-4 inhibitors** → ↑ own GLP-1 & GIP; oral, weight neutral, low hypoglycemia","dpp4","lectures/l15/slide_022.jpg"
+"Pioglitazone","**TZD — PPAR-γ agonist** → ↑ insulin sensitivity
+ADR: weight gain, edema, **heart failure (black box)**, fractures, bladder cancer","tzd high-yield","lectures/l15/slide_023.jpg"
+"Acarbose","**α-glucosidase inhibitor** → ↓ carbohydrate absorption → ↓ postprandial glucose
+Hypoglycemia → treat with **pure glucose**","agi","lectures/l15/slide_024.jpg"
+"Dapagliflozin, empagliflozin","**SGLT2 inhibitors** → glycosuria; benefit in HF & CKD
+ADR: genital mycotic infection, UTI, **euglycemic DKA**","sglt2 high-yield","lectures/l15/slide_025.jpg"

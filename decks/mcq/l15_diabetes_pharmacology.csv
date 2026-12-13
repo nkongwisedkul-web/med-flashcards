@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"The most common and most serious adverse effect of insulin is:
+A. Hypoglycemia
+B. Genital infection
+C. Pancreatitis
+D. Hyperkalemia
+E. Lactic acidosis","**A. Hypoglycemia**
+Hypoglycemia is the main risk of insulin therapy.","insulin","lectures/l15/slide_010.jpg"
+"Before starting insulin infusion in DKA, which value must be checked?
+A. Serum calcium
+B. Uric acid
+C. Vitamin B12
+D. Serum potassium
+E. Liver enzymes","**D. Serum potassium**
+Insulin drives K⁺ into cells → hypokalemia.","insulin","lectures/l15/slide_010.jpg"
+"Which insulin is long-acting with minimal peak activity?
+A. Lispro
+B. Glargine
+C. Regular
+D. Aspart
+E. Glulisine","**B. Glargine**
+Glargine, detemir and degludec have minimal peaks; NPH is intermediate with a peak.","insulin","lectures/l15/slide_008.jpg"
+"Which insulin is rapid-acting, given just before meals?
+A. Degludec
+B. NPH
+C. Glargine
+D. Detemir
+E. Lispro","**E. Lispro**
+Aspart, lispro and glulisine are rapid-acting (bolus) insulins.","insulin","lectures/l15/slide_008.jpg"
+"Insulin increases glucose uptake in muscle and fat mainly by:
+A. Blocking K-ATP channels
+B. Inhibiting DPP-4
+C. Translocating GLUT4 to the cell membrane
+D. Activating PPAR-γ
+E. Inhibiting SGLT2","**C. Translocating GLUT4 to the cell membrane**
+Insulin receptor tyrosine kinase signalling moves GLUT4 vesicles to the membrane.","insulin","lectures/l15/slide_006.jpg"
+"Which patient must be started on insulin at diagnosis?
+A. Any patient with type 1 DM
+B. Prediabetes
+C. Mild T2DM controlled by diet
+D. T2DM tolerating metformin well
+E. T2DM with obesity and no ketosis","**A. Any patient with type 1 DM**
+All T1DM patients need insulin from diagnosis (basal–bolus).","insulin","lectures/l15/slide_009.jpg"
+"Metformin lowers blood glucose mainly by:
+A. Stimulating insulin secretion
+B. Inhibiting intestinal α-glucosidase
+C. Blocking glucagon receptors only in muscle
+D. Decreasing hepatic gluconeogenesis
+E. Blocking renal glucose reabsorption","**D. Decreasing hepatic gluconeogenesis**
+Metformin activates AMPK, inhibits mitochondrial respiration and glucagon signalling → ↓ hepatic glucose output.","metformin","lectures/l15/slide_012.jpg"
+"The major (rare but fatal) toxicity of metformin is:
+A. Bone fracture
+B. Lactic acidosis
+C. Pancreatitis
+D. Hypoglycemia
+E. Heart failure","**B. Lactic acidosis**
+Risk ↑ with renal impairment, acidosis, hypoxemia, unstable CHF, liver disease.","metformin","lectures/l15/slide_013.jpg"
+"Long-term metformin use is associated with deficiency of:
+A. Iron
+B. Vitamin K
+C. Vitamin D
+D. Folate
+E. Vitamin B12","**E. Vitamin B12**
+Monitor B12 and supplement if needed.","metformin","lectures/l15/slide_013.jpg"
+"Which statement about metformin is correct?
+A. It is metabolised extensively by CYP2C9
+B. It causes marked weight gain
+C. It rarely causes hypoglycemia when used alone
+D. It is preferred in severe renal impairment
+E. It is a PPAR-γ agonist","**C. It rarely causes hypoglycemia when used alone**
+Metformin is excreted unchanged in urine via OCT transporters; weight neutral or modest loss.","metformin","lectures/l15/slide_012.jpg"
+"Sulfonylureas stimulate insulin release by:
+A. Closing ATP-sensitive K⁺ channels on β-cells
+B. Activating GLP-1 receptors
+C. Inhibiting DPP-4
+D. Opening K-ATP channels
+E. Activating AMPK","**A. Closing ATP-sensitive K⁺ channels on β-cells**
+K-ATP closure → depolarization → Ca²⁺ entry → insulin exocytosis.","su","lectures/l15/slide_014.jpg"
+"Which sulfonylurea has the highest risk of hypoglycemia?
+A. Glipizide
+B. Gliclazide
+C. Glimepiride
+D. Glibenclamide
+E. Tolbutamide","**D. Glibenclamide**
+Slide note: glibenclamide causes hypoglycemia most easily.","su","lectures/l15/slide_015.jpg"
+"A patient on gliclazide is started on co-trimoxazole. The expected risk is:
+A. Hyperglycemia from enzyme induction
+B. Hypoglycemia from reduced sulfonylurea metabolism
+C. Lactic acidosis
+D. Euglycemic DKA
+E. Heart failure","**B. Hypoglycemia from reduced sulfonylurea metabolism**
+CYP2C9 inhibitors (azoles, co-trimoxazole, clarithromycin, chloramphenicol) prolong SU action.","su","lectures/l15/slide_015.jpg"
+"Sulfonylureas are contraindicated in:
+A. Hypertension
+B. Gout
+C. Hyperlipidemia
+D. Obesity
+E. Pregnancy","**E. Pregnancy**
+They cross the placenta (fetal hypoglycemia); also CI in T1DM, lactation and significant liver/kidney failure.","su","lectures/l15/slide_015.jpg"
+"Repaglinide is best suited to a patient who:
+A. Has diabetic ketoacidosis
+B. Is already on glibenclamide
+C. Eats meals at irregular times
+D. Takes gemfibrozil
+E. Has type 1 diabetes","**C. Eats meals at irregular times**
+Glinides are taken before each meal and act briefly; avoid with gemfibrozil (CYP2C8) and do not combine with SU.","glinides","lectures/l15/slide_017.jpg"
+"Which drug ↑ the effect of repaglinide by inhibiting CYP2C8?
+A. Gemfibrozil
+B. Carbamazepine
+C. Rifampin
+D. Metformin
+E. Phenobarbital","**A. Gemfibrozil**
+Inducers (rifampin, carbamazepine, barbiturates) decrease its effect.","glinides","lectures/l15/slide_017.jpg"
+"GLP-1 receptor agonists do all of the following EXCEPT:
+A. Promote satiety
+B. Resist DPP-4 degradation
+C. Slow gastric emptying
+D. Stimulate insulin release independent of glucose level
+E. Suppress glucagon release","**D. Stimulate insulin release independent of glucose level**
+Their insulin release is glucose-dependent — the key safety feature.","glp1","lectures/l15/slide_019.jpg"
+"Which is a contraindication to GLP-1 receptor agonists?
+A. Established ASCVD
+B. Personal or family history of medullary thyroid carcinoma
+C. Chronic kidney disease
+D. Hypertension
+E. Obesity","**B. Personal or family history of medullary thyroid carcinoma**
+Also MEN2, pregnancy, T1DM/DKA, pancreatitis, gastroparesis, retinopathy.","glp1","lectures/l15/slide_021.jpg"
+"Short-acting GLP-1 RAs (exenatide) mainly lower postprandial glucose by:
+A. Activating PPAR-γ
+B. Blocking SGLT2
+C. Closing K-ATP channels
+D. Inhibiting α-glucosidase
+E. Slowing gastric emptying","**E. Slowing gastric emptying**
+Long-acting agents act mainly by ↑ insulin and ↓ glucagon, lowering fasting and postprandial glucose.","glp1","lectures/l15/slide_018.jpg"
+"Tirzepatide differs from semaglutide because it:
+A. Is taken only orally
+B. Is a DPP-4 inhibitor
+C. Is a dual GIP/GLP-1 receptor agonist
+D. Is an SGLT2 inhibitor
+E. Is a short-acting insulin","**C. Is a dual GIP/GLP-1 receptor agonist**
+Tirzepatide acts at both GIP and GLP-1 receptors.","glp1","lectures/l15/slide_018.jpg"
+"Sitagliptin lowers glucose by:
+A. Inhibiting breakdown of endogenous GLP-1 and GIP
+B. Closing K-ATP channels
+C. Blocking renal glucose reabsorption
+D. Directly activating GLP-1 receptors
+E. Activating AMPK","**A. Inhibiting breakdown of endogenous GLP-1 and GIP**
+DPP-4 inhibition prolongs incretin action.","dpp4","lectures/l15/slide_022.jpg"
+"An advantage of DPP-4 inhibitors over GLP-1 RAs is:
+A. Proven greater CV protection
+B. Use in type 1 DM
+C. Greater weight loss
+D. Oral dosing with fewer GI side effects
+E. Lower cost","**D. Oral dosing with fewer GI side effects**
+Gliptins are oral, weight neutral and well tolerated; GLP-1 RAs cause more nausea.","dpp4","lectures/l15/slide_022.jpg"
+"Pioglitazone improves glycemia by:
+A. Inhibiting α-glucosidase
+B. Activating PPAR-γ and increasing insulin sensitivity
+C. Inhibiting DPP-4
+D. Blocking SGLT2
+E. Stimulating insulin secretion","**B. Activating PPAR-γ and increasing insulin sensitivity**
+TZDs are insulin sensitizers, not secretagogues.","tzd","lectures/l15/slide_023.jpg"
+"Thiazolidinediones are contraindicated in:
+A. Insulin resistance
+B. Obesity
+C. Hypertriglyceridemia
+D. Gout
+E. Heart failure","**E. Heart failure**
+Fluid retention → black-box warning for heart failure.","tzd","lectures/l15/slide_023.jpg"
+"Which adverse effect is linked to pioglitazone in some studies?
+A. Medullary thyroid carcinoma
+B. Genital yeast infection
+C. Bladder cancer
+D. Vitamin B12 deficiency
+E. Lactic acidosis","**C. Bladder cancer**
+Other TZD ADRs: weight gain, edema, HF, fractures.","tzd","lectures/l15/slide_023.jpg"
+"A patient on acarbose and insulin has hypoglycemia. The best treatment is:
+A. Glucose (dextrose) tablets
+B. Fruit juice
+C. Table sugar
+D. Candy bar
+E. Bread","**A. Glucose (dextrose) tablets**
+Acarbose blocks breakdown of sucrose and starch; only glucose is absorbed directly.","agi","lectures/l15/slide_024.jpg"
+"Acarbose acts by:
+A. Stimulating insulin release
+B. Inhibiting pancreatic lipase
+C. Blocking SGLT1 in the gut
+D. Inhibiting intestinal α-glucosidase
+E. Activating GLP-1 receptors","**D. Inhibiting intestinal α-glucosidase**
+↓ carbohydrate digestion → ↓ postprandial glucose; no direct effect on insulin.","agi","lectures/l15/slide_024.jpg"
+"SGLT2 inhibitors lower glucose by:
+A. Inhibiting gluconeogenesis directly
+B. Blocking glucose reabsorption in the proximal tubule
+C. Activating AMPK
+D. Slowing gastric emptying
+E. Increasing insulin secretion","**B. Blocking glucose reabsorption in the proximal tubule**
+They cause glycosuria, weight loss and lower BP.","sglt2","lectures/l15/slide_025.jpg"
+"Which adverse effect is characteristic of SGLT2 inhibitors?
+A. Hypokalemia
+B. Lipohypertrophy
+C. Bladder cancer
+D. Lactic acidosis
+E. Euglycemic diabetic ketoacidosis","**E. Euglycemic diabetic ketoacidosis**
+Stop before surgery or acute illness; also genital mycotic infections and UTIs.","sglt2","lectures/l15/slide_025.jpg"
+"Beyond glucose control, SGLT2 inhibitors are first-line for patients with:
+A. Pancreatitis
+B. Medullary thyroid carcinoma
+C. Heart failure and chronic kidney disease
+D. Type 1 DM in DKA
+E. Recurrent UTIs","**C. Heart failure and chronic kidney disease**
+They reduce HF hospitalisation/CV death and slow CKD progression, even in non-diabetics.","sglt2","lectures/l15/slide_025.jpg"
