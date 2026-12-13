@@ -77,7 +77,7 @@
     #print .pg { width:var(--pw); height:var(--ph); display:flex; flex-direction:column; page-break-after:always; break-after:page; overflow:hidden; }
     #print .pg:last-child { page-break-after:auto; break-after:auto; }
     #print .ph { font:600 9pt/1.2 system-ui,sans-serif; display:flex; justify-content:space-between; border-bottom:.3mm solid #999; padding-bottom:1mm; margin-bottom:3mm; }
-    #print .g9 { flex:1; display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(3, 1fr); gap:4mm; min-height:0; }
+    #print .g9 { flex:1; display:grid; grid-template-columns:repeat(var(--cols), 1fr); grid-template-rows:repeat(var(--rows), 1fr); gap:4mm; min-height:0; }
     #print .c { display:flex; flex-direction:column; min-height:0; min-width:0; }
     #print .c div { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
     #print .c img { max-width:100%; max-height:100%; object-fit:contain; border:.3mm solid #bbb; }
@@ -96,7 +96,8 @@
     <input id="q" type="search" placeholder="">
     <input id="goto" type="number" min="1" placeholder="#" title="ไปที่หน้า">
     <button id="view" title="สลับมุมมอง">▦ Grid</button>
-    <button id="nine" title="พิมพ์ / บันทึกเป็น PDF แบบ 9 สไลด์ต่อหน้า">🖨️ 9 สไลด์/หน้า</button>
+    <button id="nine" title="พิมพ์ / บันทึกเป็น PDF">🖨️ พิมพ์</button>
+    <select id="per" title="จำนวนต่อหน้ากระดาษ A4"></select>
   </div>
 </header>
 <nav class="groups" id="groups" hidden></nav>
@@ -221,33 +222,47 @@ document.addEventListener("keydown", e => {
   else if (e.key === "Escape") closeView();
 });
 
-// 9 slides per page: build A4 handout pages, wait for every picture, then open the print dialog (→ Save as PDF)
-if (CFG.kind !== "lec") $("nine").hidden = true;
+// print handout: N pictures per A4 sheet, wait for every picture, then open the print dialog (→ Save as PDF)
+const PER = [1, 2, 4, 6, 9];
+$("per").innerHTML = PER.map(n => `<option value="${n}">${CFG.kind === "lec" ? `${n} สไลด์/แผ่น` : `${n} ภาพ (${2 * n} หน้า)/แผ่น`}</option>`).join("");
+$("per").value = store.get(CFG.kind + "-per", CFG.kind === "lec" ? 9 : 2);
+$("per").onchange = () => store.set(CFG.kind + "-per", +$("per").value);
+// pick paper orientation + columns×rows that make the pictures biggest
+function layout(n, w, h) {
+  let best = null;
+  for (const [pw, ph, land] of [[297, 210, true], [210, 297, false]])
+    for (let c = 1; c <= n; c++) {
+      if (n % c) continue;
+      const r = n / c, cw = (pw - 16 - 4 * (c - 1)) / c, ch = (ph - 16 - 10 - 4 * (r - 1)) / r - 5;
+      const sc = Math.min(cw / w, ch / h);
+      if (!best || sc > best.sc + 1e-9) best = { sc, c, r, pw, ph, land };
+    }
+  return best;
+}
 let pstyle = null;
 $("nine").onclick = async () => {
-  const L = cur, land = L.w >= L.h;                       // landscape slides → landscape A4 (bigger slides)
-  const [pw, ph] = land ? [297, 210] : [210, 297], m = 8;
+  const L = cur, per = +$("per").value, lay = layout(per, L.w, L.h), m = 8;
   if (!pstyle) { pstyle = document.createElement("style"); document.head.appendChild(pstyle); }
-  pstyle.textContent = `@page { size: A4 ${land ? "landscape" : "portrait"}; margin: ${m}mm; }
-    #print { --pw:${pw - 2 * m}mm; --ph:${ph - 2 * m - 1}mm; }`;
-  const ns = Array.from({ length: L.slides }, (_, k) => k + 1), pages = Math.ceil(ns.length / 9);
+  pstyle.textContent = `@page { size: A4 ${lay.land ? "landscape" : "portrait"}; margin: ${m}mm; }
+    #print { --pw:${lay.pw - 2 * m}mm; --ph:${lay.ph - 2 * m - 1}mm; --cols:${lay.c}; --rows:${lay.r}; }`;
+  const ns = Array.from({ length: L.slides }, (_, k) => k + 1), pages = Math.ceil(ns.length / per);
   let html = "";
   for (let p = 0; p < pages; p++) {
-    html += `<section class="pg"><div class="ph"><span>${esc(L.code + " " + L.title)}</span><span>หน้า ${p + 1}/${pages}</span></div><div class="g9">` +
-      ns.slice(p * 9, p * 9 + 9).map(n => `<div class="c"><div><img src="${src(L, n)}" alt=""></div><span>${CFG.unit} ${n}</span></div>`).join("") +
+    html += `<section class="pg"><div class="ph"><span>${esc(L.code + " " + L.title)}</span><span>แผ่น ${p + 1}/${pages}</span></div><div class="g9">` +
+      ns.slice(p * per, p * per + per).map(n => `<div class="c"><div><img src="${src(L, n)}" alt=""></div><span>${CFG.unit} ${lab(L, n)}</span></div>`).join("") +
       `</div></section>`;
   }
   $("print").innerHTML = html;
   const imgs = [...$("print").querySelectorAll("img")];
   let done = 0;
   $("busy").classList.add("on");
-  const tick = () => $("busy").textContent = `กำลังเตรียม ${L.code} (9 สไลด์/หน้า)… ${done}/${imgs.length}`;
+  const tick = () => $("busy").textContent = `กำลังเตรียม ${L.code} (${per} ${CFG.kind === "lec" ? "สไลด์" : "ภาพ"}/แผ่น)… ${done}/${imgs.length}`;
   tick();
   await Promise.all(imgs.map(im => (im.complete && im.naturalWidth ? Promise.resolve() :
     new Promise(r => { im.onload = im.onerror = r; })).then(() => { done++; tick(); })));
   $("busy").classList.remove("on");
   const prevTitle = document.title;
-  document.title = `${L.code} ${L.title} (9 per page)`;   // default PDF file name
+  document.title = `${L.code} ${L.title} ${CFG.kind === "lec" ? "slides" : "notes"} (${per} per page)`;   // default PDF file name
   setTimeout(() => { window.print(); document.title = prevTitle; }, 50);
 };
 
