@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"At what gestational age does the fetal thyroid begin secreting T4 and TSH, before which the fetus relies on maternal T4?
+A. 6 weeks
+B. 12 weeks
+C. 24 weeks
+D. 30 weeks
+E. 36 weeks","**B. 12 weeks**
+Fetal T4/T3/TSH secretion starts ~12 wk (iodide trapping 10 wk; feedback 24–27 wk; Wolff-Chaikoff matures 36 wk).","physiology","lectures/l20/slide_006.jpg"
+"Which substance does NOT cross the placenta in clinically meaningful amounts?
+A. Iodide
+B. TRH
+C. Methimazole
+D. TSH
+E. TSH-receptor antibody","**D. TSH**
+TSH does not cross. Iodide, TRH, antithyroid drugs and TSHR antibodies do – and can alter fetal thyroid function.","physiology","lectures/l20/slide_008.jpg"
+"A newborn's TSH is high at 12 hours of life and normal at 72 hours. What best explains the first value?
+A. Thyroid dysgenesis
+B. Transient maternal antibody
+C. Postnatal TSH surge from cold stress
+D. Iodine deficiency
+E. Assay interference","**C. Postnatal TSH surge from cold stress**
+TSH surges within minutes of birth; that's why screening is done at 48–72 h.","screening","lectures/l20/slide_009.jpg"
+"Which enzyme catalyzes both oxidation of iodide and coupling of iodotyrosines?
+A. Sodium-iodide symporter
+B. Thyroid peroxidase
+C. Type 1 deiodinase
+D. Pendrin
+E. Iodotyrosine dehalogenase","**B. Thyroid peroxidase**
+TPO oxidizes I⁻, organifies and couples MIT/DIT. TPO defects are a common cause of dyshormonogenesis.","physiology","lectures/l20/slide_011.jpg"
+"Which deiodinase converts T4 to inactive reverse T3 and is overexpressed in infantile hepatic hemangioma?
+A. Type 1
+B. Type 2
+C. Type 3
+D. Thyroid peroxidase
+E. Dehalogenase","**C. Type 3**
+D3 → rT3 (inactive) → consumptive, transient hypothyroidism.","transient","lectures/l20/slide_015.jpg"
+"Which is the most common cause of permanent congenital hypothyroidism?
+A. Dyshormonogenesis
+B. Isolated TSH deficiency
+C. Thyroid dysgenesis
+D. TSHR-blocking antibody
+E. Iodine excess","**C. Thyroid dysgenesis**
+Dysgenesis (agenesis, hypoplasia, ectopic) = 80–85% of CH; sporadic, F > M.","congenital","lectures/l20/slide_018.jpg"
+"Which feature best distinguishes thyroid dyshormonogenesis from dysgenesis?
+A. Female predominance
+B. Associated cardiac defects
+C. Presence of a goiter
+D. Ectopic lingual tissue
+E. Mostly sporadic","**C. Presence of a goiter**
+Dyshormonogenesis: AR defect in hormone synthesis → ↑TSH drive → goiter. Dysgenesis has no/small/ectopic gland.","congenital","lectures/l20/slide_020.jpg"
+"Thyroid dyshormonogenesis is usually inherited as:
+A. Autosomal dominant
+B. Autosomal recessive
+C. X-linked recessive
+D. Mitochondrial
+E. Sporadic only","**B. Autosomal recessive**
+AR defects of NIS, TPO, H₂O₂ generation or thyroglobulin.","congenital","lectures/l20/slide_020.jpg"
+"Why do most infants with congenital hypothyroidism look normal at birth?
+A. TSH surge compensates
+B. Maternal T4 crosses the placenta and protects early on
+C. Fetal brain does not need T4
+D. Reverse T3 is active
+E. Thyroglobulin acts as hormone","**B. Maternal T4 crosses the placenta and protects early on**
+Maternal T4 transfer (and residual tissue) masks CH at birth → screening is essential.","clinical","lectures/l20/slide_021.jpg"
+"A 10-day-old has prolonged jaundice. Which finding most suggests congenital hypothyroidism?
+A. Direct hyperbilirubinemia with acholic stools
+B. Large posterior fontanel
+C. Hepatosplenomegaly with anemia
+D. Bulging anterior fontanel
+E. Tachycardia","**B. Large posterior fontanel**
+Early CH: prolonged **indirect** jaundice, poor feeding, hypothermia, large posterior fontanel.","clinical","lectures/l20/slide_021.jpg"
+"A 2-month-old has macroglossia, umbilical hernia and hoarse cry. Knee X-ray most likely shows:
+A. Metaphyseal fraying
+B. Absent distal femoral and proximal tibial epiphyses
+C. Periosteal reaction
+D. Increased bone age
+E. Wormian bones only","**B. Absent distal femoral and proximal tibial epiphyses**
+Epiphyseal dysgenesis/delayed ossification = hypothyroidism in utero.","clinical","lectures/l20/slide_023.jpg"
+"Confirmatory serum test in a 9-day-old: TSH 35 mIU/L, FT4 within normal range. Best management?
+A. Routine care
+B. Repeat in 6 months
+C. Start levothyroxine
+D. Thyroid scan before deciding
+E. Give iodine","**C. Start levothyroxine**
+TSH above the treatment threshold → start LT4 even if FT4 normal.","screening","lectures/l20/slide_024.jpg"
+"Confirmatory test: TSH 3 mIU/L, FT4 normal. Best management?
+A. Start levothyroxine
+B. Recheck in 2 weeks
+C. Routine newborn care
+D. Thyroid scan
+E. Refer to surgery","**C. Routine newborn care**
+Normal TSH and FT4 → routine care.","screening","lectures/l20/slide_024.jpg"
+"Newborn TSH screening will most likely MISS which condition?
+A. Lingual thyroid
+B. Thyroid agenesis
+C. TPO deficiency
+D. Multiple pituitary hormone deficiency
+E. Maternal TSHR-blocking antibody","**D. Multiple pituitary hormone deficiency**
+Central hypothyroidism has low/normal TSH → not detected by TSH-based screening.","secondary","lectures/l20/slide_024.jpg"
+"A Tc-99m scan in an infant with CH shows an enlarged gland in normal position with intense uptake. Most likely diagnosis?
+A. Agenesis
+B. Hypoplasia
+C. Ectopic thyroid
+D. Dyshormonogenesis (organification defect)
+E. Central hypothyroidism","**D. Dyshormonogenesis (organification defect)**
+Large gland with uptake = dyshormonogenesis (goiter). Note: a trapping (NIS) defect would show no uptake.","scan","lectures/l20/slide_026.jpg"
+"A 7-day-old has TSH > 100 and low FT4. The thyroid scan is booked for next week. What should be done now?
+A. Wait for the scan
+B. Start levothyroxine immediately
+C. Start methimazole
+D. Give potassium iodide
+E. Repeat TSH in 1 month","**B. Start levothyroxine immediately**
+Treat promptly (within 2 weeks of age); the scan must not delay therapy.","treatment","lectures/l20/slide_027.jpg"
+"Which instruction about levothyroxine for an infant is correct?
+A. Use the liquid suspension mixed in soy formula
+B. Give with iron drops to save time
+C. Crush the tablet in a small amount of water on an empty stomach
+D. Give with calcium to improve absorption
+E. Give only every other day","**C. Crush the tablet in a small amount of water on an empty stomach**
+Crush into 1–2 mL liquid; avoid soy, iron, calcium; no food 30–60 min.","treatment","lectures/l20/slide_028.jpg"
+"What is the target of therapy in congenital hypothyroidism?
+A. TSH suppressed below normal
+B. Normal TSH and FT4 in the upper half of normal
+C. FT4 in the lower half of normal
+D. Normal T3 only
+E. Normal thyroglobulin","**B. Normal TSH and FT4 in the upper half of normal**
+Normalize TSH and keep FT4 in the upper half of age range.","treatment","lectures/l20/slide_029.jpg"
+"Which is the most common cause of acquired hypothyroidism in children?
+A. Iodine deficiency
+B. Craniopharyngioma
+C. Hashimoto thyroiditis
+D. Subacute thyroiditis
+E. Radiation","**C. Hashimoto thyroiditis**
+Hashimoto (chronic lymphocytic thyroiditis), more common in girls.","hashimoto","lectures/l20/slide_032.jpg"
+"A 14-year-old girl has a firm, painless, cobblestone goiter. Which antibody profile is most typical?
+A. Anti-TPO and anti-Tg positive
+B. TSHR-stimulating Ab strongly positive only
+C. Anti-GAD positive
+D. Antinuclear antibody only
+E. No antibodies","**A. Anti-TPO and anti-Tg positive**
+Hashimoto: anti-TPO + anti-Tg; TSHR-Ab only in 2–6% (high in Graves).","hashimoto","lectures/l20/slide_033.jpg"
+"A girl with Hashimoto presents in the hashitoxicosis phase with palpitations. Best initial therapy?
+A. Levothyroxine
+B. β-blocker
+C. Radioactive iodine
+D. Thyroidectomy
+E. Observation only with iodine","**B. β-blocker**
+Hashitoxicosis → β-blocker (± antithyroid drug); euthyroid → follow-up; hypothyroid → LT4.","hashimoto","lectures/l20/slide_034.jpg"
+"Which finding suggests hypothyroidism rather than exogenous obesity in a heavy child?
+A. Tall stature for age
+B. Advanced bone age
+C. Decreased growth velocity with delayed bone age
+D. Acanthosis nigricans
+E. Early puberty with tall height","**C. Decreased growth velocity with delayed bone age**
+Hypothyroid kids gain weight but grow slowly with delayed bone age; simple obesity → tall, advanced bone age.","acquired","lectures/l20/slide_031.jpg"
+"Which cause produces SECONDARY acquired hypothyroidism?
+A. Hashimoto thyroiditis
+B. Excess iodide
+C. Craniopharyngioma
+D. Antithyroid drugs
+E. Thyroidectomy","**C. Craniopharyngioma**
+Hypothalamic-pituitary disease (tumor, irradiation, trauma, meningoencephalitis) → central hypothyroidism.","acquired","lectures/l20/slide_030.jpg"
+"In endemic cretinism, which feature favors the NEUROLOGIC over the myxedematous type?
+A. Severe short stature
+B. Coarse facies and myxedema
+C. Delayed reflex relaxation
+D. Brisk reflexes with gait disturbance
+E. Skeletal retardation","**D. Brisk reflexes with gait disturbance**
+Neurologic: severe MR, deaf-mute, spastic gait, brisk reflexes, normal height, no hypothyroid signs.","iodine","lectures/l20/slide_038.jpg"
+"Which test best assesses iodine status of a population?
+A. Serum TSH
+B. Serum thyroglobulin antibodies
+C. Urinary iodine concentration
+D. Thyroid scan
+E. Serum T3","**C. Urinary iodine concentration**
+Urinary iodine (deficient if below the cutoff); treat with iodized salt/oil.","iodine","lectures/l20/slide_036.jpg"
+"A 4-year-old has a painless midline neck mass at the thyrohyoid level that elevates with tongue protrusion. Definitive treatment?
+A. Incision and drainage
+B. Simple cyst excision
+C. Sistrunk procedure
+D. Levothyroxine suppression
+E. Radioactive iodine","**C. Sistrunk procedure**
+TGDC → Sistrunk: excise cyst + tract + middle third of hyoid to prevent recurrence.","neck","lectures/l20/slide_041.jpg"
+"Which feature favors type 1 over type 2 diabetes in an adolescent?
+A. Acanthosis nigricans
+B. Obesity
+C. Parent with diabetes in most cases
+D. Ketosis with positive anti-GAD
+E. Slow mild onset","**D. Ketosis with positive anti-GAD**
+T1DM: autoimmunity, ketosis, HLA-DR3/4, acute onset; T2DM: obesity, acanthosis, strong family Hx.","T1DM","lectures/l20/slide_049.jpg"
+"Which lab best indicates loss of endogenous insulin secretion in a child already on insulin?
+A. Serum insulin
+B. C-peptide
+C. HbA1c
+D. Fructosamine
+E. Serum ketones","**B. C-peptide**
+C-peptide is co-secreted with endogenous insulin and is not present in injected insulin.","T1DM","lectures/l20/slide_052.jpg"
+"A child in DKA has poor perfusion and hypotension. What is the first intervention?
+A. IV insulin bolus
+B. Sodium bicarbonate
+C. 0.9% NaCl bolus
+D. Subcutaneous insulin
+E. Hypotonic 0.45% saline bolus","**C. 0.9% NaCl bolus**
+Shock → 0.9% NaCl bolus first; then continuous IV insulin (no bolus), K⁺ replacement, monitoring.","DKA","lectures/l20/slide_055.jpg"
+"A conscious 9-year-old with T1DM has BG 58 mg/dL. After giving 15 g of juice, what is next?
+A. IV dextrose
+B. Glucagon IM
+C. Recheck glucose in 10–15 minutes, then give complex carbohydrate
+D. Give rapid-acting insulin
+E. No further action","**C. Recheck glucose in 10–15 minutes, then give complex carbohydrate**
+Mild hypo: fast sugar → recheck 10–15 min → complex carb (bread/crackers).","hypoglycemia","lectures/l20/slide_067.jpg"
