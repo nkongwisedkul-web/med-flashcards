@@ -1,0 +1,114 @@
+"front","back","tags","image"
+"A 45-year-old Thai man is 170 cm, 85 kg, waist 102 cm. He snores and drinks sweetened beverages daily. BP 138/88, FBS 112, TG 190, HDL-C 36.
+
+**Does he have obesity, metabolic syndrome, or both?**","**Both.** BMI 29.4 = obese by Asian cutoff; waist-to-height 0.60 = central adiposity.
+MetS: waist, BP, TG, HDL and FBS all abnormal → **5/5** (need ≥3).","assessment","lectures/l18/slide_038.jpg"
+"A 30-year-old muscular rugby player has a high BMI but normal waist circumference, waist-to-hip and waist-to-height ratios.
+
+**Does he have excess adiposity? What would confirm body fat directly?**","**Not confirmed** — BMI alone is a screen; excess fat needs BMI **plus ≥1 abnormal anthropometric** (or ≥2 anthropometrics).
+Direct measurement: **DXA** or bioelectrical impedance.","assessment","lectures/l18/slide_010.jpg"
+"A 52-year-old woman with obesity has knee pain that limits walking and needs CPAP for sleep apnea.
+
+**Preclinical or clinical obesity, and what does that change?**","**Clinical obesity** — obesity is causing organ dysfunction and limiting daily activities.
+Care becomes **complication-centric** (AACE stage 2–3) with stronger therapy, e.g. medication.","assessment","lectures/l18/slide_016.jpg"
+"A 38-year-old woman gained 15 kg in 8 months. She has easy bruising, wide purple abdominal striae and difficulty climbing stairs.
+
+**Most likely cause and first test?**","**Cushing syndrome** (secondary obesity): striae + proximal weakness + bruising.
+Screen: **1-mg overnight dexamethasone suppression**, 24-h urine free cortisol or late-night salivary cortisol.","secondary-causes","lectures/l18/slide_014.jpg"
+"A 28-year-old man with schizophrenia on olanzapine gained 12 kg in a year and now has prediabetes.
+
+**What change would help his weight?**","Switch to a **weight-neutral antipsychotic — ziprasidone** (olanzapine and clozapine cause the most gain).
+Always review weight-promoting drugs before adding anti-obesity drugs.","drugs-weight","lectures/l18/slide_013.jpg"
+"A 50-year-old woman with T2DM on glipizide and insulin keeps gaining weight.
+
+**Which glucose-lowering drugs would help her weight instead?**","Sulfonylureas, insulin and TZDs **promote weight gain**.
+Use **metformin, GLP-1 RA, tirzepatide or SGLT2i** (weight-neutral or loss).","drugs-weight","lectures/l18/slide_013.jpg"
+"A 35-year-old woman with obesity and depression wants an antidepressant that will not make her gain weight.
+
+**Best choice?**","**Bupropion** — weight-neutral/loss. Mirtazapine, TCAs and paroxetine promote gain.
+(Avoid bupropion if seizure disorder or bulimia.)","drugs-weight","lectures/l18/slide_013.jpg"
+"A 10-year-old boy has severe early-onset obesity and hyperphagia. Serum leptin is undetectable.
+
+**Diagnosis and treatment?**","**Congenital leptin deficiency** → no satiety signal to POMC neurons.
+Treat with **recombinant leptin (metreleptin)**. (Common obesity has *high* leptin = leptin resistance.)","appetite","lectures/l18/slide_006.jpg"
+"A child with severe early-onset obesity has a loss-of-function mutation in the receptor on paraventricular nucleus neurons that α-MSH binds.
+
+**Which gene, and why obesity?**","**MC4R** — most common monogenic obesity.
+α-MSH cannot signal satiety/↑ energy expenditure → hyperphagia, energy imbalance.","appetite","lectures/l18/slide_006.jpg"
+"An obese man has high fasting serum leptin, yet keeps overeating.
+
+**Explain.**","**Leptin resistance**: obesity → cytokines → **low-grade hypothalamic inflammation** → POMC neurons stop responding to leptin (and insulin).","appetite","lectures/l18/slide_006.jpg"
+"An obese 48-year-old has fasting hyperglycemia, high TG and low HDL.
+
+**How does visceral fat cause the high TG and low HDL?**","Insulin resistance in adipose → **↑ lipolysis → ↑ FFA** to the liver → **↑ VLDL (TG)** secretion.
+TG-rich VLDL exchange with HDL/LDL → **↓ HDL**, small dense LDL.","insulin-resistance","lectures/l18/slide_034.jpg"
+"In a patient with insulin resistance, fasting glucose is high even before post-meal glucose rises.
+
+**Which organ's insulin resistance explains the fasting hyperglycemia?**","**Liver** — insulin fails to suppress **endogenous glucose production** (gluconeogenesis + glycogenolysis).
+Muscle IR → ↓ glucose disposal → post-meal hyperglycemia.","insulin-resistance","lectures/l18/slide_034.jpg"
+"A 24-year-old woman with irregular periods and hirsutism has dark velvety skin on the back of her neck and many skin tags.
+
+**What do the skin findings indicate?**","**Acanthosis nigricans + skin tags** = clinical signs of **insulin resistance** (hyperinsulinemia).
+Likely PCOS with metabolic syndrome risk.","mets-diagnosis","lectures/l18/slide_042.jpg"
+"A 50-year-old woman: waist 84 cm, BP 128/82, TG 160, HDL-C 46, FBS 96.
+
+**Metabolic syndrome?**","**Yes — 3/5**: waist ≥80 (Asian woman), TG ≥150, HDL <50 (woman).
+BP and FBS are normal.","mets-diagnosis","lectures/l18/slide_037.jpg"
+"A 55-year-old man: waist 88 cm, BP 124/78 on amlodipine, TG 140 on fenofibrate, HDL-C 42, FBS 104.
+
+**Metabolic syndrome?**","**Yes — 3/5**: BP (on treatment), TG (on treatment), FBS ≥100.
+Waist <90 (man) and HDL ≥40 are normal. **Treatment counts as abnormal.**","mets-diagnosis","lectures/l18/slide_037.jpg"
+"A researcher wants the most accurate measure of peripheral insulin resistance in a small study; a clinic wants the cheapest estimate.
+
+**Which method for each?**","Research: **euglycemic hyperinsulinemic clamp** (gold standard, complex, costly).
+Clinic: **TyG index** (fasting TG + glucose, low cost) or HOMA-IR. Not needed to diagnose MetS.","insulin-resistance","lectures/l18/slide_036.jpg"
+"A woman with obesity on orlistat has oily spotting and now notices poor vision at night.
+
+**Explain.**","Orlistat inhibits **intestinal lipase** → fat malabsorption → **↓ fat-soluble vitamins (A, D, E, K)**; vitamin A deficiency → night blindness.
+Give a multivitamin at bedtime.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"A 30-year-old woman wants phentermine/topiramate for weight loss and is planning pregnancy next year.
+
+**Main concern?**","**Topiramate is teratogenic** (oral clefts) → needs contraception + pregnancy test; stop before conception.
+Other AEs: paresthesia, kidney stones (Ca phosphate), glaucoma.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"A 42-year-old man with obesity and a history of epilepsy asks about naltrexone/bupropion.
+
+**Appropriate?**","**No — contraindicated**: bupropion lowers the seizure threshold.
+Also contraindicated: uncontrolled HTN, opioid use, anorexia/bulimia, pregnancy, MAOIs.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"A 58-year-old with obesity had an MI 2 years ago. He asks for phentermine because it is cheap.
+
+**Response?**","**Avoid phentermine** — sympathomimetic (↑ NE → ↑ HR/BP); contraindicated in CVD, arrhythmia, uncontrolled HTN.
+Prefer **semaglutide** (proven ↓ MACE).","anti-obesity-drugs","lectures/l18/slide_027.jpg"
+"A 40-year-old woman with obesity wants semaglutide. Her brother had medullary thyroid carcinoma with a RET mutation.
+
+**Can she use it?**","**No** — GLP-1 RAs (and tirzepatide) are contraindicated with personal/family history of **MTC or MEN2** (C-cell tumors in rodents).","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"A 50-year-old man with obesity, T2DM and moderate obstructive sleep apnea needs medication.
+
+**Best choice?**","**Tirzepatide** (GIP + GLP-1 RA) — demonstrated reduction in apnea-hypopnea index plus strong glucose and weight benefit.","anti-obesity-drugs","lectures/l18/slide_026.jpg"
+"A woman with obesity has lost <5% of her weight after 4 months of lifestyle therapy plus liraglutide.
+
+**Next step?**","Early <5% loss predicts failure → **intensify**: maximize dose, switch to a more potent drug (semaglutide/tirzepatide), add a drug, intensive behavioral program, or refer for **bariatric surgery**.","anti-obesity-drugs","lectures/l18/slide_028.jpg"
+"A Thai woman has BMI 36 with T2DM and hypertension despite lifestyle therapy and medication.
+
+**Is she a candidate for bariatric surgery?**","**Yes** — Asian/Thai thresholds are lower than Western: surgery for BMI ≥30 with comorbidity or ≥35 (TSMBS 2025).","surgery","lectures/l18/slide_018.jpg"
+"A woman 6 months after Roux-en-Y gastric bypass has sweating, palpitations, cramps and diarrhea 20 minutes after eating sweets.
+
+**Diagnosis and fix?**","**Early dumping syndrome** — hyperosmolar food enters the jejunum quickly → fluid shift.
+Small frequent meals, low simple sugar, protein/fiber, separate liquids from solids.","surgery","lectures/l18/slide_029.jpg"
+"A man after sleeve gastrectomy says he is much less hungry than before.
+
+**Hormonal reason?**","Sleeve removes the gastric fundus → **↓ ghrelin** (hunger hormone that activates NPY/AgRP neurons). It is restrictive, not malabsorptive.","surgery","lectures/l18/slide_029.jpg"
+"A 47-year-old with metabolic syndrome has BP 150/95 on repeated readings.
+
+**Initial drug strategy?**","Lifestyle + start **combination therapy, ideally single pill**: RAS blocker (ACEI or ARB) + CCB or thiazide-like diuretic.
+**Never ACEI + ARB together.**","hypertension","lectures/l18/slide_045.jpg"
+"A patient's BP stays high on maximal ACEI + CCB + thiazide-like diuretic. Adherence is confirmed.
+
+**Next drug?**","**Resistant hypertension** → add **spironolactone** (mineralocorticoid receptor antagonist).","hypertension","lectures/l18/slide_045.jpg"
+"A 52-year-old with MetS takes simvastatin and is prescribed clarithromycin. A week later he has muscle pain and dark urine.
+
+**Mechanism?**","Clarithromycin **inhibits CYP3A4** → ↑ simvastatin levels → **myopathy / rhabdomyolysis**.
+Avoid simvastatin with azoles, macrolides, HIV PIs, cyclosporine, gemfibrozil.","lipids","lectures/l18/slide_052.jpg"
+"A 50-year-old with obesity has FPG 115 and HbA1c 6.2% (both confirmed). Six months of lifestyle change has not reached goal.
+
+**Diagnosis and next step (Thai guideline)?**","**Prediabetes** (impaired fasting glucose + A1C 5.7–6.4%).
+Continue intensive lifestyle (≥5–7% weight loss, ≥150 min/wk) and consider **metformin** (age 30–60, BMI >27, eGFR ≥45).","glucose","lectures/l18/slide_054.jpg"

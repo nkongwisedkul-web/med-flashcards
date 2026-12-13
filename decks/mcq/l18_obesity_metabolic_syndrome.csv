@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"Which hormone stimulates hunger by activating NPY/AgRP neurons in the arcuate nucleus?
+A. Leptin
+B. Ghrelin
+C. Peptide YY
+D. Cholecystokinin
+E. GLP-1","**B. Ghrelin**
+Ghrelin (stomach, fasting) → NPY/AgRP → hunger. The others act on POMC neurons → satiety.","appetite","lectures/l18/slide_006.jpg"
+"A 7-year-old with severe hyperphagia has a mutation preventing α-MSH signaling in the paraventricular nucleus. Which receptor is affected?
+A. Leptin receptor
+B. Ghrelin receptor
+C. Melanocortin-4 receptor
+D. GLP-1 receptor
+E. Insulin receptor","**C. Melanocortin-4 receptor**
+α-MSH from POMC neurons activates MC4R in the PVN → satiety. MC4R mutation = most common monogenic obesity.","appetite","lectures/l18/slide_006.jpg"
+"Which finding is typical in a person with common (non-genetic) obesity?
+A. Low leptin, high adiponectin
+B. High leptin, low adiponectin
+C. Low leptin, low adiponectin
+D. High ghrelin, high adiponectin
+E. Low insulin, high adiponectin","**B. High leptin, low adiponectin**
+Leptin rises with fat mass (leptin resistance); adiponectin falls → insulin resistance.","adipose","lectures/l18/slide_007.jpg"
+"Which feature distinguishes brown/beige adipocytes from white adipocytes?
+A. Single large lipid droplet
+B. Low mitochondrial density
+C. High UCP1 expression
+D. Main role in TG storage
+E. Absent in adults","**C. High UCP1 expression**
+UCP1 uncouples oxidative phosphorylation → heat; brown/beige fat has many droplets and mitochondria.","adipose","lectures/l18/slide_007.jpg"
+"A man has BMI 26 kg/m² (Asian) and waist circumference 95 cm. What is needed to confirm excess body fat?
+A. Nothing more; he already meets criteria
+B. A second abnormal BMI
+C. Fasting insulin
+D. HOMA-IR
+E. Serum leptin","**A. Nothing more; he already meets criteria**
+Abnormal BMI + ≥1 abnormal anthropometric measure (waist) = excess body fat confirmed.","assessment","lectures/l18/slide_010.jpg"
+"A woman with obesity has no symptoms, normal organ function and no limitation of daily activities. How is she classified?
+A. Clinical obesity
+B. Preclinical obesity
+C. Metabolic syndrome
+D. Obesity-related disease
+E. Sarcopenic obesity","**B. Preclinical obesity**
+Preclinical obesity = excess adiposity without organ dysfunction or functional limitation.","assessment","lectures/l18/slide_016.jpg"
+"A 40-year-old woman has rapid weight gain, proximal muscle weakness and wide violaceous striae. What is the best initial test?
+A. TSH
+B. Overnight 1-mg dexamethasone suppression test
+C. Serum leptin
+D. Fasting insulin
+E. MRI pituitary","**B. Overnight 1-mg dexamethasone suppression test**
+Features of Cushing syndrome → screen with dexamethasone suppression, 24-h UFC or late-night salivary cortisol before imaging.","secondary-causes","lectures/l18/slide_014.jpg"
+"Which antihypertensive is most likely to contribute to weight gain?
+A. Lisinopril
+B. Losartan
+C. Hydrochlorothiazide
+D. Atenolol
+E. Nebivolol","**D. Atenolol**
+Older β-blockers (atenolol, metoprolol, propranolol) and α-blockers promote gain; carvedilol/nebivolol are preferred if a β-blocker is needed.","drugs-weight","lectures/l18/slide_013.jpg"
+"A patient with bipolar disorder gained weight on lithium. Which alternative mood stabilizer is weight-neutral?
+A. Valproate
+B. Olanzapine
+C. Lamotrigine
+D. Quetiapine
+E. Mirtazapine","**C. Lamotrigine**
+Lamotrigine (or ziprasidone) is weight-neutral; valproate, olanzapine and quetiapine promote gain.","drugs-weight","lectures/l18/slide_013.jpg"
+"Which antihistamine is the preferred weight-neutral choice for a patient with obesity and allergic rhinitis?
+A. Cyproheptadine
+B. Diphenhydramine
+C. Hydroxyzine
+D. Cetirizine
+E. Loratadine","**E. Loratadine**
+Loratadine is the non-weight-promoting option listed; cyproheptadine is notorious for weight gain.","drugs-weight","lectures/l18/slide_013.jpg"
+"Which lab is NOT required to diagnose metabolic syndrome?
+A. Fasting glucose
+B. Triglycerides
+C. HDL-C
+D. Fasting insulin / HOMA-IR
+E. Blood pressure","**D. Fasting insulin / HOMA-IR**
+MetS uses waist, BP, TG, HDL and fasting glucose. Insulin/HOMA-IR is optional.","mets-diagnosis","lectures/l18/slide_015.jpg"
+"In insulin resistance, impaired suppression of lipolysis in adipose tissue leads directly to which change?
+A. ↓ Hepatic VLDL secretion
+B. ↑ Free fatty acid flux to the liver
+C. ↑ HDL-C
+D. ↓ Hepatic glucose production
+E. ↑ Muscle glucose uptake","**B. ↑ Free fatty acid flux to the liver**
+↑ Lipolysis → ↑ FFA → liver makes more glucose and VLDL (TG).","insulin-resistance","lectures/l18/slide_034.jpg"
+"Failure of insulin to suppress endogenous glucose production mainly reflects resistance in which tissue?
+A. Skeletal muscle
+B. Liver
+C. Adipose tissue
+D. Brain
+E. Kidney","**B. Liver**
+Hepatic IR → gluconeogenesis/glycogenolysis not suppressed → fasting hyperglycemia.","insulin-resistance","lectures/l18/slide_034.jpg"
+"Which index of insulin resistance uses only fasting triglyceride and fasting glucose?
+A. HOMA-IR
+B. Matsuda index
+C. Adipo-IR
+D. TyG index
+E. Euglycemic clamp","**D. TyG index**
+TyG = TG + glucose, the cheapest. HOMA-IR needs insulin; Adipo-IR needs insulin + FFA.","insulin-resistance","lectures/l18/slide_036.jpg"
+"A 46-year-old man: waist 92 cm, BP 132/84, TG 140, HDL-C 38, FBS 98. How many metabolic syndrome criteria does he meet?
+A. 1
+B. 2
+C. 3
+D. 4
+E. 5","**C. 3**
+Waist ≥90 (Asian man), BP ≥130/85 (systolic counts), HDL <40 → 3/5 = MetS.","mets-diagnosis","lectures/l18/slide_037.jpg"
+"Which is a recognized complication associated with metabolic syndrome?
+A. Heart failure with preserved ejection fraction
+B. Hypouricemia
+C. Hypotension
+D. Hypoglycemia
+E. Hyperthyroidism","**A. Heart failure with preserved ejection fraction**
+MetS associates with HFpEF, MASLD, OSA, PCOS, CKD, hyperuricemia, HTN, diabetes.","mets-diagnosis","lectures/l18/slide_039.jpg"
+"Which anti-obesity drug works by inhibiting intestinal lipase?
+A. Phentermine
+B. Orlistat
+C. Liraglutide
+D. Naltrexone/bupropion
+E. Tirzepatide","**B. Orlistat**
+Orlistat ↓ dietary fat absorption → oily stool, fat-soluble vitamin loss.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"Which anti-obesity drug is contraindicated in a patient with a seizure disorder?
+A. Orlistat
+B. Semaglutide
+C. Naltrexone/bupropion
+D. Liraglutide
+E. Tirzepatide","**C. Naltrexone/bupropion**
+Bupropion lowers seizure threshold; also avoid in bulimia/anorexia, opioid use, uncontrolled HTN.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"Which drug is a dual GIP and GLP-1 receptor agonist?
+A. Semaglutide
+B. Liraglutide
+C. Tirzepatide
+D. Exenatide
+E. Pramlintide","**C. Tirzepatide**
+Tirzepatide = GIP + GLP-1 RA, the most potent of the listed agents.","anti-obesity-drugs","lectures/l18/slide_024.jpg"
+"A patient on an anti-obesity drug has tingling of fingers and develops calcium phosphate kidney stones. Which component is responsible?
+A. Phentermine
+B. Topiramate
+C. Naltrexone
+D. Bupropion
+E. Orlistat","**B. Topiramate**
+Topiramate → paresthesia, metabolic acidosis, Ca-phosphate stones, glaucoma; teratogenic.","anti-obesity-drugs","lectures/l18/slide_027.jpg"
+"A 60-year-old with obesity and established coronary artery disease (no diabetes) needs medication. Which has proven reduction in MACE?
+A. Phentermine
+B. Orlistat
+C. Semaglutide
+D. Naltrexone/bupropion
+E. Phentermine/topiramate","**C. Semaglutide**
+Semaglutide has demonstrated MACE reduction; phentermine is contraindicated in ASCVD.","anti-obesity-drugs","lectures/l18/slide_026.jpg"
+"Which history is a contraindication to GLP-1 receptor agonists?
+A. Hypothyroidism
+B. Family history of MEN2
+C. Type 2 diabetes
+D. Hypertension
+E. Osteoarthritis","**B. Family history of MEN2**
+Personal/family history of medullary thyroid carcinoma or MEN2 → avoid GLP-1 RA and tirzepatide.","anti-obesity-drugs","lectures/l18/slide_025.jpg"
+"After 3 months on lifestyle therapy and medication, a patient has lost 3% of body weight. What does this predict?
+A. Excellent long-term response
+B. Inadequate weight loss at 12 months
+C. Need to stop all therapy
+D. Drug-induced hypothyroidism
+E. Rebound weight gain is impossible","**B. Inadequate weight loss at 12 months**
+Early loss <5% at 3–6 months predicts inadequate response → intensify therapy.","anti-obesity-drugs","lectures/l18/slide_019.jpg"
+"Which bariatric procedure is purely restrictive and lowers ghrelin by removing the gastric fundus?
+A. Roux-en-Y gastric bypass
+B. Biliopancreatic diversion/duodenal switch
+C. Sleeve gastrectomy
+D. SADI-S
+E. One-anastomosis gastric bypass","**C. Sleeve gastrectomy**
+Sleeve removes ~80% of the stomach including the ghrelin-rich fundus.","surgery","lectures/l18/slide_029.jpg"
+"Which procedure gives the most weight loss but the highest nutritional risk?
+A. Endoscopic sleeve gastroplasty
+B. Sleeve gastrectomy
+C. Roux-en-Y gastric bypass
+D. Biliopancreatic diversion/duodenal switch
+E. Adjustable gastric band","**D. Biliopancreatic diversion/duodenal switch**
+BPD/DS: extensive intestinal bypass → maximal malabsorption, maximal metabolic effect, highest deficiency risk.","surgery","lectures/l18/slide_029.jpg"
+"Which combination should NOT be used for hypertension?
+A. ACEI + CCB
+B. ARB + thiazide-like diuretic
+C. ACEI + ARB
+D. CCB + thiazide
+E. ARB + CCB + thiazide-like","**C. ACEI + ARB**
+Two RAS blockers together → hyperkalemia and AKI without extra benefit.","hypertension","lectures/l18/slide_045.jpg"
+"A 56-year-old with MetS has uncontrolled BP on three drugs including a diuretic. Which drug should be added?
+A. Second ARB
+B. Spironolactone
+C. Atenolol
+D. Hydralazine first
+E. Clonidine first","**B. Spironolactone**
+Resistant hypertension → mineralocorticoid antagonist (spironolactone).","hypertension","lectures/l18/slide_045.jpg"
+"Which drug should be used to prevent pancreatitis in a patient with severe hypertriglyceridemia?
+A. Cholestyramine
+B. Ezetimibe
+C. Fibrate
+D. PCSK9 inhibitor
+E. Bempedoic acid","**C. Fibrate**
+Fibrates for very high TG; bile acid resins can raise TG and should be avoided.","lipids","lectures/l18/slide_051.jpg"
+"A patient on simvastatin starts itraconazole. What is the main risk?
+A. Hypoglycemia
+B. Myopathy
+C. Pancreatitis
+D. Hepatic adenoma
+E. Gallstones","**B. Myopathy**
+Azoles inhibit CYP3A4 → ↑ simvastatin → myopathy/rhabdomyolysis; combination contraindicated.","lipids","lectures/l18/slide_052.jpg"
+"A patient has fasting glucose 130 mg/dL once, with no symptoms. What is the next step?
+A. Diagnose diabetes now
+B. Repeat or confirm with a second abnormal test
+C. Start insulin
+D. Order C-peptide
+E. Diagnose prediabetes","**B. Repeat or confirm with a second abnormal test**
+Diagnosis needs two abnormal results (same sample or two occasions). A single abnormal value → recheck.","glucose","lectures/l18/slide_053.jpg"
