@@ -1,0 +1,23 @@
+"front","back","tags","image"
+"Somatropin","**Recombinant human GH** → ↑ IGF-1
+Use: GH deficiency (children & adults)
+ADR (children): pseudotumor cerebri, slipped capital femoral epiphysis, scoliosis","gh high-yield","lectures/l13/slide_010.jpg"
+"Mecasermin","**Recombinant IGF-1** — for IGF-1 deficiency not responsive to GH
+Main ADR: **hypoglycemia** (eat before the dose)","gh high-yield","lectures/l13/slide_011.jpg"
+"Octreotide / lanreotide","**Somatostatin analogs** → ↓ GH, insulin, glucagon, gastrin
+Use: acromegaly, hormone-secreting tumors, **variceal bleeding**
+ADR: gallstones, bradycardia","gh high-yield","lectures/l13/slide_012.jpg"
+"Pegvisomant","**GH receptor antagonist** (mutant GH, cannot activate receptor) → acromegaly
+ADR: ↑ liver enzymes","gh","lectures/l13/slide_013.jpg"
+"Menotropins (hMG)","Urine of postmenopausal women — **FSH + LH activity**","gonadotropins","lectures/l13/slide_015.jpg"
+"hCG in IVF","Acts like **LH** → final **ovulation trigger**","gonadotropins high-yield","lectures/l13/slide_016.jpg"
+"Leuprolide — continuous vs pulsatile","**Pulsatile** → ↑ LH/FSH (stimulate)
+**Continuous** → GnRH receptor downregulation → ↓ LH/FSH (after initial flare)","gnrh high-yield","lectures/l13/slide_019.jpg"
+"Ganirelix / cetrorelix / degarelix","**GnRH receptor antagonists** → immediate ↓ LH/FSH, no flare
+Use: prevent premature LH surge in IVF; degarelix → prostate cancer","gnrh","lectures/l13/slide_021.jpg"
+"Bromocriptine / cabergoline","**D2 agonists** → ↓ prolactin
+Use: hyperprolactinemia, Parkinson's, acromegaly","prolactin high-yield","lectures/l13/slide_023.jpg"
+"Atosiban","**Oxytocin receptor antagonist** → tocolysis for preterm labor","oxytocin","lectures/l13/slide_026.jpg"
+"Desmopressin","**V2 agonist** → central (pituitary) diabetes insipidus
+ADR: **hyponatremia**","vasopressin high-yield","lectures/l13/slide_028.jpg"
+"Conivaptan / tolvaptan","**Vasopressin receptor antagonists** (conivaptan V1a+V2; tolvaptan V2) → hyponatremia (SIADH)","vasopressin","lectures/l13/slide_029.jpg"

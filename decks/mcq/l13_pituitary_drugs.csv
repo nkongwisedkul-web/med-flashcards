@@ -1,0 +1,211 @@
+"front","back","tags","image"
+"A child with confirmed GH deficiency starts treatment. The drug acts mainly by:
+A. Blocking dopamine receptors
+B. Stimulating GHRH release
+C. Blocking somatostatin receptors
+D. Increasing IGF-1 production through GH receptors
+E. Acting directly on IGF-1 receptors","**D. Increasing IGF-1 production through GH receptors**
+Somatropin is recombinant GH; it binds GH receptors and increases IGF-1 (somatomedin) production.","gh","lectures/l13/slide_010.jpg"
+"Which adverse effect of somatropin is specific to children?
+A. Hyponatremia
+B. Slipped capital femoral epiphysis
+C. Gynecomastia
+D. Orthostatic hypotension
+E. Gallstones","**B. Slipped capital femoral epiphysis**
+In children GH can cause pseudotumor cerebri, SCFE, scoliosis progression, edema and hyperglycemia.","gh","lectures/l13/slide_010.jpg"
+"A child with short stature has high GH and low IGF-1 and no response to GH. The best drug is:
+A. Cabergoline
+B. Pegvisomant
+C. Somatropin
+D. Octreotide
+E. Mecasermin","**E. Mecasermin**
+Mecasermin (recombinant IGF-1) treats IGF-1 deficiency not responsive to GH.","gh","lectures/l13/slide_011.jpg"
+"The most important toxicity of mecasermin is:
+A. Hyperkalemia
+B. Bradycardia
+C. Hypoglycemia
+D. Gallstones
+E. Hyponatremia","**C. Hypoglycemia**
+IGF-1 has insulin-like effects; giving it with a snack or meal prevents hypoglycemia.","gh","lectures/l13/slide_011.jpg"
+"Octreotide is best described as a:
+A. Long-acting somatostatin receptor agonist
+B. GH receptor antagonist
+C. Dopamine D2 agonist
+D. Recombinant IGF-1
+E. GHRH analog","**A. Long-acting somatostatin receptor agonist**
+Octreotide mimics somatostatin and inhibits GH, glucagon, insulin and gastrin release.","gh","lectures/l13/slide_012.jpg"
+"Lutropin is:
+A. A GnRH antagonist
+B. A synthetic GnRH
+C. Recombinant hCG
+D. Recombinant human LH
+E. Urinary FSH","**D. Recombinant human LH**
+Lutropin = recombinant LH; choriogonadotropin alfa = recombinant hCG; urofollitropin = urinary FSH.","gonadotropins","lectures/l13/slide_016.jpg"
+"A patient with acromegaly on long-term lanreotide develops right upper quadrant pain after meals. Most likely cause:
+A. Peptic ulcer
+B. Gallstones
+C. Renal colic
+D. Pancreatitis from hypercalcemia
+E. Hepatitis from IGF-1 excess","**B. Gallstones**
+Somatostatin analogs reduce gallbladder contraction → gallstones.","gh","lectures/l13/slide_012.jpg"
+"A cirrhotic patient with acute variceal bleeding can be given which pituitary-related drug?
+A. Desmopressin
+B. Pegvisomant
+C. Leuprolide
+D. Cabergoline
+E. Octreotide","**E. Octreotide**
+Octreotide (and vasopressin) are used for acute control of esophageal variceal bleeding.","gh","lectures/l13/slide_012.jpg"
+"Pegvisomant treats acromegaly by:
+A. Inhibiting GH secretion from the pituitary
+B. Activating D2 receptors
+C. Binding the GH receptor without activating it
+D. Neutralizing IGF-1 in plasma
+E. Stimulating somatostatin receptors","**C. Binding the GH receptor without activating it**
+It is a mutant GH derivative that cannot cause the receptor change needed for activation, so GH levels may stay high but IGF-1 falls.","gh","lectures/l13/slide_013.jpg"
+"Which laboratory test should be monitored during pegvisomant therapy?
+A. Liver enzymes
+B. TSH
+C. Serum calcium
+D. Serum potassium
+E. Platelet count","**A. Liver enzymes**
+Pegvisomant ADR: increased liver enzymes.","gh","lectures/l13/slide_013.jpg"
+"Which preparation has both FSH and LH activity?
+A. Follitropin beta
+B. Ganirelix
+C. Follitropin alfa
+D. Menotropins (hMG)
+E. Lutropin","**D. Menotropins (hMG)**
+Menotropins are extracted from postmenopausal women's urine and contain both FSH and LH activity.","gonadotropins","lectures/l13/slide_015.jpg"
+"A woman undergoing IVF develops abdominal distension, ascites and enlarged ovaries after gonadotropins. Diagnosis:
+A. Ovarian torsion only
+B. Ovarian hyperstimulation syndrome
+C. Ectopic pregnancy
+D. Pelvic inflammatory disease
+E. Pituitary apoplexy","**B. Ovarian hyperstimulation syndrome**
+OHSS and multiple pregnancy are the main risks of FSH/LH analogs in women.","gonadotropins","lectures/l13/slide_015.jpg"
+"In IVF, which drug is used as the final trigger for ovulation?
+A. Cetrorelix
+B. Cabergoline
+C. Follitropin alfa
+D. Octreotide
+E. hCG","**E. hCG**
+hCG resembles LH and mimics the LH surge to complete oocyte maturation and ovulation.","gonadotropins","lectures/l13/slide_017.jpg"
+"A man treated with hCG for hypogonadotropic hypogonadism may develop:
+A. Uterine rupture
+B. Hypoglycemia
+C. Gynecomastia
+D. Hyponatremia
+E. Gallstones","**C. Gynecomastia**
+Gonadotropins in men can cause gynecomastia (↑ testosterone → estradiol).","gonadotropins","lectures/l13/slide_016.jpg"
+"Continuous leuprolide reduces LH and FSH because it:
+A. Downregulates pituitary GnRH receptors
+B. Blocks GnRH receptors competitively
+C. Inhibits aromatase
+D. Blocks androgen receptors
+E. Stimulates dopamine release","**A. Downregulates pituitary GnRH receptors**
+Continuous agonist exposure desensitizes and downregulates GnRH receptors after an initial flare.","gnrh","lectures/l13/slide_019.jpg"
+"A 6-year-old girl with central precocious puberty is best treated with:
+A. hCG
+B. Bromocriptine
+C. Menotropins
+D. A long-acting GnRH agonist
+E. Pulsatile gonadorelin","**D. A long-acting GnRH agonist**
+Continuous GnRH agonist suppresses the pituitary–gonadal axis.","gnrh","lectures/l13/slide_019.jpg"
+"A man with advanced prostate cancer needs androgen suppression without a testosterone flare. Best choice:
+A. hCG
+B. Degarelix
+C. Gonadorelin
+D. Goserelin
+E. Leuprolide","**B. Degarelix**
+Degarelix is a GnRH receptor antagonist → immediate suppression, no flare. Agonists cause an initial flare.","gnrh","lectures/l13/slide_021.jpg"
+"Ganirelix is used during controlled ovarian hyperstimulation to:
+A. Stimulate follicle growth
+B. Trigger ovulation
+C. Suppress prolactin
+D. Support the corpus luteum
+E. Prevent a premature LH surge","**E. Prevent a premature LH surge**
+GnRH receptor antagonists block the pituitary at once and prevent early LH surges.","gnrh","lectures/l13/slide_021.jpg"
+"Pulsatile administration of gonadorelin is expected to:
+A. Inhibit prolactin
+B. Inhibit GH
+C. Stimulate LH and FSH release
+D. Block GnRH receptors
+E. Suppress LH and FSH release","**C. Stimulate LH and FSH release**
+Pulsatile GnRH mimics physiology and stimulates gonadotropins; continuous exposure suppresses them.","gnrh","lectures/l13/slide_019.jpg"
+"Goserelin is added to tamoxifen in a premenopausal woman with ER+ breast cancer to:
+A. Suppress ovarian estrogen production
+B. Inhibit aromatase in fat
+C. Increase FSH
+D. Reduce prolactin
+E. Block estrogen receptors in the breast","**A. Suppress ovarian estrogen production**
+GnRH agonist → ↓ LH/FSH → ovarian function suppression, estradiol falls to postmenopausal levels.","gnrh","lectures/l13/slide_020.jpg"
+"A woman with a prolactinoma, galactorrhea and amenorrhea should first receive:
+A. Desmopressin
+B. Octreotide
+C. Pegvisomant
+D. Cabergoline
+E. Leuprolide","**D. Cabergoline**
+Dopamine D2 agonists (cabergoline, bromocriptine) ↓ prolactin and shrink the tumor.","prolactin","lectures/l13/slide_023.jpg"
+"Which is an adverse effect of bromocriptine?
+A. Gallstones
+B. Orthostatic hypotension
+C. Hyperkalemia
+D. Ovarian hyperstimulation
+E. Hypoglycemia","**B. Orthostatic hypotension**
+D2 agonists: GI upset, orthostatic hypotension, headache, psychiatric effects; vasospasm and pulmonary infiltrates at high doses.","prolactin","lectures/l13/slide_023.jpg"
+"Besides hyperprolactinemia, dopamine agonists are used for:
+A. Variceal bleeding
+B. Preterm labor
+C. Diabetes insipidus and SIADH
+D. Prostate cancer
+E. Parkinson's disease and acromegaly","**E. Parkinson's disease and acromegaly**
+Bromocriptine/cabergoline: hyperprolactinemia, Parkinson's disease, acromegaly (↓ GH).","prolactin","lectures/l13/slide_023.jpg"
+"Oxytocin causes uterine contraction through which pathway?
+A. Gi → ↓ cAMP
+B. Nuclear receptor transcription
+C. Gq → phospholipase C → ↑ intracellular Ca²⁺
+D. Gs → ↑ cAMP
+E. JAK–STAT","**C. Gq → phospholipase C → ↑ intracellular Ca²⁺**
+Oxytocin receptor activates Gq → PLC → IP₃ → ↑ Ca²⁺ in myometrium.","oxytocin","lectures/l13/slide_025.jpg"
+"Which is a serious risk of oxytocin infusion during labor?
+A. Uterine rupture
+B. Gallstones
+C. Hypoglycemia
+D. Pulmonary infiltrates
+E. Hyperkalemia","**A. Uterine rupture**
+Oxytocin ADR: fetal distress, placental abruption, uterine rupture, fluid retention, hypotension.","oxytocin","lectures/l13/slide_025.jpg"
+"Atosiban is used for:
+A. Lactation suppression
+B. Induction of labor
+C. Postpartum hemorrhage
+D. Tocolysis in preterm labor
+E. Central DI","**D. Tocolysis in preterm labor**
+Atosiban is an oxytocin receptor antagonist; not FDA approved because of infant death concerns.","oxytocin","lectures/l13/slide_026.jpg"
+"A patient with central diabetes insipidus is treated with desmopressin. Which electrolyte problem must be watched for?
+A. Hypernatremia
+B. Hyponatremia
+C. Hypocalcemia
+D. Hypomagnesemia
+E. Hyperkalemia","**B. Hyponatremia**
+Desmopressin ↑ water reabsorption; too much → water retention and hyponatremia.","vasopressin","lectures/l13/slide_028.jpg"
+"Desmopressin acts mainly on:
+A. Oxytocin receptors
+B. V1a receptors on vascular smooth muscle
+C. D2 receptors
+D. Somatostatin receptors
+E. V2 receptors in the collecting duct","**E. V2 receptors in the collecting duct**
+Desmopressin is a V2-selective agonist (antidiuretic, little pressor effect).","vasopressin","lectures/l13/slide_028.jpg"
+"A hospitalized patient with SIADH and severe hyponatremia can be given:
+A. Octreotide
+B. Desmopressin
+C. Conivaptan
+D. Oxytocin
+E. Somatropin","**C. Conivaptan**
+Conivaptan (V1a + V2) and tolvaptan (V2-selective) block vasopressin → aquaresis → ↑ Na⁺.","vasopressin","lectures/l13/slide_029.jpg"
+"Which drug pair is correctly matched to its receptor?
+A. Tolvaptan — selective V2 antagonist
+B. Cabergoline — D2 antagonist
+C. Atosiban — oxytocin receptor agonist
+D. Ganirelix — GnRH receptor agonist
+E. Conivaptan — selective V1a agonist","**A. Tolvaptan — selective V2 antagonist**
+Tolvaptan is more V2-selective; conivaptan blocks V1a + V2; atosiban is an antagonist; cabergoline a D2 agonist; ganirelix a GnRH antagonist.","vasopressin overview","lectures/l13/slide_029.jpg"

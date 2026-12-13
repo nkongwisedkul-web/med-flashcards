@@ -19,6 +19,7 @@ Flashcards for medical school lectures.
 **Summative 2**
 
 - **L11 Clinical Correlation of Pituitary Diseases** (prolactinoma, acromegaly, Cushing's disease, non-functioning adenoma, hypopituitarism & replacement, DI vs SIADH, approach & imaging) — 13 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 13-page Siewing notes
+- **L13 Hypothalamic & Pituitary Hormones and Drugs** (somatropin, mecasermin, octreotide/lanreotide, pegvisomant, FSH/LH analogs & hCG, GnRH agonists vs antagonists, dopamine agonists, oxytocin & atosiban, desmopressin/vasopressin, conivaptan/tolvaptan) — 12 memorization, 26 clinical, 30 MCQ, 15 exam-style + slides + 1-page drug summary table in Notes
 - **L16 Clinical Correlation in Dyslipidemia** (lipoproteins & apolipoproteins, LDL-C/non-HDL-C/ApoB, Lp(a), Fredrickson & standing tube, exogenous/endogenous/HDL pathways, PCSK9, FH & diagnostic criteria, secondary causes & drugs, screening, LDL-C goals, statins → ezetimibe → bempedoic acid → PCSK9i, hypertriglyceridemia & fibrates) — 18 memorization, 30 clinical, 30 MCQ + the 10-question lecture quiz (`decks/mcq/l16_dyslipidemia_lecture_quiz.csv`)
 - **L17 Pharmacological Treatment of Dyslipidemia** (statins, bile acid sequestrants, ezetimibe, fibrates, niacin, PCSK9 inhibitors, omega-3, MTP inhibitor lomitapide, ACL inhibitor bempedoic acid) — 10 memorization, 25 clinical, 30 MCQ + 1-page drug summary table in Notes
 - **L18 Obesity and Metabolic Syndrome** (hypothalamic appetite control & MC4R, adipose dysfunction, 4-step obesity assessment, weight-promoting drugs, preclinical vs clinical obesity, anti-obesity drugs by comorbidity, bariatric surgery, insulin resistance, MetS criteria, managing BP/lipids/glucose) — 12 memorization, 30 clinical, 30 MCQ, 15 exam-style + slides + 21-page Siewing notes
@@ -53,7 +54,7 @@ No packages to install, just Python 3.9 or newer.
 
 The site also has a **Lectures** page (`lectures.html`, button at the top of the flashcard app):
 
-- Pick a lecture (L1–L4, L5.1, L5.2, L6–L11, L16–L18) from the row of chips.
+- Pick a lecture (L1–L4, L5.1, L5.2, L6–L11, L13, L16–L18) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
@@ -96,6 +97,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L16 Clinical Correlation in Dyslipidemia | 22 pages |
 | L10 Pharmacological Treatment of Thyroid Disease | 1 page (drug summary table) |
 | L11 Clinical Correlation of Pituitary Diseases | 13 pages (Siewing notes) |
+| L13 Hypothalamic & Pituitary Hormones and Drugs | 1 page (drug summary table) |
 | L17 Pharmacological Treatment of Dyslipidemia | 1 page (drug summary table) |
 | L18 Obesity and Metabolic Syndrome | 21 pages (Siewing notes) |
 
