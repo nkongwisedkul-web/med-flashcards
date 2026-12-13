@@ -58,6 +58,7 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 
 - Pick a lecture (L1–L4, L5.1, L5.2, L6–L13, L16–L18) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
+- Tap **🖨️ 9 สไลด์/หน้า** to print the open lecture as a handout with 9 slides per A4 page (3×3, landscape), or choose *Save as PDF* in the print dialog.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
 - Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**. It opens the slide the card is about **on top of the card** (← → for neighbouring slides);
