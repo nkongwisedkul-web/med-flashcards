@@ -77,6 +77,30 @@
   #sv .nav button { min-width:110px; }
   #sv .here { font-size:12px; color:#bbb; text-align:center; }
   .qbadge { display:inline-block; font-size:12px; font-weight:700; color:#fff; background:var(--accent); border-radius:99px; padding:2px 10px; margin-bottom:10px; align-self:flex-start; }
+  #printarea { display:none; }
+  @media print {
+    @page { size:A4; margin:14mm 12mm; }
+    body { background:#fff; color:#000; font-size:10.5pt; line-height:1.35; }
+    body > *:not(#printarea) { display:none !important; }
+    #printarea { display:block; }
+  }
+  #printarea h1 { font-size:17pt; margin:0 0 2px; color:#7e1a9b; }
+  #printarea .psub { color:#555; font-size:10pt; margin-bottom:10px; }
+  #printarea .psum { display:flex; gap:14px; flex-wrap:wrap; font-weight:700; border:1px solid #ccc; border-radius:8px; padding:8px 12px; margin-bottom:14px; }
+  #printarea .pq { border:1px solid #ddd; border-radius:10px; padding:8px 12px; margin:0 0 8px; break-inside:avoid; page-break-inside:avoid; }
+  #printarea .pqh { display:flex; justify-content:space-between; gap:10px; font-weight:700; margin-bottom:4px; }
+  #printarea .pstat.ok { color:#18824f; } #printarea .pstat.bad { color:#d40e0e; } #printarea .pstat.na { color:#777; }
+  #printarea .pstem { margin-bottom:6px; }
+  #printarea img { display:block; max-width:70%; max-height:180px; margin:6px auto; }
+  #printarea .popt { display:flex; gap:8px; padding:2px 8px; border-radius:6px; margin:1px 0; }
+  #printarea .popt .m { min-width:1.4em; font-weight:700; }
+  #printarea .popt.right { background:#e5f4ec; border-left:4px solid #18824f; }
+  #printarea .popt.picked { background:#fbe7e7; border-left:4px solid #d40e0e; }
+  #printarea .popt .w { display:block; font-size:9pt; color:#444; }
+  #printarea .popt.right .w { color:#14603b; }
+  #printarea .pexp { margin-top:5px; padding-top:5px; border-top:1px dashed #ccc; font-size:9.8pt; }
+  #printarea .ptag { font-weight:600; font-size:9.5pt; color:#7e1a9b; }
+  #printarea b { color:inherit; }
 </style>
 </head>
 <body>
@@ -92,6 +116,7 @@
   </select>
   <button id="shuffle">🔀 Shuffle</button>
   <button id="reset" title="Forget all progress for these cards">↺ Reset progress</button>
+  <button id="print" title="Print every question shown here (or save as PDF) with your answers, the key and explanations" hidden>🖨️ Print / PDF</button>
 </header>
 <nav class="groups" id="groups" hidden></nav>
 <nav class="tabs" id="tabs"></nav>
@@ -119,6 +144,7 @@
   <div class="here" id="svhere"></div>
   <div class="nav"><button id="svprev">← สไลด์ก่อน</button><button id="svnext">สไลด์ถัดไป →</button></div>
 </div>
+<div id="printarea"></div>
 <script>
 const CARDS = /*__CARDS__*/[];
 const LECTURES = /*__LECTURES__*/{};
@@ -145,6 +171,11 @@ const KEY = "flashcards-progress-v1";
 let known = {};
 try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} };
+// the option you picked last time for each MCQ (for the printed answer sheet)
+const PKEY = "flashcards-picks-v1";
+let picks = {};
+try { picks = JSON.parse(localStorage.getItem(PKEY) || "{}"); } catch (e) {}
+const savePicks = () => { try { localStorage.setItem(PKEY, JSON.stringify(picks)); } catch (e) {} };
 
 const $ = id => document.getElementById(id);
 // Part = first tag of a card; questions are numbered in file order within each deck + part.
@@ -163,7 +194,7 @@ const SECTION_INFO = {
   clinical: ["🩺 Clinically applied", "USMLE-style vignettes: read the case, answer, then flip for the reasoning."],
   mcq:      ["✅ MCQ", "Clinical multiple choice: pick an answer (click or press A–E). Correct answers count as known."],
   exam:     ["🎓 Exam-style MCQ", "New practice questions (15 per lecture) written in the style of each lecturer's past Formative/Summative questions."],
-  mock:     ["📝 Mock exam", "Full-length practice papers (100 MCQs per set; pick the set in the deck menu) for the whole Summative: questions per lecture in about the same proportion as the real exam, each written in that lecturer's style. Answer every question, then check your score."],
+  mock:     ["📝 Mock exam", "Full-length practice papers (100 MCQs per set; pick the set in the deck menu) for the whole Summative: questions per lecture in about the same proportion as the real exam, each written in that lecturer's style. Answer every question, then press 🖨️ Print / PDF for an answer sheet: your answers marked ✓/✗, the key, and why every option is right or wrong."],
   general:  ["📚 General", ""],
 };
 // Summative switch: only show the cards of one exam group at a time
@@ -236,6 +267,7 @@ function rebuild(shuffle = false) {
     const j = Math.floor(Math.random() * (k + 1)); [queue[k], queue[j]] = [queue[j], queue[k]];
   }
   i = 0; fillQuestions(); render();
+  $("print").hidden = !pool().some(c => c.choices);
 }
 function render() {
   const p = pool(), done = p.filter(c => known[c.id]).length;
@@ -286,7 +318,7 @@ function choose(k) {
   $("verdict").style.color = ok ? "var(--good)" : "var(--bad)";
   card.classList.add("flipped");
   if (ok) known[c.id] = Date.now(); else delete known[c.id];
-  save();
+  save(); picks[c.id] = k; savePicks();
   const p = pool(), done = p.filter(x => known[x.id]).length;
   $("score").textContent = `Known ${done} / ${p.length}`;
   $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
@@ -308,8 +340,44 @@ $("qnum").onchange = () => jumpTo($("qnum").value);
 $("shuffle").onclick = () => rebuild(true);
 $("reset").onclick = () => {
   if (!confirm("Reset progress for the cards shown?")) return;
-  pool().forEach(c => delete known[c.id]); save(); rebuild();
+  pool().forEach(c => { delete known[c.id]; delete picks[c.id]; }); save(); savePicks(); rebuild();
 };
+// Printable answer sheet: every MCQ in the current filter, your answer (✓/✗), the key,
+// why each wrong option is wrong, and the explanation. Use the browser's "Save as PDF".
+function printSheet() {
+  const list = pool().filter(c => c.choices);
+  if (!list.length) return;
+  const pick = c => picks[c.id] || (known[c.id] ? c.answer : "");   // answered before picks were saved
+  const st = c => !pick(c) ? "na" : pick(c) === c.answer ? "ok" : "bad";
+  const n = { ok: 0, bad: 0, na: 0 }; list.forEach(c => n[st(c)]++);
+  const decks = [...new Set(list.map(c => c.deck))].join(", ");
+  const tab = (SECTION_INFO[section] || [section])[0];
+  const body = list.map((c, k) => {
+    const s = st(c), p = pick(c);
+    const label = s === "ok" ? "✓ ตอบถูก" : s === "bad" ? `✗ ตอบผิด (เลือก ${p})` : "— ยังไม่ได้ตอบ";
+    const lecTag = c.tags.find(t => /^L\d/.test(t)) || "";
+    const opts = c.choices.map(([key, t]) => {
+      const right = key === c.answer, picked = key === p && !right;
+      const mark = right ? "✅" : picked ? "❌" : "✗";
+      const why = right ? "<span class='w'><b>คำตอบที่ถูก</b></span>"
+        : `<span class='w'>${picked ? "<b>คุณเลือกข้อนี้ — </b>" : ""}${c.why && c.why[key] ? c.why[key] : "ไม่ใช่คำตอบที่ถูก"}</span>`;
+      return `<div class="popt${right ? " right" : picked ? " picked" : ""}"><span class="m">${mark} ${key}.</span><span>${t}${why}</span></div>`;
+    }).join("");
+    const img = c.image && c.fimg ? `<img src="${c.image}" alt="">` : "";
+    return `<div class="pq"><div class="pqh"><span>Q${k + 1}${lecTag ? ` <span class="ptag">${lecTag}</span>` : ""}</span>
+      <span class="pstat ${s}">${label}</span></div><div class="pstem">${c.front}</div>${img}${opts}
+      <div class="pexp"><b>คำอธิบาย:</b> ${c.back}</div></div>`;
+  }).join("");
+  const pct = list.length ? Math.round(100 * n.ok / list.length) : 0;
+  $("printarea").innerHTML = `<h1>${tab} — ${decks}</h1>
+    <div class="psub">${list.length} ข้อ · พิมพ์เมื่อ ${new Date().toLocaleString("th-TH")}</div>
+    <div class="psum"><span style="color:#18824f">✓ ถูก ${n.ok}</span><span style="color:#d40e0e">✗ ผิด ${n.bad}</span>
+      <span style="color:#777">— ยังไม่ตอบ ${n.na}</span><span>คะแนน ${n.ok}/${list.length} (${pct}%)</span></div>${body}`;
+  const imgs = [...$("printarea").querySelectorAll("img")];
+  Promise.all(imgs.map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; setTimeout(r, 4000); })))
+    .then(() => window.print());
+}
+$("print").onclick = printSheet;
 $("prev").onclick = () => move(-1);
 $("next").onclick = () => move(1);
 $("again").onclick = () => mark(false);

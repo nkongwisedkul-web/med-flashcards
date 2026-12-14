@@ -94,6 +94,7 @@ L11 8 · L12 5 · L13 5 · L14 11 · L15 11 · L16 12 · L17 11 · L18 9 · L19 
 Each question is written in that lecturer's past-exam style (e.g. lab-value vignettes for pituitary/adrenal, drug name/ADR one-liners for pharmacology,
 Thai-CPG-based management, obesity staging and criteria counting, short histology recall, and image questions for radiology).
 Answers are spread evenly over A–E. Every answer shows the lecture + lecturer and links to the slide and summary-notes page.
+**🖨️ Print / PDF** (any MCQ tab) prints every question in the current filter — your answer marked ✓/✗ (or unanswered), the correct option, a reason for every wrong option (from the optional `why` column: one `A. reason` per line) and the full explanation — use "Save as PDF" in the print dialog.
 Cards in a mixed-lecture deck point to their lecture with the `slide` column: `l14/28` (that slide) or `l14` (best-matching slide).
 
 ## 📝 Summary notes

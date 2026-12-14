@@ -1,4 +1,4 @@
-"front","back","tags","image","slide","show"
+"front","back","tags","image","slide","show","why"
 "A 28-year-old woman has galactorrhea and oligomenorrhea for 4 months. She takes domperidone for dyspepsia. Pregnancy test negative. Prolactin 62 ng/mL (ref 5–25), TSH 2.1 mIU/L (ref 0.5–4.5), creatinine normal.
 What is the most appropriate next step?
 A. MRI pituitary with gadolinium
@@ -7,7 +7,10 @@ C. Transsphenoidal surgery
 D. Stop domperidone and repeat prolactin later
 E. Visual field testing","**D. Stop domperidone and repeat prolactin later**
 Mild hyperprolactinemia with a dopamine-antagonist drug → exclude the pharmacological cause first (stop drug, recheck PRL) before imaging or treating as prolactinoma.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/14",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/14","","A. Imaging comes after drug/hypothyroid/pregnancy causes are excluded.
+B. Treat only after excluding a drug cause; PRL may normalize off domperidone.
+C. Surgery is not for drug-induced hyperprolactinemia.
+E. No mass effect symptoms; visual fields not the first step."
 "A 32-year-old woman has headache and bitemporal hemianopia. Prolactin 3,800 ng/mL. MRI: 2.8-cm sellar mass compressing the optic chiasm.
 What is the most appropriate initial treatment?
 A. Octreotide
@@ -16,7 +19,10 @@ C. Cabergoline
 D. Radiotherapy
 E. Observation with repeat MRI in 6 months","**C. Cabergoline**
 Prolactinoma = the only pituitary tumor treated first with drugs, even a macroadenoma with visual loss: dopamine agonist shrinks the tumor rapidly. Surgery is for resistance/intolerance.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/62",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/62","","A. Octreotide is for GH/TSH adenomas, not prolactinoma.
+B. Surgery is second-line (DA-agonist resistance/intolerance, apoplexy).
+D. Radiotherapy is reserved for refractory tumors.
+E. Visual loss needs treatment now, not observation."
 "A 45-year-old man has enlarged hands, coarse face and snoring. IGF-1 is 2.8 × the upper limit of the age- and sex-matched range.
 Which test confirms the diagnosis?
 A. Serum prolactin
@@ -25,7 +31,10 @@ C. 75-g OGTT with GH measurement: GH fails to suppress below 1 ng/mL
 D. Overnight 1-mg dexamethasone suppression test
 E. Insulin tolerance test","**C. 75-g OGTT with GH measurement: GH fails to suppress below 1 ng/mL**
 Acromegaly: screen with IGF-1 (age/sex matched), confirm with failure of GH suppression after oral glucose (GH > 1 ng/mL). Random GH is pulsatile and unreliable.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/25",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/25","","A. PRL may be co-secreted but does not confirm acromegaly.
+B. GH is pulsatile; a random level cannot confirm or exclude.
+D. DST is for Cushing syndrome.
+E. ITT tests GH/ACTH deficiency, not excess."
 "A 35-year-old woman has weight gain, purple striae and proximal myopathy. Overnight 1-mg DST: 8 AM cortisol 9.6 µg/dL (normal < 1.8). Plasma ACTH 78 pg/mL (ref 10–60). MRI pituitary: 6-mm lesion.
 What is the most likely diagnosis?
 A. Adrenocortical carcinoma
@@ -34,7 +43,10 @@ C. Pseudo-Cushing from alcohol
 D. Cushing's disease (corticotroph adenoma)
 E. Exogenous glucocorticoid use","**D. Cushing's disease (corticotroph adenoma)**
 Non-suppressed cortisol + high/normal ACTH = ACTH-dependent; with a pituitary lesion → Cushing's disease (≈70% of endogenous Cushing's). Adrenal causes have suppressed ACTH.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/32",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/32","","A. Adrenal carcinoma is ACTH-independent (ACTH low).
+B. Adrenal adenoma suppresses ACTH (< 5–10 pg/mL).
+C. Pseudo-Cushing rarely gives this degree of non-suppression with a pituitary lesion.
+E. Exogenous steroid suppresses ACTH and endogenous cortisol."
 "A 50-year-old man had transsphenoidal surgery for a non-functioning macroadenoma. He now has fatigue, hypotension and Na 129 mEq/L. 8 AM cortisol 2.1 µg/dL, FT4 0.6 ng/dL (ref 0.9–1.7), TSH 0.8 mIU/L.
 Which is the correct order of hormone replacement?
 A. Fludrocortisone first
@@ -43,7 +55,10 @@ C. Levothyroxine only, because TSH is normal
 D. Start both at the same time at full dose
 E. Levothyroxine first, then glucocorticoid","**B. Glucocorticoid first, then levothyroxine**
 Give steroid before thyroid hormone: levothyroxine speeds cortisol clearance and can precipitate adrenal crisis. Central hypothyroidism = low FT4 with inappropriately normal TSH; follow FT4, not TSH.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/63",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/63","","A. Mineralocorticoid is intact in secondary AI (RAAS).
+C. Central hypothyroidism: TSH is inappropriately normal; FT4 is low.
+D. Steroid must be on board before thyroxine.
+E. Thyroxine first ↑ cortisol clearance → can precipitate adrenal crisis."
 "A 64-year-old man with lung cancer is confused. BP 128/80, no edema, euvolemic.
 Na 122 mEq/L (135–145), plasma osm 255 mOsm/kg (275–295), urine osm 480 mOsm/kg, urine Na 52 mEq/L. TSH and cortisol are normal.
 What is the diagnosis?
@@ -53,7 +68,10 @@ C. Nephrogenic diabetes insipidus
 D. Central diabetes insipidus
 E. Hypovolemic hyponatremia","**B. SIADH**
 Euvolemic hypotonic hyponatremia with inappropriately concentrated urine (> 100) and urine Na > 30, after excluding hypothyroidism/adrenal insufficiency = SIADH (small cell lung cancer is a classic cause).
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/45",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/45","","A. Primary polydipsia gives maximally dilute urine (< 100).
+C. Nephrogenic DI also gives dilute urine, polyuria.
+D. Central DI causes dilute urine and hypernatremia.
+E. Patient is euvolemic with urine Na > 30, not hypovolemic."
 "Two days after pituitary surgery a 40-year-old woman passes 6 L of urine/day. Na 151 mEq/L, urine osm 110 mOsm/kg. After desmopressin, urine osm rises to 520 mOsm/kg.
 What is the diagnosis?
 A. Nephrogenic diabetes insipidus
@@ -62,7 +80,10 @@ C. SIADH
 D. Central (AVP-deficiency) diabetes insipidus
 E. Primary polydipsia","**D. Central (AVP-deficiency) diabetes insipidus**
 Polyuria > 3 L/day, hypernatremia, dilute urine that concentrates after desmopressin = central DI (posterior pituitary/stalk injury). Nephrogenic DI does not respond.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/43",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/43","","A. Nephrogenic DI does not respond to desmopressin.
+B. Glucose osmotic diuresis gives urine osm near/above plasma, no desmopressin response.
+C. SIADH causes hyponatremia with concentrated urine.
+E. Primary polydipsia has low-normal Na, not 151."
 "A 58-year-old man has bitemporal hemianopia. MRI: 3-cm sellar mass with suprasellar extension. Prolactin 48 ng/mL (ref 4–15). IGF-1, cortisol and TFTs normal.
 Why is prolactin mildly elevated?
 A. Stalk compression reduces dopamine reaching lactotrophs
@@ -71,7 +92,10 @@ C. Macroprolactinemia from an IgG complex
 D. Hook effect falsely raising the result
 E. The tumor is a prolactinoma","**A. Stalk compression reduces dopamine reaching lactotrophs**
 A large mass with only mild PRL rise (< ~100) suggests a non-functioning macroadenoma with stalk effect (loss of tonic dopamine inhibition). A true macroprolactinoma usually gives PRL in the thousands.
-*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/61",""
+*L11 · Ratchaneewan*","Summative-2-mock L11 Ratchaneewan","","l11/61","","B. TFTs are normal here.
+C. Macroprolactin is a lab artifact without mass effect; doesn't explain a 3-cm mass.
+D. Hook effect gives a falsely LOW PRL in giant prolactinomas.
+E. Macroprolactinoma gives PRL usually > 200–250, often thousands."
 "Which histologic change in the pancreatic islets is characteristic of long-standing type 2 diabetes mellitus?
 A. Islet hyperplasia with increased size and number
 B. Insulitis with lymphocytic infiltrate
@@ -79,7 +103,10 @@ C. Giant islets with salt-and-pepper chromatin
 D. Hemorrhagic necrosis
 E. Amyloid deposition (apple-green birefringence on Congo red)","**E. Amyloid deposition (apple-green birefringence on Congo red)**
 T2DM: islet amyloid (amylin). Insulitis + β-cell loss = T1DM; islet hyperplasia = newborn of a diabetic mother.
-*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/5",""
+*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/5","","A. Islet hyperplasia = infant of diabetic mother.
+B. Insulitis = T1DM.
+C. Salt-and-pepper chromatin describes NETs, not diabetic islets.
+D. Hemorrhagic necrosis = acute pancreatitis."
 "A well-differentiated pancreatic neuroendocrine tumor has a Ki-67 index of 12% and 4 mitoses/2 mm². Which grade is it?
 A. Small cell neuroendocrine carcinoma
 B. G2
@@ -87,7 +114,10 @@ C. G1
 D. Large cell neuroendocrine carcinoma
 E. G3 neuroendocrine tumor","**B. G2**
 PanNEN grade uses mitotic count and Ki-67: G1 Ki-67 < 3%, G2 3–20%, G3 > 20%. Grade follows the higher of the two.
-*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/8",""
+*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/8","","A. Small cell NEC is poorly differentiated.
+C. G1 needs Ki-67 < 3% and < 2 mitoses.
+D. Large cell NEC is poorly differentiated.
+E. G3 NET needs Ki-67 > 20%."
 "A 40-year-old nurse has recurrent fasting hypoglycemia (glucose 38 mg/dL) with neuroglycopenic symptoms relieved by glucose. During hypoglycemia: insulin high, C-peptide high, sulfonylurea screen negative.
 What is the most likely lesion?
 A. Glucagonoma
@@ -96,7 +126,10 @@ C. β-cell neuroendocrine tumor of the pancreas (insulinoma)
 D. Surreptitious insulin injection
 E. Adrenocortical carcinoma","**C. β-cell neuroendocrine tumor of the pancreas (insulinoma)**
 Whipple triad + inappropriately high insulin and C-peptide (no sulfonylurea) = endogenous hyperinsulinism → insulinoma, the most common functioning PanNET. Exogenous insulin gives low C-peptide.
-*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/16",""
+*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/16","","A. Glucagonoma → hyperglycemia, necrolytic migratory erythema.
+B. Gastrinoma → ulcers, not hypoglycemia.
+D. Exogenous insulin → high insulin but LOW C-peptide.
+E. Not the lesion with Whipple triad and high C-peptide."
 "A 19-year-old woman collapses one day after a sore throat. She is in shock with widespread purpura and DIC, and dies. Autopsy shows both adrenal glands converted into sacs of clotted blood.
 Which organism is most likely?
 A. Histoplasma capsulatum
@@ -105,7 +138,10 @@ C. Cytomegalovirus
 D. Mycobacterium tuberculosis
 E. Staphylococcus aureus","**B. Neisseria meningitidis**
 Waterhouse-Friderichsen syndrome: overwhelming sepsis (classically meningococcus) → bilateral adrenal hemorrhage, shock, DIC.
-*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/38",""
+*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/38","","A. Histoplasmosis → chronic adrenal destruction.
+C. CMV adrenalitis occurs in AIDS, chronic.
+D. TB causes chronic primary AI, not acute hemorrhagic necrosis.
+E. Not the classic organism of Waterhouse-Friderichsen."
 "An adrenal medullary tumor shows nests of polygonal cells (Zellballen) surrounded by spindle-shaped supporting cells. Which stain highlights these supporting cells?
 A. Cytokeratin
 B. Chromogranin
@@ -113,7 +149,10 @@ C. Ki-67
 D. S-100
 E. Inhibin","**D. S-100**
 Pheochromocytoma: chief cells (chromogranin/synaptophysin+) in Zellballen; the peripheral sustentacular cells are S-100 positive.
-*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/58",""
+*L12 · Waratchanok*","Summative-2-mock L12 Waratchanok","","l12/58","","A. Pheo is cytokeratin negative.
+B. Chromogranin stains the chief cells, not sustentacular cells.
+C. Ki-67 is a proliferation marker.
+E. Inhibin marks adrenocortical tumors."
 "A patient with acromegaly is treated with a long-acting somatostatin analog. Which adverse effect should he be warned about?
 A. Hyperkalemia
 B. Gynecomastia
@@ -121,7 +160,10 @@ C. Ototoxicity
 D. Hyperprolactinemia
 E. Gallstones","**E. Gallstones**
 Octreotide/lanreotide: GI upset and gallstones (↓ gallbladder contraction), bradycardia/conduction changes.
-*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/12",""
+*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/12","","A. Not a recognized ADR.
+B. Gynecomastia is not typical.
+C. No ototoxicity.
+D. Somatostatin analogs do not raise PRL."
 "A 70-year-old man with metastatic prostate cancer starts leuprolide. During the first week his bone pain worsens. Why?
 A. Hypercalcemia from the drug
 B. Initial stimulation of LH/FSH before receptor down-regulation (flare)
@@ -129,7 +171,10 @@ C. GnRH receptor antagonism
 D. Inhibition of 5α-reductase
 E. Direct androgen receptor agonism","**B. Initial stimulation of LH/FSH before receptor down-regulation (flare)**
 Continuous GnRH agonist first stimulates gonadotropins (testosterone flare), then desensitizes receptors → castration. GnRH antagonists (ganirelix, cetrorelix, degarelix) cause no flare.
-*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/19",""
+*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/19","","A. Not a drug effect; pain is from testosterone surge.
+C. Antagonists (degarelix) cause no flare.
+D. 5α-reductase inhibitors are finasteride/dutasteride.
+E. Leuprolide acts on GnRH receptors, not androgen receptors."
 "A short child has very high GH but low IGF-1 because of a GH-receptor defect (Laron syndrome). Which drug is appropriate, and what is its key adverse effect?
 A. Octreotide — gallstones
 B. Mecasermin — hypoglycemia
@@ -137,7 +182,10 @@ C. Mecasermin — hyperkalemia
 D. Somatropin — hypoglycemia
 E. Pegvisomant — liver enzyme rise","**B. Mecasermin — hypoglycemia**
 Mecasermin = recombinant IGF-1 for primary IGF-1 deficiency/GH insensitivity; give with meals to avoid hypoglycemia. Somatropin won't work when the GH receptor is defective.
-*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/11",""
+*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/11","","A. Octreotide lowers GH — wrong direction.
+C. Mecasermin's key ADR is hypoglycemia, not hyperkalemia.
+D. Somatropin needs a working GH receptor.
+E. Pegvisomant blocks GH — wrong direction."
 "A 7-year-old with nocturnal enuresis is given intranasal desmopressin. Which receptor does it act on, and what adverse effect must be monitored?
 A. V1a/V2 antagonist — infusion reaction
 B. V2 receptor antagonist — hypernatremia
@@ -145,7 +193,10 @@ C. V1a receptor agonist — hypertension
 D. Oxytocin receptor agonist — uterine contraction
 E. V2 receptor agonist — hyponatremia","**E. V2 receptor agonist — hyponatremia**
 Desmopressin: selective V2 agonist (collecting duct water reabsorption) for central DI and enuresis; risk = water intoxication/hyponatremia.
-*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/28",""
+*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/28","","A. Conivaptan is the V1a/V2 antagonist.
+B. V2 antagonists are vaptans.
+C. V1a agonism = vasopressor (vasopressin/terlipressin).
+D. Oxytocin acts on the uterus."
 "A woman at 30 weeks' gestation has premature uterine contractions. Which drug blocks the oxytocin receptor to delay labor?
 A. Conivaptan
 B. Oxytocin
@@ -153,7 +204,10 @@ C. Cabergoline
 D. Carbetocin
 E. Atosiban","**E. Atosiban**
 Atosiban = oxytocin-receptor antagonist (tocolytic). Oxytocin agonists are used for induction and postpartum hemorrhage.
-*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/26",""
+*L13 · Watcharaporn*","Summative-2-mock L13 Watcharaporn","","l13/26","","A. Conivaptan is a vasopressin antagonist.
+B. Oxytocin stimulates contractions.
+C. Cabergoline is a dopamine agonist.
+D. Carbetocin = long-acting oxytocin agonist (PPH)."
 "A 58-year-old man with T2DM and CKD on hemodialysis 3 times/week has Hb 8.9 g/dL and is on erythropoietin. HbA1c 5.9%, but his capillary glucose log is mostly 180–260 mg/dL.
 Which test best reflects his recent glycemic control?
 A. Fructosamine or glycated albumin
@@ -162,7 +216,10 @@ C. 75-g OGTT
 D. Random plasma glucose once
 E. Repeat HbA1c by HPLC","**A. Fructosamine or glycated albumin**
 HbA1c is falsely low when red-cell lifespan is short (hemodialysis, anemia, EPO, hemolysis). Fructosamine/glycated albumin reflects average glucose over 2–3 weeks and is not affected by RBC turnover.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/28",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/28","","B. C-peptide reflects insulin secretion, not control.
+C. OGTT diagnoses, it doesn't monitor.
+D. One random value doesn't reflect average control.
+E. HbA1c is falsely low regardless of method when RBC life is short."
 "A 45-year-old asymptomatic man has a check-up. From the same blood sample: FPG 132 mg/dL and HbA1c 6.7%.
 What is the correct interpretation?
 A. Normal for age
@@ -171,7 +228,10 @@ C. Diabetes is confirmed — two different abnormal tests in the same sample
 D. Must do a 75-g OGTT before diagnosis
 E. Prediabetes — repeat in 1 year","**C. Diabetes is confirmed — two different abnormal tests in the same sample**
 Without symptoms, diabetes needs two abnormal results: either the same test on 2 days or two different tests (e.g., FPG ≥ 126 and HbA1c ≥ 6.5%) from the same sample.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/22",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/22","","A. FPG ≥ 126 and A1c ≥ 6.5 are abnormal.
+B. Two different tests from one sample already confirm.
+D. OGTT not needed once confirmed.
+E. Both values are in the diabetic range, not prediabetic."
 "ตามแนวทาง Thai CPG for DM 2023 บุคคลใด **ไม่จำเป็น** ต้องตรวจคัดกรองเบาหวานในขณะนี้?
 A. หญิง 29 ปี เป็น PCOS
 B. ชาย 33 ปี BMI 27 kg/m² และบิดาเป็นเบาหวาน
@@ -179,7 +239,10 @@ C. หญิง 30 ปี มีประวัติ GDM
 D. ชาย 28 ปี BMI 21 kg/m², ไม่มีโรคประจำตัว, ไม่มีประวัติครอบครัว
 E. ชาย 40 ปี ไม่มีโรค (อายุ ≥ 35 ปี)","**D. ชาย 28 ปี BMI 21 kg/m², ไม่มีโรคประจำตัว, ไม่มีประวัติครอบครัว**
 Thai screening: age ≥ 35, obesity + 1st-degree relative with DM, HT, TG ≥ 250 or HDL < 35, prior GDM/baby > 4 kg, IFG/IGT, CVD, PCOS, HIV. A lean 28-year-old with no risk factor is not screened yet.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/31",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/31","","A. PCOS is an indication.
+B. Obesity + 1st-degree relative is an indication.
+C. Prior GDM is a screening indication.
+E. Age ≥ 35 is an indication."
 "Which statement about **type 2** diabetes is **incorrect**?
 A. Often diagnosed incidentally because symptoms are mild
 B. Progressive loss of β-cell insulin secretion on a background of insulin resistance
@@ -187,7 +250,10 @@ C. Strong association with obesity and family history
 D. May present with DKA under severe stress
 E. Positive anti-GAD antibodies are usually found at diagnosis","**E. Positive anti-GAD antibodies are usually found at diagnosis**
 Islet autoantibodies (anti-GAD, IA-2, ZnT8) point to type 1 / LADA. T2DM = β-cell dysfunction + insulin resistance; DKA can still occur with stress.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/10",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/10","","A. True: often asymptomatic, found incidentally.
+B. True: β-cell dysfunction + IR is the core defect.
+C. True: obesity and family history are strong risks.
+D. True: T2DM can present with DKA under stress."
 "A 38-year-old obese man presents with DKA (glucose 520, pH 7.12, ketones 4+). Anti-GAD is negative and C-peptide becomes normal after recovery. Three months later he is well controlled on metformin alone without insulin.
 What is the most likely diagnosis?
 A. Pancreatogenic (type 3c) diabetes
@@ -196,7 +262,10 @@ C. Type 1 diabetes in honeymoon phase
 D. MODY
 E. Latent autoimmune diabetes in adults (LADA)","**B. Ketosis-prone type 2 diabetes**
 Ketosis-prone DM: presents with DKA but antibody-negative with preserved β-cell reserve, can come off insulin. LADA is antibody-positive.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/11",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/11","","A. Type 3c needs exocrine pancreatic disease.
+C. Honeymoon T1DM is antibody-positive and later needs insulin.
+D. MODY: young, non-obese, autosomal dominant, rarely DKA.
+E. LADA is anti-GAD positive."
 "A 63-year-old woman with T2DM on metformin has HbA1c 8.1%, eGFR 55 mL/min/1.73 m², and heart failure with reduced ejection fraction (EF 32%).
 According to the Thai CPG, which drug should be added?
 A. Saxagliptin
@@ -205,7 +274,10 @@ C. Acarbose
 D. Pioglitazone
 E. Empagliflozin (SGLT2 inhibitor)","**E. Empagliflozin (SGLT2 inhibitor)**
 HF (and CKD) → SGLT2 inhibitor regardless of HbA1c. Pioglitazone (fluid retention) and saxagliptin (HF hospitalization) should be avoided in HF.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/54",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/54","","A. Saxagliptin ↑ HF hospitalization.
+B. SU: no HF/CKD benefit, hypoglycemia.
+C. Acarbose has no cardiorenal benefit.
+D. Pioglitazone causes fluid retention → worsens HF."
 "A 60-year-old man (weight 70 kg) with T2DM has HbA1c 9.4% despite maximal oral agents. The doctor starts basal NPH insulin at bedtime.
 What is the appropriate starting dose and titration?
 A. 35 U, decrease if hypoglycemia
@@ -214,7 +286,10 @@ C. 10 U, increase 2–4 U every 3–7 days until fasting CBG is in target
 D. 20 U twice daily, titrate by bedtime glucose
 E. 4 U, increase 1 U per month","**C. 10 U, increase 2–4 U every 3–7 days until fasting CBG is in target**
 Thai CPG: start NPH 0.1–0.2 U/kg/day (≈ 7–14 U for 70 kg) at bedtime; titrate 2–4 U every 3–7 days by pre-breakfast glucose. Switch to a long-acting analog if nocturnal hypoglycemia.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/57",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/57","","A. Too high for a starting dose → hypoglycemia.
+B. That is a basal-bolus total dose, not basal start.
+D. NPH titrated by fasting (pre-breakfast) glucose, not bedtime.
+E. Too slow a titration."
 "A 72-year-old woman with T2DM is drowsy after a week of poor intake. Glucose 920 mg/dL, Na 148, BUN 60, Cr 2.1, pH 7.36, HCO₃ 21, serum ketone trace, effective serum osmolality 342 mOsm/kg.
 What is the diagnosis?
 A. Euglycemic DKA
@@ -223,7 +298,10 @@ C. Lactic acidosis
 D. Hyperosmolar hyperglycemic state (HHS)
 E. Diabetic ketoacidosis","**D. Hyperosmolar hyperglycemic state (HHS)**
 HHS: glucose usually > 600, osmolality > 320, pH > 7.30, HCO₃ > 18, little ketosis, altered mentation, older T2DM. DKA has pH < 7.3 and significant ketones.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/62",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/62","","A. Euglycemic DKA has near-normal glucose with acidosis.
+B. Glucose is very high, not low.
+C. Lactic acidosis: high anion gap with lactate, not hyperosmolar.
+E. DKA has pH < 7.3 and significant ketonemia."
 "A 20-year-old with T1DM is in DKA: glucose 450 mg/dL, pH 7.10, HCO₃ 8, K 3.0 mEq/L. IV 0.9% NaCl has been started.
 What should be done next?
 A. Give IV sodium bicarbonate
@@ -232,7 +310,10 @@ C. Start IV regular insulin infusion immediately
 D. Give subcutaneous insulin glargine
 E. Switch to 5% dextrose in water","**B. Give IV potassium and hold insulin until K ≥ 3.3 mEq/L**
 Insulin drives K into cells; with K < 3.3 it can cause fatal hypokalemia → replace K first, then insulin. Bicarbonate only if pH < 6.9.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/62",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/62","","A. Bicarbonate only if pH < 6.9.
+C. Insulin with K < 3.3 → fatal hypokalemia.
+D. SC glargine is not initial DKA therapy.
+E. D5W is added when glucose falls to ~200–250, not now."
 "A 75-year-old woman with T2DM and eGFR 28 takes glibenclamide. She is found confused; capillary glucose 45 mg/dL, improving after IV dextrose but recurring over the next day.
 Which statement is correct?
 A. This is level 1 hypoglycemia; discharge after one dose of dextrose
@@ -241,7 +322,10 @@ C. Glucose < 54 mg/dL is level 2 (clinically significant) hypoglycemia; sulfonyl
 D. Hypoglycemia is defined only when glucose < 40 mg/dL
 E. Glibenclamide is preferred in CKD because it is cleared by the liver","**C. Glucose < 54 mg/dL is level 2 (clinically significant) hypoglycemia; sulfonylurea in CKD causes prolonged hypoglycemia needing observation**
 Level 1 < 70, level 2 < 54 mg/dL, level 3 = severe (needs assistance). Long-acting SU with renal impairment accumulates → recurrent hypoglycemia; admit and observe.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/66",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/66","","A. Glucose 45 is level 2, and SU hypoglycemia recurs — observe.
+B. SU + CKD explains recurrence; insulinoma is not the first thought.
+D. Level 1 < 70, level 2 < 54 mg/dL.
+E. Glibenclamide is renally cleared/active metabolites — avoid in CKD."
 "A 52-year-old man is newly diagnosed with T2DM today. When should diabetic retinopathy screening be done?
 A. Within 5 years, then every 5 years
 B. 5 years after diagnosis
@@ -249,7 +333,10 @@ C. At diagnosis, then generally annually
 D. After HbA1c is controlled
 E. Only when vision decreases","**C. At diagnosis, then generally annually**
 T2DM: screen retinopathy, kidney disease and neuropathy at diagnosis (onset date is unknown). T1DM: start within 5 years of diagnosis.
-*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/78",""
+*L14 · Pitchaporn*","Summative-2-mock L14 Pitchaporn","","l14/78","","A. 'Within 5 years' rule is for T1DM.
+B. Too late for T2DM (onset unknown).
+D. Screening is not delayed for glycemic control.
+E. Retinopathy is asymptomatic early."
 "Which is the main mechanism by which metformin lowers blood glucose?
 A. Closes ATP-sensitive K⁺ channels in β-cells
 B. Inhibits hepatic gluconeogenesis (via AMPK activation)
@@ -257,7 +344,10 @@ C. Inhibits SGLT2 in the proximal tubule
 D. Inhibits intestinal α-glucosidase
 E. Activates PPAR-γ in adipose tissue","**B. Inhibits hepatic gluconeogenesis (via AMPK activation)**
 Biguanide: ↓ hepatic glucose output (main), ↑ peripheral glucose uptake; does not stimulate insulin, so no hypoglycemia alone.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/12",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/12","","A. That is sulfonylurea.
+C. That is SGLT2i.
+D. That is acarbose.
+E. That is TZD."
 "A 66-year-old man with T2DM is admitted with septic shock. Lactate 8.5 mmol/L, pH 7.15, eGFR 22. Which of his home medicines most likely contributed and must be stopped?
 A. Acarbose
 B. Sitagliptin
@@ -265,7 +355,10 @@ C. Gliclazide
 D. Metformin
 E. Insulin glargine","**D. Metformin**
 Metformin-associated lactic acidosis: rare but severe; risk ↑ with eGFR < 30, shock, hypoxia, iodinated contrast, liver failure, alcohol.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/13",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/13","","A. Acarbose is not absorbed; no lactic acidosis.
+B. DPP-4i does not cause lactic acidosis.
+C. SU causes hypoglycemia, not lactic acidosis.
+E. Insulin does not cause lactic acidosis."
 "An 80-year-old woman with T2DM and impaired renal function has repeated early-morning hypoglycemia. Her drug blocks K-ATP channels by binding SUR1 on β-cells and is the oral agent most likely to cause severe hypoglycemia.
 Which drug is it?
 A. Pioglitazone
@@ -274,7 +367,10 @@ C. Glibenclamide (glyburide)
 D. Linagliptin
 E. Metformin","**C. Glibenclamide (glyburide)**
 Sulfonylureas close K-ATP channels → depolarization → insulin release regardless of glucose. Long-acting glibenclamide carries the highest hypoglycemia risk, especially in elderly/CKD; also weight gain.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/15",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/15","","A. TZD: no hypoglycemia alone.
+B. SGLT2i: low hypoglycemia risk.
+D. DPP-4i: low hypoglycemia risk.
+E. Metformin alone rarely causes hypoglycemia."
 "A 35-year-old food-delivery rider with T2DM often skips or delays meals. He wants a drug taken only when he eats, with a short action to limit hypoglycemia.
 Which is most appropriate?
 A. Pioglitazone
@@ -283,7 +379,10 @@ C. Repaglinide
 D. Chlorpropamide
 E. Insulin NPH","**C. Repaglinide**
 Meglitinides (repaglinide, nateglinide): rapid, short insulin secretagogue — 'no meal, no dose'; good for irregular meal schedules.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/16",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/16","","A. TZD is not taken per meal.
+B. Long-acting SU → hypoglycemia if meals are skipped.
+D. Chlorpropamide: very long-acting SU.
+E. NPH fixed dose risks hypoglycemia when meals are skipped."
 "A 42-year-old woman with T2DM and obesity asks for a weekly injection to lose weight. Her brother had medullary thyroid carcinoma due to a RET mutation.
 Which drug class is contraindicated?
 A. DPP-4 inhibitors
@@ -292,7 +391,10 @@ C. SGLT2 inhibitors
 D. Biguanides
 E. GLP-1 receptor agonists (e.g., semaglutide)","**E. GLP-1 receptor agonists (e.g., semaglutide)**
 GLP-1 RA: contraindicated with personal/family history of MTC or MEN2 (C-cell tumors in rodents), pregnancy; caution in pancreatitis.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/21",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/21","","A. DPP-4i has no MTC contraindication.
+B. Insulin has no MTC contraindication.
+C. SGLT2i has no thyroid C-cell warning.
+D. Metformin has no MTC contraindication."
 "Which oral antidiabetic drug inhibits the enzyme that degrades endogenous GLP-1 and GIP, is weight-neutral and has low hypoglycemia risk?
 A. Acarbose
 B. Canagliflozin
@@ -300,7 +402,10 @@ C. Repaglinide
 D. Sitagliptin
 E. Exenatide","**D. Sitagliptin**
 DPP-4 inhibitors (-gliptins) prolong endogenous incretins → glucose-dependent insulin release and ↓ glucagon; weight neutral.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/22",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/22","","A. Acarbose acts on α-glucosidase.
+B. Canagliflozin is SGLT2i.
+C. Repaglinide is a secretagogue (hypoglycemia, weight gain).
+E. Exenatide is an injectable GLP-1 RA, not an enzyme inhibitor."
 "A 60-year-old woman with T2DM develops leg edema, weight gain of 4 kg and dyspnea 2 months after a new drug was added. She also had a wrist fracture.
 Which drug most likely caused this?
 A. Empagliflozin
@@ -309,7 +414,10 @@ C. Acarbose
 D. Pioglitazone
 E. Metformin","**D. Pioglitazone**
 TZDs activate PPAR-γ: fluid retention/edema, heart failure, weight gain and fractures. Contraindicated in HF.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/23",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/23","","A. Empagliflozin causes weight loss and helps HF.
+B. Sitagliptin: weight neutral, no edema.
+C. Acarbose: GI effects, not edema.
+E. Metformin: no edema/HF."
 "A patient taking acarbose plus glipizide has symptomatic hypoglycemia. What should he take orally?
 A. A glass of milk
 B. Nothing; wait for the next meal
@@ -317,7 +425,10 @@ C. Fruit juice with starch biscuits
 D. Table sugar (sucrose)
 E. Glucose (dextrose) tablets","**E. Glucose (dextrose) tablets**
 Acarbose inhibits intestinal α-glucosidase, so sucrose and starch are digested slowly; give monosaccharide glucose. Main ADRs: flatulence, bloating, diarrhea.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/24",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/24","","A. Milk lactose is a disaccharide; slow.
+B. Hypoglycemia must be treated now.
+C. Starch also needs α-glucosidase.
+D. Sucrose digestion is blocked by acarbose."
 "ชาย 52 ปี T2DM ใช้ dapagliflozin งดอาหารก่อนผ่าตัดถุงน้ำดี หลังผ่าตัดคลื่นไส้อาเจียน หายใจหอบลึก
 Glucose 168 mg/dL, pH 7.18, HCO₃ 10, anion gap 24, β-hydroxybutyrate 5.2 mmol/L
 ภาวะนี้คืออะไร และควรทำอย่างไรกับยา?
@@ -327,7 +438,10 @@ C. Starvation ketosis — give oral fluids only
 D. Lactic acidosis — stop metformin
 E. Euglycemic DKA — stop the SGLT2 inhibitor and treat as DKA with insulin plus dextrose","**E. Euglycemic DKA — stop the SGLT2 inhibitor and treat as DKA with insulin plus dextrose**
 SGLT2i lower glucose via glycosuria, so DKA can occur with near-normal glucose, especially with fasting/surgery/illness. Hold SGLT2i 3 days before surgery.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/25",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/25","","A. Glucose is 168, not low; continuing SGLT2i is harmful.
+B. HHS has very high glucose and little ketosis.
+C. Starvation ketosis doesn't cause pH 7.18 with AG 24.
+D. Lactate not the main problem; ketones are high."
 "A woman with T2DM on a new drug has recurrent vulvovaginal candidiasis and urine glucose 4+ while plasma glucose is 140 mg/dL.
 What is the mechanism of this drug?
 A. Inhibits α-glucosidase at the brush border
@@ -336,7 +450,10 @@ C. Inhibits Na⁺-glucose cotransporter 2 in the proximal tubule
 D. Stimulates insulin release via K-ATP channel
 E. Activates PPAR-α","**C. Inhibits Na⁺-glucose cotransporter 2 in the proximal tubule**
 SGLT2 inhibitors (-gliflozin) block ~90% of renal glucose reabsorption → glycosuria → genital mycotic infection/UTI, volume depletion; benefit in HF and CKD.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/25",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/25","","A. That is acarbose.
+B. That is pramlintide.
+D. That is SU.
+E. PPAR-α = fibrates."
 "A patient injects insulin repeatedly into the same area of the abdomen. A soft, rubbery swelling develops there and his glucose becomes erratic.
 What is this complication and how is it prevented?
 A. Abscess — give antibiotics
@@ -345,7 +462,10 @@ C. Insulin allergy — give antihistamines
 D. Lipoatrophy — switch to animal insulin
 E. Lipohypertrophy — rotate injection sites","**E. Lipohypertrophy — rotate injection sites**
 Lipohypertrophy is common with repeated same-site injection; insulin absorption becomes erratic. Lipoatrophy is rare (immune). Main insulin ADRs: hypoglycemia, weight gain, lipohypertrophy.
-*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/10",""
+*L15 · Supawadee*","Summative-2-mock L15 Supawadee","","l15/10","","A. No signs of infection.
+B. Not related to the local swelling.
+C. Not an allergic reaction.
+D. Lipoatrophy is a different (rare immune) change; animal insulin is not used."
 "Which gene defect causes an **autosomal recessive** form of hypercholesterolemia rather than autosomal dominant FH?
 A. LDLR loss-of-function
 B. APOB (defective ApoB-100)
@@ -353,7 +473,10 @@ C. LDLRAP1 (ARH adaptor protein)
 D. PCSK9 gain-of-function
 E. Heterozygous LDLR deletion","**C. LDLRAP1 (ARH adaptor protein)**
 AD FH: LDLR (most common), APOB, PCSK9 gain-of-function. Autosomal recessive hypercholesterolemia = LDLRAP1 mutation (impaired LDLR internalization).
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/33",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/33","","A. LDLR mutation → AD FH.
+B. APOB defect → AD FH.
+D. PCSK9 GOF → AD FH.
+E. Heterozygous LDLR → AD FH."
 "Plasma from a 9-year-old with recurrent pancreatitis and eruptive xanthomas is left at 4 °C overnight: a thick creamy layer forms on top over a **clear** infranatant.
 Which lipoprotein is increased (Fredrickson type)?
 A. VLDL — type IV
@@ -362,7 +485,10 @@ C. LDL — type IIa
 D. LDL and VLDL — type IIb
 E. IDL (β-VLDL) — type III","**B. Chylomicrons — type I**
 Standing tube: creamy top = chylomicrons; clear below = type I (LPL/Apo C-II deficiency). Creamy top + turbid below = type V; turbid only = type IV/IIb.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/14",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/14","","A. Type IV: turbid, no creamy layer.
+C. Type IIa: clear plasma (LDL).
+D. Type IIb: turbid, no chylomicron layer.
+E. Type III: turbid, may have faint layer; palmar xanthoma."
 "A 50-year-old man has orange-yellow creases in his palms (palmar xanthoma) with both cholesterol and TG around 400 mg/dL. Genotype ApoE2/E2.
 What is the diagnosis?
 A. Lipoprotein lipase deficiency
@@ -371,7 +497,10 @@ C. Familial dysbetalipoproteinemia (type III)
 D. Familial hypertriglyceridemia (type IV)
 E. Sitosterolemia","**C. Familial dysbetalipoproteinemia (type III)**
 Palmar (striate) xanthoma is pathognomonic for dysbetalipoproteinemia: ApoE2 binds poorly to remnant receptors → IDL/remnant accumulation, mixed hyperlipidemia.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/16",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/16","","A. LPL deficiency: eruptive xanthoma, TG very high, childhood.
+B. HeFH: tendon xanthoma, high LDL, normal TG.
+D. Type IV: high TG only, no palmar xanthoma.
+E. Sitosterolemia: plant sterols, tendon xanthomas."
 "Which statement about lipoprotein(a) is correct?
 A. Lp(a) falls markedly with diet and exercise
 B. Statins are the specific treatment that lowers Lp(a) the most
@@ -379,7 +508,10 @@ C. Lp(a) is genetically determined and about 6 times more atherogenic per partic
 D. Lp(a) must be measured every 3 months
 E. Lp(a) is carried mainly on HDL particles","**C. Lp(a) is genetically determined and about 6 times more atherogenic per particle than LDL**
 Lp(a) = LDL-like particle + apo(a); level is largely genetic, so measure at least once in life; it is ~6× more atherogenic than LDL. Manage by controlling other risk factors aggressively.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/11",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/11","","A. Lp(a) is genetic; lifestyle barely changes it.
+B. Statins don't lower (may raise) Lp(a).
+D. Measure at least once — it doesn't change much.
+E. Lp(a) is an LDL-like particle with apo(a)."
 "Which apolipoprotein activates lipoprotein lipase to hydrolyze triglyceride in chylomicrons and VLDL?
 A. Apo E
 B. Apo B-48
@@ -387,7 +519,10 @@ C. Apo C-II
 D. Apo B-100
 E. Apo A-I","**C. Apo C-II**
 Apo C-II = LPL cofactor (deficiency → type I). Apo A-I activates LCAT (HDL); Apo B-100/E bind the LDL receptor; Apo B-48 is the structural protein of chylomicrons.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/19",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/19","","A. Apo E mediates remnant uptake.
+B. Apo B-48 is structural for chylomicrons.
+D. Apo B-100 binds LDLR.
+E. Apo A-I activates LCAT."
 "In reverse cholesterol transport, which enzyme esterifies free cholesterol on nascent HDL so it can be packed into the core?
 A. HMG-CoA reductase
 B. ACAT in the intestine
@@ -395,7 +530,10 @@ C. Hepatic lipase
 D. LCAT
 E. CETP","**D. LCAT**
 Apo A-I activates LCAT → cholesteryl ester → mature HDL. CETP then transfers CE from HDL to ApoB lipoproteins; SR-B1 takes up CE in the liver.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/27",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/27","","A. HMG-CoA reductase makes cholesterol.
+B. ACAT esterifies cholesterol inside cells, not HDL.
+C. Hepatic lipase hydrolyzes TG/phospholipid.
+E. CETP transfers CE, doesn't esterify."
 "A gain-of-function mutation in PCSK9 causes hypercholesterolemia. What is the mechanism?
 A. PCSK9 activates HMG-CoA reductase
 B. PCSK9 binds the LDL receptor and directs it to lysosomal degradation, so fewer receptors recycle to the cell surface
@@ -403,7 +541,10 @@ C. PCSK9 increases hepatic VLDL production
 D. PCSK9 blocks intestinal NPC1L1
 E. PCSK9 inhibits lipoprotein lipase","**B. PCSK9 binds the LDL receptor and directs it to lysosomal degradation, so fewer receptors recycle to the cell surface**
 PCSK9 escorts LDLR to the lysosome → ↓ LDLR recycling → ↓ LDL clearance. PCSK9 inhibitors (mAb or siRNA) do the opposite.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/25",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/25","","A. PCSK9 doesn't activate HMG-CoA reductase.
+C. PCSK9 does not regulate VLDL production.
+D. NPC1L1 is ezetimibe's target.
+E. Apo C-III/ANGPTL3 inhibit LPL, not PCSK9."
 "A fasting lipid profile shows total cholesterol 240 mg/dL, HDL-C 40 mg/dL and triglyceride 200 mg/dL.
 What is the calculated LDL-C (Friedewald)?
 A. Cannot be calculated because TG > 150 mg/dL
@@ -412,7 +553,10 @@ C. 120 mg/dL
 D. 180 mg/dL
 E. 200 mg/dL","**B. 160 mg/dL**
 LDL-C = TC − HDL-C − TG/5 = 240 − 40 − 40 = 160 mg/dL. The formula becomes invalid when TG > 400 mg/dL (measure LDL directly or use non-HDL-C).
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/57",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/57","","A. Friedewald is invalid only when TG > 400.
+C. Subtracted TG instead of TG/5.
+D. Arithmetic error.
+E. Forgot to subtract TG/5."
 "A 48-year-old woman has new LDL-C 225 mg/dL (previously 120). She reports weight gain, constipation and cold intolerance for 6 months.
 What is the most appropriate next investigation?
 A. Coronary calcium score
@@ -421,7 +565,10 @@ C. Lipoprotein(a)
 D. Lipoprotein electrophoresis
 E. Genetic testing for LDLR mutation","**B. TSH**
 Always exclude secondary causes before calling it primary: hypothyroidism (↓ LDLR activity), nephrotic syndrome, cholestasis, drugs. Treating the cause can normalize LDL-C.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/48",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/48","","A. Not the next step for new LDL rise with hypothyroid symptoms.
+C. Lp(a) doesn't explain an acquired rise.
+D. Electrophoresis is rarely needed.
+E. Genetic testing comes after excluding secondary causes."
 "A 34-year-old man has LDL-C 260 mg/dL. Which additional finding gives the highest score toward a diagnosis of familial hypercholesterolemia (Dutch Lipid Clinic Network)?
 A. BMI 32 kg/m²
 B. Xanthelasma
@@ -429,7 +576,10 @@ C. Triglyceride 300 mg/dL
 D. Corneal arcus at age 60
 E. Tendon xanthoma","**E. Tendon xanthoma**
 DLCN: tendon xanthoma = 6 points; corneal arcus before age 45 = 4 points. Xanthelasma is non-specific; arcus after 45 does not count.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/41",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/41","","A. Obesity is not a DLCN criterion.
+B. Xanthelasma is non-specific.
+C. TG not part of DLCN.
+D. Arcus after 45 doesn't score."
 "A 60-year-old man had a myocardial infarction 1 year ago (stable coronary ASCVD) and takes atorvastatin 80 mg. LDL-C is 92 mg/dL.
 According to the Thai CPG 2024, what is his LDL-C goal and next step?
 A. No goal — statin intensity matters only
@@ -438,7 +588,10 @@ C. < 100 mg/dL — reduce statin dose
 D. < 70 mg/dL (consider < 55) — add ezetimibe
 E. < 130 mg/dL — no change","**D. < 70 mg/dL (consider < 55) — add ezetimibe**
 Thai CPG 2024: stable coronary ASCVD LDL-C < 70 (consider < 55); ACS/very high risk < 55. Max statin not at goal → add ezetimibe, then PCSK9 inhibitor.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/102",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/102","","A. Thai CPG uses LDL goals.
+B. 116 is a low-risk goal.
+C. Never reduce statin when not at goal.
+E. Goal too high for established ASCVD."
 "A 45-year-old man with alcohol use has fasting triglyceride 1,250 mg/dL and LDL-C 110 mg/dL. He has had one episode of acute pancreatitis.
 Besides stopping alcohol and a very-low-fat diet, which drug is indicated first?
 A. Fenofibrate
@@ -447,7 +600,10 @@ C. High-dose simvastatin plus gemfibrozil
 D. Ezetimibe
 E. PCSK9 inhibitor","**A. Fenofibrate**
 TG > 500 (especially > 1,000) → priority is preventing pancreatitis: fibrate. Bile acid sequestrants raise TG. Avoid gemfibrozil with statins (myopathy); fenofibrate is preferred when combined.
-*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/96",""
+*L16 · Pitchaporn*","Summative-2-mock L16 Pitchaporn","","l16/96","","B. Sequestrants raise TG.
+C. Gemfibrozil + statin → rhabdomyolysis.
+D. Ezetimibe lowers LDL, not TG.
+E. PCSK9i targets LDL."
 "A 55-year-old man taking itraconazole for onychomycosis needs a statin. Which statin is least affected by CYP3A4 inhibition?
 A. Simvastatin
 B. Pravastatin
@@ -455,7 +611,10 @@ C. Atorvastatin
 D. Lovastatin
 E. Simvastatin with gemfibrozil","**B. Pravastatin**
 Simvastatin, lovastatin (and atorvastatin) are CYP3A4 substrates → myopathy with azoles, macrolides, HIV protease inhibitors. Pravastatin (and rosuvastatin) are not CYP3A4-dependent.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28","","A. Simvastatin is a CYP3A4 substrate.
+C. Atorvastatin is a CYP3A4 substrate.
+D. Lovastatin is a CYP3A4 substrate.
+E. Adds myopathy risk."
 "A woman with hypothyroidism well controlled on levothyroxine starts cholestyramine. Two months later her TSH rises to 12 mIU/L.
 What is the explanation?
 A. Cholestyramine induces hepatic deiodinase
@@ -464,7 +623,10 @@ C. Cholestyramine causes autoimmune thyroiditis
 D. Cholestyramine binds levothyroxine in the gut and reduces its absorption
 E. Cholestyramine increases thyroxine-binding globulin","**D. Cholestyramine binds levothyroxine in the gut and reduces its absorption**
 Bile acid sequestrants bind fat-soluble vitamins and many drugs (thyroxine, warfarin, digoxin, thiazides) → give other drugs 1 h before or 4 h after. They may also raise TG.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/16",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/16","","A. Not an enzyme inducer.
+B. Doesn't act on TSH receptors.
+C. Not autoimmune.
+E. Doesn't change TBG."
 "Which drug lowers LDL-C by inhibiting the Niemann-Pick C1-Like 1 (NPC1L1) sterol transporter at the intestinal brush border?
 A. Ezetimibe
 B. Colesevelam
@@ -472,7 +634,10 @@ C. Gemfibrozil
 D. Niacin
 E. Lomitapide","**A. Ezetimibe**
 Ezetimibe blocks intestinal cholesterol absorption (~20% LDL-C ↓); usual add-on to a statin.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28","","B. Colesevelam binds bile acids.
+C. Gemfibrozil = PPAR-α.
+D. Niacin ↓ VLDL synthesis.
+E. Lomitapide inhibits MTP."
 "A patient starts a lipid drug and develops intense facial flushing and itching 20 minutes after each dose; later his uric acid and glucose rise.
 Which drug is it, and what reduces the flushing?
 A. Atorvastatin — coenzyme Q10
@@ -481,7 +646,10 @@ C. Fenofibrate — antihistamine
 D. Niacin — aspirin taken before the dose
 E. Cholestyramine — split the dose","**D. Niacin — aspirin taken before the dose**
 Niacin: prostaglandin-mediated flushing (pretreat with aspirin/NSAID), hyperuricemia/gout, hyperglycemia, hepatotoxicity.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/19",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/19","","A. Statins don't cause flushing.
+B. Ezetimibe doesn't cause flushing.
+C. Fenofibrate doesn't cause flushing.
+E. Cholestyramine causes GI effects."
 "What is the mechanism of fenofibrate?
 A. Activates PPAR-α → ↑ lipoprotein lipase activity and fatty-acid oxidation, ↓ TG
 B. Activates PPAR-γ → ↑ insulin sensitivity
@@ -489,7 +657,10 @@ C. Binds bile acids in the intestine
 D. Inhibits HMG-CoA reductase
 E. Inhibits microsomal triglyceride transfer protein","**A. Activates PPAR-α → ↑ lipoprotein lipase activity and fatty-acid oxidation, ↓ TG**
 Fibrates = PPAR-α agonists: ↓ TG strongly, ↑ HDL. ADR: gallstones (↑ cholesterol in bile), myopathy (esp. gemfibrozil + statin).
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/28","","B. PPAR-γ = TZDs.
+C. Bile acid binding = sequestrants.
+D. That is statins.
+E. MTP = lomitapide."
 "Which drug combination carries the highest risk of rhabdomyolysis?
 A. Simvastatin + gemfibrozil
 B. Rosuvastatin + omega-3 fatty acids
@@ -497,7 +668,10 @@ C. Atorvastatin + ezetimibe
 D. Atorvastatin + evolocumab
 E. Pravastatin + cholestyramine (doses separated)","**A. Simvastatin + gemfibrozil**
 Gemfibrozil inhibits statin glucuronidation/OATP uptake → high statin levels → myopathy/rhabdomyolysis. Fenofibrate is preferred if a fibrate must be combined.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/10",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/10","","B. Omega-3 is safe with statins.
+C. Ezetimibe adds little myopathy risk.
+D. PCSK9 mAb does not add myopathy.
+E. Separated dosing avoids interaction."
 "A 40-year-old man with heterozygous FH still has LDL-C 140 mg/dL on maximal statin plus ezetimibe. His doctor adds a drug given by injection **twice a year** that silences PCSK9 mRNA in hepatocytes.
 Which drug is it?
 A. Inclisiran
@@ -506,7 +680,10 @@ C. Lomitapide
 D. Evolocumab
 E. Alirocumab","**A. Inclisiran**
 Inclisiran = siRNA (RNA-based PCSK9 inhibitor), SC every 6 months after loading. Evolocumab/alirocumab are monoclonal antibodies against circulating PCSK9 given every 2–4 weeks.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/20",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/20","","B. Bempedoic acid is oral ACL inhibitor.
+C. Lomitapide is oral MTP inhibitor.
+D. Evolocumab is a mAb given every 2–4 weeks.
+E. Alirocumab is a mAb every 2–4 weeks."
 "A patient who developed myalgia on three different statins is started on a prodrug that is activated only in the liver (not in muscle) and inhibits ATP-citrate lyase.
 Which adverse effect should be monitored?
 A. Severe hypoglycemia
@@ -515,7 +692,10 @@ C. Flushing
 D. Hypertriglyceridemia
 E. Hyperuricemia and gout","**E. Hyperuricemia and gout**
 Bempedoic acid: ACL inhibitor upstream of HMG-CoA reductase; liver-specific activation → little myopathy. ADR: ↑ uric acid/gout, tendon rupture (rare).
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/25",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/25","","A. Not an effect of bempedoic acid.
+B. No thyroid effect.
+C. Flushing = niacin.
+D. Bempedoic acid doesn't raise TG."
 "A child with homozygous familial hypercholesterolemia (LDL-C > 600 mg/dL, little LDLR activity) is treated with an oral drug that blocks assembly of ApoB-containing lipoproteins in the liver and intestine.
 Which adverse effect is expected?
 A. Hypokalemia
@@ -524,7 +704,10 @@ C. Injection-site reaction
 D. Hepatic steatosis and transaminase elevation
 E. Gallstones","**D. Hepatic steatosis and transaminase elevation**
 Lomitapide = MTP inhibitor (works without LDLR → useful in HoFH). Blocks VLDL/chylomicron formation → fat accumulates in liver; GI side effects.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/24",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/24","","A. No K⁺ effect.
+B. Flushing = niacin.
+C. Lomitapide is oral.
+E. Gallstones = fibrates."
 "Which agent mainly lowers triglycerides by decreasing hepatic VLDL production and is recommended as icosapent ethyl to reduce CV events in statin-treated patients with persistent high TG?
 A. Colestipol
 B. Alirocumab
@@ -532,7 +715,10 @@ C. Pravastatin
 D. Omega-3 fatty acids (EPA)
 E. Ezetimibe","**D. Omega-3 fatty acids (EPA)**
 Omega-3 (fish oil, EPA/icosapent ethyl): ↓ TG via ↓ VLDL synthesis and ↑ FA oxidation; ADR: fishy taste, GI upset, bleeding tendency/AF at high dose.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/21",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/21","","A. Colestipol may raise TG.
+B. Alirocumab mainly lowers LDL.
+C. Pravastatin mainly lowers LDL.
+E. Ezetimibe acts on absorption, not TG."
 "A 30-year-old woman with hypercholesterolemia on atorvastatin plans to become pregnant next month. What is the best advice?
 A. Stop the statin before conception — statins are contraindicated in pregnancy
 B. Continue atorvastatin and add folic acid
@@ -540,7 +726,10 @@ C. Double the dose to protect the fetus
 D. Switch to simvastatin, which is safe in pregnancy
 E. Add niacin during pregnancy","**A. Stop the statin before conception — statins are contraindicated in pregnancy**
 Statins block cholesterol synthesis needed for fetal development → contraindicated in pregnancy and breastfeeding. Bile acid sequestrants are the option if treatment is essential.
-*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/13",""
+*L17 · Watcharaporn*","Summative-2-mock L17 Watcharaporn","","l17/13","","B. Statins remain contraindicated; folic acid doesn't help.
+C. Never increase in pregnancy.
+D. No statin is safe in pregnancy.
+E. Niacin is not recommended in pregnancy."
 "A 48-year-old Thai woman has BMI 33 kg/m², waist 98 cm. She has knee osteoarthritis that limits walking to 1 block, and obstructive sleep apnea.
 How should she be classified?
 A. Metabolically healthy obesity requiring no treatment
@@ -549,7 +738,10 @@ C. Normal adiposity
 D. Overweight without obesity
 E. Preclinical obesity","**B. Clinical obesity**
 Lancet 2025 framework: excess adiposity + signs/symptoms of organ dysfunction or limitation of daily activities = clinical obesity. Without these = preclinical obesity.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/16",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/16","","A. She has complications; needs treatment.
+C. BMI 33 + waist 98 = excess adiposity.
+D. BMI ≥ 25 (Asian) with excess fat = obesity.
+E. She has organ dysfunction/activity limitation → clinical."
 "ชาย 50 ปี: waist 92 cm, TG 160 mg/dL, HDL-C 42 mg/dL, BP 128/84 mmHg (ไม่ได้กินยา), FBS 104 mg/dL
 ตามเกณฑ์ (Asian cut-off) ผู้ป่วยมีกี่ข้อ และเป็น metabolic syndrome หรือไม่?
 A. 2 ข้อ — ไม่เป็น
@@ -558,7 +750,10 @@ C. 1 ข้อ — ไม่เป็น
 D. 5 ข้อ — เป็น
 E. 3 ข้อ — เป็น metabolic syndrome","**E. 3 ข้อ — เป็น metabolic syndrome**
 Positive: waist ≥ 90 (men), TG ≥ 150, FBS ≥ 100 = 3. Negative: HDL 42 (male cut-off < 40), BP < 130/85. ≥ 3 of 5 = metabolic syndrome.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/37",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/37","","A. Miscounted: waist, TG and FBS are positive.
+B. HDL 42 is ≥ 40 in men; BP is below 130/85.
+C. 3 criteria, not 1.
+D. Only 3 criteria are met."
 "A 52-year-old man with obesity and hypertension gained 6 kg after starting propranolol. Which antihypertensive is a weight-neutral alternative?
 A. Prazosin
 B. Metoprolol
@@ -566,7 +761,10 @@ C. Atenolol
 D. Propranolol at a higher dose
 E. Losartan","**E. Losartan**
 Weight-promoting: α-blockers and non-vasodilating β-blockers (metoprolol, propranolol, atenolol). Weight-neutral: ACEi, ARB, carvedilol, nebivolol, thiazides, CCB.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/13",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/13","","A. α-blockers are weight-promoting.
+B. Metoprolol is weight-promoting.
+C. Atenolol is weight-promoting.
+D. Increasing dose worsens weight gain."
 "A patient taking an anti-obesity drug has oily spotting, fecal urgency, and later low vitamin D. Which drug and mechanism?
 A. Phentermine — ↑ norepinephrine release
 B. Orlistat — inhibits intestinal lipase, ↓ fat absorption about 30%
@@ -574,7 +772,10 @@ C. Liraglutide — GLP-1 receptor agonist
 D. Naltrexone/bupropion — central reward pathway
 E. Tirzepatide — GIP/GLP-1 agonist","**B. Orlistat — inhibits intestinal lipase, ↓ fat absorption about 30%**
 Orlistat blocks gastric/pancreatic lipase → steatorrhea and fat-soluble vitamin (A, D, E, K) malabsorption; give a multivitamin at bedtime.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/25",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/25","","A. Phentermine: appetite suppression, no steatorrhea.
+C. GLP-1 RA: nausea, not steatorrhea.
+D. Naltrexone/bupropion: nausea, BP rise.
+E. Tirzepatide: GI upset, not fat malabsorption."
 "A 55-year-old man with BMI 34 kg/m² has coronary artery disease with stent placement last year. Which anti-obesity drug should be **avoided**?
 A. Semaglutide
 B. Liraglutide
@@ -582,7 +783,10 @@ C. Orlistat
 D. Phentermine
 E. Tirzepatide","**D. Phentermine**
 Phentermine is a sympathomimetic: ↑ HR/BP; avoid in CAD, uncontrolled HT, arrhythmia, hyperthyroidism, glaucoma, MAOI use. GLP-1 RA has CV benefit.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/25",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/25","","A. Semaglutide has CV benefit.
+B. Liraglutide has CV benefit.
+C. Orlistat acts in the gut; safe in CAD.
+E. Tirzepatide is not contraindicated in CAD."
 "หญิง 45 ปี BMI 29 kg/m² FPG 112 mg/dL, HbA1c 6.1% ไม่มีอาการ มารดาเป็นเบาหวาน
 การวินิจฉัยและการรักษาที่เหมาะสมที่สุดคือข้อใด?
 A. Diabetes — confirm with OGTT before any advice
@@ -591,7 +795,10 @@ C. Normal — recheck in 5 years
 D. Prediabetes — intensive lifestyle: lose ≥ 5–7% body weight and ≥ 150 min/week moderate activity
 E. Prediabetes — start basal insulin","**D. Prediabetes — intensive lifestyle: lose ≥ 5–7% body weight and ≥ 150 min/week moderate activity**
 FPG 100–125 and HbA1c 5.7–6.4% = prediabetes. Lifestyle (5–7% weight loss, reduced-calorie diet, ≥ 150 min/week) reduces progression; metformin may be considered in high-risk people.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/53",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/53","","A. Not diabetes; OGTT not required to start lifestyle.
+B. FPG 112 and A1c 6.1% are not diabetic.
+C. Values are abnormal (prediabetes).
+E. Insulin is not used for prediabetes."
 "A child has severe early-onset obesity with constant hunger. Leptin level is high, and α-MSH is produced normally in the arcuate nucleus, but the signal fails in the paraventricular nucleus.
 Which receptor is most likely defective?
 A. GLP-1 receptor in the pancreas
@@ -600,7 +807,10 @@ C. Ghrelin receptor in the stomach
 D. Insulin receptor in muscle
 E. Melanocortin-4 receptor (MC4R)","**E. Melanocortin-4 receptor (MC4R)**
 Leptin → POMC neurons → α-MSH → MC4R in PVN → satiety. MC4R loss-of-function is the most common monogenic obesity (hyperphagia).
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/6",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/6","","A. GLP-1R defect doesn't cause monogenic obesity.
+B. Leptin receptors work centrally (hypothalamus) and leptin is high here.
+C. Ghrelin is upstream hunger signal, not PVN satiety receptor.
+D. Insulin receptor defect causes IR, not hyperphagia."
 "Which method is the gold standard for measuring peripheral (muscle) insulin resistance?
 A. Fasting insulin alone
 B. Waist circumference
@@ -608,7 +818,10 @@ C. HOMA-IR
 D. TG/HDL ratio
 E. Euglycemic hyperinsulinemic clamp","**E. Euglycemic hyperinsulinemic clamp**
 The clamp is the reference method; HOMA-IR, QUICKI, TyG index and TG/HDL are practical surrogate indices.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/35",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/35","","A. Fasting insulin alone is a crude surrogate.
+B. Waist measures adiposity, not IR.
+C. HOMA-IR is a surrogate index.
+D. TG/HDL is a surrogate."
 "A 50-year-old woman with metabolic syndrome has office BP 142/90 mmHg on repeated visits. According to the Thai hypertension guideline 2567, what is her target office BP?
 A. < 130/80 mmHg
 B. No specific target
@@ -616,7 +829,10 @@ C. < 140/90 mmHg only
 D. < 150/90 mmHg
 E. < 120/70 mmHg","**A. < 130/80 mmHg**
 Adults 18–64 years: target office BP < 130/80 (class I). Ages 65–79: initial target < 140/90, then < 130/80 if tolerated.
-*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/46",""
+*L18 · Praepaiphan*","Summative-2-mock L18 Praepaiphan","","l18/46","","B. There is a target.
+C. < 140/90 is only the initial target for 65–79.
+D. Too lenient.
+E. Too strict; not the recommended target."
 "According to the Endocrine Society 2025 guideline, which hypertensive patient does **not** have a specific indication for primary aldosteronism screening?
 A. A 62-year-old with stage 1 hypertension well controlled on one drug and normal potassium
 B. Hypertension with an adrenal incidentaloma
@@ -624,7 +840,10 @@ C. Hypertension with diuretic-induced hypokalemia
 D. BP uncontrolled on 3 drugs including a diuretic
 E. Hypertension diagnosed at age 32","**A. A 62-year-old with stage 1 hypertension well controlled on one drug and normal potassium**
 Screen: resistant HT, HT + spontaneous/diuretic hypokalemia, early-onset HT (< 40), severe/stage 2 HT, HT + adrenal incidentaloma, family history of PA or early stroke (and ideally all hypertensives).
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/23",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/23","","B. Incidentaloma + HT is an indication.
+C. Hypokalemia (even diuretic-induced) is an indication.
+D. Resistant HT is an indication.
+E. Early-onset HT (< 40) is an indication."
 "A 50-year-old man with resistant hypertension is screened for primary aldosteronism. Which of his medicines can cause a **false-positive** aldosterone-to-renin ratio?
 A. Atenolol (β-blocker)
 B. Hydrochlorothiazide
@@ -632,7 +851,10 @@ C. Enalapril
 D. Amlodipine
 E. Spironolactone","**A. Atenolol (β-blocker)**
 β-blockers (and clonidine, NSAIDs) suppress renin more than aldosterone → ARR ↑ (false positive). MRAs, diuretics, ACEi/ARB raise renin → false negative.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/32",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/32","","B. Diuretics ↑ renin → false negative.
+C. ACEi ↑ renin → false negative.
+D. Amlodipine has minimal effect (may slightly lower ARR).
+E. Spironolactone ↑ renin → false negative."
 "A 41-year-old woman has BP 168/104 and muscle weakness. K⁺ 2.9 mEq/L, HCO₃⁻ 31 mEq/L. Aldosterone 28 ng/dL, plasma renin activity 0.2 ng/mL/h.
 Which mechanism explains her hypokalemia?
 A. Cortisol excess saturates 11β-HSD2
@@ -641,7 +863,10 @@ C. Aldosterone activates ENaC and ROMK in principal cells → Na⁺ reabsorption
 D. GI potassium loss
 E. Activating mutation of ENaC independent of aldosterone","**C. Aldosterone activates ENaC and ROMK in principal cells → Na⁺ reabsorption and K⁺ secretion**
 Primary aldosteronism: ↑ aldosterone, suppressed renin; MR activation → ENaC (Na⁺ retention, HT), ROMK (K⁺ loss), H⁺ secretion by intercalated cells (metabolic alkalosis).
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/8",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/8","","A. That is the mechanism in severe Cushing/ectopic ACTH.
+B. Alkalosis contributes little; renal loss dominates.
+D. No GI loss here.
+E. That is Liddle (aldosterone low)."
 "ชาย 55 ปี ความดันสูงใหม่ 170/100 และ K⁺ 2.8 mEq/L ช่วง 2 เดือนนี้ดื่มชาสมุนไพรชะเอม (licorice) ทุกวันเพื่อแก้ไอ
 Aldosterone ต่ำ, renin ต่ำ
 กลไกที่ทำให้เกิดภาวะนี้คือข้อใด?
@@ -651,7 +876,10 @@ C. Renal artery stenosis
 D. Gain-of-function mutation of ENaC
 E. 11β-hydroxylase deficiency","**A. Inhibition of 11β-HSD2 so cortisol activates the mineralocorticoid receptor**
 HT + hypo-K with low renin AND low aldosterone = non-aldosterone mineralocorticoid excess: licorice (glycyrrhetinic acid) = acquired AME; also congenital AME, Liddle, CAH (11β/17α), Cushing.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/56",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/56","","B. Aldosterone is low, not high.
+C. Renal artery stenosis: high renin and aldosterone.
+D. Liddle is congenital/familial, not licorice-related.
+E. 11β-OH deficiency presents in childhood with virilization."
 "A 19-year-old man has severe hypertension and hypokalemia. Aldosterone and renin are both suppressed. His father had the same problem. BP does not respond to spironolactone but falls with amiloride.
 What is the diagnosis?
 A. Glucocorticoid-remediable aldosteronism
@@ -660,7 +888,10 @@ C. Liddle syndrome
 D. Bartter syndrome
 E. Primary aldosteronism from bilateral hyperplasia","**C. Liddle syndrome**
 Liddle syndrome: autosomal dominant ENaC gain-of-function — the channel is open without aldosterone, so MR blockers fail; ENaC blockers (amiloride, triamterene) work.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/27",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/27","","A. GRA: high aldosterone, responds to dexamethasone.
+B. AME responds to MR blockade.
+D. Bartter: normotensive, high renin.
+E. PA: high aldosterone, responds to spironolactone."
 "A 46-year-old man has confirmed primary aldosteronism (positive saline suppression test). CT adrenal shows a 1.4-cm left adrenal nodule, right adrenal normal. He wants surgical cure.
 What is the next step?
 A. Repeat ARR in 6 months
@@ -669,7 +900,10 @@ C. Lifelong spironolactone only, no further tests
 D. Left adrenalectomy now
 E. MIBG scintigraphy","**B. Adrenal venous sampling**
 CT cannot reliably lateralize (non-functioning incidentaloma or bilateral disease is common after age ~35). AVS confirms unilateral secretion before adrenalectomy; if not a surgical candidate → MRA.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/37",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/37","","A. Diagnosis is already confirmed.
+C. He wants surgical cure; AVS decides eligibility.
+D. CT can mislead; AVS first.
+E. MIBG is for pheo."
 "A 4-year-old boy has early pubic hair, rapid growth and hypertension. K⁺ 3.0 mEq/L, renin suppressed. 11-deoxycortisol and DOC are high; cortisol is low.
 Which enzyme is deficient?
 A. 11β-hydroxylase (CYP11B1)
@@ -678,7 +912,10 @@ C. 3β-HSD
 D. Aldosterone synthase (CYP11B2)
 E. 17α-hydroxylase (CYP17A1)","**A. 11β-hydroxylase (CYP11B1)**
 11β-OH deficiency: ↑ DOC (mineralocorticoid) → HT + hypo-K; shunting to androgens → virilization. 21-OH deficiency causes salt wasting; 17α-OH deficiency causes HT but no androgens.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/28",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/28","","B. 21-OH deficiency causes salt wasting, not HT.
+C. 3β-HSD: salt wasting, ambiguous genitalia.
+D. Aldosterone synthase deficiency: salt wasting.
+E. 17α-OH deficiency: HT but NO androgens."
 "A 29-year-old woman taking combined oral contraceptives has weight gain and striae. Overnight 1-mg DST: cortisol 4.2 µg/dL (normal < 1.8).
 What is the best next step to avoid a false-positive result?
 A. Measure morning ACTH only
@@ -687,7 +924,10 @@ C. Measure 24-hour urine free cortisol or late-night salivary cortisol
 D. Start ketoconazole
 E. Diagnose Cushing syndrome and order MRI pituitary","**C. Measure 24-hour urine free cortisol or late-night salivary cortisol**
 Estrogen ↑ cortisol-binding globulin → total serum cortisol stays high after dexamethasone. UFC (free cortisol) and LNSC are not affected by CBG (or stop estrogen ~6 weeks and retest).
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/59",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/59","","A. ACTH alone doesn't screen.
+B. Still affected by CBG on the pill.
+D. No treatment before diagnosis.
+E. Can't diagnose with a known false-positive cause."
 "A 40-year-old woman has confirmed Cushing syndrome (2 abnormal screening tests). Plasma ACTH is < 5 pg/mL.
 What is the next investigation?
 A. High-dose dexamethasone suppression test
@@ -696,7 +936,10 @@ C. CT of the adrenal glands
 D. MRI of the pituitary
 E. Bilateral inferior petrosal sinus sampling","**C. CT of the adrenal glands**
 Suppressed ACTH = ACTH-independent (adrenal) Cushing → adrenal imaging. Pituitary MRI/BIPSS/chest CT are for ACTH-dependent disease.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/62",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/62","","A. HDDST distinguishes ACTH-dependent causes.
+B. Ectopic ACTH has high ACTH.
+D. Pituitary MRI is for ACTH-dependent disease.
+E. BIPSS is for ACTH-dependent disease."
 "A 62-year-old heavy smoker has 6 weeks of weakness, edema, hyperpigmentation and new hypertension. K⁺ 2.4 mEq/L, glucose 260 mg/dL. Cortisol markedly high, ACTH 420 pg/mL. MRI pituitary normal.
 Why is hypokalemia so prominent?
 A. Diuretic abuse
@@ -705,7 +948,10 @@ C. Very high cortisol overwhelms renal 11β-HSD2 and activates the mineralocorti
 D. Licorice intake
 E. ACTH directly stimulates ROMK","**C. Very high cortisol overwhelms renal 11β-HSD2 and activates the mineralocorticoid receptor**
 Ectopic ACTH (e.g., small cell lung cancer): rapid onset, very high ACTH/cortisol, hyperpigmentation, severe hypo-K and alkalosis because 11β-HSD2 cannot inactivate all cortisol.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/53",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/53","","A. No diuretic use.
+B. No evidence of a second tumor.
+D. No licorice history.
+E. ACTH doesn't act on ROMK."
 "A 38-year-old woman with paroxysmal headache, palpitations and sweating has plasma normetanephrine 2.5× the upper limit. She takes amitriptyline for migraine. Adrenal CT is normal.
 What is the best next step?
 A. Stop amitriptyline (taper) and repeat metanephrines
@@ -714,7 +960,10 @@ C. Add a β-blocker for palpitations
 D. MIBG scan to look for paraganglioma
 E. Diagnose pheochromocytoma and screen RET","**A. Stop amitriptyline (taper) and repeat metanephrines**
 Tricyclic antidepressants (also SNRIs, MAOIs, levodopa, sympathomimetics, phenoxybenzamine) raise normetanephrine → false positive. Remove interfering drugs, repeat (supine, rested) before localization.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/74",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/74","","B. Confirm diagnosis before α-blockade/surgery.
+C. β-blocker alone is dangerous in pheo.
+D. Imaging after confirming biochemistry.
+E. False positive must be excluded first."
 "A 45-year-old man has a 4-cm left pheochromocytoma (BP 190/110). Surgery is planned in 2 weeks.
 What is the correct preoperative medical preparation?
 A. Diuretic to lower blood pressure
@@ -723,7 +972,10 @@ C. β-blocker first to control tachycardia, then α-blocker
 D. ACE inhibitor alone
 E. No preparation; operate immediately","**B. α-blocker (phenoxybenzamine or doxazosin) first, add β-blocker only after adequate α-blockade, plus liberal salt and fluid**
 β-blocker first leaves α-receptors unopposed → hypertensive crisis. α-blockade for 7–14 days with volume expansion, then β-blocker for tachycardia.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/78",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/78","","A. Diuretic worsens volume contraction.
+C. Unopposed α → hypertensive crisis.
+D. ACEi is not the standard preparation.
+E. Unprepared surgery risks crisis."
 "A 30-year-old woman has bilateral pheochromocytomas, a thyroid nodule with very high calcitonin, and hypercalcemia with high PTH.
 Which gene is most likely mutated?
 A. VHL
@@ -732,7 +984,10 @@ C. NF1
 D. RET (MEN2A)
 E. MEN1 (menin)","**D. RET (MEN2A)**
 MEN2A = medullary thyroid carcinoma + pheochromocytoma + primary hyperparathyroidism (RET proto-oncogene). VHL: pheo + retinal/CNS hemangioblastoma + renal cysts/RCC; NF1: café-au-lait, neurofibromas; SDHB: malignant paraganglioma.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/77",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/77","","A. VHL: pheo + hemangioblastoma + RCC, no MTC/PHPT.
+B. SDHB: paraganglioma, no MTC.
+C. NF1: café-au-lait, neurofibromas.
+E. MEN1: parathyroid, pituitary, pancreas."
 "Which finding best distinguishes **primary** adrenal insufficiency from **secondary** adrenal insufficiency?
 A. Hyperkalemia with skin and mucosal hyperpigmentation
 B. Hyponatremia
@@ -740,7 +995,10 @@ C. Fatigue and weight loss
 D. Low 8 AM serum cortisol
 E. Hypoglycemia","**A. Hyperkalemia with skin and mucosal hyperpigmentation**
 Primary AI loses aldosterone (zona glomerulosa) → hyper-K, salt craving, and ↑ ACTH/α-MSH → hyperpigmentation. Secondary AI keeps RAAS-driven aldosterone and has low ACTH; hypo-Na and hypoglycemia occur in both.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/86",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/86","","B. Hyponatremia occurs in both.
+C. Non-specific; both.
+D. Low cortisol in both.
+E. Hypoglycemia occurs in both."
 "A 36-year-old woman had pituitary surgery 3 weeks ago and feels weak. 8 AM cortisol 7 µg/dL (gray zone). A 250-µg ACTH stimulation test gives a normal peak cortisol.
 How should this be interpreted?
 A. The patient has Cushing syndrome
@@ -749,7 +1007,10 @@ C. Adrenal insufficiency is excluded
 D. Repeat with dexamethasone suppression
 E. Primary adrenal insufficiency is confirmed","**B. Secondary adrenal insufficiency is not excluded — the adrenals have not yet atrophied; use an insulin tolerance test or retest later**
 In recent (< 6 weeks–2 months) pituitary dysfunction the adrenal cortex is not atrophic and still responds to a supraphysiologic 250-µg ACTH dose → false normal. ITT is the gold standard.
-*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/92",""
+*L19 · Pitchaporn*","Summative-2-mock L19 Pitchaporn","","l19/92","","A. Opposite problem.
+C. Normal ACTH test can't exclude recent secondary AI.
+D. DST tests excess, not deficiency.
+E. Not primary — ACTH is the issue."
 "A 5-day-old term baby has a newborn screening TSH of 38 mIU/L. Serum FT4 is low for age. The baby looks well.
 What is the most appropriate management?
 A. Start levothyroxine immediately
@@ -758,7 +1019,10 @@ C. Reassure — physiologic TSH surge
 D. Thyroid ultrasound first, treat only if the gland is absent
 E. Give iodine supplement to the mother","**A. Start levothyroxine immediately**
 TSH > 20 (or any TSH with low FT4) → start levothyroxine right away (ideally within 2 weeks of age, normalize FT4 in 2 weeks) — imaging must not delay treatment. TSH 6–20 with normal FT4 → counsel and recheck.
-*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/42",""
+*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/42","","B. Treatment must not wait.
+C. TSH 38 with low FT4 is not a physiological surge.
+D. Imaging must not delay therapy.
+E. Baby needs levothyroxine now."
 "A 6-week-old boy with multiple cutaneous and large hepatic hemangiomas develops hypothyroidism: high TSH, low T4 and very high reverse T3. The mother's thyroid function is normal.
 What is the mechanism?
 A. Increased type 3 deiodinase activity in the hemangioma inactivating T4 and T3
@@ -767,7 +1031,10 @@ C. Iodine deficiency
 D. Thyroid dysgenesis
 E. Maternal TSH-receptor blocking antibodies","**A. Increased type 3 deiodinase activity in the hemangioma inactivating T4 and T3**
 Consumptive hypothyroidism: hemangiomas express D3, converting T4 → reverse T3 and T3 → T2. Needs high-dose levothyroxine; improves as the hemangioma regresses.
-*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/15",""
+*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/15","","B. D1 activates T4 → T3 (not inactivation).
+C. Not iodine deficient; rT3 high.
+D. Hemangioma explains it; gland not dysgenetic.
+E. Mother's thyroid is normal; no TRAb story."
 "A 6-year-old girl has a painless, soft midline upper-neck mass that moves upward when she sticks out her tongue. Ultrasound shows a cyst; a normal thyroid is in place.
 What is the correct definitive treatment?
 A. Observation only, it always regresses
@@ -776,7 +1043,10 @@ C. Radioactive iodine ablation
 D. Levothyroxine suppression
 E. Sistrunk operation: excise the cyst with the middle third of the hyoid bone","**E. Sistrunk operation: excise the cyst with the middle third of the hyoid bone**
 Thyroglossal duct cyst = most common congenital midline neck mass; moves with swallowing/tongue protrusion. Remove the tract and mid-hyoid to prevent recurrence. Check the thyroid first so you don't remove the only thyroid tissue.
-*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/40",""
+*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/40","","A. Cysts often get infected; remove.
+B. I&D → recurrence/fistula.
+C. Not thyroid tissue disease.
+D. Not a thyroid hormone problem."
 "In an area of severe iodine deficiency, a 10-year-old child has severe intellectual disability, deaf-mutism, spastic gait and squint, but **normal height** and is clinically euthyroid.
 Which form is this?
 A. Neurologic endemic cretinism
@@ -785,7 +1055,10 @@ C. Congenital thyroid dysgenesis
 D. Thyroglossal duct cyst
 E. Hashimoto thyroiditis","**A. Neurologic endemic cretinism**
 Neurologic cretinism: fetal brain damage from maternal hypothyroxinemia → deaf-mutism, spastic diplegia, normal stature, euthyroid. Myxedematous: severe growth retardation, hypothyroid, less deafness.
-*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/38",""
+*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/38","","B. Myxedematous: short stature, hypothyroid.
+C. Dysgenesis is not endemic iodine-related.
+D. TGDC is a neck cyst.
+E. Hashimoto doesn't cause deaf-mutism."
 "An 8-year-old boy (22 kg) with type 1 diabetes is found unconscious at school with capillary glucose 38 mg/dL. No IV access is available.
 What is the appropriate treatment?
 A. Glucagon 0.5 mg IM or SC
@@ -794,7 +1067,10 @@ C. Glucagon 1 mg IV
 D. 10% dextrose 20 mL/kg IV push
 E. Insulin lispro 2 units","**A. Glucagon 0.5 mg IM or SC**
 Severe hypoglycemia without IV: glucagon IM/SC 0.5 mg if < 25 kg, 1 mg if > 25 kg. With IV access: 10% glucose 2–3 mL/kg. Never give oral food to an unconscious child.
-*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/67",""
+*L20 · Isaree*","Summative-2-mock L20 Isaree","","l20/67","","B. Never put food/gel into an unconscious child's mouth.
+C. 1 mg is for > 25 kg; IV glucagon not the usual route here.
+D. Dose is 2–3 mL/kg 10% glucose and needs IV access.
+E. Insulin worsens hypoglycemia."
 "A 28-year-old woman has palpitations, weight loss and exophthalmos. TSH is suppressed. Her Tc-99m pertechnetate thyroid scan is shown.
 What is the most likely diagnosis?
 A. Graves' disease
@@ -803,7 +1079,10 @@ C. Lingual thyroid
 D. Toxic multinodular goiter
 E. Toxic adenoma","**A. Graves' disease**
 Diffusely enlarged gland with homogeneous increased uptake = Graves. TMNG: patchy hot and cold areas; toxic adenoma: single hot nodule suppressing the rest; thyroiditis: low/absent uptake.
-*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_a.jpg","l21-1/18","front"
+*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_a.jpg","l21-1/18","front","B. Subacute thyroiditis: low/absent uptake.
+C. Lingual thyroid: uptake at tongue base.
+D. TMNG: patchy hot and cold areas.
+E. Toxic adenoma: single hot nodule, rest suppressed."
 "A 45-year-old euthyroid woman (normal TSH) has a 2-cm left thyroid nodule. Her thyroid scan is shown (arrow).
 What does this finding mean and what is the next step?
 A. Graves' disease — start methimazole
@@ -812,7 +1091,10 @@ C. Hot nodule — almost never malignant; no FNA
 D. Normal scan — reassure
 E. Cold (photopenic) nodule — malignancy cannot be excluded; ultrasound and FNA","**E. Cold (photopenic) nodule — malignancy cannot be excluded; ultrasound and FNA**
 A cold nodule is non-functioning; most are benign but malignancy risk is higher than a hot nodule → characterize by US (TI-RADS) and FNA if criteria met.
-*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_b.jpg","l21-1/21","front"
+*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_b.jpg","l21-1/21","front","A. Graves: diffuse uptake; patient is euthyroid.
+B. Thyroiditis: diffuse low uptake.
+C. Arrow shows a photopenic (cold), not hot, area.
+D. A cold defect is abnormal."
 "A 10-day-old girl has a positive newborn screen for congenital hypothyroidism. No thyroid tissue is seen in the neck on ultrasound. Her Tc-99m scan (frontal and lateral views) is shown.
 What is the diagnosis?
 A. Thyroid agenesis
@@ -821,7 +1103,10 @@ C. Thyroglossal duct cyst
 D. Ectopic (lingual) thyroid
 E. Dyshormonogenesis with goiter","**D. Ectopic (lingual) thyroid**
 Uptake only at the base of the tongue with an empty thyroid bed = lingual thyroid (ectopic gland, a form of thyroid dysgenesis). Agenesis shows no uptake anywhere.
-*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_c.jpg","l21-1/24","front"
+*L21.1 · Radiology*","Summative-2-mock L21-1 Radiology","images/mock/mock_scan_c.jpg","l21-1/24","front","A. Agenesis: no uptake anywhere.
+B. Neonatal Graves: hyperthyroid.
+C. TGDC is a cyst, not functioning tissue.
+E. Dyshormonogenesis: enlarged eutopic gland."
 "A 55-year-old man has an incidental 2.5-cm right adrenal mass on CT. Unenhanced attenuation is 6 HU, homogeneous, smooth margin.
 What is the most likely lesion?
 A. Adrenal metastasis
@@ -830,7 +1115,10 @@ C. Adrenocortical carcinoma
 D. Lipid-rich adrenal adenoma
 E. Pheochromocytoma","**D. Lipid-rich adrenal adenoma**
 Unenhanced density < 10 HU = intracellular fat → lipid-rich adenoma (about 70% of adenomas). Lipid-poor adenomas need washout CT or chemical-shift MRI.
-*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/35",""
+*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/35","","A. Metastasis: > 10 HU.
+B. Hemorrhage: high density acutely.
+C. ACC: large, heterogeneous, > 10 HU.
+E. Pheo usually > 10 HU, heterogeneous."
 "An adrenal nodule measures 30 HU unenhanced, 90 HU at 60 seconds after contrast, and 45 HU at 15 minutes.
 What is the absolute washout and interpretation?
 A. 75% — consistent with malignancy
@@ -839,7 +1127,10 @@ C. 75% — consistent with adenoma
 D. Washout cannot be calculated without MRI
 E. 33% — consistent with metastasis","**C. 75% — consistent with adenoma**
 Absolute washout = (enhanced − delayed)/(enhanced − unenhanced) × 100 = (90 − 45)/(90 − 30) = 75%. ≥ 60% absolute (or ≥ 40% relative) = adenoma.
-*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/35",""
+*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/35","","A. ≥ 60% means adenoma, not malignancy.
+B. Absolute washout is 75%, not 50%.
+D. Washout is a CT calculation.
+E. 33% is wrong arithmetic."
 "A 46-year-old woman has fasting hypoglycemia with high insulin and C-peptide. On multiphase CT of the pancreas, how does a typical insulinoma appear?
 A. Non-enhancing fat-density lesion
 B. Large hypodense infiltrative mass with upstream duct dilatation
@@ -847,7 +1138,10 @@ C. Multiloculated cyst communicating with the main pancreatic duct
 D. Calcified mass with no enhancement in any phase
 E. Small, well-circumscribed mass that enhances avidly in the arterial phase","**E. Small, well-circumscribed mass that enhances avidly in the arterial phase**
 Pancreatic NETs are hypervascular → hyperenhancing on arterial (and venous) phase; insulinomas are usually small (< 2 cm). Hypodense infiltrative mass with duct dilatation = ductal adenocarcinoma.
-*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/55",""
+*L21.2 · Radiology*","Summative-2-mock L21-2 Radiology","","l21-2/55","","A. Fat density = lipoma, not NET.
+B. That is pancreatic adenocarcinoma.
+C. That is IPMN.
+D. NETs enhance."
 "Lateral skull radiograph (spot sella turcica) of a normal adult is shown.
 Which structure is labelled **3**?
 A. Pituitary fossa (sella turcica)
@@ -856,7 +1150,10 @@ C. Tuberculum sellae
 D. Dorsum sellae
 E. Anterior clinoid process","**B. Posterior clinoid process**
 1 = anterior clinoid process, 2 = pituitary fossa, 3 = posterior clinoid process, 4 = dorsum sellae. Enlarged fossa with ballooning/double floor suggests a pituitary macroadenoma.
-*L21.3 · Radiology*","Summative-2-mock L21-3 Radiology","images/mock/mock_sella.jpg","l21-3/14","front"
+*L21.3 · Radiology*","Summative-2-mock L21-3 Radiology","images/mock/mock_sella.jpg","l21-3/14","front","A. 2 is pituitary fossa.
+C. Tuberculum sellae is not labelled.
+D. 4 is dorsum sellae.
+E. 1 is anterior clinoid."
 "A 30-year-old man has polyuria (7 L/day) and polydipsia after head trauma; water deprivation confirms AVP deficiency.
 Which MRI finding is expected?
 A. Double floor of the sella on MRI
@@ -865,4 +1162,7 @@ C. Gland height of 7 mm
 D. Bilateral adrenal hyperplasia
 E. Loss of the posterior pituitary T1 bright spot","**E. Loss of the posterior pituitary T1 bright spot**
 The posterior pituitary is hyperintense on T1 (stored vasopressin/neurophysin). Central DI → bright spot absent. Normal adult male gland height ≤ 8 mm (6-8-10-12 rule).
-*L21.3 · Radiology*","Summative-2-mock L21-3 Radiology","","l21-3/16",""
+*L21.3 · Radiology*","Summative-2-mock L21-3 Radiology","","l21-3/16","","A. Double floor is a plain-film sign of adenoma.
+B. Not a feature of DI.
+C. 7 mm is normal.
+D. Adrenal finding unrelated."

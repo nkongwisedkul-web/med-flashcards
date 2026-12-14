@@ -88,6 +88,8 @@ def read_deck(path: Path) -> list[dict]:
             card["slide"] = (row.get("slide") or "").strip()  # optional manual slide number
             # optional: "front" = show the picture with the question (e.g. "identify this histology")
             card["show"] = (row.get("show") or "").strip().lower()
+            # optional: why each wrong option is wrong, one "A. reason" per line (printed answer key)
+            card["why"] = (row.get("why") or "").strip()
             if not card["front"] and not card["back"]:
                 continue  # skip blank rows
             card["line"] = line
@@ -201,6 +203,9 @@ def build() -> None:
             if mcq:
                 extra |= {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
                          "answer": mcq["answer"]}
+                why = dict(re.findall(r"(?m)^\s*([A-H])[.)]\s*(.+?)\s*$", c.get("why", "")))
+                if why:
+                    extra["why"] = {k: to_html(v) for k, v in why.items()}
             payload.append({
                 "id": deck + ":" + hashlib.sha1(c["front"].encode()).hexdigest()[:10],
                 "deck": deck.split("/")[-1],
