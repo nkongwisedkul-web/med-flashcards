@@ -1,0 +1,106 @@
+"front","back","tags","image","slide","show"
+"A 42-year-old man has BP 168/104 despite amlodipine, losartan and HCTZ. K⁺ 2.9 mEq/L, HCO₃⁻ 31. No edema.
+
+**Most likely diagnosis & best initial test?**","**Primary aldosteronism** → **aldosterone-renin ratio** (PAC, PRA/DRC + K⁺). Resistant HTN + hypo-K + alkalosis; no edema (aldosterone escape).","aldosteronism","lectures/l19/slide_022.jpg","22",""
+"A 38-year-old woman with HTN has PAC 24 ng/dL and PRA 0.2 ng/mL/h. She takes atenolol.
+
+**Interpretation?**","ARR 120 → positive, but **β-blockers suppress renin → false-positive ARR**. Switch to hydralazine/verapamil/doxazosin for 2 wk and retest.","aldosteronism","lectures/l19/slide_032.jpg","32",""
+"A man with resistant HTN and hypo-K is on spironolactone. ARR is normal (renin high).
+
+**Why, and what next?**","**MRA raises renin → false-negative ARR**. Stop MRA (and other diuretics) for **4 weeks**, use hydralazine/verapamil/α-blocker, correct K⁺, then repeat.","aldosteronism","lectures/l19/slide_036.jpg","36",""
+"PA screening is positive. K⁺ is 3.6, aldosterone 12 ng/dL, renin mildly suppressed.
+
+**Next step?**","**Confirmatory aldosterone suppression test** (oral salt loading, saline infusion or captopril challenge). Failure to suppress confirms PA. Skip only if florid (spontaneous hypo-K, renin undetectable, aldo >20).","aldosteronism","lectures/l19/slide_038.jpg","38",""
+"A 56-year-old with confirmed PA wants surgery. CT: 1.3-cm left adrenal nodule.
+
+**Next step?**","**Adrenal venous sampling** — at this age an incidental nonfunctioning nodule is common, and CT can't show which side secretes. Lateralized → **unilateral adrenalectomy**; bilateral → **MRA**.","aldosteronism","lectures/l19/slide_040.jpg","40",""
+"A 30-year-old with florid PA (K⁺ 2.6, renin undetectable, aldo 35) has a 1.8-cm right adrenal adenoma.
+
+**Can AVS be skipped?**","**Yes** — age **<35 yr + severe PA + unilateral adenoma >1 cm** → straight to laparoscopic adrenalectomy.","aldosteronism","lectures/l19/slide_038.jpg","38",""
+"A man with bilateral PA on spironolactone 100 mg develops painful gynecomastia.
+
+**Best change?**","Switch to **eplerenone** (selective MRA, no anti-androgen effect). Amiloride is another option.","aldosteronism","lectures/l19/slide_042.jpg","42",""
+"A 60-year-old with CKD stage 3b and PA is started on spironolactone.
+
+**What must be monitored?**","**K⁺ and creatinine** (risk of **hyperkalemia**), BP and **renin** (rising renin = adequate MR blockade) in 2–3 months; stop K⁺ supplements.","aldosteronism","lectures/l19/slide_043.jpg","43",""
+"A 45-year-old woman drinks large amounts of herbal licorice tea. BP 170/100, K⁺ 2.8, renin and aldosterone both LOW.
+
+**Mechanism?**","**Glycyrrhetinic acid inhibits 11βHSD2** → cortisol not inactivated to cortisone → cortisol activates MR (**acquired AME**). Stop licorice; spironolactone works.","aldosteronism","lectures/l19/slide_055.jpg","55",""
+"A 17-year-old with severe HTN, hypo-K, low renin and low aldosterone; father has the same. BP doesn't improve on spironolactone.
+
+**Diagnosis & Rx?**","**Liddle syndrome** – gain-of-function **ENaC** (autosomal dominant). Treat with **amiloride or triamterene** (block ENaC); MRA useless (MR not involved).","aldosteronism","lectures/l19/slide_026.jpg","26",""
+"A 16-year-old phenotypic girl has primary amenorrhea, no breast development, BP 160/100, K⁺ 2.9. Karyotype 46,XY.
+
+**Enzyme defect?**","**17α-hydroxylase (CYP17A1) deficiency** — ↓cortisol & sex steroids, **↑DOC** → HTN + hypo-K, low renin/aldo.","physiology cah","lectures/l19/slide_029.jpg","29",""
+"A 34-year-old woman has weight gain, wide purple abdominal striae, easy bruising, proximal weakness and new DM. She takes no steroids.
+
+**Initial tests?**","Suspected **endogenous Cushing syndrome** → **≥2 of: 1-mg overnight DST, 24-h urine free cortisol, late-night salivary cortisol**.","cushing","lectures/l19/slide_057.jpg","57",""
+"A woman on combined OCP has 1-mg DST cortisol 3.5 µg/dL with no Cushingoid features.
+
+**Explanation?**","**Estrogen ↑CBG** → total cortisol falsely high = **false-positive DST**. Stop OCP for **6 wk** and retest, or use **24-h UFC** (not CBG-dependent).","cushing","lectures/l19/slide_059.jpg","59",""
+"An epileptic on carbamazepine fails to suppress on 1-mg DST.
+
+**Why?**","**CYP3A4 induction** → dexamethasone metabolized too fast → **false-positive** (non-suppression). Use UFC / late-night salivary cortisol.","cushing","lectures/l19/slide_059.jpg","59",""
+"A nurse working night shifts is being evaluated for Cushing.
+
+**Which screening test should NOT be used?**","**Late-night salivary cortisol** – depends on normal circadian nadir; invalid in shift workers.","cushing","lectures/l19/slide_061.jpg","61",""
+"Confirmed hypercortisolism; plasma ACTH <5 pg/mL.
+
+**Next step?**","**ACTH-independent** → **CT adrenal** (unilateral adenoma/carcinoma vs bilateral PBMAH/PPNAD).","cushing","lectures/l19/slide_062.jpg","62",""
+"Hypercortisolism with ACTH 85 pg/mL; pituitary MRI shows a 4-mm lesion.
+
+**Next step?**","**BIPSS** (inferior petrosal sinus sampling) — lesion <8 mm may be incidental; central:peripheral ACTH gradient confirms Cushing disease vs ectopic.","cushing","lectures/l19/slide_062.jpg","62",""
+"A 62-year-old smoker has 2 months of weight loss, severe hypokalemia (2.4), HTN, hyperpigmentation; ACTH 310 pg/mL; no suppression with 8-mg DST.
+
+**Diagnosis?**","**Ectopic ACTH syndrome** (small cell lung ca). Huge cortisol saturates 11βHSD2 → hypo-K; high ACTH → pigmentation. Rx: CT chest, resect; adrenal-directed drugs.","cushing","lectures/l19/slide_051.jpg","51",""
+"An adrenal incidentaloma; 1-mg DST cortisol 3.1 µg/dL; no Cushingoid features; has HTN and DM.
+
+**Diagnosis?**","**Mild autonomous cortisol secretion (MACS)** – ↑CV/metabolic risk; rarely (<1%) progresses to overt Cushing.","cushing","lectures/l19/slide_052.jpg","52",""
+"A patient with Cushing disease awaiting surgery needs medical therapy.
+
+**Options?**","Adrenal steroidogenesis inhibitors: **ketoconazole, metyrapone, osilodrostat** (mitotane, IV etomidate); pituitary-directed: **pasireotide, cabergoline**; GR blocker: **mifepristone**.","cushing","lectures/l19/slide_063.jpg","63",""
+"A 35-year-old has episodic headache, sweating, palpitations, pallor and BP 220/120 during episodes.
+
+**Best initial test?**","**Pheochromocytoma** → **plasma free fractionated metanephrines** (sens 99%). Metanephrines made continuously inside tumor.","pheo","lectures/l19/slide_072.jpg","72",""
+"A depressed patient on amitriptyline has plasma normetanephrine 1.3× ULN.
+
+**Interpretation?**","Mild elevation + **TCA (raises normetanephrine)** → likely **false positive**. Stop/check drugs, repeat test; >2× plasma or >3–4× urine ULN would be diagnostic.","pheo","lectures/l19/slide_074.jpg","74",""
+"Pheochromocytoma confirmed biochemically.
+
+**Imaging of choice in (a) a 50-year-old, (b) a pregnant woman?**","(a) **CT adrenal** (then neck/chest/abdomen if extra-adrenal suspected); (b) **MRI** (no radiation). MIBG/DOTATATE if extra-adrenal, multifocal, recurrent or >10 cm.","pheo","lectures/l19/slide_076.jpg","76",""
+"Pheo patient in ED with tachycardia is given IV propranolol; BP rises to 260/140.
+
+**Mechanism?**","**Unopposed α-adrenergic** vasoconstriction (β2 vasodilation blocked). Always **α-blockade first** (phenoxybenzamine/doxazosin) then β-blocker.","pheo","lectures/l19/slide_078.jpg","78",""
+"A 25-year-old with pheochromocytoma has a thyroid nodule with high calcitonin and hypercalcemia.
+
+**Syndrome & gene?**","**MEN2A – RET** proto-oncogene (MTC + pheo + primary hyperparathyroidism). Pheo here secretes mainly **metanephrine**.","pheo","lectures/l19/slide_077.jpg","77",""
+"Day after pheochromocytoma resection the patient is hypotensive and has glucose 45 mg/dL.
+
+**Why?**","Sudden **catecholamine withdrawal** → vasodilation/residual α-blockade (+ inadequate volume) and **rebound hyperinsulinemia** → hypoglycemia. Prevent with pre-op salt/fluid loading.","pheo","lectures/l19/slide_078.jpg","78",""
+"A 40-year-old woman: fatigue, weight loss, salt craving, dizziness, darkened palmar creases. Na⁺ 126, K⁺ 5.9.
+
+**Diagnosis & why pigmented?**","**Primary adrenal insufficiency (Addison)**. ↓cortisol → ↑**POMC/ACTH** → ↑**α-MSH** → MC1R → melanogenesis. ↓aldosterone → hyper-K, hypo-Na.","insufficiency","lectures/l19/slide_082.jpg","82",""
+"A woman with pale skin, fatigue, hypo-Na (euvolemic), normal K⁺, amenorrhea and bitemporal hemianopia.
+
+**Type of AI & why normal K⁺?**","**Secondary AI** (pituitary mass). Aldosterone is **RAAS-driven**, not ACTH-driven → preserved → no hyper-K; low ACTH → no pigmentation.","insufficiency","lectures/l19/slide_086.jpg","86",""
+"A child with meningococcemia develops petechiae, shock refractory to pressors.
+
+**Adrenal cause?**","**Waterhouse-Friderichsen** syndrome – bilateral adrenal hemorrhage → acute primary AI → give **hydrocortisone 100 mg IV**.","insufficiency","lectures/l19/slide_084.jpg","84",""
+"8 AM cortisol 8 µg/dL in suspected AI.
+
+**Next step?**","Gray zone (3–15) → **ACTH (cosyntropin) stimulation test**: peak >15 µg/dL (newer assay) at 30/60 min excludes AI.","insufficiency","lectures/l19/slide_088.jpg","88",""
+"Two weeks after transsphenoidal surgery the patient is fatigued; 250-µg ACTH stim test is normal.
+
+**Explanation & better test?**","Recent secondary AI (<6 wk–2 mo) → adrenals **not yet atrophied** → respond to supraphysiologic ACTH = **false normal**. Use **insulin tolerance test** (tests whole HPA axis).","insufficiency","lectures/l19/slide_092.jpg","92",""
+"An insulin tolerance test is planned.
+
+**Absolute contraindications?**","**Ischemic heart disease (abnormal ECG), epilepsy, cerebrovascular disease, untreated hypothyroidism**, basal cortisol <3.6 µg/dL. Keep 50% glucose ready.","insufficiency","lectures/l19/slide_093.jpg","93",""
+"A patient with nephrotic syndrome has low morning cortisol but no symptoms of AI.
+
+**Explanation?**","**Low CBG** → total cortisol falsely low (free cortisol normal). Consider salivary cortisone/free cortisol.","insufficiency","lectures/l19/slide_089.jpg","89",""
+"Newly diagnosed Addison disease.
+
+**Replacement regimen?**","**Hydrocortisone 15–25 mg/day** in 2–3 doses (largest on waking) + **fludrocortisone** (mineralocorticoid); ± DHEA. Monitor clinically (weight, postural BP). Sick-day rules.","insufficiency","lectures/l19/slide_099.jpg","99",""
+"A patient with untreated hypopituitarism (low ACTH and low TSH) is started on levothyroxine alone and becomes hypotensive and confused.
+
+**What happened?**","**Adrenal crisis** precipitated by thyroxine (↑cortisol metabolism). Always give **glucocorticoid before levothyroxine**. Rx: hydrocortisone 100 mg IV.","insufficiency","lectures/l19/slide_098.jpg","98",""
