@@ -88,7 +88,7 @@ L4 has 30 (15 + 15 more covering hormone clearance, posterior pituitary, thyroid
 
 ## 📝 Mock exam (Summative 2)
 
-A separate tab (`decks/mock/sum2_mock_exam.csv`) with a **100-question practice paper** for Summative 2 (L11–L21).
+A separate tab with **two 100-question practice papers** for Summative 2 (L11–L21): set 1 `decks/mock/sum2_mock_exam.csv`, set 2 `decks/mock/sum2_mock_exam_2.csv` (all new questions, same blueprint). Pick a set from the deck menu.
 Questions per lecture follow the proportions of the past BM31 Summative 2 paper:
 L11 8 · L12 5 · L13 5 · L14 11 · L15 11 · L16 12 · L17 11 · L18 9 · L19 15 · L20 5 · L21 8 (thyroid 3, adrenal/pancreas 3, pituitary 2).
 Each question is written in that lecturer's past-exam style (e.g. lab-value vignettes for pituitary/adrenal, drug name/ADR one-liners for pharmacology,
