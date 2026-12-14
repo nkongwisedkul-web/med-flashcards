@@ -106,7 +106,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L12 Pancreas & Adrenal Pathology (disease tables) | 11 pages |
 | L13 Hypothalamic & Pituitary Hormones and Drugs | 1 page (drug summary table) |
 | L14 Clinical Correlation of DM & Complications | 20 pages (Siewing notes) |
-| L15 Pharmacological Treatment of Diabetes Mellitus | 1 page (drug summary table) |
+| L15 Pharmacological Treatment of Diabetes Mellitus | 2 pages (drug summary table + visual cheat sheet with mnemonics) |
 | L17 Pharmacological Treatment of Dyslipidemia | 1 page (drug summary table) |
 | L18 Obesity and Metabolic Syndrome | 21 pages (Siewing notes) |
 | L20 Endocrine Disorders in Pediatrics | 18 pages (Siewing notes) |
