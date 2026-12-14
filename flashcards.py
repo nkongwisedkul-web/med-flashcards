@@ -192,6 +192,8 @@ def build() -> None:
             lec, slide = card_slide(dict(c, front=mcq["stem"]) if mcq else c, deck, matchers)
             extra = {"lec": lec, "slide": slide} if lec else {}
             nid = deck_lecture(deck, note_matchers)
+            if not nid and lec:  # mixed-lecture deck: notes of the card's own lecture (l21-2 -> l21)
+                nid = next((n for n in (lec, lec.split("-")[0]) if n in note_matchers), "")
             if nid:  # summary-notes page that best matches this card
                 q = dict(c, front=mcq["stem"]) if mcq else c
                 extra["npage"] = note_matchers[nid].best(q["front"], q["back"]) or 1
@@ -332,6 +334,10 @@ def card_slide(card: dict, deck: str, matchers: dict[str, SlideMatcher]) -> tupl
     lec = deck_lecture(deck, matchers)
     if lec and card.get("slide", "").strip().isdigit():   # manual override column
         return lec, int(card["slide"])
+    # mixed-lecture decks (e.g. the mock exam): slide column "l14/23", or just "l14" to find the best slide
+    m = re.fullmatch(r"(l[\w-]+?)(?:/(\d+))?", card.get("slide", "").strip())
+    if m and m.group(1) in matchers:
+        return m.group(1), int(m.group(2)) if m.group(2) else matchers[m.group(1)].best(card["front"], card["back"])
     m = SLIDE_IMAGE.search(card.get("image", ""))
     if m and m.group(1) in matchers:
         return m.group(1), int(m.group(2))
@@ -482,7 +488,7 @@ def validate() -> int:
             if key in seen:
                 print(f"{where}: duplicate of line {seen[key]}"); problems += 1
             seen.setdefault(key, c["line"])
-            if section_of(deck) in ("mcq", "exam"):
+            if section_of(deck) in ("mcq", "exam", "mock"):
                 mcq = parse_mcq(c["front"], c["back"])
                 if not mcq or len(mcq["choices"]) < 2:
                     print(f"{where}: MCQ needs at least 2 options (lines like 'A. ...')"); problems += 1

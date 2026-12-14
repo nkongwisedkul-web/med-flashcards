@@ -68,6 +68,11 @@ class FlashcardTests(unittest.TestCase):
         self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": "", "slide": "2"},
                                        "mcq/l3_anat", mm), ("l3", 2))
         self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": ""}, "mcq/l9_x", mm), ("", 0))
+        # mixed-lecture deck (mock exam): "l3/2" = that slide, "l3" = best-matching slide
+        self.assertEqual(fc.card_slide({"front": "x", "back": "y", "image": "", "slide": "l3/2"},
+                                       "mock/sum2_mock", mm), ("l3", 2))
+        self.assertEqual(fc.card_slide({"front": "Hormone of zona glomerulosa?", "back": "Aldosterone",
+                                        "image": "", "slide": "l3"}, "mock/sum2_mock", mm), ("l3", 4))
 
     def test_lab_deck_maps_to_lab_lecture(self):
         lecs = {"lab-sum2": None, "l12": None}

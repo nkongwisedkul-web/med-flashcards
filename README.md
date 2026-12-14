@@ -86,6 +86,16 @@ asks questions in past Formative/Summative papers: short "Which…/except" recal
 cases (L7), cases with lab values + reference ranges (L8, L9), and drug-choice / adverse-effect questions (L10).
 L4 has 30 (15 + 15 more covering hormone clearance, posterior pituitary, thyroid C cells & deiodinases, PTH clearance, CKD, and islet hormones).
 
+## 📝 Mock exam (Summative 2)
+
+A separate tab (`decks/mock/sum2_mock_exam.csv`) with a **100-question practice paper** for Summative 2 (L11–L21).
+Questions per lecture follow the proportions of the past BM31 Summative 2 paper:
+L11 8 · L12 5 · L13 5 · L14 11 · L15 11 · L16 12 · L17 11 · L18 9 · L19 15 · L20 5 · L21 8 (thyroid 3, adrenal/pancreas 3, pituitary 2).
+Each question is written in that lecturer's past-exam style (e.g. lab-value vignettes for pituitary/adrenal, drug name/ADR one-liners for pharmacology,
+Thai-CPG-based management, obesity staging and criteria counting, short histology recall, and image questions for radiology).
+Answers are spread evenly over A–E. Every answer shows the lecture + lecturer and links to the slide and summary-notes page.
+Cards in a mixed-lecture deck point to their lecture with the `slide` column: `l14/28` (that slide) or `l14` (best-matching slide).
+
 ## 📝 Summary notes
 
 The **Notes** page (`notes.html`, button at the top of the flashcard app) shows your summary notes for each lecture,
