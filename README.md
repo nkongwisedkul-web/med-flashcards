@@ -27,6 +27,7 @@ Flashcards for medical school lectures.
 - **L17 Pharmacological Treatment of Dyslipidemia** (statins, bile acid sequestrants, ezetimibe, fibrates, niacin, PCSK9 inhibitors, omega-3, MTP inhibitor lomitapide, ACL inhibitor bempedoic acid) — 10 memorization, 25 clinical, 30 MCQ, 15 exam-style + slides + 1-page drug summary table in Notes
 - **L18 Obesity and Metabolic Syndrome** (hypothalamic appetite control & MC4R, adipose dysfunction, 4-step obesity assessment, weight-promoting drugs, preclinical vs clinical obesity, anti-obesity drugs by comorbidity, bariatric surgery, insulin resistance, MetS criteria, managing BP/lipids/glucose) — 12 memorization, 30 clinical, 30 MCQ, 15 exam-style + slides + 21-page Siewing notes
 - **L20 Endocrine Disorders in Pediatrics** (fetal/neonatal thyroid, congenital hypothyroidism: transient vs dysgenesis vs dyshormonogenesis, newborn TSH screening & levothyroxine, Hashimoto, iodine deficiency & endemic cretinism, thyroglossal duct cyst; type 1 DM: diagnosis, autoantibodies, DKA, insulin regimens, hypoglycemia, complication screening) — 14 memorization, 29 clinical, 30 MCQ, 15 exam-style + slides + 18-page Siewing notes
+- **L21 Endocrine Radiology** (L21.1 thyroid: US echogenicity, nodule approach, ATA patterns, ACR TI-RADS, Tc-99m vs I-131, scan patterns of Graves/TMNG/toxic adenoma/cold nodule/thyroiditis/lingual thyroid, I-131 total body scan; L21.2 adrenal & pancreas: HU, CT adrenal protocol, <10 HU & washout 60/40, chemical-shift MRI, cyst, metastasis & FDG-PET, pheochromocytoma rule of 10s/CT/MRI/MIBG, pancreatic NETs; L21.3 pituitary: sella anatomy, anterior vs posterior lobe & bright spot, 6-8-10-12, dynamic MRI, Rathke cleft cyst, adenoma types, micro vs macro, macroadenoma vs meningioma, cavernous invasion, apoplexy/Sheehan, acromegaly X-ray) — 22 memorization, 30 clinical, 30 MCQ, 15 exam-style + 127 slides (3 decks: l21_1/l21_2/l21_3) + 18-page Siewing notes
 - **Lab SUM2 Endocrine Labs 6–10** (Lab 6 specimen submission: request form, formalin fixation, frozen section, cytology PAP vs Giemsa, autopsy, special stains, IHC & CK7/CK20, ancillary tests; Lab 7 thyroid: Hashimoto, Graves, subacute thyroiditis, nodular goiter, papillary carcinoma; Lab 8 parathyroid hyperplasia vs adenoma, PitNET, apoplexy, craniopharyngioma; Lab 9 T1/T2DM islets, insulinoma, PanNET grading, large & small cell NEC; Lab 10 Waterhouse-Friderichsen, adrenocortical adenoma & carcinoma, pheochromocytoma) — 16 memorization, 28 clinical, 30 MCQ, 15 exam-style + 176 slides + 39-page notes (Siewing notes + disease tables). Many lab cards show the histology picture with the question (`show` column = `front`).
 
 ## 🗂️ Summative 1 / Summative 2
@@ -59,7 +60,7 @@ No packages to install, just Python 3.9 or newer.
 
 The site also has a **Lectures** page (`lectures.html`, button at the top of the flashcard app):
 
-- Pick a lecture (L1–L4, L5.1, L5.2, L6–L18, L20) from the row of chips.
+- Pick a lecture (L1–L4, L5.1, L5.2, L6–L18, L20, L21.1–L21.3) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - Tap **🖨️ พิมพ์** to print the open lecture as a handout, or choose *Save as PDF* in the print dialog. The menu next to it sets how many per A4 sheet (1, 2, 4, 6 or 9; default 9 slides). The Notes page has the same button (default 2 spreads per sheet); paper orientation is picked automatically so pictures come out as big as possible.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
@@ -110,6 +111,7 @@ two pages side by side (landscape), exactly as designed (tables, colours, figure
 | L17 Pharmacological Treatment of Dyslipidemia | 1 page (drug summary table) |
 | L18 Obesity and Metabolic Syndrome | 21 pages (Siewing notes) |
 | L20 Endocrine Disorders in Pediatrics | 18 pages (Siewing notes) |
+| L21 Endocrine Radiology (thyroid, adrenal & pancreas, pituitary) | 18 pages (Siewing notes) |
 
 Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + page text for search). To add a lecture's notes:
 `python tools/add_notes.py NOTES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Summary notes"` (2 pages per picture; add `--single` for one) then `python flashcards.py build`.

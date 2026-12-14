@@ -1,0 +1,37 @@
+"front","back","tags","image","slide","show"
+"A 55-year-old has an incidental 2.5-cm left adrenal mass, **8 HU** on non-contrast CT. Hormone screen normal.
+
+**Diagnosis?**","**Lipid-rich adrenal adenoma** (< 10 HU) → benign; no further imaging characterization needed.","adenoma","lectures/l21-2/slide_035.jpg","",""
+"Adrenal mass: unenhanced **25 HU**, 60-s **88 HU**, 15-min delayed **49 HU**.
+
+**Calculate washout; diagnosis?**","Absolute = (88−49)/(88−25) = **62%** (≥ 60%); relative = (88−49)/88 = **44%** (≥ 40%).
+→ **Lipid-poor adenoma** (> 10 HU but rapid washout).","washout","lectures/l21-2/slide_036.jpg","",""
+"A 64-year-old smoker with lung cancer has a new 3-cm **heterogeneous** adrenal mass, 35 HU, **absolute washout 30%**.
+
+**Most likely + best next test?**","**Adrenal metastasis** (most common malignant adrenal lesion; slow washout).
+**FDG-PET/CT** — very accurate for benign vs malignant.","metastasis","lectures/l21-2/slide_041.jpg","",""
+"Adrenal lesion on MRI **loses signal on out-of-phase** images compared with in-phase.
+
+**What does that mean?**","**Intracellular lipid** → **adenoma** (chemical shift). Limited in lipid-poor adenoma.","adenoma","lectures/l21-2/slide_037.jpg","",""
+"A 40-year-old has **episodic headache, sweating, palpitations** and BP 210/120 during attacks.
+
+**Order of work-up?**","1) **Plasma free / urine metanephrines** (biochem confirms first)
+2) **CT** to localize (large, avidly enhancing, necrosis)
+3) **MRI** (most sensitive, extra-adrenal) / **MIBG** (most specific).
+Then **α-blockade before β-blockade** → surgery.","pheo","lectures/l21-2/slide_043.jpg","",""
+"A 4-cm adrenal mass is **markedly T2 hyperintense (“lightbulb”)**, with **no** signal drop on out-of-phase, enhancing > 110 HU arterially.
+
+**Diagnosis + associated syndromes?**","**Pheochromocytoma**.
+Associations: **MEN 2A/2B (RET), VHL, NF1**, Sturge-Weber, tuberous sclerosis (rule of 10s).","pheo","lectures/l21-2/slide_045.jpg","",""
+"A patient with Cushing's (↑ACTH, high-dose dexamethasone suppressible) has **both adrenals diffusely thickened > 1 cm**, no nodule.
+
+**Imaging diagnosis?**","**Bilateral adrenal hyperplasia** — ACTH-dependent (Cushing disease) → image the pituitary next.","hyperplasia","lectures/l21-2/slide_032.jpg","",""
+"An adrenal lesion: thin wall, **0 HU**, **no enhancement**, bright on T2.
+
+**Diagnosis?**","**Simple adrenal cyst** (water density; can mimic adenoma but doesn't enhance).","cyst","lectures/l21-2/slide_038.jpg","",""
+"A 45-year-old has fasting hypoglycemia with symptoms relieved by glucose; ↑insulin, **↑C-peptide**. Arterial-phase CT: **1.5-cm homogeneous hyperenhancing** pancreatic body/tail mass.
+
+**Diagnosis?**","**Insulinoma** (Whipple triad; small, hypervascular). If CT negative → nuclear imaging (Ga-68 / octreotide).","pancreas","lectures/l21-2/slide_055.jpg","",""
+"A patient with **necrolytic migratory erythema**, new diabetes and DVT. CT: **9.5-cm heterogeneous calcified** pancreatic tail mass.
+
+**Diagnosis?**","**Glucagonoma** (4D: dermatitis, diabetes, DVT, depression) — typically large, heterogeneous.","pancreas","lectures/l21-2/slide_057.jpg","",""

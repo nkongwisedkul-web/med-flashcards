@@ -1,0 +1,71 @@
+"front","back","tags","image","slide","show"
+"A 42-year-old woman has a 2-cm thyroid nodule. TSH 0.02 mIU/L, FT4 high. Which is the most appropriate next step?
+A. Fine-needle aspiration
+B. Radionuclide thyroid scan
+C. Neck CT with contrast
+D. Repeat US in 12 months
+E. Total thyroidectomy","**B. Radionuclide thyroid scan**
+Low TSH → scan to find a hyperfunctioning (hot) nodule, which rarely is malignant and does not need FNA.","nodule","lectures/l21-1/slide_011.jpg","",""
+"Which ultrasound feature is MOST suggestive of papillary thyroid carcinoma?
+A. Spongiform appearance
+B. Comet-tail artifact
+C. Purely anechoic content
+D. Microcalcifications in a solid hypoechoic nodule
+E. Wider-than-tall shape","**D. Microcalcifications in a solid hypoechoic nodule**
+Punctate echogenic foci = psammoma bodies; with solid hypoechoic composition → high suspicion (>70–90%).","nodule","lectures/l21-1/slide_013.jpg","",""
+"A solid (2), hypoechoic (2), wider-than-tall (0), smooth (0) nodule without echogenic foci measures 2.0 cm. Per ACR TI-RADS, management?
+A. No FNA, benign
+B. FNA now
+C. Follow-up US; FNA only if ≥ 2.5 cm
+D. Surgery
+E. Radioiodine","**B. FNA now**
+4 points = TR4 (moderately suspicious): FNA if ≥ 1.5 cm → 2.0 cm needs FNA.","TIRADS","lectures/l21-1/slide_014.jpg","",""
+"A 30-year-old woman with exophthalmos and pretibial myxedema. Expected thyroid scan?
+A. Single hot nodule with suppressed gland
+B. Patchy hot and cold areas
+C. Diffuse, homogeneous increased uptake
+D. Absent uptake
+E. Uptake only at tongue base","**C. Diffuse, homogeneous increased uptake**
+Graves': TSI stimulates the whole gland → diffusely enlarged, homogeneous ↑ uptake.","scan","lectures/l21-1/slide_018.jpg","",""
+"An elderly woman with thyrotoxicosis shows an asymmetric gland with mixed hot and cold nodules. Diagnosis?
+A. Graves' disease
+B. Toxic multinodular goiter
+C. Toxic adenoma
+D. Subacute thyroiditis
+E. Hashimoto thyroiditis","**B. Toxic multinodular goiter**
+TMNG = diffuse enlargement with inhomogeneous uptake (mixed hot + cold).","scan","lectures/l21-1/slide_019.jpg","",""
+"A thyrotoxic patient with neck pain and ↑ESR after a viral illness. Expected RAIU?
+A. Diffusely increased
+B. Single hot area
+C. Very low / non-visualized
+D. Normal
+E. Patchy increased","**C. Very low / non-visualized**
+Subacute thyroiditis = destructive leak of stored hormone; TSH suppressed, inflamed gland → low uptake.","thyroiditis","lectures/l21-1/slide_022.jpg","",""
+"Which property makes I-131 useful for therapy but Tc-99m only for imaging?
+A. I-131 emits pure gamma
+B. I-131 emits beta particles
+C. Tc-99m is organified
+D. Tc-99m has a longer half-life
+E. I-131 is not trapped by NIS","**B. I-131 emits beta particles**
+I-131 emits β (tissue destruction) + γ; Tc-99m pertechnetate is pure γ and only trapped.","nuclear","lectures/l21-1/slide_015.jpg","",""
+"A child with hypothyroidism has a midline mass at the base of the tongue that is the only site of uptake. Diagnosis?
+A. Thyroglossal duct cyst
+B. Lingual thyroid
+C. Dermoid cyst
+D. Thyroid agenesis
+E. Lymphangioma","**B. Lingual thyroid**
+Ectopic (lingual) thyroid from failed descent — hot spot at tongue base, no neck tissue.","ectopic","lectures/l21-1/slide_024.jpg","",""
+"A thyrotoxic patient has low RAIU and low serum thyroglobulin. Most likely cause?
+A. Graves' disease
+B. Painless thyroiditis
+C. Exogenous levothyroxine
+D. Toxic adenoma
+E. TSH-secreting adenoma","**C. Exogenous levothyroxine**
+Low uptake + low Tg = hormone from outside (thyroiditis would have high Tg).","thyroiditis USMLE","lectures/l21-1/slide_022.jpg","",""
+"I-131 total-body scan after thyroidectomy is most useful in which cancer?
+A. Medullary carcinoma
+B. Anaplastic carcinoma
+C. Papillary carcinoma
+D. Thyroid lymphoma
+E. Metastatic renal carcinoma","**C. Papillary carcinoma**
+Differentiated (papillary/follicular) cancers trap iodine → detect residual/recurrence/metastasis.","cancer","lectures/l21-1/slide_025.jpg","",""

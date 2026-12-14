@@ -1,0 +1,34 @@
+"front","back","tags","image","slide","show"
+"A 45-year-old woman has a 1.8-cm thyroid nodule. TSH is 0.05 mIU/L (low) and free T4 is high.
+
+**Next best step?**","**Radionuclide (I-123 / Tc-99m) scan**.
+Low TSH → look for a **hot (autonomous) nodule**; hot nodules are almost never malignant → **no FNA**.","nodule","lectures/l21-1/slide_011.jpg","",""
+"A 38-year-old woman has a 1.5-cm nodule, TSH normal. US: solid, **very hypoechoic**, **taller-than-wide**, with **punctate echogenic foci**.
+
+**TI-RADS and plan?**","Solid 2 + very hypo 3 + taller-than-wide 3 + punctate foci 3 = **11 → TR5**.
+**FNA** (TR5 cut-off ≥ 1.0 cm). Most likely **papillary carcinoma** (microcalcifications = psammoma bodies).","TIRADS","lectures/l21-1/slide_014.jpg","",""
+"A 50-year-old man has a 2-cm **purely anechoic** thyroid nodule with posterior acoustic enhancement.
+
+**What is it and does it need FNA?**","**Simple cyst** → TI-RADS 0 pts = **TR1, benign** → **no FNA**.","TIRADS","lectures/l21-1/slide_013.jpg","",""
+"A 30-year-old woman: weight loss, tremor, proptosis, **diffuse goiter**. Scan shows an **enlarged gland with homogeneous ↑ uptake**.
+
+**Diagnosis + antibody?**","**Graves' disease** — **TSH-receptor stimulating Ab (TSI/TRAb)** drives diffuse uptake.","scan","lectures/l21-1/slide_018.jpg","","front"
+"A 72-year-old woman from an iodine-deficient area develops AF. Scan: enlarged gland, **multiple hot and cold areas**.
+
+**Diagnosis?**","**Toxic multinodular goiter** (patchy, inhomogeneous, mixed hot + cold). Rx: RAI or surgery.","scan","lectures/l21-1/slide_019.jpg","","front"
+"A thyrotoxic patient's scan shows one **intense focus** in the left lobe; the **right lobe is barely seen**.
+
+**Why is the right lobe faint?**","**Toxic adenoma** — autonomous nodule → ↑T4 → **TSH suppressed** → normal tissue stops taking up tracer.","scan","lectures/l21-1/slide_020.jpg","","front"
+"A 35-year-old woman, 2 weeks after a URI: **painful tender thyroid**, fever, thyrotoxic, **↑ESR**. RAIU is **~1%**.
+
+**Diagnosis?**","**Subacute granulomatous (de Quervain) thyroiditis** → destruction releases stored hormone; gland not making new hormone → **low uptake**. Rx: NSAIDs, β-blocker.","thyroiditis","lectures/l21-1/slide_022.jpg","",""
+"A nurse is thyrotoxic, no goiter, **very low RAIU** and **low serum thyroglobulin**.
+
+**Diagnosis?**","**Factitious thyrotoxicosis** (exogenous levothyroxine) — thyroglobulin is low because the gland isn't releasing hormone (in thyroiditis Tg is **high**).","thyroiditis USMLE","lectures/l21-1/slide_022.jpg","",""
+"A girl with congenital hypothyroidism has a **mass at the base of the tongue**. Scan shows uptake **only there**, none in the neck.
+
+**Diagnosis + key caution?**","**Lingual (ectopic) thyroid** — may be the **only functioning thyroid** → don't excise; treat with levothyroxine.","ectopic","lectures/l21-1/slide_024.jpg","","front"
+"After total thyroidectomy for papillary CA, I-131 whole-body scan shows **uptake in both lungs**.
+
+**Meaning? Would this work for medullary CA?**","**Iodine-avid lung metastases** → treat with high-dose **I-131**.
+**Medullary CA (C-cells) does not trap iodine** → follow with calcitonin/CEA.","cancer","lectures/l21-1/slide_026.jpg","",""

@@ -1,0 +1,71 @@
+"front","back","tags","image","slide","show"
+"An incidental 2-cm adrenal mass measures 6 HU on non-contrast CT. Most likely diagnosis?
+A. Metastasis
+B. Pheochromocytoma
+C. Lipid-rich adenoma
+D. Adrenocortical carcinoma
+E. Hematoma","**C. Lipid-rich adenoma**
+< 10 HU = high intracellular lipid → lipid-rich adenoma.","adenoma","lectures/l21-2/slide_035.jpg","",""
+"Unenhanced 30 HU, enhanced 100 HU, 15-min delayed 40 HU. Absolute washout and interpretation?
+A. 43%, indeterminate
+B. 60%, adenoma
+C. 86%, adenoma
+D. 60%, metastasis
+E. 40%, pheochromocytoma","**C. 86%, adenoma**
+(100−40)/(100−30) = 60/70 ≈ 86% ≥ 60% → adenoma (lipid-poor).","washout","lectures/l21-2/slide_035.jpg","",""
+"Which MRI technique best detects intracellular lipid in an adrenal adenoma?
+A. Diffusion-weighted imaging
+B. Chemical shift (in- vs out-of-phase)
+C. T2 fat-sat
+D. MR angiography
+E. Gadolinium perfusion","**B. Chemical shift (in- vs out-of-phase)**
+Signal loss on out-of-phase vs in-phase = intracellular lipid.","adenoma","lectures/l21-2/slide_037.jpg","",""
+"Most common malignant lesion of the adrenal gland?
+A. Adrenocortical carcinoma
+B. Pheochromocytoma
+C. Metastasis
+D. Neuroblastoma
+E. Lymphoma","**C. Metastasis**
+Metastasis — commonly lung, bowel, breast, pancreas; nonspecific, heterogeneous.","metastasis","lectures/l21-2/slide_040.jpg","",""
+"Best imaging to distinguish a benign from malignant indeterminate adrenal mass in a cancer patient?
+A. Ultrasound
+B. MIBG
+C. FDG-PET/CT
+D. Plain radiograph
+E. Octreotide scan","**C. FDG-PET/CT**
+FDG-PET is very accurate for benign vs malignant (expensive).","metastasis","lectures/l21-2/slide_041.jpg","",""
+"A pheochromocytoma is suspected biochemically. Which statement is correct?
+A. Iodinated contrast is contraindicated
+B. MRI shows signal drop on out-of-phase
+C. It is typically markedly T2 hyperintense
+D. MIBG is non-specific
+E. Most are bilateral","**C. It is typically markedly T2 hyperintense**
+“Lightbulb” T2 brightness; contrast is NOT contraindicated; ~10% bilateral; MIBG highly specific.","pheo","lectures/l21-2/slide_045.jpg","",""
+"Which syndrome is NOT classically associated with pheochromocytoma?
+A. MEN 2A
+B. von Hippel-Lindau
+C. Neurofibromatosis type 1
+D. MEN 1
+E. Sturge-Weber","**D. MEN 1**
+MEN 1 = pituitary, parathyroid, pancreatic NET. Pheo → MEN 2, VHL, NF1, Sturge-Weber, TS.","pheo","lectures/l21-2/slide_043.jpg","",""
+"Bilateral, homogeneous adrenal thickening > 1 cm without a focal nodule suggests:
+A. Bilateral adenomas
+B. Adrenal hyperplasia
+C. Metastases
+D. Myelolipoma
+E. Adrenal hemorrhage","**B. Adrenal hyperplasia**
+Hyperplasia = homogeneous thickening of the entire gland, typically bilateral.","hyperplasia","lectures/l21-2/slide_032.jpg","",""
+"Pancreatic neuroendocrine tumors typically appear on CT as:
+A. Hypoattenuating infiltrative masses with duct cut-off
+B. Hyperattenuating in arterial phase
+C. Fat-containing masses
+D. Unilocular cysts
+E. Non-enhancing calcified masses","**B. Hyperattenuating in arterial phase**
+Rich capillary network → arterial/venous hyperenhancement; ductal adenoCA is hypoattenuating.","pancreas","lectures/l21-2/slide_053.jpg","",""
+"Recurrent jejunal ulcers and diarrhea; a hypervascular mass is in the duodenum. Associated syndrome?
+A. Whipple triad
+B. WDHA
+C. Zollinger-Ellison
+D. 4D syndrome
+E. Carcinoid syndrome","**C. Zollinger-Ellison**
+Gastrinoma (gastrinoma triangle) → Zollinger-Ellison; check for MEN1.","pancreas","lectures/l21-2/slide_056.jpg","",""
