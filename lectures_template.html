@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>/*__TITLE__*/ · Med Flashcards</title>
+<title>/*__TITLE__*/ · /*__SUBJECT__*/ · Med Flashcards</title>
 <style>
   :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#7e1a9b;
           --line:#e3e1dc; --hl:rgba(255,214,0,.45); }
@@ -88,6 +88,7 @@
 <body>
 <header>
   <div class="top">
+    <a class="back" href="../index.html" title="หน้าแรก — รวมรายวิชา">🏠 Home</a>
     <h1 id="h1"></h1>
     <a class="back" id="other" href="#"></a>
     <a class="back" href="index.html">← กลับไปที่ flashcard</a>
@@ -120,7 +121,8 @@ const GROUPS = /*__GROUPS__*/[].filter(g => LECTURES.some(L => L.group === g)); 
 // one page design for both lecture slides and summary notes
 const CFG = /*__CONFIG__*/{ kind: "lec", dir: "lectures", file: "slide", unit: "Slide", unitTh: "สไลด์",
   title: "📖 Lectures", other: ["notes.html", "📝 Notes"], search: "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT" };
-document.getElementById("h1").textContent = CFG.title;
+document.getElementById("h1").textContent = CFG.title + " · /*__SUBJECT__*/";
+const NS = "/*__NS__*/";   // saved positions are kept per subject ("" = Endocrine)
 // notes made of 2-page spreads: show the real page numbers ("Page 5–6"), and let "#" jump to a PDF page
 const lab = (L, n) => L.spread ? `${2 * n - 1}${2 * n <= L.pdfPages ? "–" + 2 * n : ""}` : `${n}`;
 const toPic = (L, page) => L.spread ? Math.ceil(page / 2) : page;
@@ -128,8 +130,8 @@ document.getElementById("other").href = CFG.other[0]; document.getElementById("o
 document.getElementById("q").placeholder = "🔍 " + CFG.search;
 document.getElementById("goto").placeholder = CFG.unitTh + " #";
 const $ = id => document.getElementById(id);
-const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
-                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(NS + k)) ?? d; } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem(NS + k, JSON.stringify(v)); } catch (e) {} } };
 const pad = n => String(n).padStart(3, "0");
 const src = (L, n) => `${CFG.dir}/${L.id}/${CFG.file}_${pad(n)}.jpg`;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

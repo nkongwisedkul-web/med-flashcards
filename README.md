@@ -1,6 +1,28 @@
 # 🧠 Med Flashcards
 
-Flashcards for medical school lectures.
+Flashcards for medical school lectures, grouped by subject.
+
+## 🏠 Subjects
+
+The site opens on a **Home** page with one card per subject; each subject has its own Flashcards, Lectures and Notes
+pages (and its own saved progress). Every page has a **🏠 Home** button to come back.
+
+| Subject | Folder | Site |
+| --- | --- | --- |
+| 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
+| 🩸 Hematology | `subjects/hematology/` | coming soon (shown greyed out until material is added) |
+
+- Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
+  To add a subject, add a line there and create `subjects/<id>/` with the same folders as Endocrine
+  (`decks/`, `lectures/`, `notes/`, `images/`, `summatives.json`).
+- Old links (`lectures.html#l6/26`, `notes.html#…`) still work: they forward to Endocrine.
+- Commands: `build`, `list` and `validate` cover every subject; `add`/`new` take `-s SUBJECT` (default `endocrine`),
+  e.g. `python flashcards.py -s hematology new memorize/l1_hematopoiesis`. Notes: `python tools/add_notes.py -s hematology …`.
+
+**The rest of this README describes Endocrine System; its paths (`decks/…`, `lectures/…`, `notes/…`, `images/…`,
+`summatives.json`) are inside `subjects/endocrine/`.**
+
+# 🦋 Endocrine System
 
 **Summative 1**
 
@@ -51,7 +73,7 @@ The app shows each section as a tab.
 
 You write cards in simple **CSV files** (editable in Excel, Google Sheets, Numbers or any text editor). One Python script turns them into:
 
-- **`dist/index.html`** — a study app that runs in any browser (phone or computer): flip cards, shuffle, filter by deck or tag, mark *Know it / Again*. Progress is saved in your browser.
+- **`dist/index.html`** — the Home page; **`dist/endocrine/index.html`** — a study app that runs in any browser (phone or computer): flip cards, shuffle, filter by deck or tag, mark *Know it / Again*. Progress is saved in your browser.
 - **`dist/anki/<deck>.txt`** — files ready to import into **Anki**.
 
 No packages to install, just Python 3.9 or newer.
@@ -137,7 +159,7 @@ Notes live in `notes/<id>/page_001.jpg …` with `notes/notes.json` (titles + pa
 python flashcards.py build
 ```
 
-Then open `dist/index.html` in your browser.
+Then open `dist/index.html` (Home) in your browser.
 
 Use **Part** to jump to one topic of a lecture (e.g. *Blood supply*, *Pineal*) and **Question** to jump straight to any numbered question in that part. Every card shows its part and number (e.g. *Pineal · Q5*). A card's part is its first tag.
 

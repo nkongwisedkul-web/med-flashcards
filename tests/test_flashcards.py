@@ -12,9 +12,10 @@ class FlashcardTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
-        fc.DECKS, fc.DIST = root / "decks", root / "dist"
-        fc.LECTURES = root / "lectures"
-        fc.LECTURE_INDEX = fc.LECTURES / "lectures.json"
+        self.root = root
+        fc.SUBJECTS_DIR, fc.DIST_ROOT = root / "subjects", root / "dist"
+        fc.SUBJECTS_FILE = root / "subjects.json"
+        fc.use_subject({"id": "endocrine", "name": "Endocrine System"})
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -36,7 +37,7 @@ class FlashcardTests(unittest.TestCase):
 
     def test_build_writes_site_and_anki(self):
         fc.append_cards("clinical/demo", [{"front": "Q", "back": "A, with comma", "tags": "t"}])
-        fc.build()
+        fc.build_subject()
         page = (fc.DIST / "index.html").read_text(encoding="utf-8")
         self.assertIn("A, with comma", page)
         self.assertIn('"section": "clinical"', page)
@@ -51,7 +52,7 @@ class FlashcardTests(unittest.TestCase):
         fc.LECTURE_INDEX.write_text(json.dumps([{"id": "l9", "code": "L9", "title": "Thyroid",
             "by": "x", "slides": 1, "w": 1400, "h": 788, "text": ["TSH receptor"]}]), encoding="utf-8")
         fc.append_cards("clinical/l9_demo", [{"front": "Q", "back": "A"}])
-        fc.build()
+        fc.build_subject()
         self.assertTrue((fc.DIST / "lectures" / "l9" / "slide_001.jpg").is_file())
         self.assertIn("TSH receptor", (fc.DIST / "lectures.html").read_text(encoding="utf-8"))
         self.assertIn('{"l9": {"code": "L9", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
@@ -95,7 +96,7 @@ class FlashcardTests(unittest.TestCase):
 
     def test_mcq_build_payload(self):
         fc.append_cards("mcq/demo", [{"front": "S\nA. x\nB. y", "back": "**A. x**"}])
-        fc.build()
+        fc.build_subject()
         page = (fc.DIST / "index.html").read_text(encoding="utf-8")
         self.assertIn('"answer": "A"', page)
         self.assertIn('"choices"', page)
@@ -104,9 +105,35 @@ class FlashcardTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             fc.deck_path("../evil")
 
+    def test_home_lists_subjects_and_keeps_old_links(self):
+        import json
+        fc.SUBJECTS_FILE.write_text(json.dumps([{"id": "endocrine", "name": "Endocrine System"},
+                                                {"id": "hematology", "name": "Hematology"}]), encoding="utf-8")
+        fc.append_cards("clinical/demo", [{"front": "Q", "back": "A"}])   # endocrine only
+        fc.build()
+        home = (fc.DIST_ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('"name": "Hematology"', home)
+        self.assertIn('"id": "endocrine", "name": "Endocrine System", "cards": 1', home)
+        self.assertTrue((fc.DIST_ROOT / "endocrine" / "index.html").is_file())
+        self.assertFalse((fc.DIST_ROOT / "hematology").exists())   # nothing yet -> coming soon
+        self.assertIn("endocrine/lectures.html", (fc.DIST_ROOT / "lectures.html").read_text(encoding="utf-8"))
+
+    def test_progress_is_kept_per_subject(self):
+        fc.append_cards("clinical/demo", [{"front": "Q", "back": "A"}])
+        fc.build_subject()
+        self.assertIn('const NS = "";', (fc.DIST / "index.html").read_text(encoding="utf-8"))
+        fc.use_subject({"id": "hematology", "name": "Hematology"})
+        fc.append_cards("clinical/demo", [{"front": "Q", "back": "A"}])
+        fc.build_subject()
+        page = (fc.DIST / "index.html").read_text(encoding="utf-8")
+        self.assertIn('const NS = "hematology:";', page)
+        self.assertIn("Hematology", page)
+        self.assertTrue(str(fc.DIST).endswith("hematology"))
+
     def test_real_decks_are_valid(self):
-        real = Path(__file__).resolve().parents[1] / "decks"
-        for path in real.glob("**/*.csv"):
+        real = Path(__file__).resolve().parents[1] / "subjects"
+        self.assertTrue(list(real.glob("*/decks/**/*.csv")))
+        for path in real.glob("*/decks/**/*.csv"):
             with path.open(encoding="utf-8") as f:
                 rows = list(csv.DictReader(f))
             self.assertTrue(rows, path.name)

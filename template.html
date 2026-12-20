@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flashcards</title>
+<title>/*__SUBJECT__*/ · Flashcards</title>
 <style>
   :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#7e1a9b;
           --good:#18824f; --bad:#d40e0e; --line:#e3e1dc; }
@@ -59,6 +59,9 @@
   .jump { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px; }
   .jump label { font-size:13px; color:var(--muted); }
   .jump select { flex:1 1 200px; min-width:0; max-width:100%; }
+  .home { text-decoration:none; font-weight:600; color:var(--muted); border:1px solid var(--line); border-radius:8px; padding:7px 12px; }
+  .home:hover { color:var(--accent); border-color:var(--accent); }
+  header h1 .sub { font-weight:400; color:var(--muted); }
   .leclink { text-decoration:none; font-weight:600; border:1px solid var(--accent); color:var(--accent); border-radius:8px; padding:7px 12px; }
   .slidelink { display:inline-block; margin-top:12px; font-size:14px; font-weight:600; color:var(--accent); text-decoration:none; }
   #sv { position:fixed; inset:0; z-index:1000; background:#111; display:none; flex-direction:column; }
@@ -105,7 +108,8 @@
 </head>
 <body>
 <header>
-  <h1>🧠 Flashcards</h1>
+  <a class="home" href="../index.html" title="หน้าแรก — รวมรายวิชา">🏠 Home</a>
+  <h1>🧠 /*__SUBJECT__*/ <span class="sub">Flashcards</span></h1>
   <a class="leclink" id="leclink" href="lectures.html" hidden>📖 Lectures</a>
   <a class="leclink" id="notelink" href="notes.html" hidden>📝 Notes</a>
   <select id="deck"></select>
@@ -167,12 +171,14 @@ function slideLink(c) {
   if (N) out += `<a class="slidelink" href="notes.html#${c.nid}/${c.npage}" onclick="return openSlide(event, '${c.nid}', ${c.npage}, 'notes')">📝 อ่านในสรุป ${N.code} หน้า ${pageLabel(N, c.npage)}</a>`;
   return out ? `<div class="slidelinks">${out}</div>` : "";
 }
-const KEY = "flashcards-progress-v1";
+// saved progress is kept per subject ("" = Endocrine, the original keys)
+const NS = "/*__NS__*/";
+const KEY = NS + "flashcards-progress-v1";
 let known = {};
 try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} };
 // the option you picked last time for each MCQ (for the printed answer sheet)
-const PKEY = "flashcards-picks-v1";
+const PKEY = NS + "flashcards-picks-v1";
 let picks = {};
 try { picks = JSON.parse(localStorage.getItem(PKEY) || "{}"); } catch (e) {}
 const savePicks = () => { try { localStorage.setItem(PKEY, JSON.stringify(picks)); } catch (e) {} };
@@ -416,7 +422,7 @@ $("svpane").addEventListener("touchend", e => { if (svx === null || !sv) return;
   if (Math.abs(d) > 60) showSlide(sv.lec, sv.n + (d < 0 ? 1 : -1)); svx = null; });
 
 // Remember where you are (section, filters, card) so coming back resumes the same card.
-const VIEW = "flashcards-view-v1";
+const VIEW = NS + "flashcards-view-v1";
 function saveView() {
   const c = queue[i];
   try { localStorage.setItem(VIEW, JSON.stringify({ group, section, deck: $("deck").value, part: $("part").value,

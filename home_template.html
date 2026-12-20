@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Med Flashcards · Home</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e1dc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17161a; --card:#232227; --ink:#f1f0f3; --muted:#a09fa6; --line:#38363d; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header { max-width:980px; margin:0 auto; padding:34px 20px 8px; }
+  header h1 { margin:0; font-size:28px; letter-spacing:-.01em; }
+  header p { margin:4px 0 0; color:var(--muted); }
+  main { max-width:980px; margin:0 auto; padding:18px 20px 48px;
+         display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:18px; }
+  .subj { --c:#7e1a9b; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden;
+          display:flex; flex-direction:column; box-shadow:0 2px 12px rgba(0,0,0,.05); transition:transform .15s, box-shadow .15s; }
+  .subj:not(.soon):hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,.09); }
+  .band { background:var(--c); color:#fff; padding:18px 20px 16px; position:relative; }
+  .band .ic { font-size:34px; line-height:1; }
+  .band h2 { margin:10px 0 0; font-size:21px; }
+  .band .th { opacity:.85; font-size:14px; }
+  .band .last { position:absolute; top:14px; right:14px; font-size:12px; font-weight:700; background:rgba(255,255,255,.22);
+                border-radius:99px; padding:3px 10px; }
+  .body { padding:14px 20px 18px; display:flex; flex-direction:column; gap:12px; flex:1; }
+  .desc { color:var(--muted); font-size:14px; margin:0; }
+  .stats { display:flex; flex-wrap:wrap; gap:6px; }
+  .stats span { font-size:12.5px; border:1px solid var(--line); border-radius:99px; padding:2px 10px; color:var(--muted); }
+  .stats b { color:var(--ink); }
+  .go { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
+  .go a { text-decoration:none; font-weight:600; font-size:14px; border-radius:10px; padding:8px 13px;
+          border:1px solid var(--c); color:var(--c); }
+  .go a.main { background:var(--c); color:#fff; }
+  .go a:hover { filter:brightness(1.08); }
+  @media (prefers-color-scheme: dark) { .go a:not(.main) { color:#fff; } }
+  .subj.soon .band { filter:saturate(.35); opacity:.85; }
+  .soonnote { font-size:14px; font-weight:600; color:var(--muted); border:1px dashed var(--line); border-radius:10px;
+              padding:10px 12px; margin-top:auto; text-align:center; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:0 20px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧠 Med Flashcards</h1>
+  <p>เลือกรายวิชา — แต่ละวิชามี Flashcards, สไลด์เลคเชอร์ และสรุปของตัวเอง</p>
+</header>
+<main id="subjects"></main>
+<footer>รายวิชาใหม่จะเพิ่มเข้ามาเรื่อย ๆ</footer>
+<script>
+const SUBJECTS = /*__SUBJECTS__*/[];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let last = ""; try { last = localStorage.getItem("home-last-subject") || ""; } catch (e) {}
+const n = x => (x || 0).toLocaleString();
+document.getElementById("subjects").innerHTML = SUBJECTS.map(s => {
+  const ready = s.cards || s.slides || s.pages;
+  const stats = [s.lectures && `<span><b>${n(s.lectures)}</b> lectures</span>`,
+                 s.slides && `<span><b>${n(s.slides)}</b> slides</span>`,
+                 s.cards && `<span><b>${n(s.cards)}</b> cards</span>`,
+                 s.pages && `<span><b>${n(s.pages)}</b> หน้าสรุป</span>`].filter(Boolean).join("");
+  const go = [s.cards && `<a class="main" href="${s.id}/index.html">🧠 Flashcards</a>`,
+              s.slides && `<a href="${s.id}/lectures.html">📖 Lectures</a>`,
+              s.pages && `<a href="${s.id}/notes.html">📝 Notes</a>`].filter(Boolean).join("");
+  return `<section class="subj${ready ? "" : " soon"}" style="--c:${esc(s.color || "#7e1a9b")}" data-id="${esc(s.id)}">
+    <div class="band"><div class="ic">${esc(s.icon || "📚")}</div>
+      ${ready && s.id === last ? '<span class="last">เปิดล่าสุด</span>' : ""}
+      <h2>${esc(s.name)}</h2>${s.th ? `<div class="th">${esc(s.th)}</div>` : ""}</div>
+    <div class="body">
+      ${s.desc ? `<p class="desc">${esc(s.desc)}</p>` : ""}
+      ${ready ? `<div class="stats">${stats}</div><div class="go">${go}</div>`
+              : `<div class="soonnote">⏳ เร็ว ๆ นี้ — กำลังเพิ่มเอกสาร</div>`}
+    </div></section>`;
+}).join("");
+document.querySelectorAll(".subj:not(.soon) a").forEach(a => a.addEventListener("click", () => {
+  try { localStorage.setItem("home-last-subject", a.closest(".subj").dataset.id); } catch (e) {}
+}));
+</script>
+</body>
+</html>

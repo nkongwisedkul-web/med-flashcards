@@ -1,17 +1,23 @@
 """Add a summary-notes PDF to the Notes page, two pages side by side (landscape spread).
 
 Usage: python tools/add_notes.py NOTES.pdf l4 L4 "Physiology & Functions of the Endocrine System" "Summary notes"
-       add --single to keep one page per picture.
+       add --single to keep one page per picture;
+       add -s hematology (or --subject hematology) for another subject (default endocrine).
 Needs pdftoppm/pdftotext (poppler) and Pillow. Then run: python flashcards.py build
 """
 import json, re, subprocess, sys, tempfile, glob
 from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw
 
-args = [a for a in sys.argv[1:] if a != "--single"]
-spread = "--single" not in sys.argv
+argv = sys.argv[1:]
+subject = "endocrine"
+for flag in ("-s", "--subject"):
+    if flag in argv:
+        k = argv.index(flag); subject = argv[k + 1]; del argv[k:k + 2]
+args = [a for a in argv if a != "--single"]
+spread = "--single" not in argv
 pdf, lid, code, title, source = args[:5]
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent / "subjects" / subject
 out = ROOT / "notes" / lid
 out.mkdir(parents=True, exist_ok=True)
 for f in out.glob("page_*.jpg"):

@@ -1,0 +1,10 @@
+[
+ {"id": "endocrine", "name": "Endocrine System", "th": "ระบบต่อมไร้ท่อ", "icon": "🦋", "color": "#7e1a9b",
+  "desc": "Hormones, pituitary, thyroid, parathyroid & calcium, adrenal, pancreas & diabetes, lipids, obesity, nutrition, radiology",
+  "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น ADH, Sheehan, POCT",
+  "search_notes": "ค้นหาคำในสรุปทุกบท เช่น cortisol, feedback, IGF-1"},
+ {"id": "hematology", "name": "Hematology", "th": "โลหิตวิทยา", "icon": "🩸", "color": "#c0392b",
+  "desc": "Blood cells, hematopoiesis, anemia, hemostasis & coagulation, transfusion, hematologic malignancy",
+  "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น ferritin, schistocyte, PT/INR",
+  "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia"}
+]

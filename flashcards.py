@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Flashcard builder — standard library only (Python 3.9+).
 
-Cards live in CSV files under decks/<section>/ (one file = one deck).
+The site has a Home page listing subjects (subjects.json), e.g. Endocrine System,
+Hematology. Each subject keeps its own material in subjects/<id>/:
+    decks/  lectures/  notes/  images/  summatives.json
+and is built to dist/<id>/ (index.html = flashcards, lectures.html, notes.html).
+
+Cards live in CSV files under subjects/<id>/decks/<section>/ (one file = one deck).
 Sections (folders) shown as tabs in the app, e.g.
     decks/memorize/   keyword → answer cards ("if you see X, think Y")
     decks/clinical/   USMLE-style vignettes
@@ -14,12 +19,12 @@ Any new folder you create becomes a new section. Columns:
                    or an https:// URL (e.g. a Wikimedia Commons file)
 
 Commands
-    python flashcards.py build              # -> dist/index.html + dist/anki/*.txt
-    python flashcards.py add SECTION/DECK   # add cards interactively
+    python flashcards.py build              # -> dist/index.html (Home) + dist/<subject>/…
+    python flashcards.py add SECTION/DECK   # add cards interactively (-s SUBJECT, default endocrine)
     python flashcards.py add memorize/l4_endocrine --front "..." --back "..." --tags "a b"
     python flashcards.py new clinical/l5_adrenal   # create an empty deck file
-    python flashcards.py list               # decks, card counts, tags
-    python flashcards.py validate           # check for empty fields, duplicates, missing images
+    python flashcards.py list               # decks, card counts, tags (all subjects)
+    python flashcards.py validate           # check for empty fields, duplicates, missing images (all subjects)
 """
 from __future__ import annotations
 
@@ -34,17 +39,26 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DECKS = ROOT / "decks"
-DIST = ROOT / "dist"
 TEMPLATE = ROOT / "template.html"
-LECTURES = ROOT / "lectures"
-LECTURE_INDEX = LECTURES / "lectures.json"
 LECTURE_TEMPLATE = ROOT / "lectures_template.html"
-NOTES = ROOT / "notes"            # summary notes: notes/<id>/page_001.jpg … + notes/notes.json
+HOME_TEMPLATE = ROOT / "home_template.html"
+SUBJECTS_FILE = ROOT / "subjects.json"   # the subjects shown on the Home page, in order
+SUBJECTS_DIR = ROOT / "subjects"
+DIST_ROOT = ROOT / "dist"
+DEFAULT_SUBJECT = "endocrine"
+
+# Paths of the subject being built; use_subject() points them at subjects/<id>/.
+SRC = SUBJECTS_DIR / DEFAULT_SUBJECT   # card image paths are relative to this folder
+DECKS = SRC / "decks"
+DIST = DIST_ROOT / DEFAULT_SUBJECT
+LECTURES = SRC / "lectures"
+LECTURE_INDEX = LECTURES / "lectures.json"
+NOTES = SRC / "notes"            # summary notes: notes/<id>/page_001.jpg … + notes/notes.json
 NOTES_INDEX = NOTES / "notes.json"
 # Exam groups ("Summative 1", "Summative 2", …): which lectures belong to which exam.
 # A lecture not listed goes into the last group, so new lectures land in the newest exam.
-GROUPS_FILE = ROOT / "summatives.json"
+GROUPS_FILE = SRC / "summatives.json"
+SUBJECT: dict = {"id": DEFAULT_SUBJECT, "name": "Endocrine System"}
 # The lectures page design is reused for the notes page; this tells it which one it is.
 VIEWERS = {
     "lectures": {"kind": "lec", "dir": "lectures", "file": "slide", "unit": "Slide", "unitTh": "สไลด์",
@@ -55,6 +69,38 @@ VIEWERS = {
               "search": "ค้นหาคำในสรุปทุกบท เช่น cortisol, feedback, IGF-1"},
 }
 FIELDS = ["front", "back", "tags", "image"]
+
+
+# ---------------------------------------------------------------- subjects
+def load_subjects() -> list[dict]:
+    """[{id, name, th, icon, color, desc, …}] from subjects.json."""
+    if not SUBJECTS_FILE.is_file():
+        return [{"id": DEFAULT_SUBJECT, "name": "Endocrine System"}]
+    return json.loads(SUBJECTS_FILE.read_text(encoding="utf-8"))
+
+
+def find_subject(sid: str) -> dict:
+    for s in load_subjects():
+        if s["id"] == sid:
+            return s
+    sys.exit(f"Unknown subject '{sid}'. Subjects: {', '.join(s['id'] for s in load_subjects())}")
+
+
+def use_subject(subject: dict) -> None:
+    """Point every path at subjects/<id>/ (source) and dist/<id>/ (output)."""
+    global SRC, DECKS, DIST, LECTURES, LECTURE_INDEX, NOTES, NOTES_INDEX, GROUPS_FILE, SUBJECT
+    SUBJECT = subject
+    SRC = SUBJECTS_DIR / subject["id"]
+    DECKS, DIST = SRC / "decks", DIST_ROOT / subject["id"]
+    LECTURES, NOTES = SRC / "lectures", SRC / "notes"
+    LECTURE_INDEX, NOTES_INDEX = LECTURES / "lectures.json", NOTES / "notes.json"
+    GROUPS_FILE = SRC / "summatives.json"
+
+
+def storage_ns(subject: dict) -> str:
+    """Prefix for the browser's saved progress. Endocrine keeps the original keys (no prefix)
+    so progress saved before subjects existed is kept."""
+    return "" if subject["id"] == DEFAULT_SUBJECT else subject["id"] + ":"
 
 
 # ---------------------------------------------------------------- loading
@@ -99,7 +145,7 @@ def read_deck(path: Path) -> list[dict]:
 
 def load_all() -> dict[str, list[dict]]:
     if not DECKS.exists():
-        sys.exit("No decks/ folder found.")
+        return {}
     files = sorted(DECKS.glob("*.csv")) + sorted(DECKS.glob("*/*.csv"))
     return {deck_id(p): read_deck(p) for p in files}
 
@@ -162,13 +208,13 @@ def embed_image(rel: str) -> str:
         return ""
     if is_url(rel):
         return rel  # remote image (e.g. Wikimedia Commons), loaded by the browser
-    p = (ROOT / rel).resolve()
+    p = (SRC / rel).resolve()
     if not p.is_file():
         print(f"  ! image not found: {rel}", file=sys.stderr)
         return ""
     # Copy the picture next to index.html and link to it, so a picture used
     # by several cards is downloaded once and the page itself stays small.
-    rel_posix = p.relative_to(ROOT.resolve()).as_posix()
+    rel_posix = p.relative_to(SRC.resolve()).as_posix()
     out = DIST / rel_posix
     out.parent.mkdir(parents=True, exist_ok=True)
     if not out.exists() or out.stat().st_mtime < p.stat().st_mtime:
@@ -177,8 +223,24 @@ def embed_image(rel: str) -> str:
 
 
 def build() -> None:
+    """Build every subject into dist/<id>/, then the Home page dist/index.html."""
+    DIST_ROOT.mkdir(exist_ok=True)
+    stats = []
+    for subject in load_subjects():
+        use_subject(subject)
+        print(f"[{subject['id']}] {subject['name']}")
+        stats.append(build_subject())
+    build_home(stats)
+
+
+def build_subject() -> dict:
+    """Build the current subject; returns counts for its Home page card (all 0 = coming soon)."""
     decks = load_all()
-    DIST.mkdir(exist_ok=True)
+    stat = {**SUBJECT, "cards": 0, "lectures": 0, "slides": 0, "notes": 0, "pages": 0}
+    if not decks and not load_index(LECTURE_INDEX) and not load_index(NOTES_INDEX):
+        print("  (no material yet — shown as coming soon)")
+        return stat
+    DIST.mkdir(parents=True, exist_ok=True)
     (DIST / "anki").mkdir(exist_ok=True)
 
     groups = load_groups()
@@ -221,7 +283,7 @@ def build() -> None:
         write_anki(deck, cards)
 
     lec_ids = {L["id"]: {"code": L["code"], "slides": L["slides"]} for L in lectures}
-    page = TEMPLATE.read_text(encoding="utf-8").replace(
+    page = subject_page(TEMPLATE.read_text(encoding="utf-8")).replace(
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
         "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
         "/*__NOTES__*/{}", json.dumps({N["id"]: {k: N[k] for k in ("code", "slides", "w", "h", "spread", "pdfPages")
@@ -237,6 +299,32 @@ def build() -> None:
     if notes:
         print(f"  -> {DIST / 'notes.html'}  ({len(notes)} lecture(s), {sum(N['slides'] for N in notes)} pages)")
     print(f"  -> {DIST / 'anki'}/*.txt   (Anki: File > Import)")
+    return stat | {"cards": total, "decks": len(decks), "lectures": len(lectures),
+                   "slides": sum(L["slides"] for L in lectures), "notes": len(notes),
+                   "pages": sum(N.get("pdfPages", N["slides"]) for N in notes)}
+
+
+def subject_page(page: str) -> str:
+    """Fill the subject placeholders shared by every page of a subject."""
+    return (page.replace("/*__SUBJECT__*/", html.escape(SUBJECT["name"]))
+                .replace('"/*__NS__*/"', json.dumps(storage_ns(SUBJECT))))
+
+
+def build_home(stats: list[dict]) -> None:
+    """dist/index.html: one card per subject; old root links forward to Endocrine."""
+    if not HOME_TEMPLATE.is_file():
+        return
+    page = HOME_TEMPLATE.read_text(encoding="utf-8").replace(
+        "/*__SUBJECTS__*/[]", json.dumps(stats, ensure_ascii=False))
+    (DIST_ROOT / "index.html").write_text(page, encoding="utf-8")
+    # lectures.html / notes.html used to live at the top of the site: keep old bookmarks working
+    for name in ("lectures", "notes"):
+        (DIST_ROOT / f"{name}.html").write_text(
+            f'<!DOCTYPE html><meta charset="utf-8"><title>Redirect</title>'
+            f'<script>location.replace("{DEFAULT_SUBJECT}/{name}.html" + location.hash)</script>'
+            f'<a href="{DEFAULT_SUBJECT}/{name}.html">{name}</a>', encoding="utf-8")
+    ready = [s["name"] for s in stats if s["cards"] or s["slides"] or s["pages"]]
+    print(f"Home: {DIST_ROOT / 'index.html'}  ({len(stats)} subject(s); ready: {', '.join(ready) or '-'})")
 
 
 STOP = set("""the and for with that this from are was were has have had not but its into than then
@@ -382,11 +470,12 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
             dst = out / p.name
             if not dst.exists() or dst.stat().st_mtime < p.stat().st_mtime:
                 shutil.copy2(p, dst)
-    page = (LECTURE_TEMPLATE.read_text(encoding="utf-8")
+    page = (subject_page(LECTURE_TEMPLATE.read_text(encoding="utf-8"))
             .replace("/*__LECTURES__*/[]", json.dumps(items, ensure_ascii=False))
             .replace("/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False))
             .replace("/*__TITLE__*/", cfg["title"].split(" ", 1)[1]))
-    page = _swap_config(page, cfg)
+    search = SUBJECT.get(f"search_{name}")   # per-subject example words for the search box
+    page = _swap_config(page, cfg | ({"search": search} if search else {}))
     (DIST / f"{name}.html").write_text(page, encoding="utf-8")
     return items
 
@@ -427,7 +516,7 @@ def new_deck(name: str) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     with p.open("w", newline="", encoding="utf-8") as f:
         csv.writer(f).writerow(FIELDS)
-    print(f"Created decks/{deck_id(p)}.csv")
+    print(f"Created decks/{deck_id(p)}.csv in {SUBJECT['name']}")
 
 
 def append_cards(name: str, cards: list[dict]) -> None:
@@ -472,6 +561,13 @@ def add(args: argparse.Namespace) -> None:
 
 # ---------------------------------------------------------------- info
 def list_decks() -> None:
+    for subject in load_subjects():
+        use_subject(subject)
+        print(f"== {subject['name']} ({subject['id']})")
+        list_subject_decks()
+
+
+def list_subject_decks() -> None:
     for deck, cards in load_all().items():
         tags: dict[str, int] = {}
         for c in cards:
@@ -482,11 +578,21 @@ def list_decks() -> None:
 
 
 def validate() -> int:
+    """Check every subject's decks; 1 when anything is wrong."""
+    problems = 0
+    for subject in load_subjects():
+        use_subject(subject)
+        problems += validate_subject()
+    print("OK — no problems found" if not problems else f"{problems} problem(s) found")
+    return 1 if problems else 0
+
+
+def validate_subject() -> int:
     problems = 0
     for deck, cards in load_all().items():
         seen: dict[str, int] = {}
         for c in cards:
-            where = f"decks/{deck}.csv line {c['line']}"
+            where = f"subjects/{SUBJECT['id']}/decks/{deck}.csv line {c['line']}"
             if not c["front"] or not c["back"]:
                 print(f"{where}: empty front or back"); problems += 1
             key = c["front"].lower()
@@ -499,15 +605,16 @@ def validate() -> int:
                     print(f"{where}: MCQ needs at least 2 options (lines like 'A. ...')"); problems += 1
                 elif mcq["answer"] not in {k for k, _ in mcq["choices"]}:
                     print(f"{where}: back must start with the correct letter, e.g. '**C. ...**'"); problems += 1
-            if c["image"] and not is_url(c["image"]) and not (ROOT / c["image"]).is_file():
+            if c["image"] and not is_url(c["image"]) and not (SRC / c["image"]).is_file():
                 print(f"{where}: image not found ({c['image']})"); problems += 1
-    print("OK — no problems found" if not problems else f"{problems} problem(s) found")
-    return 1 if problems else 0
+    return problems
 
 
 # ---------------------------------------------------------------- CLI
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build and edit flashcard decks.")
+    ap.add_argument("-s", "--subject", default=DEFAULT_SUBJECT,
+                    help=f"subject id from subjects.json for add/new (default {DEFAULT_SUBJECT})")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("build", help="build dist/index.html and Anki files")
     sub.add_parser("list", help="show decks and tags")
@@ -519,6 +626,8 @@ def main() -> None:
     p_add.add_argument("--front"); p_add.add_argument("--back")
     p_add.add_argument("--tags"); p_add.add_argument("--image")
     args = ap.parse_args()
+    if args.cmd in ("new", "add"):
+        use_subject(find_subject(args.subject))
 
     if args.cmd == "build":
         build()
