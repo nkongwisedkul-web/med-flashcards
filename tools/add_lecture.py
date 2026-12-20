@@ -7,7 +7,6 @@ Then run: python flashcards.py build
 """
 import glob, json, re, subprocess, sys, tempfile
 from pathlib import Path
-from PIL import Image
 
 WIDTH = 1400   # same size as the existing slides
 
@@ -36,6 +35,7 @@ def place(items: list, entry: dict) -> list:
 
 
 def main(argv: list) -> None:
+    from PIL import Image   # only needed for converting (not for place(), used by the tests)
     subject = "endocrine"
     for flag in ("-s", "--subject"):
         if flag in argv:
