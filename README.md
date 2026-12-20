@@ -19,6 +19,27 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 - Commands: `build`, `list` and `validate` cover every subject; `add`/`new` take `-s SUBJECT` (default `endocrine`),
   e.g. `python flashcards.py -s hematology new memorize/l1_hematopoiesis`. Notes: `python tools/add_notes.py -s hematology …`.
 
+## ➕ Adding material from the site
+
+Home → **➕ เพิ่มเอกสาร** (`upload.html`) sends a file straight to this repo; GitHub then converts and publishes it (2–4 min):
+
+| Type | File | What happens |
+| --- | --- | --- |
+| 📖 Lecture slides | PDF | `tools/add_lecture.py` → `subjects/<s>/lectures/<id>/slide_NNN.jpg` + `lectures.json` (slide text for search & card links) |
+| 📝 Summary notes | PDF | `tools/add_notes.py` → 2 pages per picture (or 1) + `notes.json` |
+| 🧠 Flashcards | CSV (UTF-8) | `subjects/<s>/decks/<section>/<deck>.csv`, checked by `validate` (a bad deck is rejected, the old one kept) |
+
+The lecture code (L1, L5.1, Lab SUM2) gives the id (`l1`, `l5-1`, `lab-sum2`); uploading an existing code replaces it.
+You can also pick the exam group (Summative 1, 2, … or a new one).
+
+How it works: the page commits `inbox/<file>` + `inbox/<file>.json` (what it is) with the GitHub API →
+`.github/workflows/process-uploads.yml` runs `tools/process_inbox.py`, commits the result, empties `inbox/` and starts the
+site build. The page follows both runs and shows ✓ with a link when the page is live.
+
+One-time setup on each device: a **fine-grained token** (GitHub → Settings → Developer settings → Fine-grained tokens)
+for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It is kept only in that browser
+(remove it with "ลบ token"). Files up to 50 MB.
+
 **The rest of this README describes Endocrine System; its paths (`decks/…`, `lectures/…`, `notes/…`, `images/…`,
 `summatives.json`) are inside `subjects/endocrine/`.**
 

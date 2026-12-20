@@ -13,6 +13,11 @@
   header { max-width:980px; margin:0 auto; padding:34px 20px 8px; }
   header h1 { margin:0; font-size:28px; letter-spacing:-.01em; }
   header p { margin:4px 0 0; color:var(--muted); }
+  header .top { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header .top h1 { flex:1; }
+  a.add { text-decoration:none; font-weight:600; font-size:14px; color:var(--muted); border:1px solid var(--line);
+          border-radius:10px; padding:7px 13px; background:var(--card); }
+  a.add:hover { color:var(--ink); }
   main { max-width:980px; margin:0 auto; padding:18px 20px 48px;
          display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:18px; }
   .subj { --c:#7e1a9b; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden;
@@ -43,7 +48,7 @@
 </head>
 <body>
 <header>
-  <h1>🧠 Med Flashcards</h1>
+  <div class="top"><h1>🧠 Med Flashcards</h1><a class="add" href="upload.html">➕ เพิ่มเอกสาร</a></div>
   <p>เลือกรายวิชา — แต่ละวิชามี Flashcards, สไลด์เลคเชอร์ และสรุปของตัวเอง</p>
 </header>
 <main id="subjects"></main>

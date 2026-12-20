@@ -33,6 +33,7 @@ import csv
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import sys
@@ -42,6 +43,12 @@ ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "template.html"
 LECTURE_TEMPLATE = ROOT / "lectures_template.html"
 HOME_TEMPLATE = ROOT / "home_template.html"
+UPLOAD_TEMPLATE = ROOT / "upload_template.html"   # "➕ เพิ่มเอกสาร": sends files to inbox/ via the GitHub API
+REPO = os.environ.get("GITHUB_REPOSITORY") or "nkongwisedkul-web/med-flashcards"
+BRANCH = "main"
+# flashcard sections offered on the upload page (folders that exist in a subject are added too)
+SECTIONS = {"memorize": "🔑 Memorization", "clinical": "🩺 Clinically applied", "mcq": "✅ MCQ",
+            "exam": "🎓 Exam-style MCQ", "mock": "📝 Mock exam"}
 SUBJECTS_FILE = ROOT / "subjects.json"   # the subjects shown on the Home page, in order
 SUBJECTS_DIR = ROOT / "subjects"
 DIST_ROOT = ROOT / "dist"
@@ -225,12 +232,14 @@ def embed_image(rel: str) -> str:
 def build() -> None:
     """Build every subject into dist/<id>/, then the Home page dist/index.html."""
     DIST_ROOT.mkdir(exist_ok=True)
-    stats = []
+    stats, uploads = [], []
     for subject in load_subjects():
         use_subject(subject)
         print(f"[{subject['id']}] {subject['name']}")
         stats.append(build_subject())
+        uploads.append(upload_info())
     build_home(stats)
+    build_upload(uploads)
 
 
 def build_subject() -> dict:
@@ -308,6 +317,27 @@ def subject_page(page: str) -> str:
     """Fill the subject placeholders shared by every page of a subject."""
     return (page.replace("/*__SUBJECT__*/", html.escape(SUBJECT["name"]))
                 .replace('"/*__NS__*/"', json.dumps(storage_ns(SUBJECT))))
+
+
+def upload_info() -> dict:
+    """What the upload page needs to know about the current subject (existing lectures, groups, decks)."""
+    folders = sorted(p.name for p in DECKS.iterdir() if p.is_dir()) if DECKS.is_dir() else []
+    sections = list(SECTIONS) + [f for f in folders if f not in SECTIONS]
+    return {"id": SUBJECT["id"], "name": SUBJECT["name"], "icon": SUBJECT.get("icon", ""),
+            "lectures": [{k: L.get(k, "") for k in ("id", "code", "title", "by")} for L in load_index(LECTURE_INDEX)],
+            "notes": [N["id"] for N in load_index(NOTES_INDEX)],
+            "groups": [g["name"] for g in load_groups()],
+            "sections": [{"id": x, "label": SECTIONS.get(x, x)} for x in sections],
+            "decks": {x: sorted(p.stem for p in (DECKS / x).glob("*.csv")) for x in folders}}
+
+
+def build_upload(subjects: list[dict]) -> None:
+    if not UPLOAD_TEMPLATE.is_file():
+        return
+    data = {"repo": REPO, "branch": BRANCH, "subjects": subjects}
+    page = UPLOAD_TEMPLATE.read_text(encoding="utf-8").replace("/*__UPLOAD__*/{}", json.dumps(data, ensure_ascii=False))
+    (DIST_ROOT / "upload.html").write_text(page, encoding="utf-8")
+    print(f"Upload page: {DIST_ROOT / 'upload.html'}")
 
 
 def build_home(stats: list[dict]) -> None:

@@ -130,6 +130,28 @@ class FlashcardTests(unittest.TestCase):
         self.assertIn("Hematology", page)
         self.assertTrue(str(fc.DIST).endswith("hematology"))
 
+    def test_new_lecture_goes_in_number_order(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+        import add_lecture
+        items = [{"id": "l1", "code": "L1"}, {"id": "l2", "code": "L2"}, {"id": "lab", "code": "Lab SUM2"},
+                 {"id": "l5", "code": "L5"}]
+        add_lecture.place(items, {"id": "l3", "code": "L3"})
+        add_lecture.place(items, {"id": "l1-2", "code": "L1.2"})
+        add_lecture.place(items, {"id": "l2", "code": "L2", "title": "new"})   # same id -> replaced in place
+        self.assertEqual([m["id"] for m in items], ["l1", "l1-2", "l2", "lab", "l3", "l5"])
+        self.assertEqual(items[2].get("title"), "new")
+
+    def test_upload_sets_exam_group(self):
+        import json
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+        import process_inbox
+        (fc.SUBJECTS_DIR / "hematology").mkdir(parents=True)
+        process_inbox.set_group("hematology", "l1", "Summative 1")
+        process_inbox.set_group("hematology", "l2", "Summative 1")
+        process_inbox.set_group("hematology", "l1", "Summative 2")   # moved
+        groups = json.loads((fc.SUBJECTS_DIR / "hematology" / "summatives.json").read_text(encoding="utf-8"))
+        self.assertEqual(groups, [{"name": "Summative 1", "lectures": ["l2"]}, {"name": "Summative 2", "lectures": ["l1"]}])
+
     def test_real_decks_are_valid(self):
         real = Path(__file__).resolve().parents[1] / "subjects"
         self.assertTrue(list(real.glob("*/decks/**/*.csv")))

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>เพิ่มเอกสาร · Med Flashcards</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e1dc; --accent:#7e1a9b;
+          --good:#18824f; --bad:#d40e0e; --warn:#a15c00; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17161a; --card:#232227; --ink:#f1f0f3; --muted:#a09fa6; --line:#38363d; --warn:#f0b35a; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header { max-width:760px; margin:0 auto; padding:22px 18px 4px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:24px; flex:1; }
+  a.home { text-decoration:none; font-weight:600; color:var(--muted); border:1px solid var(--line); border-radius:8px; padding:7px 12px; }
+  main { max-width:760px; margin:0 auto; padding:10px 18px 60px; display:flex; flex-direction:column; gap:16px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .box h2 { margin:0 0 10px; font-size:17px; }
+  label { display:block; font-weight:600; font-size:14px; margin:12px 0 4px; }
+  label .opt { font-weight:400; color:var(--muted); }
+  input[type=text], input[type=password], select { width:100%; font:inherit; padding:9px 12px; border-radius:10px;
+    border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+  input[type=file] { font:inherit; width:100%; padding:14px; border:2px dashed var(--line); border-radius:12px; background:var(--bg); }
+  .row { display:grid; grid-template-columns:1fr 2fr; gap:10px; }
+  @media (max-width:560px) { .row { grid-template-columns:1fr; } }
+  button { font:inherit; font-weight:600; padding:9px 16px; border-radius:10px; border:1px solid var(--line);
+           background:var(--card); color:var(--ink); cursor:pointer; }
+  button.main { background:var(--accent); border-color:var(--accent); color:#fff; padding:11px 22px; font-size:17px; }
+  button:disabled { opacity:.5; cursor:default; }
+  .kinds { display:flex; gap:8px; flex-wrap:wrap; }
+  .kinds label { margin:0; font-weight:600; border:1px solid var(--line); border-radius:99px; padding:8px 16px; cursor:pointer; }
+  .kinds input { display:none; }
+  .kinds label:has(input:checked) { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .hint { color:var(--muted); font-size:13px; margin:4px 0 0; }
+  .warn { color:var(--warn); font-size:13px; font-weight:600; margin:4px 0 0; }
+  .ok { color:var(--good); font-weight:600; }
+  .bad { color:var(--bad); font-weight:600; }
+  .check { display:flex; gap:8px; align-items:center; font-weight:400; }
+  ol.steps { margin:6px 0 0; padding-left:22px; font-size:14px; }
+  ol.steps li { margin:3px 0; }
+  code { background:var(--bg); border:1px solid var(--line); border-radius:5px; padding:0 5px; font-size:13px; }
+  details summary { cursor:pointer; font-weight:600; }
+  #log { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+  #log li { border:1px solid var(--line); border-radius:12px; padding:10px 14px; font-size:14px; }
+  #log li .t { font-weight:700; }
+  #log a { color:var(--accent); font-weight:600; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="index.html">🏠 Home</a>
+  <h1>➕ เพิ่มเอกสาร</h1>
+</header>
+<main>
+  <section class="box" id="tokbox">
+    <h2>🔑 เชื่อมกับ GitHub <span id="tokstate" class="hint"></span></h2>
+    <div id="toksetup">
+      <p class="hint" style="margin-top:0">ไฟล์จะถูกส่งเข้า repo <code id="repo1"></code> โดยตรง แล้ว GitHub จะแปลง PDF และอัปเดตเว็บให้เอง (ประมาณ 2–4 นาที)
+        ต้องใช้ token ของคุณครั้งแรกครั้งเดียว token เก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น ไม่ได้อยู่ในเว็บหรือ repo</p>
+      <details>
+        <summary>วิธีสร้าง token (ครั้งเดียว ~1 นาที)</summary>
+        <ol class="steps">
+          <li>เปิด <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token ใหม่</a></li>
+          <li><b>Expiration</b>: เลือกตามสะดวก (เช่น 1 year)</li>
+          <li><b>Repository access</b> → <i>Only select repositories</i> → เลือก <code id="repo2"></code></li>
+          <li><b>Permissions → Repository</b>: <i>Contents</i> = <b>Read and write</b>, <i>Actions</i> = <b>Read-only</b></li>
+          <li>กด <b>Generate token</b> แล้วคัดลอกมาวางด้านล่าง</li>
+        </ol>
+      </details>
+      <label for="token">Token</label>
+      <input type="password" id="token" placeholder="github_pat_…" autocomplete="off">
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <button id="savetok">บันทึก & ตรวจสอบ</button>
+      </div>
+    </div>
+    <div id="tokdone" hidden style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <span class="ok">✓ เชื่อมแล้ว</span><span class="hint" id="tokwho"></span>
+      <button id="forget" style="margin-left:auto">ลบ token ออกจากเครื่องนี้</button>
+    </div>
+  </section>
+
+  <section class="box" id="form">
+    <h2>📤 อัปโหลด</h2>
+    <label for="subject">วิชา</label>
+    <select id="subject"></select>
+
+    <label>ประเภทเอกสาร</label>
+    <div class="kinds">
+      <label><input type="radio" name="kind" value="lecture" checked> 📖 สไลด์เลคเชอร์ (PDF)</label>
+      <label><input type="radio" name="kind" value="notes"> 📝 สรุป (PDF)</label>
+      <label><input type="radio" name="kind" value="deck"> 🧠 Flashcards (CSV)</label>
+    </div>
+
+    <div id="lecfields">
+      <div class="row">
+        <div><label for="code">รหัสเลคเชอร์</label>
+          <input type="text" id="code" list="codes" placeholder="L1, L5.1, Lab SUM2"></div>
+        <div><label for="title">ชื่อเลคเชอร์</label>
+          <input type="text" id="title" placeholder="เช่น Hematopoiesis"></div>
+      </div>
+      <datalist id="codes"></datalist>
+      <p class="hint" id="idnote"></p>
+      <div id="byrow"><label for="by"><span id="bylabel">อาจารย์ผู้สอน</span> <span class="opt">(ไม่บังคับ)</span></label>
+        <input type="text" id="by"></div>
+      <div id="grouprow">
+        <label for="group">อยู่ในสอบชุดไหน</label>
+        <select id="group"></select>
+        <input type="text" id="newgroup" placeholder="ชื่อชุดสอบใหม่ เช่น Summative 1" hidden style="margin-top:6px">
+      </div>
+      <label class="check" id="spreadrow" hidden><input type="checkbox" id="spread" checked> รวม 2 หน้าเป็น 1 ภาพ (แนวนอน เหมือนสรุปเดิม)</label>
+    </div>
+
+    <div id="deckfields" hidden>
+      <div class="row">
+        <div><label for="section">หมวด</label><select id="section"></select></div>
+        <div><label for="deck">ชื่อชุดการ์ด (ชื่อไฟล์)</label>
+          <input type="text" id="deck" list="decks" placeholder="l1_hematopoiesis"></div>
+      </div>
+      <datalist id="decks"></datalist>
+      <p class="hint">ตั้งชื่อขึ้นต้นด้วยรหัสเลคเชอร์ (เช่น <code>l1_…</code>) การ์ดจะลิงก์ไปสไลด์ของเลคเชอร์นั้นให้อัตโนมัติ ·
+        <a href="#" id="sample">ดาวน์โหลดไฟล์ตัวอย่าง CSV</a></p>
+      <p class="warn" id="deckwarn" hidden>มีชุดการ์ดชื่อนี้อยู่แล้ว — ไฟล์ใหม่จะแทนที่ของเดิม</p>
+    </div>
+
+    <label for="file">ไฟล์</label>
+    <input type="file" id="file" accept=".pdf,application/pdf">
+    <p class="hint" id="filenote"></p>
+
+    <div style="margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <button class="main" id="send">📤 อัปโหลด</button>
+      <span id="sendstate" class="hint"></span>
+    </div>
+  </section>
+
+  <section class="box" id="logbox" hidden>
+    <h2>สถานะ</h2>
+    <ul id="log"></ul>
+  </section>
+</main>
+<script>
+const DATA = /*__UPLOAD__*/{};   // {repo, branch, subjects: [{id, name, lectures:[{id,code,title,by}], notes:[ids], groups:[names], sections:[…], decks:{section:[names]}}]}
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const TK = "upload-github-token";
+let token = ""; try { token = localStorage.getItem(TK) || ""; } catch (e) {}
+$("repo1").textContent = $("repo2").textContent = DATA.repo;
+
+// ---------------------------------------------------------------- GitHub API
+async function gh(path, opts = {}) {
+  const r = await fetch(`https://api.github.com/repos/${DATA.repo}${path}`, { ...opts, headers: {
+    Accept: "application/vnd.github+json", Authorization: `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28",
+    ...(opts.body ? { "Content-Type": "application/json" } : {}) } });
+  if (!r.ok) { const e = new Error(`GitHub ${r.status}: ${(await r.json().catch(() => ({}))).message || r.statusText}`); e.status = r.status; throw e; }
+  return r.status === 204 ? null : r.json();
+}
+const post = (path, body, method = "POST") => gh(path, { method, body: JSON.stringify(body) });
+
+// one commit with every file (blobs -> tree -> commit -> move the branch); retries if the branch moved meanwhile
+async function commitFiles(files, message, onStep) {
+  const blobs = [];
+  for (const f of files) {
+    onStep(`กำลังส่ง ${f.label || f.path}…`);
+    blobs.push({ path: f.path, mode: "100644", type: "blob",
+                 sha: (await post("/git/blobs", { content: f.b64, encoding: "base64" })).sha });
+  }
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const head = (await gh(`/git/ref/heads/${DATA.branch}`)).object.sha;
+    const base = (await gh(`/git/commits/${head}`)).tree.sha;
+    const tree = (await post("/git/trees", { base_tree: base, tree: blobs })).sha;
+    const commit = (await post("/git/commits", { message, tree, parents: [head] })).sha;
+    try { await post(`/git/refs/heads/${DATA.branch}`, { sha: commit }, "PATCH"); return commit; }
+    catch (e) { if (e.status !== 422 || attempt === 3) throw e; }
+  }
+}
+const toB64 = file => new Promise((ok, no) => { const r = new FileReader();
+  r.onload = () => ok(String(r.result).split(",")[1]); r.onerror = () => no(r.error); r.readAsDataURL(file); });
+const textB64 = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+
+// ---------------------------------------------------------------- token
+function showToken(who) {
+  $("toksetup").hidden = !!token && !!who; $("tokdone").hidden = !(token && who);
+  $("tokstate").textContent = token ? "" : "— ยังไม่ได้เชื่อม";
+  if (who) $("tokwho").textContent = who;
+  $("send").disabled = !token;
+}
+async function checkToken() {
+  try {
+    const r = await gh("");
+    if (!r.permissions?.push) throw new Error("token นี้ยังไม่มีสิทธิ์เขียน (Contents: Read and write)");
+    showToken(`repo ${r.full_name}`); return true;
+  } catch (e) { showToken(""); $("tokstate").innerHTML = `<span class="bad">— ${esc(e.message)}</span>`; return false; }
+}
+$("savetok").onclick = async () => {
+  token = $("token").value.trim(); if (!token) return;
+  if (await checkToken()) { try { localStorage.setItem(TK, token); } catch (e) {} $("token").value = ""; }
+};
+$("forget").onclick = () => { try { localStorage.removeItem(TK); } catch (e) {} token = ""; showToken(""); };
+showToken(""); if (token) checkToken();
+
+// ---------------------------------------------------------------- form
+const subj = () => DATA.subjects.find(s => s.id === $("subject").value);
+const kind = () => document.querySelector("input[name=kind]:checked").value;
+const lecId = code => code.trim().toLowerCase().replace(/[.\s_]+/g, "-").replace(/[^a-z0-9-]/g, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
+const slug = s => s.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").split("_").slice(0, 4).join("_");
+$("subject").innerHTML = DATA.subjects.map(s => `<option value="${esc(s.id)}">${esc(s.icon || "")} ${esc(s.name)}</option>`).join("");
+try { const last = localStorage.getItem("upload-last-subject"); if (DATA.subjects.some(s => s.id === last)) $("subject").value = last; } catch (e) {}
+
+function fillSubject() {
+  const s = subj();
+  $("codes").innerHTML = s.lectures.map(L => `<option value="${esc(L.code)}">${esc(L.title)}</option>`).join("");
+  $("group").innerHTML = `<option value="">(ไม่ระบุ — ใส่ชุดล่าสุด${s.groups.length ? ": " + esc(s.groups.at(-1)) : ""})</option>`
+    + s.groups.map(g => `<option>${esc(g)}</option>`).join("") + `<option value="__new">➕ ชุดสอบใหม่…</option>`;
+  $("section").innerHTML = s.sections.map(x => `<option value="${esc(x.id)}">${esc(x.label)}</option>`).join("");
+  fillDecks(); refresh();
+}
+function fillDecks() { $("decks").innerHTML = (subj().decks[$("section").value] || []).map(d => `<option value="${esc(d)}">`).join(""); }
+function refresh() {
+  const k = kind(), s = subj(), id = lecId($("code").value), L = s.lectures.find(x => x.id === id);
+  $("deckfields").hidden = k !== "deck";
+  $("lecfields").hidden = k === "deck";
+  $("byrow").hidden = false; $("spreadrow").hidden = k !== "notes";
+  $("bylabel").textContent = k === "notes" ? "แหล่งที่มา" : "อาจารย์ผู้สอน";
+  $("by").placeholder = k === "notes" ? "Summary notes" : "เช่น Asst. Prof. …";
+  $("file").accept = k === "deck" ? ".csv,text/csv" : ".pdf,application/pdf";
+  $("newgroup").hidden = $("group").value !== "__new";
+  $("grouprow").hidden = k === "notes" && !!L;   // notes of an existing lecture follow that lecture
+  let note = "";
+  if (k !== "deck" && id) {
+    const exists = k === "lecture" ? !!L : s.notes.includes(id);
+    note = `id: <code>${esc(id)}</code>` + (exists ? ` · <span class="warn">มี${k === "lecture" ? "สไลด์" : "สรุป"} ${esc($("code").value)} อยู่แล้ว — ไฟล์ใหม่จะแทนที่ของเดิม</span>`
+      : (k === "notes" && !L ? ` · <span class="warn">ยังไม่มีสไลด์เลคเชอร์นี้ (อัปโหลดสรุปก่อนได้)</span>` : ""));
+  }
+  $("idnote").innerHTML = note;
+  $("deckwarn").hidden = !(subj().decks[$("section").value] || []).includes($("deck").value.trim());
+}
+$("code").addEventListener("input", () => {
+  const L = subj().lectures.find(x => x.id === lecId($("code").value));
+  if (L) { $("title").value = L.title; if (kind() === "lecture") $("by").value = L.by || ""; }
+  refresh();
+});
+$("subject").onchange = () => { try { localStorage.setItem("upload-last-subject", $("subject").value); } catch (e) {} fillSubject(); };
+document.querySelectorAll("input[name=kind]").forEach(r => r.onchange = () => { $("file").value = ""; $("filenote").textContent = ""; refresh(); });
+$("group").onchange = refresh; $("section").onchange = () => { fillDecks(); refresh(); }; $("deck").oninput = refresh;
+$("file").onchange = () => {
+  const f = $("file").files[0]; if (!f) return;
+  const mb = f.size / 1048576;
+  $("filenote").innerHTML = `${esc(f.name)} · ${mb.toFixed(1)} MB` + (mb > 50 ? ` · <span class="bad">ใหญ่เกิน (สูงสุด 50 MB) — ลองบีบอัด PDF ก่อน</span>` : "");
+  if (kind() === "deck" && !$("deck").value) $("deck").value = f.name.replace(/\.csv$/i, "").replace(/[^A-Za-z0-9_-]+/g, "_");
+  if (kind() !== "deck" && !$("code").value) {   // "L3 Thyroid.pdf" -> L3
+    const m = f.name.match(/\b(L\d+(?:[.\-_]\d+)?)\b/i); if (m) { $("code").value = m[1].toUpperCase().replace(/[-_]/, "."); $("code").dispatchEvent(new Event("input")); }
+  }
+  refresh();
+};
+$("sample").onclick = e => {
+  e.preventDefault();
+  const csv = '\ufefffront,back,tags,image\n"Most common cause of microcytic anemia","**Iron deficiency**","anemia high-yield",\n'
+    + '"A 30-year-old woman … Which is the most likely diagnosis?\nA. Iron deficiency\nB. Thalassemia trait\nC. Anemia of chronic disease","**B. Thalassemia trait**\nMentzer index < 13 …","anemia",\n';
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+  a.download = "flashcards_example.csv"; a.click();
+};
+fillSubject();
+
+// ---------------------------------------------------------------- send + follow progress
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function logItem(title) {
+  $("logbox").hidden = false;
+  const li = document.createElement("li"); li.innerHTML = `<div class="t">${esc(title)}</div><div class="s hint"></div>`;
+  $("log").prepend(li);
+  return html => { li.querySelector(".s").innerHTML = html; };
+}
+async function waitRun(wf, query, set, label) {
+  const actions = `https://github.com/${DATA.repo}/actions`;
+  for (let k = 0; k < 150; k++) {   // ~15 minutes
+    let run;
+    try { run = (await gh(`/actions/workflows/${wf}/runs?${query}&per_page=1`)).workflow_runs[0]; }
+    catch (e) { set(`${label} — ดูสถานะได้ที่ <a href="${actions}" target="_blank" rel="noopener">GitHub Actions</a> (token ไม่มีสิทธิ์ Actions: Read)`); return "unknown"; }
+    if (run && run.status === "completed") return run;
+    set(`${label} ${run ? "· " + ({ queued: "รอคิว", in_progress: "กำลังทำ" }[run.status] || run.status) : "· รอเริ่ม"}… `
+        + (run ? `<a href="${run.html_url}" target="_blank" rel="noopener">ดูรายละเอียด</a>` : ""));
+    await sleep(6000);
+  }
+  return "timeout";
+}
+$("send").onclick = async () => {
+  const k = kind(), s = subj(), f = $("file").files[0];
+  const code = $("code").value.trim(), id = lecId(code), title = $("title").value.trim();
+  const group = $("group").value === "__new" ? $("newgroup").value.trim() : $("group").value;
+  const deck = $("deck").value.trim(), section = $("section").value;
+  const fail = m => { $("sendstate").innerHTML = `<span class="bad">${esc(m)}</span>`; };
+  if (!token) return fail("เชื่อม GitHub ก่อน (ด้านบน)");
+  if (!f) return fail("เลือกไฟล์ก่อน");
+  if (f.size > 50 * 1048576) return fail("ไฟล์ใหญ่เกิน 50 MB — ลองบีบอัด PDF ก่อน");
+  if (k === "deck") { if (!/^[A-Za-z0-9_-]+$/.test(deck)) return fail("ชื่อชุดการ์ดใช้ได้แค่ a–z, 0–9, _ และ -"); if (!/\.csv$/i.test(f.name)) return fail("Flashcards ต้องเป็นไฟล์ .csv"); }
+  else { if (!id || !title) return fail("ใส่รหัสและชื่อเลคเชอร์"); if (!/\.pdf$/i.test(f.name)) return fail("สไลด์/สรุปต้องเป็นไฟล์ PDF"); }
+  if ($("group").value === "__new" && !group) return fail("ใส่ชื่อชุดสอบใหม่");
+
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace("T", "-").slice(0, 15);
+  const name = `${stamp}-${s.id}-${k}-${k === "deck" ? deck : id}`;
+  const ext = k === "deck" ? "csv" : "pdf";
+  const manifest = { kind: k, subject: s.id, file: `inbox/${name}.${ext}` };
+  if (k === "deck") Object.assign(manifest, { section, deck });
+  else Object.assign(manifest, { id, code, title, by: $("by").value.trim(), group: $("grouprow").hidden ? "" : group,
+                                 single: k === "notes" && !$("spread").checked });
+  const what = k === "deck" ? `🧠 ${deck}.csv → ${section}` : `${k === "lecture" ? "📖 สไลด์" : "📝 สรุป"} ${code} ${title}`;
+  const set = logItem(`${s.name}: ${what}`);
+  $("send").disabled = true; $("sendstate").textContent = "";
+  try {
+    const sha = await commitFiles([
+      { path: `inbox/${name}.${ext}`, b64: await toB64(f), label: f.name },
+      { path: `inbox/${name}.json`, b64: textB64(JSON.stringify(manifest, null, 1)) },
+    ], `Upload ${s.name}: ${what}`, set);
+    $("send").disabled = false; $("file").value = ""; $("filenote").textContent = "";
+    $("sendstate").innerHTML = `<span class="ok">✓ ส่งแล้ว — อัปโหลดไฟล์ถัดไปได้เลย</span>`;
+    const p = await waitRun("process-uploads.yml", `head_sha=${sha}`, set, "1/2 แปลงไฟล์");
+    if (typeof p === "string") return;
+    if (p.conclusion !== "success") return set(`<span class="bad">✗ แปลงไฟล์ไม่สำเร็จ</span> — <a href="${p.html_url}" target="_blank" rel="noopener">ดูสาเหตุ</a>`);
+    const b = await waitRun("pages.yml", `event=workflow_dispatch&created=${encodeURIComponent(">=" + p.created_at)}`, set, "2/2 อัปเดตเว็บ");
+    if (typeof b === "string") return;
+    if (b.conclusion !== "success") return set(`<span class="bad">✗ อัปเดตเว็บไม่สำเร็จ</span> — <a href="${b.html_url}" target="_blank" rel="noopener">ดูสาเหตุ</a>`);
+    const href = k === "lecture" ? `${s.id}/lectures.html#${id}` : k === "notes" ? `${s.id}/notes.html#${id}` : `${s.id}/index.html`;
+    set(`<span class="ok">✓ ขึ้นเว็บแล้ว</span> — <a href="${href}">เปิดดู</a> <span class="hint">(ถ้ายังไม่เห็น กดรีเฟรชอีกครั้ง)</span>`);
+  } catch (e) {
+    $("send").disabled = false;
+    set(`<span class="bad">✗ ${esc(e.message)}</span>`);
+  }
+};
+</script>
+</body>
+</html>

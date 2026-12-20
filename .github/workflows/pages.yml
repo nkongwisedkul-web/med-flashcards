@@ -3,6 +3,7 @@ name: Build flashcards and publish to GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore: ["inbox/**"]   # uploads are processed first; that workflow starts this one
   workflow_dispatch:
 
 permissions:
