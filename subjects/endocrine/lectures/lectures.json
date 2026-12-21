@@ -699,9 +699,9 @@
  {
   "id": "lab-sum1",
   "code": "Lab SUM1",
-  "title": "Endocrine Labs 1–4: gross anatomy checklists (pituitary, pineal, thyroid, parathyroid, pancreas, adrenal) & histology",
+  "title": "Endocrine Labs 1–4: gross & histology checklists (pituitary, pineal, thyroid, parathyroid, pancreas, adrenal) + Lab 3–4 histology slides",
   "by": "Lect. Veerawat Sansri, Ph.D. · Asst. Prof. Salinee Naewla, Ph.D.",
-  "slides": 38,
+  "slides": 40,
   "w": 1400,
   "h": 787,
   "text": [
@@ -742,7 +742,9 @@
    "Parenchymal: Adrenal cortex (Zona reticularis) Zona fasiculata Zona reticularis Adrenal medulla - Irregular network of cord - Smaller eosinophilic cytoplasm - Round central nuclei - Darker because fewer lipid droplets 15",
    "Zona fasiculata Zona reticularis 16 ↓lipid droplets indi",
    "Parenchymal: Adrenal medulla Chromaffin cells Medullary vein Chromaffin cells 17 * chromaffin cells",
-   "References 18"
+   "References 18",
+   "Laboratory Checklist Lab 3: Histology of pituitary, pineal, thyroid and parathyroid glands ให้นักศึกษาทำเครื่องหมาย หน้าชื่อโครงสร้างที่พบแล้วในเวลาเรียนที่กำหนดตามความเป็นจริงเท่านั้น Pituitary gland  Adenohypophysis:  Pars distalis  Chromophobes  Chromophils:  Acidophils  Basophils  Fenestrated capillaries: endothelial cells  Pars intermedia  Rathke’s cysts  Folliculo-stellate cells  Neurohypophysis:  Pars nervosa  Pituicytes  Herring bodies Pineal gland  Pinealocyte  Interstitial (glial) cells  Corpora arenacea / brain sand Thyroid gland  Capsule/Trabeculae  Thyroid follicle/Colloid  Follicular cell  Parafollicular cell (C-cell) Parathyroid glands  Capsule/Trabeculae  Chief cell  Oxyphil cell",
+   "Laboratory Checklist Lab 4: Histology of pancreas and adrenal glands ให้นักศึกษาทำเครื่องหมาย หน้าชื่อโครงสร้างที่พบแล้วในเวลาเรียนที่กำหนดตามความเป็นจริงเท่านั้น Pancreas ❑ Exocrine: Serous acini, Centroacinar cells ❑ Endocrine ❑ Islet of Langerhans Adrenal glands ❑ Capsule & Stroma ❑ Adrenal Cortex ❑ Zona glomerulosa ❑ Zona fasciculata ❑ Zona reticular ❑ Adrenal Medulla ❑ Chromaffin cells ❑ Sympathetic ganglion cells (Ganglion neurons) (optional) ❑ Centro medullary vein (Central vein)"
   ]
  },
  {
