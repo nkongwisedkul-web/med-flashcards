@@ -51,6 +51,10 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L4 การบริหารภาษีเงินได้บุคคลธรรมดา | 68 | 25 pages |
 | ทวนก่อนสอบ | – | 2 pages |
 
+**Flashcards:** 128 theory cards (`decks/memorize/`) and 132 calculation cards (`decks/calc/`, tab 🧮 คำนวณ), one deck per lecture.
+Calculation cards put the problem and any formula printed on the exam formula sheet on the front (📄, with its section number) and the substitution steps on the back;
+📌 marks anything that is not on the sheet. 85 come from the slides and answer key, 47 are new drills with other numbers (tag `โจทย์ใหม่`).
+
 **MCQ:** `decks/mcq/past_exam_bm29_31.csv`: 154 questions merged from the recalled BM29, BM30 and BM31 papers (188 entries, repeats joined; BM30 Q24 was blank).
 Tags: topic (วางแผน, งบการเงิน, เงินสด-หนี้, มูลค่าเงิน, ภาษี, …), `ตรงชีท` / `นอกชีท` (covered by this year's slides or not), `BM29`–`BM31`,
 `เติมตัวเลือก` (options written because the original had none or was incomplete), `เฉลยไม่ชัวร์` (ambiguous original). BM31 had no key, so those answers were worked out.

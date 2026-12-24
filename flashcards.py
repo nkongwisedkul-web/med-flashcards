@@ -47,7 +47,7 @@ UPLOAD_TEMPLATE = ROOT / "upload_template.html"   # "➕ เพิ่มเอ�
 REPO = os.environ.get("GITHUB_REPOSITORY") or "nkongwisedkul-web/med-flashcards"
 BRANCH = "main"
 # flashcard sections offered on the upload page (folders that exist in a subject are added too)
-SECTIONS = {"memorize": "🔑 Memorization", "clinical": "🩺 Clinically applied", "lab": "🔬 Lab (spot exam)", "mcq": "✅ MCQ",
+SECTIONS = {"memorize": "🔑 Memorization", "clinical": "🩺 Clinically applied", "lab": "🔬 Lab (spot exam)", "mcq": "✅ MCQ", "calc": "🧮 คำนวณ",
             "exam": "🎓 Exam-style MCQ", "mock": "📝 Mock exam"}
 SUBJECTS_FILE = ROOT / "subjects.json"   # the subjects shown on the Home page, in order
 SUBJECTS_DIR = ROOT / "subjects"
