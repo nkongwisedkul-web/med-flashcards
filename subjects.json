@@ -6,5 +6,9 @@
  {"id": "hematology", "name": "Hematology", "th": "โลหิตวิทยา", "icon": "🩸", "color": "#c0392b",
   "desc": "Blood cells, hematopoiesis, anemia, hemostasis & coagulation, transfusion, hematologic malignancy",
   "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น ferritin, schistocyte, PT/INR",
-  "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia"}
+  "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia"},
+ {"id": "finance", "name": "Finance", "th": "การเงินส่วนบุคคล", "icon": "💰", "color": "#0a714e",
+  "desc": "Financial planning, balance sheet & cash flow, ratios, forecasting, time value of money, liquidity & installments, personal income tax",
+  "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น สภาพคล่อง, ทบต้น, ลดหย่อน",
+  "search_notes": "ค้นหาคำในสรุปทุกบท เช่น ค่างวด, CAGR, เครดิตปันผล"}
 ]

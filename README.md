@@ -11,6 +11,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
 | 🩸 Hematology | `subjects/hematology/` | coming soon (shown greyed out until material is added) |
+| 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/lectures.html`, `finance/notes.html` (no flashcards yet) |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
   To add a subject, add a line there and create `subjects/<id>/` with the same folders as Endocrine
@@ -39,6 +40,19 @@ site build. The page follows both runs and shows ✓ with a link when the page i
 One-time setup on each device: a **fine-grained token** (GitHub → Settings → Developer settings → Fine-grained tokens)
 for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It is kept only in that browser
 (remove it with "ลบ token"). Files up to 50 MB.
+
+## 💰 Finance (การเงินส่วนบุคคล, Midterm)
+
+| Lecture | Slides | Siewing notes |
+| --- | --- | --- |
+| L1 การวางแผนการเงินส่วนบุคคล และงบการเงิน | 50 | 14 pages |
+| L2 การพยากรณ์ทางการเงิน และมูลค่าของเงินตามเวลา | 71 | 25 pages |
+| L3 การบริหารเงินสด สภาพคล่อง และค่างวด | 70 | 24 pages |
+| L4 การบริหารภาษีเงินได้บุคคลธรรมดา | 68 | 25 pages |
+| ทวนก่อนสอบ | – | 2 pages |
+
+L1 and L4 came as 9-slides-per-page handouts and were cut into single slides; the two slides with staff e-mail addresses were left out.
+The notes include every slide exercise with the full question, the working and the answer.
 
 **The rest of this README describes Endocrine System; its paths (`decks/…`, `lectures/…`, `notes/…`, `images/…`,
 `summatives.json`) are inside `subjects/endocrine/`.**
