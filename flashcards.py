@@ -139,6 +139,7 @@ def read_deck(path: Path) -> list[dict]:
         for line, row in enumerate(reader, start=2):
             card = {k: (row.get(k) or "").strip() for k in FIELDS}
             card["slide"] = (row.get("slide") or "").strip()  # optional manual slide number
+            card["note"] = (row.get("note") or "").strip()  # optional summary-notes picture, e.g. "l2/7"
             # optional: "front" = show the picture with the question (e.g. "identify this histology")
             card["show"] = (row.get("show") or "").strip().lower()
             # optional: why each wrong option is wrong, one "A. reason" per line (printed answer key)
@@ -271,6 +272,9 @@ def build_subject() -> dict:
                 q = dict(c, front=mcq["stem"]) if mcq else c
                 extra["npage"] = note_matchers[nid].best(q["front"], q["back"]) or 1
                 extra["nid"] = nid
+            m = re.fullmatch(r"([\w-]+)/(\d+)", c.get("note", ""))  # manual notes page (Thai text can't be matched)
+            if m and m.group(1) in note_matchers:
+                extra |= {"nid": m.group(1), "npage": int(m.group(2))}
             if mcq:
                 extra |= {"choices": [[k, to_html(v)] for k, v in mcq["choices"]],
                          "answer": mcq["answer"]}

@@ -11,7 +11,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
 | 🩸 Hematology | `subjects/hematology/` | coming soon (shown greyed out until material is added) |
-| 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/lectures.html`, `finance/notes.html` (no flashcards yet) |
+| 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
   To add a subject, add a line there and create `subjects/<id>/` with the same folders as Endocrine
@@ -50,6 +50,11 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L3 การบริหารเงินสด สภาพคล่อง และค่างวด | 70 | 24 pages |
 | L4 การบริหารภาษีเงินได้บุคคลธรรมดา | 68 | 25 pages |
 | ทวนก่อนสอบ | – | 2 pages |
+
+**MCQ:** `decks/mcq/past_exam_bm29_31.csv`: 154 questions merged from the recalled BM29, BM30 and BM31 papers (188 entries, repeats joined; BM30 Q24 was blank).
+Tags: topic (วางแผน, งบการเงิน, เงินสด-หนี้, มูลค่าเงิน, ภาษี, …), `ตรงชีท` / `นอกชีท` (covered by this year's slides or not), `BM29`–`BM31`,
+`เติมตัวเลือก` (options written because the original had none or was incomplete), `เฉลยไม่ชัวร์` (ambiguous original). BM31 had no key, so those answers were worked out.
+The optional `note` column (`l2/7`) links a card to a notes picture, because Thai text is not matched automatically.
 
 L1 and L4 came as 9-slides-per-page handouts and were cut into single slides; the two slides with staff e-mail addresses were left out.
 The notes include every slide exercise with the full question, the working and the answer.
