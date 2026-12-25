@@ -10,7 +10,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | Subject | Folder | Site |
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
-| 🩸 Hematology | `subjects/hematology/` | `hematology/lectures.html` (L1.1, L1.2, L2, L3.1, L3.2; flashcards and notes to come) |
+| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html` (L1.1, L1.2, L2, L3.1, L3.2; notes to come) |
 | 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
@@ -40,6 +40,22 @@ site build. The page follows both runs and shows ✓ with a link when the page i
 One-time setup on each device: a **fine-grained token** (GitHub → Settings → Developer settings → Fine-grained tokens)
 for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It is kept only in that browser
 (remove it with "ลบ token"). Files up to 50 MB.
+
+## 🩸 Hematology
+
+| Lecture | 🔑 Memorization | 🩺 Clinically applied | ✅ MCQ |
+| --- | --- | --- | --- |
+| L1.1 Hematopoiesis & bone marrow | 56 | 21 | 37 |
+| L1.2 Lymphoid organs & blood cells | 40 | 20 | 31 |
+| L2 RBC structure, metabolism & hemoglobin | 44 | 22 | 36 |
+| L3.1 Blood collection | 25 | 10 | 15 |
+| L3.2 CBC | 42 | 20 | 32 |
+
+- MCQs are USMLE-style vignettes; the back gives the key point and why each other option is wrong.
+- The 16 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`.
+- ➕ marks a fact that is not in the slides.
+- `images/cells/` holds single cells cropped from the slides for picture questions (`show` = `front`);
+  `images/l3-1/` and `images/l3-2/` are single slides cut from the 9-per-page handouts (`p2_7.jpg` = page 2, 7th slide).
 
 ## 💰 Finance (การเงินส่วนบุคคล, Midterm)
 

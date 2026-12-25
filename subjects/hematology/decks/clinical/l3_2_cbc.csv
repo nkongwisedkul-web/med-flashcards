@@ -1,0 +1,74 @@
+"front","back","tags","image","slide","show"
+"Hb 8 g/dL, Hct 26%, RBC 4.0 ×10⁶/µL.
+
+**Calculate MCV, MCH and MCHC. Interpret.**","**MCV 65 fL, MCH 20 pg, MCHC 30.8 g/dL**
+→ microcytic hypochromic anemia","indices high-yield","images/l3-2/p2_7.jpg","2",""
+"Hb 9 g/dL, Hct 27%, RBC 2.25 ×10⁶/µL.
+
+**MCV? Which type of anemia?**","**27 × 10 ÷ 2.25 = 120 fL → macrocytic**
+Think vitamin B12 or folate deficiency.","indices high-yield","images/l3-2/p2_7.jpg","2",""
+"After chemotherapy: WBC 1,200/µL, neutrophils 30%.
+
+**Absolute neutrophil count? Action?**","**360/µL → severe neutropenia (<500)**
+Report immediately.","cbc high-yield","images/l3-2/p1_5.jpg","1",""
+"A smear shows an average of 4 WBCs per 40× field and 12 platelets per oil field.
+
+**Estimate both counts.**","**WBC 8,000/µL; platelets 240,000/µL**
+4 × 2,000 and 12 × 20,000. Both normal.","smear high-yield","images/l3-2/p1_8.jpg","1",""
+"A healthy woman has platelets 38,000/µL before surgery, with no bruising. The smear shows platelet clumps.
+
+**Diagnosis and next step?**","**EDTA-dependent pseudothrombocytopenia → redraw in citrate, × 1.1**
+No platelet transfusion.","clumping high-yield","images/l3-2/p4_7.jpg","4",""
+"The citrate tube of the same patient reads 200,000/µL.
+
+**What count do you report?**","**220,000/µL** (× 1.1 corrects for dilution)","clumping high-yield","images/l3-2/p4_7.jpg","4",""
+"A patient without bleeding has a low platelet count. The smear is shown.
+
+**Name the finding and the next step.**","**Platelet satellitism → recollect in citrate or heparin**","clumping high-yield","images/cells/satellite.jpg","4","front"
+"A student with *Mycoplasma* pneumonia has RBC 1.9 ×10⁶/µL, MCV 128 fL, MCHC 45 g/dL, Hb 11 g/dL. The smear is shown.
+
+**Cause and correction?**","**Cold agglutinin (IgM) → warm to 37 °C and re-run**
+RBC clusters are counted as single large cells.","clumping high-yield","images/cells/cold.jpg","5","front"
+"The CBC tube has a visible clot. The nurse suggests moving the liquid blood to a citrate tube.
+
+**Your answer?**","**No. Reject and recollect**
+Cells and platelets are already trapped in the clot.","clumping high-yield","images/l3-2/p4_5.jpg","4",""
+"A child with thalassemia has WBC 32,000/µL by machine but no fever. The smear shows many nucleated RBCs.
+
+**Explain the WBC.**","**NRCs were counted as WBC**
+➕ Corrected WBC = WBC × 100 ÷ (100 + NRC per 100 WBC)","analyzer high-yield","images/l3-2/p4_1.jpg","4",""
+"A patient with extensive burns has many RBC fragments and a platelet count of 420,000/µL. The smear shows few platelets.
+
+**Explain.**","**RBC fragments were counted as platelets**
+Trust the smear estimate.","analyzer high-yield","images/l3-2/p4_2.jpg","4",""
+"A man with diabetic coma has glucose 850 mg/dL and MCV 108 fL. Last month MCV was 88.
+
+**Why?**","**RBCs swell in the diluent (osmosis)** → false MCV ↑ and Hct ↑","analyzer high-yield","images/l3-2/p3_9.jpg","3",""
+"Hb is 15 g/dL but Hct is 33%. The plasma is milky.
+
+**Which value is wrong?**","**Hb is falsely high (lipemia)**
+Expected Hct ≈ Hb × 3 = 45%, so the pair does not match.","analyzer","images/l3-2/p3_9.jpg","3",""
+"A man with severe diarrhea has Hb 18.5 g/dL and Hct 56%. After IV fluids Hb is 14.
+
+**Cause of the first result?**","**Dehydration (hemoconcentration)**","interpretation high-yield","images/l3-2/p6_7.jpg","6",""
+"A smoker with COPD has Hct 58% and no dehydration.
+
+**Mechanism?**","**Chronic hypoxia → ↑ EPO → ↑ RBC**","interpretation high-yield","images/l3-2/p6_7.jpg","6",""
+"A teenager in the rainy season has 4 days of fever, WBC 2,300/µL, platelets 60,000/µL and rising Hct.
+
+**Likely diagnosis?**","**Dengue hemorrhagic fever**
+Rising Hct shows plasma leakage (➕).","interpretation high-yield","images/l3-2/p6_9.jpg","6",""
+"MCV is 88 fL, but RDW is 24%. The smear has both small and large RBCs.
+
+**How can MCV be normal?**","**It is an average**
+A mixed population is revealed by the high RDW.","indices high-yield","images/l3-2/p3_1.jpg","3",""
+"A man with hemolysis has MCHC 37 g/dL. The smear shows small round cells without pallor. Warming the blood changes nothing.
+
+**Which cell?**","**Spherocyte**
+Warming excluded a cold agglutinin.","indices high-yield","images/l3-2/p2_9.jpg","2",""
+"A man returns from the forest with fever and chills.
+
+**Which film finds the parasite, and which shows the species best?**","**Thick film finds it; thin film shows morphology** (➕ species)","smear high-yield","images/l3-2/p5_5.jpg","5",""
+"The analyzer gives platelets 28,000/µL in an outpatient with no bleeding.
+
+**What must be done before calling this critical value?**","**Check the smear for platelet clumps**","critical high-yield","images/l3-2/p7_1.jpg","7",""
