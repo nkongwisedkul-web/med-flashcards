@@ -509,6 +509,8 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
             .replace("/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False))
             .replace("/*__TITLE__*/", cfg["title"].split(" ", 1)[1]))
     search = SUBJECT.get(f"search_{name}")   # per-subject example words for the search box
+    other = NOTES_INDEX if name == "lectures" else LECTURE_INDEX   # hide links to pages with nothing in them yet
+    cfg = cfg | {"hasOther": bool(load_index(other)), "hasCards": any(DECKS.rglob("*.csv"))}
     page = _swap_config(page, cfg | ({"search": search} if search else {}))
     (DIST / f"{name}.html").write_text(page, encoding="utf-8")
     return items

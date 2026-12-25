@@ -39,6 +39,16 @@
   .lechead p { margin:2px 0 12px; color:var(--muted); font-size:14px; }
   #slides { display:grid; grid-template-columns:1fr; gap:18px; }
   #slides.grid { grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
+  /* 1 / 4 / 9 slides per sheet on screen */
+  .seg3 { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--card); }
+  .seg3 button { border:0; border-radius:0; } .seg3 button + button { border-left:1px solid var(--line); }
+  .seg3 button.on { background:var(--accent); color:#fff; }
+  [hidden] { display:none !important; }
+  #slides.n4, #slides.n9 { gap:6px; grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  #slides.n9 { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+  .sheet { grid-column:1/-1; font-size:14px; font-weight:600; color:var(--muted); margin-top:16px; }
+  #slides:is(.n4, .n9) .slide { border-radius:6px; }
+  #slides:is(.n4, .n9) .slide .n { padding:2px 6px; font-size:12px; } #slides:is(.n4, .n9) .slide .n span + span { display:none; }
   .slide { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; scroll-margin-top:175px; }
   .slide.flash { outline:3px solid var(--accent); }
   .slide img { display:block; width:100%; height:auto; cursor:zoom-in; background:#fff; }
@@ -61,8 +71,9 @@
   #pane img { margin:auto; max-width:100%; max-height:100%; object-fit:contain; background:#fff; }
   body.portrait #pane img { max-height:none; width:min(100%, 900px); margin:0 auto; }
   body.portrait #pane.zoom img { width:200%; }
-  body.portrait #slides:not(.grid) { max-width:820px; margin:0 auto; }
+  body.portrait #slides:not(.grid, .n4, .n9) { max-width:820px; margin:0 auto; }
   #pane.zoom img { max-width:none; max-height:none; width:220%; }
+  #pane.zoom.nup img { width:300%; }   /* a page that is already 9 slides needs more zoom */
   #viewer .nav { display:flex; justify-content:center; gap:12px; padding:10px; }
   #viewer .nav button { background:#2b2a30; color:#fff; border-color:#444; min-width:110px; }
   @media (max-width:600px) { .res img { width:84px; } #slides.grid { grid-template-columns:repeat(2, 1fr); } }
@@ -91,11 +102,12 @@
     <a class="back" href="../index.html" title="หน้าแรก — รวมรายวิชา">🏠 Home</a>
     <h1 id="h1"></h1>
     <a class="back" id="other" href="#"></a>
-    <a class="back" href="index.html">← กลับไปที่ flashcard</a>
+    <a class="back" data-fc href="index.html">← กลับไปที่ flashcard</a>
   </div>
   <div class="tools">
     <input id="q" type="search" placeholder="">
     <input id="goto" type="number" min="1" placeholder="#" title="ไปที่หน้า">
+    <div class="seg3" id="sheet" role="group" aria-label="จำนวนสไลด์ต่อแผ่นบนจอ"><button data-n="1">1 หน้า</button><button data-n="4">4 ใน 1</button><button data-n="9">9 ใน 1</button></div>
     <button id="view" title="สลับมุมมอง">▦ Grid</button>
     <button id="nine" title="พิมพ์ / บันทึกเป็น PDF">🖨️ พิมพ์</button>
     <select id="per" title="จำนวนต่อหน้ากระดาษ A4"></select>
@@ -111,7 +123,7 @@
 <div id="print"></div>
 <div id="busy"></div>
 <div id="viewer">
-  <div class="bar"><a href="index.html" style="color:#fff;background:#7e1a9b;border-radius:8px;padding:7px 12px;text-decoration:none;font-weight:700">← Flashcard</a><span id="vtitle"></span><button id="vzoom">🔍 Zoom</button><button id="vclose">✕</button></div>
+  <div class="bar"><a data-fc href="index.html" style="color:#fff;background:#7e1a9b;border-radius:8px;padding:7px 12px;text-decoration:none;font-weight:700">← Flashcard</a><span id="vtitle"></span><button id="vzoom">🔍 Zoom</button><button id="vclose">✕</button></div>
   <div id="pane"><img id="vimg" alt=""></div>
   <div class="nav"><button id="vprev">← Prev</button><button id="vnext">Next →</button></div>
 </div>
@@ -127,6 +139,8 @@ const NS = "/*__NS__*/";   // saved positions are kept per subject ("" = Endocri
 const lab = (L, n) => L.spread ? `${2 * n - 1}${2 * n <= L.pdfPages ? "–" + 2 * n : ""}` : `${n}`;
 const toPic = (L, page) => L.spread ? Math.ceil(page / 2) : page;
 document.getElementById("other").href = CFG.other[0]; document.getElementById("other").textContent = CFG.other[1];
+document.getElementById("other").hidden = CFG.hasOther === false;   // no notes / no cards in this subject yet
+document.querySelectorAll("[data-fc]").forEach(a => a.hidden = CFG.hasCards === false);
 document.getElementById("q").placeholder = "🔍 " + CFG.search;
 document.getElementById("goto").placeholder = CFG.unitTh + " #";
 const $ = id => document.getElementById(id);
@@ -136,6 +150,8 @@ const pad = n => String(n).padStart(3, "0");
 const src = (L, n) => `${CFG.dir}/${L.id}/${CFG.file}_${pad(n)}.jpg`;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 let cur = LECTURES[0], grid = store.get(CFG.kind + "-grid", false), vn = 1;
+// slides per sheet on screen (lecture slides only); a lecture with "nup" in lectures.json already has that many slides on each page
+let sheet = CFG.kind === "lec" ? store.get("lec-sheet", 1) : 1;
 
 let group = "";
 function drawGroups() {
@@ -155,6 +171,25 @@ function drawNav() {
   $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
   const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
 }
+const perSheet = () => grid || cur.nup ? 1 : sheet;
+function drawSlides() {
+  const n = perSheet();
+  $("slides").className = grid ? "grid" : n > 1 ? "n" + n : "";
+  $("slides").innerHTML = Array.from({ length: cur.slides }, (_, k) => k + 1).map(k =>
+    (n > 1 && k % n === 1 ? `<div class="sheet">แผ่น ${(k - 1) / n + 1} / ${Math.ceil(cur.slides / n)}</div>` : "") +
+    `<div class="slide" id="s${k}"><img src="${src(cur, k)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="${CFG.unit} ${lab(cur, k)}" data-n="${k}">
+     <div class="n"><span>${CFG.unit} ${lab(cur, k)}</span><span>${cur.code}</span></div></div>`).join("");
+  $("slides").querySelectorAll("img").forEach(im => im.onclick = () => view(+im.dataset.n));
+  $("sheet").hidden = CFG.kind !== "lec" || !!cur.nup;
+  $("per").hidden = !!cur.nup;
+  $("sheet").querySelectorAll("button").forEach(b => b.classList.toggle("on", !grid && +b.dataset.n === sheet));
+  $("view").textContent = grid ? "☰ List" : "▦ Grid";
+}
+const firstVisible = () => +([...document.querySelectorAll(".slide")].find(el => el.getBoundingClientRect().bottom > 160)?.id.slice(1) || 1);
+function relayout(change) {   // switch layout and stay at the same slide
+  const n = firstVisible(); change(); drawSlides();
+  if (n > 1) $("s" + n).scrollIntoView({ block: "start" });
+}
 function open(id, slide) {
   cur = LECTURES.find(L => L.id === id) || LECTURES[0];
   store.set(CFG.kind + "-last", cur.id);
@@ -162,11 +197,7 @@ function open(id, slide) {
   drawNav();
   $("title").textContent = `${cur.code} ${cur.title}`;
   $("sub").textContent = `${cur.by} · ${cur.pdfPages || cur.slides} ${CFG.unit.toLowerCase()}s${cur.spread ? " (2 หน้าต่อภาพ)" : ""} · แตะ${CFG.unitTh}เพื่อดูเต็มจอ`;
-  $("slides").className = grid ? "grid" : "";
-  $("slides").innerHTML = Array.from({ length: cur.slides }, (_, k) => k + 1).map(n =>
-    `<div class="slide" id="s${n}"><img src="${src(cur, n)}" width="${cur.w}" height="${cur.h}" loading="lazy" alt="${CFG.unit} ${lab(cur, n)}" data-n="${n}">
-     <div class="n"><span>${CFG.unit} ${lab(cur, n)}</span><span>${cur.code}</span></div></div>`).join("");
-  $("slides").querySelectorAll("img").forEach(im => im.onclick = () => view(+im.dataset.n));
+  drawSlides();
   $("goto").max = cur.pdfPages || cur.slides;
   document.body.classList.toggle("portrait", cur.h > cur.w);
   history.replaceState(null, "", `#${cur.id}` + (slide ? `/${slide}` : ""));
@@ -203,7 +234,7 @@ function view(n, id) {
   vn = Math.min(Math.max(1, n), cur.slides);
   $("vimg").src = src(cur, vn); $("pane").scrollTop = 0;
   $("vtitle").textContent = `${cur.code} · ${CFG.unit} ${lab(cur, vn)} / ${cur.pdfPages || cur.slides}`;
-  $("viewer").classList.add("open"); $("pane").classList.remove("zoom");
+  $("viewer").classList.add("open"); $("pane").classList.remove("zoom"); $("pane").classList.toggle("nup", !!cur.nup);
   history.replaceState(null, "", `#${cur.id}/${vn}`);
   [vn - 1, vn + 1].filter(k => k >= 1 && k <= cur.slides).forEach(k => { new Image().src = src(cur, k); });
 }
@@ -243,7 +274,7 @@ function layout(n, w, h) {
 }
 let pstyle = null;
 $("nine").onclick = async () => {
-  const L = cur, per = +$("per").value, lay = layout(per, L.w, L.h), m = 8;
+  const L = cur, per = cur.nup ? 1 : +$("per").value, lay = layout(per, L.w, L.h), m = 8;
   if (!pstyle) { pstyle = document.createElement("style"); document.head.appendChild(pstyle); }
   pstyle.textContent = `@page { size: A4 ${lay.land ? "landscape" : "portrait"}; margin: ${m}mm; }
     #print { --pw:${lay.pw - 2 * m}mm; --ph:${lay.ph - 2 * m - 1}mm; --cols:${lay.c}; --rows:${lay.r}; }`;
@@ -270,9 +301,9 @@ $("nine").onclick = async () => {
 
 let timer; $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 200); };
 $("goto").onchange = () => { const n = toPic(cur, +$("goto").value); if (n >= 1 && n <= cur.slides) scrollToSlide(n); };
-const setViewLabel = () => $("view").textContent = grid ? "☰ List" : "▦ Grid";
-$("view").onclick = () => { grid = !grid; store.set(CFG.kind + "-grid", grid); $("slides").className = grid ? "grid" : ""; setViewLabel(); };
-setViewLabel();
+$("view").onclick = () => relayout(() => { grid = !grid; store.set(CFG.kind + "-grid", grid); });
+$("sheet").onclick = e => { const b = e.target.closest("button"); if (!b) return;
+  relayout(() => { sheet = +b.dataset.n; grid = false; store.set("lec-sheet", sheet); store.set(CFG.kind + "-grid", false); }); };
 
 // remember position per lecture
 let st; window.addEventListener("scroll", () => { clearTimeout(st); st = setTimeout(() => {

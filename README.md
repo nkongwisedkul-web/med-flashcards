@@ -10,7 +10,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | Subject | Folder | Site |
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
-| 🩸 Hematology | `subjects/hematology/` | coming soon (shown greyed out until material is added) |
+| 🩸 Hematology | `subjects/hematology/` | `hematology/lectures.html` (L1.1, L1.2, L2, L3.1, L3.2; flashcards and notes to come) |
 | 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
@@ -130,6 +130,8 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 - Pick a lecture (L1–L4, L5.1, L5.2, L6–L21.3) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - Tap **🖨️ พิมพ์** to print the open lecture as a handout, or choose *Save as PDF* in the print dialog. The menu next to it sets how many per A4 sheet (1, 2, 4, 6 or 9; default 9 slides). The Notes page has the same button (default 2 spreads per sheet); paper orientation is picked automatically so pictures come out as big as possible.
+- **1 หน้า / 4 ใน 1 / 9 ใน 1** shows 1, 4 or 9 slides per sheet on screen. A lecture whose PDF pages already hold 9 slides has
+  `"nup": 9` in `lectures.json`: these buttons and the print menu are hidden for it, and it prints one page per sheet.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
 - Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**. It opens the slide the card is about **on top of the card** (← → for neighbouring slides);

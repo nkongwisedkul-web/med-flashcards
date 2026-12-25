@@ -8,4 +8,4 @@ Material for the Hematology subject goes here, in the same layout as `subjects/e
 - `images/` — pictures used by cards (paths in the CSV are relative to this folder)
 - `summatives.json` — which lectures belong to which exam
 
-Until something is added, the Home page shows Hematology as "coming soon".
+The pages link to Flashcards and Notes only once there is something in `decks/` and `notes/`.
