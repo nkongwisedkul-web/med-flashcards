@@ -268,6 +268,9 @@ def build_subject() -> dict:
             nid = deck_lecture(deck, note_matchers)
             if not nid and lec:  # mixed-lecture deck: notes of the card's own lecture (l21-2 -> l21)
                 nid = next((n for n in (lec, lec.split("-")[0]) if n in note_matchers), "")
+            if not nid:  # one set of notes for several lectures ("covers" in notes.json)
+                own = lec or deck_lecture(deck, lec_all)
+                nid = next((N["id"] for N in notes if own and own in N.get("covers", [])), "")
             if nid:  # summary-notes page that best matches this card
                 q = dict(c, front=mcq["stem"]) if mcq else c
                 extra["npage"] = note_matchers[nid].best(q["front"], q["back"]) or 1

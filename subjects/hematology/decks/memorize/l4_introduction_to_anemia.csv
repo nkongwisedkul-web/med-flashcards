@@ -1,0 +1,64 @@
+"front","back","tags","image","slide","show"
+"WHO: anemia in men and in women (Hb)","Men **<13 g/dL**
+Women **<12 g/dL**","definition high-yield","images/l4/p1_5.jpg","1",""
+"WHO: anemia in pregnancy and in children 6 mo–5 yr (Hb)","**<11 g/dL** for both","definition high-yield","images/l4/p1_5.jpg","1",""
+"Severe anemia: Hb cutoff in adults, and in pregnancy or age <5 yr","Adults **<8 g/dL**
+Pregnancy, age <5 yr **<7 g/dL**","definition","images/l4/p1_7.jpg","1",""
+"Four things that decide how bad the symptoms are","**Cause, duration, severity, ability to adapt** (heart, lungs, O₂ demand)","definition high-yield","images/l4/p1_6.jpg","1",""
+"Four mechanisms of low Hb","**↓ production, ↑ destruction, blood loss, fluid overload** (dilution)","causes high-yield","images/l4/p1_9.jpg","1",""
+"Acute vs chronic anemia: duration","Acute **<2 weeks**
+Chronic **>2 months**","definition","images/l4/p2_5.jpg","2",""
+"Two parasites that cause chronic blood loss","**Hookworm** and ***Trichuris trichiura***","causes high-yield","images/l4/p2_3.jpg","2",""
+"Why does Hb fall in normal pregnancy?","**Plasma volume rises more than RBC mass** (physiologic hemodilution)","causes","images/l4/p2_3.jpg","2",""
+"Hyperdynamic signs of anemia","**Bounding pulse, palpitations**, flow murmur ➕","signs","images/l4/p2_6.jpg","2",""
+"Koilonychia (spoon nails) suggests","**Iron deficiency**","signs high-yield","images/l4/p2_7.jpg","2",""
+"Pale conjunctiva + icteric sclera suggests","**Hemolysis**","signs high-yield","images/l4/p2_7.jpg","2",""
+"Normal reticulocyte count: adult / newborn","**0.5–2.5% / 2.5–6%**","retic high-yield","images/l4/p3_2.jpg","3",""
+"Corrected reticulocyte count (CRC)","**Retic% × patient Hct ÷ normal Hct**
+Normal Hct: male 45, female 40","retic high-yield","images/l4/p3_2.jpg","3",""
+"Reticulocyte production index (RPI)","**CRC ÷ maturation time**","retic high-yield","images/l4/p3_4.jpg","3",""
+"Maturation time for Hct 36–45 / 26–35 / 16–25 / ≤15","**1.0 / 1.5 / 2.0 / 2.5 days**","retic high-yield","images/l4/p3_4.jpg","3",""
+"RPI <2 means","**Marrow cannot make enough RBCs**
+Marrow suppression, CKD, deficiency, ineffective erythropoiesis","retic high-yield","images/l4/p3_5.jpg","3",""
+"RPI >2 means","**Marrow works well**
+Hemorrhage or hemolysis","retic high-yield","images/l4/p3_5.jpg","3",""
+"Polychromasia on Wright stain = which cell on vital stain?","**Reticulocyte** (blue tint = RNA)","retic high-yield","images/l4/p3_1.jpg","3",""
+"Name the dense cell with no central pallor. Main causes?","**Spherocyte** (no central pallor, MCHC ↑)
+Hereditary spherocytosis, AIHA, burns, ABO incompatibility","shapes high-yield","images/cells/spherocyte.jpg","4","front"
+"Name the bull's-eye cell. Main causes?","**Target cell (codocyte)**
+Thalassemia, HbE, liver disease, post-splenectomy","shapes high-yield","images/cells/target.jpg","4","front"
+"Name these broken pieces of RBC. Main causes?","**Schistocyte (fragmented RBC)**
+MAHA: TTP, HUS, DIC; burns; mechanical valve","shapes high-yield","images/cells/schistocyte.jpg","4","front"
+"Name the cell with one tail. Main causes?","**Teardrop cell (dacrocyte)**
+Primary myelofibrosis, thalassemia, MDS","shapes high-yield","images/cells/teardrop.jpg","4","front"
+"Name the cells (long and thin). Main causes?","**Elliptocyte / pencil cell**
+Iron deficiency, hereditary elliptocytosis, thalassemia","shapes high-yield","images/cells/pencil.jpg","4","front"
+"Name the cell with uneven spikes. Main causes?","**Acanthocyte**: spikes of irregular length
+Abetalipoproteinemia, alcoholic liver disease","shapes","images/cells/acanthocyte.jpg","4","front"
+"Name the cell with a slit-like pale center. Causes?","**Stomatocyte**
+Hereditary stomatocytosis, alcoholic cirrhosis","shapes","images/cells/stomatocyte.jpg","4","front"
+"Name the circled cell. Causes?","**Macroovalocyte**
+Vitamin B₁₂ or folate deficiency","shapes high-yield","images/cells/macroovalocyte.jpg","5","front"
+"Name the cells with a piece missing. Cause?","**Bite / blister cells**
+G6PD deficiency with acute hemolysis","shapes high-yield","images/cells/bite.jpg","5","front"
+"Name the cell (arrow). Usual cause?","**Echinocyte (crenated cell)**: short, even spikes
+Mostly **artifact** (old blood); uremia","shapes high-yield","images/cells/echinocyte.jpg","5","front"
+"Name the single round dark dot (arrows). What is it?","**Howell–Jolly body** = nuclear remnant
+Asplenia, hyposplenism, severe hemolysis","inclusions high-yield","images/cells/howelljolly.jpg","5","front"
+"Name the many fine blue dots (arrows). What are they?","**Basophilic stippling** = ribosomal RNA
+Lead poisoning, thalassemia, Hb Constant Spring","inclusions high-yield","images/cells/stippling.jpg","5","front"
+"Name the inclusion (arrows). Which stain confirms it?","**Pappenheimer bodies** = iron granules
+**Prussian blue (Perls)**; sideroblastic anemia","inclusions high-yield","images/cells/pappenheimer.jpg","6","front"
+"Name the ring-shaped inclusion. What is it from?","**Cabot ring** = remnant of the mitotic spindle
+Pernicious anemia, lead, thalassemia","inclusions","images/cells/cabot.jpg","5","front"
+"Name this arrangement of RBCs. Cause?","**Rouleaux** (stacked coins) = high plasma protein
+**Multiple myeloma**","distribution high-yield","images/cells/rouleaux.jpg","6","front"
+"Name these irregular RBC clumps. Cause?","**Agglutination** (irregular clumps)
+Autoimmune hemolytic anemia","distribution high-yield","images/cells/agglutination.jpg","6","front"
+"Microcytic anemia (MCV <80): causes","**Iron deficiency (most common), thalassemia, severe chronic disease, lead**","mcv high-yield","images/l4/p6_6.jpg","6",""
+"Normocytic anemia: causes","**Acute blood loss, hemolysis, chronic disease, aplastic anemia, marrow infiltration, CKD, endocrine, pregnancy**","mcv high-yield","images/l4/p6_7.jpg","6",""
+"Macrocytic anemia (MCV >100): causes","**B₁₂/folate deficiency, reticulocytosis, liver disease/alcohol, hypothyroidism, ARV/antifolates, MDS**","mcv high-yield","images/l4/p6_8.jpg","6",""
+"Size or poikilocytosis grading by % of cells","0–10 few, 11–25 **1+**, 26–50 **2+**, 51–75 **3+**, 76–100 **4+**","grading","images/l4/p7_4.jpg","7",""
+"Polychromasia grading per oil field","0–1 few, 2–3 **1+**, 4–6 **2+**, 7–12 **3+**, >12 **4+**","grading","images/l4/p8_2.jpg","8",""
+"When do you report poikilocytosis?","When there are **≥2 abnormal shapes**","grading","images/l4/p7_9.jpg","7",""
+"How are nucleated RBCs reported?","**Per 100 WBCs**","grading high-yield","images/l4/p8_4.jpg","8",""

@@ -2,6 +2,7 @@
 
 Usage: python tools/add_notes.py NOTES.pdf l4 L4 "Physiology & Functions of the Endocrine System" "Summary notes"
        add --single to keep one page per picture;
+       add --covers l4,l5-1 when one PDF summarizes several lectures (their cards then link to it);
        add -s hematology (or --subject hematology) for another subject (default endocrine).
 Needs pdftoppm/pdftotext (poppler) and Pillow. Then run: python flashcards.py build
 """
@@ -14,6 +15,9 @@ subject = "endocrine"
 for flag in ("-s", "--subject"):
     if flag in argv:
         k = argv.index(flag); subject = argv[k + 1]; del argv[k:k + 2]
+covers = []
+if "--covers" in argv:
+    k = argv.index("--covers"); covers = argv[k + 1].split(","); del argv[k:k + 2]
 args = [a for a in argv if a != "--single"]
 spread = "--single" not in argv
 pdf, lid, code, title, source = args[:5]
@@ -65,8 +69,8 @@ w, h = Image.open(out / "page_001.jpg").size
 idx = ROOT / "notes" / "notes.json"
 man = [m for m in (json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []) if m["id"] != lid]
 man.append({"id": lid, "code": code, "title": title, "by": source, "slides": len(groups),
-            "pdfPages": len(pages), "spread": spread, "w": w, "h": h, "text": spread_texts})
-man.sort(key=lambda m: (0, [float(x) for x in m["code"][1:].split(".")]) if re.fullmatch(r"L[\d.]+", m["code"])
+            "pdfPages": len(pages), "spread": spread, "w": w, "h": h, "text": spread_texts, **({"covers": covers} if covers else {})})
+man.sort(key=lambda m: (0, [float(x) for x in re.split(r"[.–-]", m["code"][1:])]) if re.fullmatch(r"L\d[\d.–-]*", m["code"])
          else (1, [0.0]))
 idx.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
 print(lid, len(pages), "pages ->", len(groups), "pictures", (w, h),

@@ -8,8 +8,8 @@
   "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น ferritin, schistocyte, PT/INR",
   "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia",
   "section_info": {
-   "exam": "Advanced USMLE-style vignettes (L1–L3): each needs two or three steps of reasoning. ➕ marks facts that are not in the slides.",
-   "mock": "40 mixed questions from L1–L3 in random order. Answer every question, then press 🖨️ Print / PDF for an answer sheet with your answers marked ✓/✗ and the explanations."}},
+   "exam": "Advanced USMLE-style vignettes (L1–L5): each needs two or three steps of reasoning. ➕ marks facts that are not in the slides.",
+   "mock": "Exam 1: 40 mixed questions from L1–L3. Exam 2: 30 questions, mostly L4–L5 anemia with some L1–L3. Answer every question, then press 🖨️ Print / PDF for an answer sheet with your answers marked ✓/✗ and the explanations."}},
  {"id": "finance", "name": "Finance", "th": "การเงินส่วนบุคคล", "icon": "💰", "color": "#0a714e",
   "desc": "Financial planning, balance sheet & cash flow, ratios, forecasting, time value of money, liquidity & installments, personal income tax",
   "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น สภาพคล่อง, ทบต้น, ลดหย่อน",
