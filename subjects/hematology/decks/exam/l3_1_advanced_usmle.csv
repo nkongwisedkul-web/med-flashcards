@@ -1,0 +1,121 @@
+"front","back","tags","image","slide","show"
+"A healthy 30-year-old woman has K⁺ 9.8 mEq/L and Ca²⁺ 3.1 mg/dL. She has no symptoms and her ECG is normal. The nurse had filled the purple tube first and poured some blood into the red tube.
+
+**What explains the results?**
+A. Acute kidney injury
+B. Contamination with sodium fluoride
+C. Contamination with K₂EDTA
+D. Hypoparathyroidism
+E. Prolonged tourniquet time","**C. Contamination with K₂EDTA**
+EDTA adds **K⁺** and binds **Ca²⁺** ➕. Very high K + very low Ca in a well person = artifact. Never pour between tubes.
+
+*Why not the others*
+✗ A: Ca would not fall this much without symptoms
+✗ B: would raise Na, not K
+✗ D: K is normal
+✗ E: raises K slightly; Ca does not collapse","tubes advanced-USMLE","","1",""
+"A 40-year-old man has aPTT of 58 s before surgery. He has never bled. The blue tube was half full.
+
+**What is the cause?**
+A. Too much citrate for the amount of plasma
+B. Low platelets
+C. Heparin in the tube
+D. Too little citrate
+E. Hemophilia A","**A. Too much citrate for the amount of plasma**
+Citrate : blood must be **1 : 9** ➕. An underfilled tube leaves extra citrate that binds the Ca²⁺ of the test → **falsely long** PT/aPTT.
+
+*Why not the others*
+✗ B: do not change aPTT
+✗ C: blue tube has citrate
+✗ D: would let the blood clot
+✗ E: would give a bleeding history","tubes advanced-USMLE","","1",""
+"A blood draw is difficult; a small needle is used and the syringe is pulled hard. K⁺ 6.7 mEq/L, LDH high, serum is pink. The patient is well.
+
+**What is the best next step?**
+A. Give insulin and glucose
+B. Look for hemolytic anemia
+C. Add EDTA to the tube
+D. Start dialysis
+E. Repeat with a new, careful draw","**E. Repeat with a new, careful draw**
+Pink serum = **in-vitro hemolysis** ➕. K⁺ and LDH leak out of RBCs.
+
+*Why not the others*
+✗ A: can cause dangerous hypokalemia
+✗ B: the hemolysis happened in the syringe
+✗ C: makes K⁺ even higher
+✗ D: treating a false result","process advanced-USMLE","","2",""
+"One venipuncture must supply a blood culture, PT/INR, CBC and glucose.
+
+**What is the correct order of draw?**
+A. Blue → culture → gray → purple
+B. Culture → blue → purple → gray
+C. Purple → gray → blue → culture
+D. Culture → purple → blue → gray
+E. Gray → blue → purple → culture","**B. Culture → blue → purple → gray**
+**Sterile first, additives that disturb others last** ➕: culture → blue → red → green → purple → gray. EDTA and fluoride must not reach the other tubes.
+
+*Why not the others*
+✗ A: culture must be first
+✗ C: EDTA contaminates everything
+✗ D: EDTA would disturb the clotting test
+✗ E: culture must be first","tubes advanced-USMLE","","1",""
+"A 58-year-old woman had a left mastectomy with removal of axillary nodes. Saline is running into the right forearm. She needs a CBC.
+
+**What is the best approach?**
+A. Stop the infusion briefly and draw below the IV on the right arm
+B. Draw from the IV line without discarding
+C. Use the femoral vein first
+D. Draw above the running IV
+E. Draw from the left antecubital vein","**A. Stop the infusion briefly and draw below the IV on the right arm**
+Avoid the side without nodes (lymphedema, infection) and avoid diluted blood. Pause the infusion ≥ 2 min and draw **distal** to it ➕.
+
+*Why not the others*
+✗ B: diluted
+✗ C: higher risk; not first choice
+✗ D: blood is diluted → low Hb
+✗ E: the mastectomy side is avoided","sites advanced-USMLE","","2",""
+"A medical student sticks a finger with a needle used on a patient with hepatitis B.
+
+**What should be done first?**
+A. Start hepatitis B treatment tablets
+B. Wash the wound with soap and water
+C. Finish the blood draw
+D. Wait for antibody results in 3 months
+E. Squeeze the wound hard","**B. Wash the wound with soap and water**
+**Wash → report → test source → prophylaxis** ➕ (HBIG + vaccine if not immune, HIV drugs as soon as possible).
+
+*Why not the others*
+✗ A: not standard prophylaxis
+✗ C: unsafe delay
+✗ D: prophylaxis is urgent
+✗ E: not useful and damages tissue","safety advanced-USMLE","","2",""
+"A newborn had many heel punctures in the center of the heel. Two weeks later the heel is swollen, and X-ray shows bone destruction.
+
+**Which rule was broken?**
+A. Collect the first drop
+B. Use a 21G needle
+C. Puncture only the medial or lateral side of the heel
+D. Always warm the heel to 45 °C
+E. Use the ring finger in newborns","**C. Puncture only the medial or lateral side of the heel**
+At the center the **calcaneus** is just under the skin → osteomyelitis ➕. Keep depth ≤ 2 mm in newborns.
+
+*Why not the others*
+✗ A: the first drop is wiped away
+✗ B: a lancet is used
+✗ D: can burn
+✗ E: the finger bone is too close; heel is right","capillary advanced-USMLE","","2",""
+"A tourniquet stays on for 6 minutes while the student looks for a vein.
+
+**Which false result is expected?**
+A. Lower potassium
+B. Lower total protein
+C. No effect on any test
+D. Higher hematocrit and total protein
+E. Lower hematocrit","**D. Higher hematocrit and total protein**
+Water leaves the vein, while cells and proteins stay → **hemoconcentration**. Limit is **1–2 min**.
+
+*Why not the others*
+✗ A: potassium may rise
+✗ B: the reverse
+✗ C: long stasis changes many results
+✗ E: would mean dilution by IV fluid","process advanced-USMLE","","2",""

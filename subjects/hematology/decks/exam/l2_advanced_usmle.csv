@@ -1,0 +1,226 @@
+"front","back","tags","image","slide","show"
+"A 34-year-old man with G6PD deficiency takes dapsone by mistake. He is cyanotic and confused. Methemoglobin is 42%.
+
+**Which treatment should be avoided?**
+A. Methylene blue
+B. Ascorbic acid
+C. Stopping dapsone
+D. Exchange transfusion
+E. Oxygen","**A. Methylene blue**
+It needs **NADPH** from the HMP shunt to work. In **G6PD deficiency** there is no NADPH: it does not work and causes hemolysis ➕. Use vitamin C or exchange transfusion.
+
+*Why not the others*
+✗ B: slower, but does not need NADPH
+✗ C: always the first step
+✗ D: a good option here
+✗ E: supportive and safe","methb advanced-USMLE","","41",""
+"A woman who is 28 weeks pregnant is rescued from a room with a charcoal stove. She has a mild headache. COHb is 22%. Fetal heart rate is 100/min.
+
+**What is the best treatment?**
+A. Methylene blue
+B. Hyperbaric oxygen
+C. Hydroxocobalamin
+D. Room air and observation
+E. Blood transfusion","**B. Hyperbaric oxygen**
+Pregnancy is an indication at a lower COHb level (about 15–20%) ➕. **HbF holds CO even more tightly**, so the fetus is sicker than the mother.
+
+*Why not the others*
+✗ A: for methemoglobin
+✗ C: for cyanide
+✗ D: CO leaves too slowly
+✗ E: not first choice","co advanced-USMLE","","46",""
+"A man is pulled from a burning sofa factory. COHb is 9%. He is in coma. Lactate is 15 mmol/L. PaO₂ is normal and venous O₂ saturation is 93%.
+
+**Which additional treatment does he need?**
+A. Hydroxyurea
+B. Phlebotomy
+C. Sodium nitrite
+D. Hydroxocobalamin
+E. Methylene blue","**D. Hydroxocobalamin**
+COHb is too low to explain this. High lactate + **high venous O₂** = tissue cannot use O₂ → **cyanide** (blocks complex IV) from burning foam ➕.
+
+*Why not the others*
+✗ A: for sickle cell disease
+✗ B: for polycythemia
+✗ C: makes metHb, dangerous when COHb is also present
+✗ E: for methemoglobin","co advanced-USMLE","","43",""
+"A 21-year-old Thai man has dark urine after eating fava beans. Hb 7 g/dL, reticulocytes 14%, bite cells on smear. G6PD activity is normal.
+
+**What is the best interpretation?**
+A. G6PD deficiency is excluded
+B. He has sickle cell disease
+C. He has hereditary spherocytosis
+D. The laboratory used the wrong tube
+E. Falsely normal; repeat in 2–3 months","**E. Falsely normal; repeat in 2–3 months**
+The old, enzyme-poor cells have already been destroyed. Reticulocytes have **more** G6PD ➕, so the test looks normal during an attack.
+
+*Why not the others*
+✗ A: the most common trap
+✗ B: no sickle cells
+✗ C: bite cells and beans point to oxidative damage
+✗ D: unlikely, and does not explain the pattern","metabolism advanced-USMLE","","13",""
+"A 7-year-old girl has had hemolytic anemia since birth. Her Hb is 7.5 g/dL, but she plays normally. The last enzyme that makes ATP in glycolysis is missing.
+
+**Why does she tolerate the anemia well?**
+A. Her 2,3-BPG is high, so O₂ is released easily
+B. Her RBCs live longer
+C. Her HbF is 100%
+D. Her NADPH is absent
+E. Her 2,3-BPG is low, so O₂ is held tightly","**A. Her 2,3-BPG is high, so O₂ is released easily**
+**Pyruvate kinase deficiency** ➕: products before the block build up, including **2,3-BPG** → right shift. Less ATP → rigid cells → hemolysis.
+
+*Why not the others*
+✗ B: they live shorter
+✗ C: not part of the disease
+✗ D: that is G6PD deficiency
+✗ E: this would make symptoms worse","metabolism advanced-USMLE","","15",""
+"A 33-year-old man and his father have Hb of 19 g/dL. SpO₂ is 99%, the spleen is normal, EPO is normal to high and JAK2 is negative. P₅₀ is 17 mm Hg (normal 27).
+
+**What is the primary problem?**
+A. Clonal stem cell disease
+B. Chronic lung disease
+C. High 2,3-BPG
+D. Dehydration
+E. Hemoglobin that holds O₂ too tightly","**E. Hemoglobin that holds O₂ too tightly**
+Low P₅₀ = **left shift** → tissue is hypoxic → kidney makes EPO → polycythemia ➕ (high-affinity Hb).
+
+*Why not the others*
+✗ A: polycythemia vera has JAK2 and low EPO
+✗ B: SpO₂ would be low
+✗ C: would raise P₅₀
+✗ D: would not be familial or lower P₅₀","odc advanced-USMLE","","27",""
+"A trauma patient receives 14 units of red cells stored for 5 weeks. Hb is 10 g/dL and SaO₂ 99%, but lactate stays high.
+
+**Which change in stored blood contributes?**
+A. Gain of 2,3-BPG
+B. Formation of HbS
+C. Loss of 2,3-BPG
+D. Increased P₅₀
+E. Change of HbA to HbF","**C. Loss of 2,3-BPG**
+Stored RBCs lose 2,3-BPG ➕ → **left shift** → less O₂ released to tissue until it is rebuilt.
+
+*Why not the others*
+✗ A: would help O₂ release
+✗ B: genetic
+✗ D: P₅₀ falls
+✗ E: does not happen in storage","odc advanced-USMLE","","26",""
+"A 9-year-old boy with sickle cell disease has had a cold for 5 days. Hb falls from 8 to 4 g/dL. Reticulocytes 0.2%. The spleen is not palpable.
+
+**What is the most likely cause?**
+A. Splenic sequestration
+B. Hyperhemolysis
+C. Parvovirus B19 infection
+D. Acute chest syndrome
+E. Iron overload","**C. Parvovirus B19 infection**
+**Aplastic crisis** ➕: sudden Hb drop with **low** retic. In sequestration, retic is **high** and the spleen is big.
+
+*Why not the others*
+✗ A: high retic and a large, tender spleen
+✗ B: retic would be high
+✗ D: chest pain and new lung shadow
+✗ E: does not cause a sudden drop","sickle advanced-USMLE","","35",""
+"A 4-month-old girl with sickle cell disease is well. Her doctor starts daily penicillin.
+
+**Which problem does it prevent?**
+A. Pneumococcal sepsis from a damaged spleen
+B. Gallstones
+C. Parvovirus infection
+D. Vaso-occlusive pain
+E. Malaria","**A. Pneumococcal sepsis from a damaged spleen**
+Repeated infarcts → **functional asplenia** early in life ➕ → encapsulated bacteria. Vaccinate too.
+
+*Why not the others*
+✗ B: come from chronic hemolysis
+✗ C: a virus
+✗ D: hydroxyurea lowers this
+✗ E: penicillin does not work","sickle advanced-USMLE","","35",""
+"A 24-year-old man with sickle cell disease has pain, then chest pain, fever 39 °C, SpO₂ 84% on oxygen and a new shadow on chest X-ray.
+
+**Besides antibiotics and oxygen, what is the most important treatment?**
+A. Urgent splenectomy
+B. High-dose diuretics
+C. Hydroxyurea alone
+D. Exchange transfusion
+E. Methylene blue","**D. Exchange transfusion**
+Severe **acute chest syndrome**: quickly lower %HbS without raising viscosity too much.
+
+*Why not the others*
+✗ A: does not treat the lung
+✗ B: dehydration increases sickling
+✗ C: takes weeks to raise HbF
+✗ E: for methemoglobin","sickle advanced-USMLE","","37",""
+"A 27-year-old healthy man has painless red urine after a hot day of training. Electrophoresis: HbA 60%, HbS 38%, HbF 1%, HbA₂ 2%.
+
+**What is the most likely cause?**
+A. Hemolysis from G6PD deficiency
+B. Normal hemoglobin pattern
+C. Sickle cell disease (SS)
+D. Transfusion reaction
+E. Papillary necrosis in sickle cell trait","**E. Papillary necrosis in sickle cell trait**
+HbA > HbS = **trait (AS)**. The renal medulla is hypoxic, acidic and concentrated, so sickling happens there ➕.
+
+*Why not the others*
+✗ A: dark urine but no HbS
+✗ B: HbS is never normal
+✗ C: no HbA would be present
+✗ D: no transfusion","sickle advanced-USMLE","","32",""
+"A placenta is perfused with maternal and fetal blood at the same PO₂. Fetal blood takes up more O₂.
+
+**What is the molecular reason?**
+A. Fetal heme contains Fe³⁺
+B. γ chains bind 2,3-BPG weakly
+C. Fetal blood is more acidic, which raises affinity
+D. HbF does not show cooperation
+E. α chains are missing in HbF","**B. γ chains bind 2,3-BPG weakly**
+2,3-BPG sits between the two **β** chains. In HbF (α₂γ₂) the γ chain has fewer positive charges → weak binding → **left shift**.
+
+*Why not the others*
+✗ A: Fe³⁺ cannot bind O₂
+✗ C: acid lowers affinity
+✗ D: it does; its curve is sigmoidal
+✗ E: HbF is α₂γ₂","odc advanced-USMLE","","27",""
+"A 30-year-old man receives primaquine for *P. vivax* malaria. Three days later he is jaundiced. A supravital stain shows dark dots on the RBC membrane.
+
+**What are the dots?**
+A. Iron granules
+B. Ribosomal RNA network
+C. Malaria gametocytes
+D. Precipitated oxidized hemoglobin
+E. DNA remnants","**D. Precipitated oxidized hemoglobin**
+**Heinz bodies** ➕. Macrophages in the spleen bite them out → **bite cells**. Check G6PD before primaquine.
+
+*Why not the others*
+✗ A: Pappenheimer bodies
+✗ B: reticulocyte
+✗ C: banana or round shape inside the cell
+✗ E: Howell–Jolly bodies","metabolism advanced-USMLE","","13",""
+"A patient has Hb 8 g/dL and SaO₂ 98%. Each gram of Hb carries 1.34 mL O₂. Ignore dissolved O₂.
+
+**What is the arterial O₂ content?**
+A. 6.0 mL/dL
+B. 8.0 mL/dL
+C. 10.5 mL/dL
+D. 15.8 mL/dL
+E. 20.0 mL/dL","**C. 10.5 mL/dL**
+1.34 × 8 × 0.98 = **10.5 mL/dL** ➕ (normal about 20). In anemia PaO₂ and SaO₂ are normal, but **O₂ content is low**.
+
+*Why not the others*
+✗ A: too low
+✗ B: this is only the Hb value
+✗ D: would need Hb 12
+✗ E: normal value for Hb 15","hb-structure advanced-USMLE","","21",""
+"A 23-year-old pregnant woman has Hb 11 g/dL, MCV 65 fL and RBC 5.9 ×10⁶/µL. Ferritin is normal. HbA₂ is 5.6%.
+
+**Which chains form the hemoglobin that is raised?**
+A. α₂β₂
+B. α₂δ₂
+C. α₂γ₂
+D. β₄
+E. ζ₂γ₂","**B. α₂δ₂**
+**HbA₂ > 3.5%** + small cells + high RBC count = **β-thalassemia trait** ➕. Less β is made, so more δ pairs with α.
+
+*Why not the others*
+✗ A: HbA, which is reduced
+✗ C: HbF
+✗ D: HbH, in α-thalassemia
+✗ E: Hb Portland, embryo only","hb-structure advanced-USMLE","","20",""

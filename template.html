@@ -205,6 +205,8 @@ const SECTION_INFO = {
   mock:     ["📝 Mock exam", "Full-length practice papers (100 MCQs per set; pick the set in the deck menu) for the whole Summative: questions per lecture in about the same proportion as the real exam, each written in that lecturer's style. Answer every question, then press 🖨️ Print / PDF for an answer sheet: your answers marked ✓/✗, the key, and why every option is right or wrong."],
   general:  ["📚 General", ""],
 };
+// a subject can replace a section's description ("section_info" in subjects.json)
+for (const [s, text] of Object.entries(/*__SECTION_INFO__*/{})) if (SECTION_INFO[s]) SECTION_INFO[s][1] = text;
 // Summative switch: only show the cards of one exam group at a time
 const groups = GROUPS.filter(g => CARDS.some(c => c.group === g));
 let group = groups[groups.length - 1] || "";

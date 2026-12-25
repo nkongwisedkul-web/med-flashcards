@@ -301,7 +301,8 @@ def build_subject() -> dict:
         "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
         "/*__NOTES__*/{}", json.dumps({N["id"]: {k: N[k] for k in ("code", "slides", "w", "h", "spread", "pdfPages")
                                                   if k in N} for N in notes})).replace(
-        "/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False))
+        "/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False)).replace(
+        "/*__SECTION_INFO__*/{}", json.dumps(SUBJECT.get("section_info", {}), ensure_ascii=False))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")
