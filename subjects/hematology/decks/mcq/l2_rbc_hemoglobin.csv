@@ -1,0 +1,535 @@
+"front","back","tags","image","slide","show"
+"A 24-year-old man starts dapsone. Three days later he has fatigue, jaundice and dark urine. Hb falls from 14 to 8.5 g/dL.
+
+**Production of which substance is impaired in his red blood cells?**
+A. 2,3-bisphosphoglycerate
+B. δ-globin chains
+C. Spectrin
+D. NADPH
+E. NADH","**D. NADPH**
+**G6PD deficiency** → less NADPH from the HMP shunt → reduced glutathione falls → oxidative hemolysis.
+
+*Why not the others*
+✗ A: made in the Rapoport–Luebering pathway
+✗ B: only needed for HbA₂
+✗ C: a membrane protein
+✗ E: made in glycolysis","metabolism","lectures/l2/slide_013.jpg","13",""
+"A chemical damages RBCs by building up hydrogen peroxide. In normal cells it is changed directly to water by one enzyme.
+
+**Which enzyme does this?**
+A. Hexokinase
+B. Glutathione reductase
+C. Cytochrome b5 reductase
+D. Bisphosphoglycerate mutase
+E. Glutathione peroxidase","**E. Glutathione peroxidase**
+**GSH + H₂O₂ → H₂O**, by glutathione peroxidase. NADPH then restores GSH.
+
+*Why not the others*
+✗ A: first step of glycolysis
+✗ B: regenerates GSH from GSSG
+✗ C: reduces Fe³⁺ in Hb
+✗ D: makes 2,3-BPG","metabolism","lectures/l2/slide_013.jpg","13",""
+"Mature RBCs in a test tube are given glucose without oxygen.
+
+**What is the net ATP gain per glucose through the Embden–Meyerhof pathway?**
+A. 0
+B. 2
+C. 4
+D. 8
+E. 32","**B. 2**
+4 ATP made − 2 used = **2 ATP**.
+
+*Why not the others*
+✗ A: only if all flow passes through the 2,3-BPG shunt
+✗ C: gross yield before subtracting 2 used
+✗ D: not a yield of anaerobic glycolysis
+✗ E: needs mitochondria, which RBCs lack","metabolism","lectures/l2/slide_011.jpg","11",""
+"A researcher studies RBCs with no bisphosphoglycerate mutase.
+
+**Which change is expected?**
+A. Left shift of the O₂ dissociation curve
+B. Loss of NADPH
+C. Right shift of the O₂ dissociation curve
+D. Oxidation of heme iron to Fe³⁺
+E. Higher P50","**A. Left shift of the O₂ dissociation curve**
+No mutase → **no 2,3-BPG** → high O₂ affinity, **low P50**.
+
+*Why not the others*
+✗ B: depends on G6PD
+✗ C: needs more 2,3-BPG
+✗ D: depends on cytochrome b5 reductase
+✗ E: P50 falls","metabolism o2-curve","lectures/l2/slide_015.jpg","15",""
+"A 10-year-old boy has been blue since birth but has a normal heart and lungs. His younger sister looks the same. Arterial PaO₂ is 96 mm Hg.
+
+**Which enzyme is most likely deficient?**
+A. Glutathione peroxidase
+B. Cytochrome b5 reductase
+C. Bisphosphoglycerate phosphatase
+D. Glucose-6-phosphate dehydrogenase
+E. Pyruvate kinase","**B. Cytochrome b5 reductase**
+**Methemoglobin reductase (cytochrome b5 reductase)** returns Fe³⁺ to Fe²⁺.
+
+*Why not the others*
+✗ A: oxidative hemolysis
+✗ C: affects 2,3-BPG
+✗ D: causes hemolysis, not lifelong cyanosis
+✗ E: causes hemolytic anemia","metabolism methb","lectures/l2/slide_014.jpg","14",""
+"A 14-year-old girl has gallstones, mild jaundice and splenomegaly. Smear shows small round RBCs without central pallor. Her father had his spleen removed.
+
+**A defect in which component is most likely?**
+A. β-globin position 6
+B. Cytochrome b5 reductase
+C. Cytoskeletal protein linked to the membrane
+D. ABO carbohydrate antigen
+E. Porphyrin ring of heme","**C. Cytoskeletal protein linked to the membrane**
+**Spectrin, ankyrin, band 3, protein 4.2** maintain the biconcave shape. ➕ Hereditary spherocytosis.
+
+*Why not the others*
+✗ A: sickle cell disease
+✗ B: methemoglobinemia
+✗ D: determines blood group only
+✗ E: impairs heme synthesis","membrane","lectures/l2/slide_006.jpg","6",""
+"A biochemist lists what one molecule of normal deoxygenated HbA contains.
+
+**Which description is correct?**
+A. Two α chains, two δ chains, four hemes with Fe²⁺
+B. Two α chains, two β chains, four hemes with Fe³⁺
+C. Two α chains, two β chains, four hemes with Fe²⁺
+D. Four α chains, one heme with Fe²⁺
+E. Two α chains, two γ chains, four hemes with Fe²⁺","**C. Two α chains, two β chains, four hemes with Fe²⁺**
+Hb = tetramer (**2 α + 2 non-α**), one **ferrous** heme per chain.
+
+*Why not the others*
+✗ A: HbA₂
+✗ B: that is methemoglobin
+✗ D: wrong chains and heme number
+✗ E: HbF","hemoglobin","lectures/l2/slide_017.jpg","17",""
+"A fetus has a deletion removing all α-globin genes.
+
+**On which chromosome is the deletion, and which hemoglobin can still form?**
+A. Chromosome 16; HbA (α₂β₂)
+B. Chromosome 22; Gower 2 (α₂ε₂)
+C. Chromosome 11; HbF (α₂γ₂)
+D. Chromosome 16; Portland (ζ₂γ₂)
+E. Chromosome 11; HbA₂ (α₂δ₂)","**D. Chromosome 16; Portland (ζ₂γ₂)**
+α and ζ genes: **chromosome 16**. Portland contains no α chain.
+
+*Why not the others*
+✗ A: needs α chains
+✗ B: needs α chains; wrong chromosome
+✗ C: HbF needs α chains
+✗ E: needs α chains; wrong chromosome","hemoglobin","lectures/l2/slide_019.jpg","19",""
+"A β-globin gene is completely inactive on both chromosomes from conception.
+
+**Why is the infant healthy at birth?**
+A. The main hemoglobin at birth is α₂γ₂
+B. Maternal HbA crosses the placenta
+C. α chains can carry O₂ alone
+D. The main hemoglobin at birth is α₂δ₂
+E. Gower hemoglobins last until 1 year","**A. The main hemoglobin at birth is α₂γ₂**
+**HbF is 60–90% at birth**, so β-chain diseases appear after several months.
+
+*Why not the others*
+✗ B: maternal RBCs do not supply the fetus
+✗ C: free α chains damage the cell (➕)
+✗ D: HbA₂ is very low at birth
+✗ E: only embryonic","hemoglobin","lectures/l2/slide_020.jpg","20",""
+"Myoglobin has a hyperbolic O₂ curve and hemoglobin has a sigmoidal curve.
+
+**What explains the shape for hemoglobin?**
+A. Each heme binds O₂ independently
+B. Binding of O₂ to one heme increases the affinity of the others
+C. Hemoglobin contains Fe³⁺
+D. Hemoglobin binds O₂ irreversibly
+E. Hemoglobin has one heme","**B. Binding of O₂ to one heme increases the affinity of the others**
+**Cooperative binding** needs several subunits (T → R change).
+
+*Why not the others*
+✗ A: would give a hyperbola
+✗ C: Fe³⁺ cannot bind O₂
+✗ D: binding is reversible
+✗ E: that is myoglobin","o2-curve","lectures/l2/slide_021.jpg","21",""
+"A 29-year-old woman moves to a town at 3,800 m. One month later she feels well.
+
+**Which red cell change helps O₂ delivery?**
+A. Lower 2,3-BPG and lower P50
+B. No change in 2,3-BPG
+C. Lower 2,3-BPG and higher P50
+D. Higher 2,3-BPG and lower P50
+E. Higher 2,3-BPG and higher P50","**E. Higher 2,3-BPG and higher P50**
+**↑2,3-BPG** stabilizes the T state → right shift → more O₂ released.
+
+*Why not the others*
+✗ A: opposite of adaptation
+✗ B: it rises in chronic hypoxia
+✗ C: inconsistent
+✗ D: 2,3-BPG raises P50","o2-curve","lectures/l2/slide_026.jpg","26",""
+"Blood passes through exercising muscle, where pH is 7.2 and PCO₂ is 60 mm Hg.
+
+**Which effect on hemoglobin is expected?**
+A. Stabilization of the R state with higher O₂ affinity
+B. Oxidation of Fe²⁺ to Fe³⁺
+C. Polymerization of HbA
+D. Loss of cooperativity
+E. Stabilization of the T state with lower O₂ affinity","**E. Stabilization of the T state with lower O₂ affinity**
+**Bohr effect**: ↑H⁺ and ↑CO₂ favor O₂ release.
+
+*Why not the others*
+✗ A: occurs with high pH or low CO₂
+✗ B: needs an oxidant
+✗ C: only HbS polymerizes
+✗ D: cooperativity is kept","o2-curve","lectures/l2/slide_024.jpg","24",""
+"Four blood samples are compared with normal adult blood.
+
+**Which sample has a LOWER P50?**
+A. Blood at 40 °C
+B. Umbilical cord blood
+C. Blood with PCO₂ 70 mm Hg
+D. Blood from a patient with chronic anemia
+E. Blood at pH 7.1","**B. Umbilical cord blood**
+Cord blood is mostly **HbF**, which binds 2,3-BPG weakly → **left shift, low P50**.
+
+*Why not the others*
+✗ A: right shift
+✗ C: right shift
+✗ D: ↑2,3-BPG → right shift
+✗ E: right shift","o2-curve","lectures/l2/slide_027.jpg","27",""
+"An anxious 21-year-old breathes rapidly for 20 minutes. pH is 7.56 and PCO₂ is 22 mm Hg.
+
+**What happens to O₂ transport?**
+A. Left shift with less O₂ release to tissue
+B. No shift
+C. Right shift with more O₂ release to tissue
+D. Left shift with more O₂ release to tissue
+E. Right shift with less O₂ release to tissue","**A. Left shift with less O₂ release to tissue**
+**↑pH and ↓CO₂ → left shift**.
+
+*Why not the others*
+✗ B: pH and CO₂ both changed
+✗ C: occurs in acidosis
+✗ D: left shift reduces release
+✗ E: right shift increases release","o2-curve","lectures/l2/slide_027.jpg","27",""
+"A 5-year-old girl has repeated painful crises. Her parents are healthy.
+
+**Which change causes her disease?**
+A. Reduced production of β-globin
+B. Substitution of lysine for glutamate in β-globin
+C. Substitution of valine for glutamate in β-globin
+D. Substitution of glutamate for valine in α-globin
+E. Deletion of α-globin genes","**C. Substitution of valine for glutamate in β-globin**
+**Glu6Val in β-globin**, autosomal recessive; both parents carry one copy.
+
+*Why not the others*
+✗ A: β-thalassemia
+✗ B: HbC
+✗ D: wrong chain and direction
+✗ E: α-thalassemia","sickle","lectures/l2/slide_030.jpg","30",""
+"A 9-year-old boy has severe back pain after playing in cold water. His smear is shown.
+
+**What happens to his hemoglobin when it loses O₂?**
+A. It binds CO₂ irreversibly
+B. It is oxidized to the Fe³⁺ form
+C. It gains O₂ affinity
+D. It polymerizes into long rigid fibers
+E. It splits into free heme and globin in the plasma","**D. It polymerizes into long rigid fibers**
+**Deoxy-HbS polymerizes** → sickled rigid cells block small vessels → pain.
+
+*Why not the others*
+✗ A: CO₂ binding is reversible
+✗ B: methemoglobin
+✗ C: deoxygenation favors the T state
+✗ E: occurs only after lysis","sickle","images/cells/sickle.jpg","34","front"
+"A newborn screening test shows HbS and HbF, no HbA. The baby is well.
+
+**Until about what age is she protected from symptoms?**
+A. 6 months
+B. 5 years
+C. 12 years
+D. 2 weeks
+E. Lifelong","**A. 6 months**
+**HbF** prevents sickling until it is replaced by HbS at about 6 months.
+
+*Why not the others*
+✗ B: symptoms normally begin much earlier
+✗ C: symptoms normally begin much earlier
+✗ D: HbF is still very high
+✗ E: HbF falls to low levels","sickle","lectures/l2/slide_035.jpg","35",""
+"In a malaria-endemic area, 20% of healthy adults carry one HbS gene.
+
+**What is the best explanation for this high frequency?**
+A. The mutation arises again in most births
+B. Homozygotes have no symptoms
+C. Heterozygotes are protected from severe malaria
+D. HbS raises fertility
+E. Heterozygotes have more HbF","**C. Heterozygotes are protected from severe malaria**
+**Sickle cell trait** (AS) is usually asymptomatic and protects against severe malaria.
+
+*Why not the others*
+✗ A: it is inherited
+✗ B: homozygotes have severe disease
+✗ D: not established
+✗ E: not the reason","sickle","lectures/l2/slide_032.jpg","32",""
+"A 25-year-old man with sickle cell disease has frequent pain crises. A drug is started, and months later his MCV and HbF are higher.
+
+**Which drug is it?**
+A. Erythropoietin
+B. L-glutamine
+C. Methylene blue
+D. Iron sulfate
+E. Hydroxyurea","**E. Hydroxyurea**
+**Hydroxyurea raises HbF** → fewer crises and lower mortality.
+
+*Why not the others*
+✗ A: raises RBC production, not specifically HbF
+✗ B: lowers oxidative stress; does not raise HbF
+✗ C: treats methemoglobinemia
+✗ D: not a treatment for sickling","sickle","lectures/l2/slide_037.jpg","37",""
+"An 18-month-old boy with sickle cell disease becomes pale and lethargic over 3 hours. Heart rate 180/min, blood pressure 60/30 mm Hg, spleen 7 cm below the ribs. Hb falls from 8 to 4 g/dL; reticulocytes are high.
+
+**What is the most likely complication?**
+A. Aplastic crisis
+B. Methemoglobinemia
+C. Acute chest syndrome
+D. Splenic sequestration crisis
+E. Vaso-occlusive bone crisis","**D. Splenic sequestration crisis**
+Sickled cells are **trapped in the spleen** → sudden anemia and shock.
+
+*Why not the others*
+✗ A: reticulocytes would be LOW (➕)
+✗ B: cyanosis, no large spleen
+✗ C: chest pain and a lung infiltrate
+✗ E: pain without shock or sudden splenic growth","sickle","lectures/l2/slide_035.jpg","35",""
+"A man with sickle cell disease is having surgery.
+
+**Which condition would most increase the risk of sickling?**
+A. Supplemental oxygen
+B. Dehydration with acidosis
+C. Lower 2,3-BPG
+D. Warm room with intravenous fluids
+E. High HbF level","**B. Dehydration with acidosis**
+Sickling increases with **low O₂, ↑CO₂, ↓pH, dehydration, ↑2,3-BPG and cold**.
+
+*Why not the others*
+✗ A: protective
+✗ C: raises O₂ affinity, so less deoxy-HbS
+✗ D: protective
+✗ E: protective","sickle","lectures/l2/slide_033.jpg","33",""
+"A 49-year-old woman receives benzocaine spray before endoscopy. Ten minutes later she is cyanotic. Pulse oximetry is 85% and does not rise with oxygen. PaO₂ is normal and the blood looks brown.
+
+**What is the most likely cause?**
+A. CO binding to heme
+B. Oxidation of heme iron to Fe³⁺
+C. Right-to-left cardiac shunt
+D. Polymerization of hemoglobin
+E. Pulmonary embolism","**B. Oxidation of heme iron to Fe³⁺**
+**Methemoglobinemia**: “chocolate” blood, cyanosis that does not respond to O₂, normal PaO₂.
+
+*Why not the others*
+✗ A: exposure to smoke; blood is bright red
+✗ C: PaO₂ would be low
+✗ D: sickle cell disease
+✗ E: PaO₂ would be low","methb","lectures/l2/slide_039.jpg","39",""
+"A farm worker exposed to nitrates has a methemoglobin level of 38%, confusion and dyspnea. G6PD activity is normal.
+
+**After removing the exposure and giving O₂, what is the best treatment?**
+A. Methylene blue
+B. Sodium nitrite
+C. Folic acid
+D. Hydroxyurea
+E. Hyperbaric oxygen as first choice","**A. Methylene blue**
+**Methylene blue** helps reduce **Fe³⁺ → Fe²⁺**. ➕ It needs NADPH, so it is avoided in G6PD deficiency.
+
+*Why not the others*
+✗ B: creates more methemoglobin
+✗ C: no effect on methemoglobin
+✗ D: raises HbF in sickle cell disease
+✗ E: used for CO poisoning","methb","lectures/l2/slide_041.jpg","41",""
+"Four patients are started on new drugs.
+
+**Which drug is most likely to cause methemoglobinemia?**
+A. Omeprazole
+B. Amoxicillin
+C. Metformin
+D. Atorvastatin
+E. Dapsone","**E. Dapsone**
+Classic oxidants: **dapsone, sulfonamides, local anesthetics, nitrates/nitrites, aniline dyes**.
+
+*Why not the others*
+✗ A: not a typical oxidant
+✗ B: rash or allergy
+✗ C: lactic acidosis
+✗ D: muscle injury","methb","lectures/l2/slide_038.jpg","38",""
+"A couple is found drowsy in a closed room with a charcoal grill. Pulse oximetry shows 98%.
+
+**Which test is most useful to confirm the diagnosis?**
+A. Repeat pulse oximetry
+B. Methemoglobin reductase activity
+C. Hemoglobin electrophoresis
+D. Carboxyhemoglobin level by co-oximetry
+E. PaO₂","**D. Carboxyhemoglobin level by co-oximetry**
+**CO** binds Hb 240× more strongly than O₂. Pulse oximetry can be falsely normal (➕).
+
+*Why not the others*
+✗ A: reads COHb as oxyHb
+✗ B: not related to CO
+✗ C: finds inherited variants
+✗ E: dissolved O₂ is normal","cohb","lectures/l2/slide_042.jpg","42",""
+"A 33-year-old man is rescued from a house fire. COHb is 32%.
+
+**Besides blocking O₂ transport, CO harms cells by inhibiting which target?**
+A. Na⁺/K⁺-ATPase
+B. Cytochrome b5 reductase
+C. Cytochrome c oxidase
+D. Glucose-6-phosphate dehydrogenase
+E. Hexokinase","**C. Cytochrome c oxidase**
+CO binds **complex IV** → mitochondria stop, ROS increase.
+
+*Why not the others*
+✗ A: fails late because ATP is low, not a direct target
+✗ B: reduces methemoglobin
+✗ D: HMP shunt enzyme
+✗ E: glycolysis","cohb","lectures/l2/slide_043.jpg","43",""
+"A 50-year-old man who smokes 2 packs a day has COHb of 9%. He feels well.
+
+**What is the best interpretation?**
+A. Hereditary hemoglobin disorder
+B. Normal level for a nonsmoker
+C. Severe CO poisoning
+D. Laboratory error
+E. Expected level for a smoker","**E. Expected level for a smoker**
+COHb: healthy **<2%**, smokers **up to 15%**, symptoms at **20–30%**, coma **>40%**.
+
+*Why not the others*
+✗ A: exposure explains it
+✗ B: nonsmokers are below 2%
+✗ C: severe effects occur above 40%
+✗ D: smokers may reach 15%","cohb","lectures/l2/slide_045.jpg","45",""
+"A 28-year-old woman is unconscious after exposure to car exhaust. COHb is 45%. She has been moved to fresh air.
+
+**What is the most appropriate next step?**
+A. 100% oxygen, with hyperbaric oxygen considered
+B. Nasal oxygen at 2 L/min
+C. Methylene blue
+D. Observation in room air
+E. Exchange transfusion as first step","**A. 100% oxygen, with hyperbaric oxygen considered**
+High O₂ **displaces CO** from Hb; hyperbaric O₂ does it faster.
+
+*Why not the others*
+✗ B: too little oxygen
+✗ C: treats methemoglobinemia
+✗ D: CO leaves too slowly
+✗ E: not first-line","cohb","lectures/l2/slide_046.jpg","46",""
+"Two patients each have half of their hemoglobin unable to carry O₂: one from simple anemia, the other from CO poisoning. The CO patient is much sicker.
+
+**Why?**
+A. CO raises 2,3-BPG
+B. CO destroys RBCs immediately
+C. CO binds irreversibly
+D. CO makes the remaining hemes hold O₂ more tightly
+E. CO makes the remaining hemes release O₂ too early","**D. CO makes the remaining hemes hold O₂ more tightly**
+CO stabilizes the **R state → left shift**, so less O₂ is released, and complex IV is inhibited.
+
+*Why not the others*
+✗ A: not the cause
+✗ B: hemolysis is not the mechanism
+✗ C: binding is reversible
+✗ E: opposite","cohb o2-curve","lectures/l2/slide_042.jpg","42",""
+"Hemoglobin analysis of a 32-year-old healthy blood donor is performed.
+
+**Which result is normal?**
+A. HbA 20%, HbA₂ 0%, HbF 80%
+B. HbA 96.5%, HbA₂ 2.5%, HbF 1%
+C. HbA 90%, HbA₂ 6%, HbF 4%
+D. HbA 58%, HbS 39%, HbA₂ 3%
+E. HbA 0%, HbS 90%, HbF 10%","**B. HbA 96.5%, HbA₂ 2.5%, HbF 1%**
+Adult: HbA **>95%**, HbA₂ **<3.5%**, HbF **1–2%**.
+
+*Why not the others*
+✗ A: newborn pattern
+✗ C: HbA₂ too high (➕ β-thalassemia trait)
+✗ D: sickle cell trait
+✗ E: sickle cell disease","hemoglobin","lectures/l2/slide_020.jpg","20",""
+"A 20-year-old man work in high altitude for 6 months. The level of 2,3-BPG is increased. Which of the following will increase as a result of increased 2,3-BPG?
+A. Hemoglobin synthesis
+B. CO₂ release at alveoli
+C. CO₂ uptake at peripheral
+D. O₂ uptake at alveoli
+E. O₂ release at peripheral","**E. O₂ release at peripheral**
+**2,3-BPG lowers O₂ affinity** → right shift → more O₂ released to tissue.
+
+*Why not the others*
+✗ A: driven by EPO, not by 2,3-BPG
+✗ B: not the direct effect
+✗ C: not the direct effect
+✗ D: lower affinity does not increase uptake
+*NL-2021*","NL-exam","lectures/l2/slide_049.jpg","49",""
+"A 45-year-old firefighter was found collapsed in a building on fire. His oxygen saturation by pulse oximetry is 98%. Which of the following is expected to increase in his blood?
+A. Methemoglobin
+B. Sulfhemoglobin
+C. Carboxyhemoglobin
+D. S-nitrosohemoglobin
+E. Carbaminohemoglobin","**C. Carboxyhemoglobin**
+Fire → **CO → COHb**. Pulse oximetry can look normal.
+
+*Why not the others*
+✗ A: oxidant drugs and nitrites
+✗ B: rare, sulfur-containing drugs
+✗ D: nitric oxide-bound form
+✗ E: CO₂-bound form
+*NL-2021*","NL-exam","lectures/l2/slide_050.jpg","50",""
+"A 30-year-old man present with headache, dizziness, and shortness of breathing. He has a history of exposure to nitrite. Which of the following blood substances is increased in this patient?
+A. Methemoglobin
+B. Sulfhemoglobin
+C. Deoxyhemoglobin
+D. Carboxyhemoglobin
+E. Carbaminohemoglobin","**A. Methemoglobin**
+**Nitrite oxidizes Fe²⁺ → Fe³⁺**.
+
+*Why not the others*
+✗ B: not from nitrite
+✗ C: not the specific product
+✗ D: from CO
+✗ E: from CO₂
+*NL-2022*","NL-exam","lectures/l2/slide_051.jpg","51",""
+"Exposure to carbon monoxide (CO) from a building fire can lead to CO poisoning. Which of the followings describes the mechanism by which CO induces CO poisoning, possibly resulting from a fire outbreak EXCEPT?
+A. Competitive antagonist for Hb-O₂
+B. Inhibit cytochrome complex IV
+C. Induce oxidative stress
+D. Disrupt cellular respiration
+E. Bind irreversibly to hemoglobin","**E. Bind irreversibly to hemoglobin**
+CO binds **tightly but REVERSIBLY**, which is why 100% O₂ works.
+
+*Why not the others*
+✗ A: true: CO competes with O₂
+✗ B: true
+✗ C: true: ROS increase
+✗ D: true
+*NL-2024*","NL-exam","lectures/l2/slide_052.jpg","52",""
+"In the management of methemoglobinemia, what is the mechanism of action of administering Methylene blue?
+A. Inhibit the formation of methemoglobin
+B. Stimulate the production of red blood cells
+C. Increase the concentration of oxygen in the blood
+D. Convert Fe³⁺ back to Fe²⁺
+E. Activate antioxidant enzymes in the blood","**D. Convert Fe³⁺ back to Fe²⁺**
+**Fe³⁺ → Fe²⁺** restores O₂ binding.
+
+*Why not the others*
+✗ A: it reduces what has already formed
+✗ B: that is EPO
+✗ C: not its direct action
+✗ E: not its mechanism
+*NL-2024*","NL-exam","lectures/l2/slide_053.jpg","53",""
+"Which of the following is most closely associated with 2,3-BPG?
+A. Hemoglobin A1c
+B. Erythropoietin
+C. Oxygen dissociation curve (ODC)
+D. Methemoglobinemia
+E. Carboxyhemoglobin","**C. Oxygen dissociation curve (ODC)**
+2,3-BPG **shifts the curve to the right**.
+
+*Why not the others*
+✗ A: glycated Hb
+✗ B: RBC production
+✗ D: Fe³⁺ heme
+✗ E: CO-bound Hb
+*NL-2024*","NL-exam","lectures/l2/slide_054.jpg","54",""

@@ -1,0 +1,58 @@
+"front","back","tags","image","slide","show"
+"What does a CBC include?","**RBC, WBC and platelet counts, Hb, Hct, RBC indices (MCV, MCH, MCHC, RDW), blood smear**","cbc","images/l3-2/p1_3.jpg","1",""
+"Absolute WBC count formula","**Total WBC × % ÷ 100**","cbc high-yield","images/l3-2/p1_5.jpg","1",""
+"Normal absolute neutrophil and lymphocyte counts","Neutrophils **1,500–7,500 /µL**
+Lymphocytes **1,000–4,000 /µL**","cbc high-yield","images/l3-2/p1_5.jpg","1",""
+"Estimate WBC from a smear","**40×, average per field × 2,000**","smear high-yield","images/l3-2/p1_8.jpg","1",""
+"Estimate platelets from a smear","**100× oil, average per field × 20,000**","smear high-yield","images/l3-2/p1_8.jpg","1",""
+"Adequate platelets per oil field","**5–25** (<5 low, >25 high)","smear high-yield","images/l3-2/p2_1.jpg","2",""
+"Hb measurement: standard method and reagent","**Cyanmethemoglobin** method, **Drabkin's** solution
+Hb → metHb → cyanmetHb (stable)","cbc high-yield","images/l3-2/p2_2.jpg","2",""
+"Normal Hb: male / female","**13–17 / 12–15 g/dL**","cbc high-yield","images/l3-2/p2_2.jpg","2",""
+"Normal Hct: male / female + quick rule","**40–50% / 36–46%**
+**Hct ≈ Hb × 3**","cbc high-yield","images/l3-2/p2_3.jpg","2",""
+"Microhematocrit tubes: red vs blue","**Red = heparinized** (capillary blood)
+**Blue = plain** (blood already mixed with anticoagulant ➕)
+Spin 12,000–15,000 rpm for **5 minutes**","cbc","images/l3-2/p2_4.jpg","2",""
+"MCV: formula and normal range","**Hct × 10 ÷ RBC** → **80–100 fL**","indices high-yield","images/l3-2/p2_7.jpg","2",""
+"MCH: formula and normal range","**Hb × 10 ÷ RBC** → **27–32 pg**","indices high-yield","images/l3-2/p2_8.jpg","2",""
+"MCHC: formula and normal range","**Hb × 100 ÷ Hct** → **31–35 g/dL**","indices high-yield","images/l3-2/p2_9.jpg","2",""
+"High MCHC: which RBC?","**Spherocyte**
+Also false high in **cold agglutinin**","indices high-yield","images/l3-2/p2_9.jpg","2",""
+"RDW: meaning and normal range","Variation in RBC size (**anisocytosis**)
+**11.5–14.5%**","indices high-yield","images/l3-2/p3_1.jpg","3",""
+"Electrical impedance measures","**Cell size (volume)** and number","analyzer high-yield","images/l3-2/p3_4.jpg","3",""
+"Light scattering measures","**Size + cell contents** (nucleus, granules) → WBC differential","analyzer high-yield","images/l3-2/p3_6.jpg","3",""
+"Glucose >600 mg/dL: false change in CBC","RBCs swell in diluent → **MCV ↑, Hct ↑**","analyzer high-yield","images/l3-2/p3_9.jpg","3",""
+"Lipemia or icterus: false change","Cloudy sample → **Hb ↑**","analyzer high-yield","images/l3-2/p3_9.jpg","3",""
+"Too much anticoagulant, too little blood: false change","RBCs shrink → **MCV ↓**","analyzer","images/l3-2/p3_9.jpg","3",""
+"5 causes of a falsely HIGH WBC","**Nucleated RBCs, platelet clumps, giant platelets, cryoglobulin/lipid, malaria gametocytes**","analyzer high-yield","images/l3-2/p4_1.jpg","4",""
+"Falsely HIGH platelet count: causes","**RBC fragments / very small RBCs, cryoglobulin/lipid, WBC fragments after chemotherapy**","analyzer high-yield","images/l3-2/p4_2.jpg","4",""
+"Falsely LOW platelet count: causes","**Clotted sample, platelet clumping**","analyzer high-yield","images/l3-2/p4_2.jpg","4",""
+"Why EDTA is used for CBC","**Chelates Ca²⁺** → no clotting; keeps cell size and shape","clumping high-yield","images/l3-2/p4_3.jpg","4",""
+"EDTA-dependent pseudothrombocytopenia: mechanism","EDTA removes Ca²⁺ → **GPIIb/IIIa dissociates**, hidden epitopes exposed → antibodies clump platelets **in vitro**","clumping high-yield","images/l3-2/p4_7.jpg","4",""
+"EDTA-dependent clumping: what to do","**Redraw in sodium citrate, count promptly, × 1.1**
+No increased bleeding risk","clumping high-yield","images/l3-2/p4_7.jpg","4",""
+"Platelet satellitism","Platelets form a **ring around neutrophils** in EDTA blood
+Bridge: platelet **GPIIb/IIIa** – neutrophil **CD16 (FcγRIII)**","clumping high-yield","images/l3-2/p4_9.jpg","4",""
+"Clotted CBC tube: what to do","**Reject and recollect**; another anticoagulant cannot rescue it","clumping high-yield","images/l3-2/p4_5.jpg","4",""
+"Cold agglutinin: analyzer pattern and fix","**RBC ↓, Hct ↓, MCV ↑, MCH ↑, MCHC ↑**; Hb reliable
+**Warm to 37 °C ~30 min**, re-run","clumping high-yield","images/l3-2/p5_1.jpg","5",""
+"Cold agglutinin: antibody type and associations","**IgM, anti-I**
+*Mycoplasma pneumoniae*, infectious mononucleosis (anti-i), lymphoproliferative disease","clumping","images/l3-2/p5_1.jpg","5",""
+"Thick vs thin blood film","**Thick** → find malaria
+**Thin** → cell morphology","smear high-yield","images/l3-2/p5_5.jpg","5",""
+"Features of a good smear","Gradually thinner, edges away from the slide edge, smooth, **1/2–2/3 of the slide**","smear","images/l3-2/p5_7.jpg","5",""
+"Spreader angle for a thin film","**30–40°**","smear","images/l3-2/p5_6.jpg","5",""
+"Wright's stain: fixative","**Methanol**","smear","images/l3-2/p5_8.jpg","5",""
+"Differential count: how many WBCs are counted?","**100 WBCs**","smear","images/l3-2/p6_4.jpg","6",""
+"High RBC, Hb, Hct: causes","**Hypoxia, high altitude, lung disease, dehydration, kidney disease with high EPO**","interpretation high-yield","images/l3-2/p6_7.jpg","6",""
+"Low platelets: causes","**Dengue, marrow disease, hypersplenism, DIC, acute leukemia, ITP, chemotherapy/radiation, drugs, pseudothrombocytopenia**","interpretation high-yield","images/l3-2/p6_9.jpg","6",""
+"High platelets: causes","**ET, PV, myelofibrosis, CML**
+Reactive: **inflammation, infection, splenectomy**","interpretation high-yield","images/l3-2/p6_9.jpg","6",""
+"Critical Hb and Hct","Hb **<7 or >20 g/dL**
+Hct **<20 or >60%**","critical high-yield","images/l3-2/p7_1.jpg","7",""
+"Critical WBC and platelets","WBC **<2,000 or >30,000 /µL**
+Platelets **<50,000 or >1,000,000 /µL**","critical high-yield","images/l3-2/p7_1.jpg","7",""
+"Severe neutropenia","Absolute neutrophils **<500 /µL** → immediate alert","critical high-yield","images/l3-2/p7_1.jpg","7",""
+"Platelets <50,000: do this before reporting","**Look at the smear for clumps**","critical high-yield","images/l3-2/p7_1.jpg","7",""

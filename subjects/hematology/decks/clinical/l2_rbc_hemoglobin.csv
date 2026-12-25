@@ -1,0 +1,77 @@
+"front","back","tags","image","slide","show"
+"A Thai man takes an oxidant antimalarial drug. Two days later he has dark urine and jaundice.
+
+**Diagnosis, and which molecule is lacking in his RBCs?**","**G6PD deficiency → NADPH**
+Without NADPH, glutathione is not reduced and H₂O₂ damages the cell.","metabolism high-yield","lectures/l2/slide_013.jpg","13",""
+"A student asks why RBCs depend on the HMP shunt more than other cells do.
+
+**Answer?**","**RBCs have no mitochondria**, so the shunt is their only source of NADPH against oxidants (➕).","metabolism","lectures/l2/slide_012.jpg","12",""
+"A boy has anemia, jaundice and a large spleen. His RBCs are round with no central pallor.
+
+**Which group of proteins is defective?**","**Membrane–cytoskeleton proteins: ankyrin, spectrin, band 3, protein 4.2**
+➕ Hereditary spherocytosis.","membrane high-yield","lectures/l2/slide_006.jpg","6",""
+"A climber stays at 4,000 m for 3 weeks.
+
+**What happens to 2,3-BPG, the O₂ curve and P50?**","**2,3-BPG ↑, right shift, P50 ↑**
+More O₂ is released to tissue.","o2-curve high-yield","lectures/l2/slide_026.jpg","26",""
+"During a sprint, a muscle makes CO₂ and lactic acid and gets hot.
+
+**How does this change O₂ delivery?**","**Right shift → more O₂ released**
+Bohr effect plus temperature.","o2-curve high-yield","lectures/l2/slide_024.jpg","24",""
+"A patient receives many units of old stored blood that has lost 2,3-BPG.
+
+**Effect on O₂ delivery?**","**Left shift → less O₂ released to tissue**
+Hb holds O₂ too tightly. (➕ stored blood)","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""
+"A fetus takes O₂ from maternal blood across the placenta.
+
+**Which property of fetal Hb allows this?**","**HbF binds 2,3-BPG weakly → higher O₂ affinity**","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""
+"A septic patient has pH 7.18 and temperature 39.8 °C.
+
+**Which way does the curve shift?**","**Right** (acidosis + fever)","o2-curve","lectures/l2/slide_027.jpg","27",""
+"A child of African descent has severe leg pain and jaundice. The smear is shown.
+
+**Diagnosis and exact molecular defect?**","**Sickle cell disease: β-globin position 6, glutamate → valine**","sickle high-yield","images/cells/sickle.jpg","34","front"
+"A newborn has HbSS on screening but a normal examination. The parents ask when symptoms could begin.
+
+**What do you say?**","**At about 6 months**, when HbF falls and HbS takes over.","sickle high-yield","lectures/l2/slide_035.jpg","35",""
+"A healthy man is found to have about 40% HbS. He has no symptoms.
+
+**Diagnosis, and what benefit does it give?**","**Sickle cell trait → protection against severe malaria**","sickle high-yield","lectures/l2/slide_032.jpg","32",""
+"A 2-year-old with sickle cell disease is suddenly pale and weak, with a rapidly enlarging spleen and low blood pressure.
+
+**What is happening?**","**Splenic sequestration crisis**
+Sickled RBCs are trapped in the spleen.","sickle high-yield","lectures/l2/slide_035.jpg","35",""
+"A man with sickle cell disease has fever, chest pain, low O₂ saturation and a new lung infiltrate.
+
+**Complication?**","**Acute chest syndrome**","sickle high-yield","lectures/l2/slide_035.jpg","35",""
+"A woman with sickle cell disease has 6 pain crises a year.
+
+**Which drug reduces them, and how?**","**Hydroxyurea → raises HbF**, which reduces sickling.","sickle high-yield","lectures/l2/slide_037.jpg","37",""
+"A man with sickle cell disease plans a trip to a cold mountain area.
+
+**List his triggers for a crisis.**","**Hypoxia, cold, dehydration, extreme exercise**
+Acidosis and infection also promote sickling.","sickle","lectures/l2/slide_033.jpg","33",""
+"After benzocaine throat spray a patient turns blue. O₂ does not help, PaO₂ is normal, and the blood is brown.
+
+**Diagnosis and treatment?**","**Methemoglobinemia → stop the drug, methylene blue**
+➕ Avoid methylene blue in G6PD deficiency.","methb high-yield","lectures/l2/slide_039.jpg","39",""
+"An infant drinks formula made with well water from a farm and becomes cyanotic.
+
+**Which chemical is responsible?**","**Nitrates (fertilizer)** → methemoglobin","methb high-yield","lectures/l2/slide_038.jpg","38",""
+"Several healthy members of a family have had blue skin since birth. Heart and lungs are normal.
+
+**Two possible defects?**","**Cytochrome b5 reductase deficiency** or **Hb M**","methb","lectures/l2/slide_038.jpg","38",""
+"A family sleeping with a charcoal stove all wake with headache and dizziness. Pulse oximetry is 99%.
+
+**Diagnosis? Why is the oximeter normal?**","**CO poisoning**
+The oximeter cannot tell COHb from oxyHb (➕). Measure COHb with co-oximetry.","cohb high-yield","lectures/l2/slide_042.jpg","42",""
+"A man rescued from a fire has COHb 42% and is comatose.
+
+**Treatment?**","**100% O₂ immediately, then hyperbaric O₂**","cohb high-yield","lectures/l2/slide_046.jpg","46",""
+"A CO-poisoned patient still has cell damage after O₂ content of the blood is restored.
+
+**Which second mechanism explains it?**","**CO inhibits cytochrome c oxidase (complex IV)** → less ATP, more ROS","cohb high-yield","lectures/l2/slide_043.jpg","43",""
+"Hb analysis of a healthy 30-year-old: HbA 96%, HbA₂ 2.8%, HbF 1.2%.
+
+**Normal?**","**Yes**
+Adult: HbA >95%, HbA₂ <3.5%, HbF 1–2%.","hemoglobin high-yield","lectures/l2/slide_020.jpg","20",""
