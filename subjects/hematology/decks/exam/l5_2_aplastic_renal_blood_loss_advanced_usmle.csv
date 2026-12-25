@@ -1,0 +1,151 @@
+"front","back","tags","image","slide","show"
+"A 35-year-old woman had acute hepatitis 5 months ago. Now she has nosebleeds and fever. Hb 6.2 g/dL, WBC 1,800/µL with 30% neutrophils, platelets 15,000/µL, retic 0.5%. Marrow cellularity is 10% with no blasts.
+
+**How severe is her disease, and why?**
+A. Not aplastic anemia, because she has fever
+B. Severe, because platelets and reticulocytes meet the criteria
+C. Severe, because Hb is below 7
+D. Very severe, because Hb is below 7
+E. Non-severe, because ANC is above 500","**B. Severe, because platelets and reticulocytes meet the criteria**
+ANC = 540, which is not <500. But **2 of 3** are enough: platelets <20,000 and retic <1%.
+
+*Why not the others*
+✗ A: fever comes from neutropenia
+✗ C: Hb is not a severe criterion
+✗ D: very severe = ANC <200
+✗ E: only 2 of 3 are needed","aplastic advanced-USMLE","","18",""
+"A 28-year-old man has severe aplastic anemia. His brother is a full HLA match.
+
+**What is the best definitive treatment?**
+A. Monthly transfusions only
+B. G-CSF alone
+C. Oral iron
+D. Stem cell transplant from his brother
+E. ATG and cyclosporine","**D. Stem cell transplant from his brother**
+Young (**≤40**) + matched sibling = transplant first.
+
+*Why not the others*
+✗ A: support only; raises alloimmunization
+✗ B: does not cure
+✗ C: not iron deficiency
+✗ E: first choice if older or without a matched sibling","aplastic advanced-USMLE","","19",""
+"A 66-year-old man has severe aplastic anemia. He has no matched sibling.
+
+**What is the best first treatment?**
+A. All-trans retinoic acid
+B. Imatinib
+C. Antithymocyte globulin + cyclosporine ± eltrombopag
+D. Splenectomy
+E. Rituximab alone","**C. Antithymocyte globulin + cyclosporine ± eltrombopag**
+T cells attack stem cells, so **suppress T cells**.
+
+*Why not the others*
+✗ A: for APL
+✗ B: for CML
+✗ D: the spleen is not the problem
+✗ E: for B-cell disease","aplastic advanced-USMLE","","19",""
+"A 24-year-old man with severe aplastic anemia is waiting for a transplant from his sister. Hb 6.4 g/dL, dizzy. His sister wants to give blood today.
+
+**What should the team transfuse?**
+A. Platelets only
+B. Fresh whole blood from his sister
+C. Leukoreduced, irradiated RBCs from an unrelated donor
+D. Standard RBCs from his mother
+E. No blood until the transplant","**C. Leukoreduced, irradiated RBCs from an unrelated donor**
+Family blood → **HLA alloimmunization** → rejection. Irradiation prevents transfusion GVHD ➕.
+
+*Why not the others*
+✗ A: he needs RBCs
+✗ B: exposes him to donor antigens
+✗ D: still family blood
+✗ E: he has symptoms and Hb <7","aplastic advanced-USMLE","","19",""
+"A 12-year-old girl with short stature and abnormal thumbs has pancytopenia. Chromosome breakage test is positive. A transplant is planned.
+
+**Why must the usual chemotherapy dose be reduced?**
+A. Her cells cannot repair DNA damage
+B. She has iron overload
+C. Her kidneys make too much EPO
+D. She lacks G6PD
+E. Her marrow is fibrotic","**A. Her cells cannot repair DNA damage**
+**Fanconi anemia**: standard doses are very toxic ➕. She also has a high risk of leukemia and solid tumors.
+
+*Why not the others*
+✗ B: not the reason
+✗ C: no
+✗ D: wrong enzyme
+✗ E: it is hypocellular","aplastic advanced-USMLE","","8",""
+"A 48-year-old man has Hb 9 g/dL, WBC 2,000/µL and platelets 55,000/µL. The spleen is 8 cm below the ribs. Infection occurs often. Marrow is hypercellular with normal maturation. He has cirrhosis.
+
+**What is the mechanism of his pancytopenia?**
+A. Leukemic infiltration
+B. Impaired DNA synthesis
+C. Stem cell failure
+D. Marrow fibrosis
+E. Pooling and destruction in a large spleen","**E. Pooling and destruction in a large spleen**
+**Hypersplenism**: full marrow, low blood counts.
+
+*Why not the others*
+✗ A: no blasts
+✗ B: maturation would be abnormal
+✗ C: marrow would be empty
+✗ D: would give a dry tap","aplastic advanced-USMLE","","13",""
+"A 38-year-old man has ptosis that worsens at night and a mass in the anterior mediastinum. He now has pancytopenia and an empty marrow.
+
+**What links these findings?**
+A. Vitamin B₁₂ deficiency
+B. Tuberculosis
+C. Lead poisoning
+D. Autoimmunity caused by a thymoma
+E. Lymphoma in the marrow","**D. Autoimmunity caused by a thymoma**
+**Thymoma** → myasthenia gravis, pure red cell aplasia ➕ and rarely **aplastic anemia** (shown in the lecture).
+
+*Why not the others*
+✗ A: marrow would be full
+✗ B: does not explain ptosis
+✗ C: not linked
+✗ E: marrow is empty, not infiltrated","aplastic advanced-USMLE","","9",""
+"A 55-year-old man on dialysis takes a stable dose of EPO. His Hb was 11 g/dL and is now 8.6 g/dL. MCV 76 fL, ferritin 90 ng/mL, TSAT 13%, CRP normal.
+
+**What is the best next step?**
+A. IV iron and a search for blood loss
+B. Vitamin B₁₂
+C. Stop EPO
+D. Marrow biopsy
+E. Double the EPO dose","**A. IV iron and a search for blood loss**
+**Iron deficiency** is the most common cause of ESA failure ➕. In CKD, TSAT ≤20–30% is low.
+
+*Why not the others*
+✗ B: MCV is low
+✗ C: the need remains
+✗ D: too early
+✗ E: raises stroke risk without iron","renal advanced-USMLE","","24",""
+"A 60-year-old woman with CKD stage 4 starts a pill that blocks prolyl hydroxylase. Hb rises.
+
+**How does the drug work?**
+A. It replaces iron
+B. It keeps HIF from being broken down, so EPO rises
+C. It binds the EPO receptor directly
+D. It removes uremic toxins
+E. It blocks IL-6","**B. It keeps HIF from being broken down, so EPO rises**
+**HIF stabilizer**: the body ""feels"" hypoxia. It also lowers hepcidin ➕.
+
+*Why not the others*
+✗ A: no
+✗ C: EPO mimetic peptide or ESA
+✗ D: dialysis does
+✗ E: an antibody would do this","renal advanced-USMLE","","25",""
+"A 30-year-old man with a splenic rupture has Hb 13.8 g/dL on arrival. After 2 L of crystalloid, Hb is 9.5 g/dL. BP improves, and a repeat ultrasound shows no new blood.
+
+**Why did Hb fall?**
+A. New hemolysis
+B. The first Hb was a laboratory error
+C. Crystalloid destroys RBCs
+D. Marrow failure
+E. The remaining blood was diluted","**E. The remaining blood was diluted**
+IV fluid replaces volume, not cells. It shows the **loss that already happened**.
+
+*Why not the others*
+✗ A: no evidence
+✗ B: it was expected
+✗ C: isotonic fluid does not
+✗ D: takes weeks to appear","blood-loss advanced-USMLE","","29",""

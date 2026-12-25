@@ -1,0 +1,290 @@
+"front","back","tags","image","slide","show"
+"A 24-year-old woman collapses. BP is 78/40 mmHg, pulse 134/min, Hb 7 g/dL. Another woman with HbE/β-thalassemia also has Hb 7 g/dL but walks into the clinic.
+
+**What best explains the difference?**
+A. Different oxygen-carrying capacity per gram of Hb
+B. Age
+C. Iron stores
+D. MCV
+E. Speed of the fall in Hb","**E. Speed of the fall in Hb**
+**Acute** loss gives no time to adapt and also lowers blood volume. Chronic anemia is compensated.
+
+*Why not the others*
+✗ A: the main problem is time and volume, not this
+✗ B: both are young
+✗ C: not related to shock
+✗ D: cell size does not decide symptoms","definition","images/l4/p1_8.jpg","1",""
+"A healthy woman at 30 weeks of pregnancy has Hb 11.4 g/dL, MCV 89 fL and ferritin 60 ng/mL.
+
+**What is the best explanation?**
+A. Hemolysis
+B. Physiologic hemodilution
+C. Folate deficiency
+D. Iron deficiency anemia
+E. Bone marrow failure","**B. Physiologic hemodilution**
+Plasma volume rises more than RBC mass. Cutoff in pregnancy is **<11 g/dL**, so she is not anemic.
+
+*Why not the others*
+✗ A: no jaundice or retic rise
+✗ C: MCV would be high
+✗ D: ferritin and MCV are normal
+✗ E: other counts would be low","definition","images/l4/p1_5.jpg","1",""
+"A 40-year-old man has Hct 27% and reticulocytes 9%.
+
+**What is his reticulocyte production index?**
+A. 3.6
+B. 9.0
+C. 5.4
+D. 0.9
+E. 2.7","**A. 3.6**
+CRC = 9 × 27 ÷ 45 = 5.4. Hct 26–35 → divide by 1.5 = **3.6** (>2 = good response).
+
+*Why not the others*
+✗ B: this is the raw count
+✗ C: this is the CRC, before the maturation step
+✗ D: calculation error
+✗ E: this divides by 2.0, for Hct 16–25","retic","images/l4/p3_4.jpg","3",""
+"A 50-year-old woman has Hct 20% and reticulocytes 4%. The resident says, ""The marrow responds well, because the count is above normal.""
+
+**What is the correct reply?**
+A. The count is normal for an adult woman
+B. The RPI is 4.0, so there is hemolysis
+C. The RPI is 1.0, so the response is inadequate
+D. The RPI is 2.5, so there is bleeding
+E. Reticulocytes cannot be used in severe anemia","**C. The RPI is 1.0, so the response is inadequate**
+CRC = 4 × 20 ÷ 40 = 2; RPI = 2 ÷ 2 = **1.0** (<2).
+
+*Why not the others*
+✗ A: normal is 0.5–2.5%
+✗ B: no correction was made
+✗ D: wrong maturation time
+✗ E: they can, after correction","retic","images/l4/p3_5.jpg","3",""
+"A 30-year-old man has Hb 8 g/dL, RPI 4, LDH high, haptoglobin very low.
+
+**Which mechanism is most likely?**
+A. Low erythropoietin
+B. Iron deficiency
+C. Aplastic anemia
+D. Folate deficiency
+E. Increased RBC destruction","**E. Increased RBC destruction**
+RPI >2 + LDH ↑ + haptoglobin ↓ ➕ = **hemolysis**.
+
+*Why not the others*
+✗ A: RPI <2
+✗ B: RPI <2
+✗ C: RPI <2
+✗ D: RPI <2","retic","images/l4/p3_5.jpg","3",""
+"A 9-year-old boy has jaundice, gallstones and splenomegaly. His father had a splenectomy. MCHC is 37 g/dL. The smear is shown (arrows).
+
+**What is the primary defect?**
+A. DNA synthesis
+B. RBC membrane skeleton
+C. Hemoglobin β chain
+D. Heme synthesis
+E. G6PD enzyme","**B. RBC membrane skeleton**
+**Hereditary spherocytosis**: weak spectrin–ankyrin links ➕ → membrane loss → sphere.
+
+*Why not the others*
+✗ A: gives macroovalocytes
+✗ C: gives target or sickle cells
+✗ D: gives microcytic pale cells
+✗ E: gives bite cells","shapes","images/cells/spherocyte.jpg","4","front"
+"A 4-year-old girl has bloody diarrhea, then low urine output. Platelets are 40,000/µL and creatinine is high. PT and aPTT are normal. The smear is shown.
+
+**What causes the RBC shape (arrows)?**
+A. Shearing by microthrombi in small vessels
+B. Oxidation of hemoglobin
+C. Marrow fibrosis
+D. Lack of vitamin B₁₂
+E. Antibody on the RBC surface","**A. Shearing by microthrombi in small vessels**
+**HUS** → microangiopathic hemolysis → **schistocytes**.
+
+*Why not the others*
+✗ B: gives bite cells
+✗ C: gives teardrops
+✗ D: gives macroovalocytes
+✗ E: gives spherocytes","shapes","images/cells/schistocyte.jpg","4","front"
+"A 67-year-old man has weight loss and a massive spleen. Marrow aspiration gives a dry tap. The smear is shown.
+
+**What will the marrow biopsy show?**
+A. Sheets of plasma cells
+B. Giant metamyelocytes
+C. Normal cellularity
+D. Fibrosis
+E. Fat replacing the marrow","**D. Fibrosis**
+Teardrop cells + dry tap + huge spleen = **primary myelofibrosis**.
+
+*Why not the others*
+✗ A: myeloma shows rouleaux
+✗ B: megaloblastic anemia
+✗ C: does not fit a dry tap
+✗ E: aplastic anemia has no splenomegaly","shapes","images/cells/teardrop.jpg","4","front"
+"A 45-year-old man has long-standing cirrhosis. The smear is shown.
+
+**What is the name of the cells with arrows?**
+A. Target cells
+B. Stomatocytes
+C. Schistocytes
+D. Spherocytes
+E. Acanthocytes","**A. Target cells**
+Extra membrane for the Hb inside. Seen in **liver disease, thalassemia, HbE, post-splenectomy**.
+
+*Why not the others*
+✗ B: slit-like center
+✗ C: broken pieces
+✗ D: no central pallor
+✗ E: uneven spikes","shapes","images/cells/target.jpg","4","front"
+"A healthy blood donor's tube was left at room temperature for a day. The smear is shown.
+
+**What is the best action?**
+A. Refer for splenectomy
+B. Order a lipid panel for abetalipoproteinemia
+C. Start folate
+D. Repeat with a fresh sample
+E. Order G6PD level","**D. Repeat with a fresh sample**
+Echinocytes with short, even spikes are usually a **storage artifact**.
+
+*Why not the others*
+✗ A: no hemolysis
+✗ B: that gives acanthocytes with uneven spikes
+✗ C: not megaloblastic
+✗ E: that gives bite cells","shapes","images/cells/echinocyte.jpg","5","front"
+"A 3-year-old child from an old house has irritability, abdominal pain and Hb 9 g/dL, MCV 68 fL. The smear is shown.
+
+**The dots in the red cells (arrows) are made of which material?**
+A. Denatured hemoglobin
+B. Mitotic spindle
+C. Iron
+D. Ribosomal RNA
+E. DNA","**D. Ribosomal RNA**
+**Basophilic stippling** in **lead poisoning**.
+
+*Why not the others*
+✗ A: Heinz bodies, seen only with supravital stain
+✗ B: Cabot rings
+✗ C: Pappenheimer bodies
+✗ E: Howell–Jolly bodies","inclusions","images/cells/stippling.jpg","5","front"
+"A 6-year-old girl with sickle cell disease has the smear shown.
+
+**The finding (arrows) means she has a high risk of which problem?**
+A. Hyperviscosity
+B. Sepsis from encapsulated bacteria
+C. Lead encephalopathy
+D. Vitamin B₁₂ neuropathy
+E. Iron overload","**B. Sepsis from encapsulated bacteria**
+**Howell–Jolly bodies = no working spleen** → *S. pneumoniae* risk ➕ → vaccine and penicillin.
+
+*Why not the others*
+✗ A: rouleaux
+✗ C: stippling
+✗ D: macroovalocytes
+✗ E: Pappenheimer bodies","inclusions","images/cells/howelljolly.jpg","5","front"
+"A 60-year-old woman has dark urine and blue fingers in cold weather. The smear is shown.
+
+**What causes this pattern?**
+A. Loss of the spleen
+B. Low plasma protein
+C. IgM antibody on RBCs
+D. Iron deficiency
+E. High plasma immunoglobulin","**C. IgM antibody on RBCs**
+Irregular clumps = **agglutination**; cold AIHA is IgM ➕.
+
+*Why not the others*
+✗ A: gives Howell–Jolly bodies
+✗ B: does not clump cells
+✗ D: gives pencil cells
+✗ E: gives rouleaux, neat stacks","distribution","images/cells/agglutination.jpg","6","front"
+"A 52-year-old man drinks a bottle of whisky daily. Hb 11 g/dL, MCV 105 fL. Neutrophils have 3–4 lobes. B₁₂ and folate are normal.
+
+**What is the most likely cause of the macrocytosis?**
+A. Hereditary spherocytosis
+B. Folate deficiency
+C. Direct effect of alcohol and liver disease
+D. Pernicious anemia
+E. Iron deficiency","**C. Direct effect of alcohol and liver disease**
+Non-megaloblastic: **round** macrocytes, no hypersegmentation.
+
+*Why not the others*
+✗ A: MCV is not high
+✗ B: folate is normal
+✗ D: B₁₂ is normal
+✗ E: MCV would be low","mcv","images/l4/p6_8.jpg","6",""
+"Which patient is most likely to have a normal MCV?
+
+**Choose the best answer.**
+A. A vegan with numb feet
+B. A boy with HbE/β-thalassemia
+C. A woman with menorrhagia for 2 years
+D. A child with lead poisoning
+E. A man with end-stage kidney disease","**E. A man with end-stage kidney disease**
+Low EPO → fewer cells, but **normal size**.
+
+*Why not the others*
+✗ A: macrocytic
+✗ B: microcytic
+✗ C: iron deficiency → microcytic
+✗ D: microcytic","mcv","images/l4/p6_7.jpg","6",""
+"Howell-Jolly bodies ใน blood smear พบในโรคหรือภาวะใด ?
+
+**เลือกข้อที่ถูกต้อง**
+A. Splenectomy
+B. Liver cirrhosis
+C. Lead poisoning
+D. G6PD deficiency
+E. Iron deficiency anemia","**A. Splenectomy**
+No spleen to remove nuclear remnants.
+
+*Why not the others*
+✗ B: target cells, acanthocytes
+✗ C: basophilic stippling
+✗ D: bite cells, Heinz bodies
+✗ E: pencil cells
+*Exam question in the lecture*","NL-exam","images/l4/p8_7.jpg","8",""
+"ผู้ป่วย อายุ 25 ปี เป็นแผลในกระเพาะอาหาร อุจจาระดำมา 3 วัน CBC: Hb 10 g/dl, WBC 7,000/µl, platelet 300,000/µl
+
+**ผล blood smear จะพบสิ่งใดต่อไปนี้เพิ่มขึ้น ?**
+A. Microcyte
+B. Spherocyte
+C. Polychromasia
+D. Fragmented RBC
+E. Howell-Jolly body","**C. Polychromasia**
+Marrow responds to bleeding with young RBCs.
+
+*Why not the others*
+✗ A: needs weeks of iron loss
+✗ B: hereditary spherocytosis, AIHA
+✗ D: MAHA
+✗ E: asplenia
+*Exam question in the lecture*","NL-exam","images/l4/p8_8.jpg","8",""
+"After a splenectomy, which types of red blood cell is commonly observed in the peripheral blood smear?
+
+**Choose the best answer. (NL-Exam 2024)**
+A. Howell-Jolly body
+B. Spherocyte
+C. Schistocyte
+D. Target cell
+E. Tear drop cell","**A. Howell-Jolly body**
+The most typical finding. Target cells also occur, but are less specific.
+
+*Why not the others*
+✗ B: HS, AIHA
+✗ C: MAHA
+✗ D: can be seen, but Howell–Jolly is the classic answer
+✗ E: myelofibrosis
+*Exam question in the lecture*","NL-exam","images/l4/p8_9.jpg","8",""
+"A patient with chronic renal failure receives erythropoietin (EPO) therapy to manage anemia.
+
+**Which of the following laboratory findings is expected due to increased EPO administration? (NL-Exam 2024)**
+A. Heinz bodies
+B. Polychromasia
+C. Schistocytes
+D. Howell-Jolly bodies
+E. Basophilic stippling","**B. Polychromasia**
+EPO → more reticulocytes → polychromasia.
+
+*Why not the others*
+✗ A: G6PD deficiency
+✗ C: MAHA
+✗ D: asplenia
+✗ E: lead, thalassemia
+*Exam question in the lecture*","NL-exam","images/l4/p9_1.jpg","9",""
