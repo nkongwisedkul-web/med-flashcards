@@ -1,454 +1,465 @@
 "front","back","tags","image","slide","show"
-"A 35-year-old man has a mass in the anterosuperior mediastinum. The normal tissue next to the tumor contains the structure shown.
-
-**In which part of which organ is this structure normally found?**
-A. Cortex of the thymus
-B. White pulp of the spleen
-C. Paracortex of a lymph node
-D. Medulla of a lymph node
-E. Medulla of the thymus","**E. Medulla of the thymus**
-**Hassall's corpuscle** = whorled keratinized epithelial cells, **unique to the thymic medulla**.
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์เม็ดเลือดขาวชนิดนี้**
+A. Phagocytosis
+B. Nucleus 2-5 lobes
+C. ควบคุมการสร้าง antibody
+D. Adaptive immunity
+E. ถูกทั้งข้อ A และ B","**E. ถูกทั้งข้อ A และ B**
+**Neutrophil**: 2–5 lobes, small pink granules, phagocytosis (1st responders).
 
 *Why not the others*
-✗ A: holds densely packed thymocytes; corpuscles are medullary
-✗ B: has PALS and follicles
-✗ C: has HEVs and T cells
-✗ D: has cords and sinuses","thymus","images/cells/hassall.jpg","11","front"
-"A pathologist looks at the dark-staining outer zone of the thymus. It is packed with immature T lymphocytes (thymocytes).
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: หน้าที่ของ lymphocyte
+✗ D: หน้าที่ของ lymphocyte
 
-**Which process takes place here, together with proliferation?**
-A. Positive selection in the medulla
-B. Somatic hypermutation in the germinal center
-C. Positive selection in the cortex
-D. Negative selection in the medulla
-E. Antigen presentation in the paracortex","**C. Positive selection in the cortex**
-**Cortex = proliferation and positive selection**; **medulla = negative selection**.
-
-*Why not the others*
-✗ A: wrong location
-✗ B: a B-cell process
-✗ D: removes strongly self-reactive T cells later
-✗ E: involves mature T cells","thymus","lectures/l1-2/slide_007.jpg","7",""
-"A T lymphocyte has left the thymic cortex and now lies close to a Hassall's corpuscle.
-
-**Which step takes place here?**
-A. Negative selection in the thymic medulla
-B. Removal of RBCs in the red pulp
-C. B-cell maturation in lymph node follicles
-D. Positive selection in the thymic cortex
-E. Thymosin production","**A. Negative selection in the thymic medulla**
-**Medulla = negative selection**; mature T lymphocytes, Hassall's corpuscle, macrophages and dendritic cells (APC).
+*Post-test question*","post-test wbc","images/cells/pt_l1_neutrophil.jpg","44","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์เม็ดเลือดแดง**
+A. ขนาด 9-12 µm
+B. รูปร่างเป็นแบบ Biconcave
+C. ขนส่งออกซิเจน
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+RBC: **6–8 µm, biconcave, no nucleus**; hemoglobin transports O₂.
 
 *Why not the others*
-✗ B: unrelated
-✗ C: not a T-cell step
-✗ D: takes place in the cortex
-✗ E: a hormone for T-cell development, not a selection step","thymus","lectures/l1-2/slide_009.jpg","9",""
-"A 4-month-old boy has repeated infections. No thymic shadow is seen, and T cells are deficient.
+✗ A: ขนาด 6–8 µm
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด
 
-**Which abnormality is most likely?**
-A. Loss of the spleen
-B. G6PD deficiency
-C. Reed–Sternberg cell proliferation
-D. Deletion on chromosome 22
-E. Glu→Val change in β-globin","**D. Deletion on chromosome 22**
-**DiGeorge's syndrome (chromosome 22)** → **T cell deficiency**, ↑ susceptibility to infections.
-
-*Why not the others*
-✗ A: infections with encapsulated bacteria
-✗ B: hemolysis after oxidants
-✗ C: Hodgkin lymphoma in older patients
-✗ E: sickle cell disease","thymus","lectures/l1-2/slide_013.jpg","13",""
-"A CT scan of a healthy 68-year-old shows mostly fat where the thymus used to be.
-
-**What is the best explanation?**
-A. Metastatic cancer
-B. Normal involution after puberty
-C. Thymic hyperplasia
-D. Thymoma
-E. DiGeorge syndrome","**B. Normal involution after puberty**
-The thymus is active in childhood and **atrophies after puberty**.
+*Post-test question*","post-test rbc","lectures/l1-2/slide_039.jpg","39",""
+"**เซลล์เม็ดเลือดขาวชนิดนี้ทำหน้าที่อะไร**
+A. กำจัดหนอนพยาธิ
+B. Phagocytosis
+C. สร้างสาร heparin
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ B และ C**
+**Basophil**: phagocytosis + granules ที่มี **histamine** และ **heparin**.
 
 *Why not the others*
-✗ A: no mass is described
-✗ C: larger, not fatty and small
-✗ D: would be a mass
-✗ E: presents in infancy","thymus","lectures/l1-2/slide_006.jpg","6",""
-"A 2-year-old boy has almost no B cells but normal T cells. A lymph node is biopsied.
+✗ A: หน้าที่ของ eosinophil
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ A เป็นของ eosinophil
 
-**Which area is most likely underdeveloped?**
-A. High endothelial venules
-B. Capsule
-C. Follicles of the outer cortex
-D. Paracortex
-E. Subcapsular sinus","**C. Follicles of the outer cortex**
-**B cells live in cortical follicles**; without them there are no germinal centers.
-
-*Why not the others*
-✗ A: in the paracortex, preserved
-✗ B: connective tissue, unaffected
-✗ D: T-cell zone, preserved
-✗ E: lymph channel, unaffected","lymph-node","lectures/l1-2/slide_016.jpg","16",""
-"A researcher labels lymphocytes in the blood and follows them as they enter a lymph node.
-
-**Through which structure do most of them enter?**
-A. Efferent lymphatic vessels
-B. Medullary sinuses
-C. Central arteriole
-D. Afferent lymphatic vessels in the hilum
-E. High endothelial venules in the paracortex","**E. High endothelial venules in the paracortex**
-**HEVs** sit in the T-cell-rich **paracortex**.
+*Post-test question*","post-test wbc","images/cells/pt_l1_basophil.jpg","44","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับโครงสร้างในรูป**
+A. พบใน germinal center ของ lymph node
+B. เกิดจาก epithelial cells เรียงเป็น concentric keratinized whorls
+C. พบใน medulla ของ thymus
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ B และ C**
+**Hassall's corpuscle** = medullary epithelial cells, unique to the thymus.
 
 *Why not the others*
-✗ A: exit route
-✗ B: lead to the efferent vessel
-✗ C: found in the spleen
-✗ D: afferents bring lymph and enter at the capsule","lymph-node","lectures/l1-2/slide_016.jpg","16",""
-"A 19-year-old man has a sore throat and a tender neck node. Histology shows follicles with a pale center surrounded by a dark rim.
-
-**The dark rim mainly contains which cells?**
-A. Inactive B cells
-B. Macrophages
-C. Activated B cells
-D. Mature T cells
-E. Plasma cells","**A. Inactive B cells**
-**Mantle zone** = packed inactive B cells around the **germinal center**.
+✗ A: unique to thymic tissue
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ A ผิด","thymus","images/cells/hassall.jpg","11","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Cortex ของ Thymus**
+A. เป็นตำแหน่งของ proliferation และ positive selection
+B. ติดสีเข้มกว่า medulla
+C. ประกอบด้วย immature T lymphocytes (Thymocytes)
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+**Cortex**: dark-staining outer part, thymocytes, proliferation + **positive selection**.
 
 *Why not the others*
-✗ B: scattered; do not form the rim
-✗ C: in the pale germinal center
-✗ D: in the paracortex
-✗ E: in the medullary cords","lymph-node","lectures/l1-2/slide_017.jpg","17",""
-"One week after vaccination, antibody-secreting cells collect in the draining lymph node.
-
-**In which region are they most numerous?**
-A. Mantle zone
-B. Primary follicle
-C. Subcapsular sinus
-D. Medullary cords
-E. Paracortex","**D. Medullary cords**
-Activated B cells become **plasma cells** and move to the **medullary cords**.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ A","thymus","lectures/l1-2/slide_007.jpg","7",""
+"**กระบวนการใดเกิดขึ้นบริเวณที่พบ Hassall's corpuscle**
+A. Positive selection ของ T lymphocyte
+B. B cell maturation and differentiation
+C. Negative selection ของ T lymphocyte
+D. กำจัด old erythrocytes
+E. สร้าง plasma cells","**C. Negative selection ของ T lymphocyte**
+**Thymic medulla**: mature T lymphocytes, APC, Hassall's corpuscle, **negative selection**.
 
 *Why not the others*
-✗ A: inactive B cells
-✗ B: naïve B cells
-✗ C: receives afferent lymph
-✗ E: T cells and dendritic cells","lymph-node","lectures/l1-2/slide_018.jpg","18",""
-"A 26-year-old woman has a painless neck mass, night sweats and weight loss. The biopsy cell is shown.
+✗ A: เกิดใน cortex
+✗ B: เกิดใน lymphoid follicle ของ lymph node
+✗ D: เกิดใน red pulp ของ spleen
+✗ E: medullary cord ของ lymph node","thymus","lectures/l1-2/slide_009.jpg","9",""
+"เด็กชายอายุ 4 เดือน ติดเชื้อบ่อย ตรวจไม่พบ thymus และมี T cell deficiency
 
-**What is the most likely diagnosis?**
-A. Non-Hodgkin lymphoma
-B. Hodgkin lymphoma
-C. Thymoma
-D. Infectious mononucleosis
-E. Bacterial lymphadenitis","**B. Hodgkin lymphoma**
-**Reed–Sternberg cell** (“owl-eye”) is diagnostic and comes from **B cells**.
+**ข้อใดกล่าวถูกต้องเกี่ยวกับโรคนี้**
+A. คือ DiGeorge's syndrome
+B. เกิดจากความผิดปกติของ chromosome 22
+C. ต่อมน้ำเหลืองไม่มี B cell follicle
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ B และ C","**D. ถูกทั้งข้อ A และ B**
+**DiGeorge's syndrome** (chromosome 22) → T cell deficiency → ↑ susceptibility to infections.
 
 *Why not the others*
-✗ A: lacks Reed–Sternberg cells
-✗ C: mediastinal epithelial tumor
-✗ D: reactive atypical T cells
-✗ E: neutrophils, painful node","lymph-node","images/cells/rs.jpg","60","front"
-"A 45-year-old man with autoimmune hemolytic anemia has antibody-coated RBCs that are removed outside the vessels.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: B cell เจริญใน bone marrow จึงยังพบได้
+✗ E: ข้อ C ผิด","thymus","lectures/l1-2/slide_013.jpg","13",""
+"**ข้อใดกล่าวถูกต้องที่สุดเกี่ยวกับ Thymus**
+A. เป็น secondary lymphoid organ
+B. อยู่ใน posterior mediastinum
+C. ทำงานมากที่สุดในผู้สูงอายุ
+D. เป็นที่เจริญของ B cell
+E. สร้าง hormone Thymosin, Thymulin และ Thymopoietin","**E. สร้าง hormone Thymosin, Thymulin และ Thymopoietin**
+Thymus: 2 lobes, primary lymphoid organ, hormones for **T-cell development**.
 
-**Where does most of this removal take place?**
-A. Thymic medulla
+*Why not the others*
+✗ A: เป็น primary lymphoid organ
+✗ B: อยู่ใน anterosuperior mediastinum
+✗ C: active in childhood, atrophy after puberty
+✗ D: เป็นที่เจริญของ T cell","thymus","lectures/l1-2/slide_006.jpg","6",""
+"ผู้ป่วยไม่มี B cell แต่ T cell ปกติ
+
+**บริเวณใดของ lymph node จะเจริญน้อยผิดปกติ**
+A. Outer cortex (lymphoid follicle)
+B. Paracortex (inner cortex)
+C. High endothelial venules
+D. Medullary sinuses
+E. Capsule","**A. Outer cortex (lymphoid follicle)**
+**Outer cortex = B cell** and follicular dendritic cells.
+
+*Why not the others*
+✗ B: T cells, dendritic cells
+✗ C: อยู่ใน paracortex
+✗ D: reticular cell และ macrophages
+✗ E: dense connective tissue","lymph-node","lectures/l1-2/slide_016.jpg","16",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Paracortex ของ lymph node**
+A. พบ T cells และ dendritic cells
+B. เป็นตำแหน่งที่เกิด antigen presentation
+C. พบ High Endothelial Venules (HEV)
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+**Paracortex (inner cortex) = T cell zone + HEV + antigen presentation**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ B","lymph-node","lectures/l1-2/slide_016.jpg","16",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Secondary lymphoid follicle**
+A. Mantle zone ติดสีเข้ม ประกอบด้วย inactive B cells
+B. ประกอบด้วย naïve B cells และไม่มี germinal center
+C. Germinal center ติดสีจาง ประกอบด้วย activated B cells
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ A และ C","**E. ถูกทั้งข้อ A และ C**
+Secondary follicle = **germinal center (pale) + mantle zone (dark)**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เป็น primary follicle
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ B ผิด","lymph-node","lectures/l1-2/slide_017.jpg","17",""
+"หลังได้รับวัคซีน 1 สัปดาห์ เซลล์ที่สร้าง antibody เพิ่มขึ้นใน lymph node
+
+**เซลล์นี้พบมากที่สุดที่บริเวณใด**
+A. Subcapsular sinus
 B. Mantle zone
-C. Red pulp of the spleen
-D. Paracortex of lymph nodes
-E. White pulp of the spleen","**C. Red pulp of the spleen**
-**Macrophages in the splenic cords (red pulp)** remove old and abnormal RBCs.
+C. Paracortex
+D. Medullary cord
+E. Primary follicle","**D. Medullary cord**
+Activated B cells move from cortex to medulla → **plasma cells in medullary cord**.
 
 *Why not the others*
-✗ A: T-cell selection
+✗ A: ทางผ่านของ lymph
 ✗ B: inactive B cells
-✗ D: filters lymph, not blood
-✗ E: immune response to blood antigens","spleen","lectures/l1-2/slide_024.jpg","24",""
-"A drug selectively destroys T lymphocytes. The spleen is examined afterwards.
+✗ C: T cells
+✗ E: naïve B cells","lymph-node","lectures/l1-2/slide_018.jpg","18",""
+"หญิงอายุ 26 ปี คลำได้ก้อนที่คอ ไม่เจ็บ ผล biopsy ดังรูป
 
-**Which area shows the greatest cell loss?**
-A. Splenic sinusoids
-B. Sheath around the central arteriole
-C. Marginal zone
-D. Splenic cords
-E. Splenic follicles","**B. Sheath around the central arteriole**
-**PALS = T-cell zone** of the white pulp.
-
-*Why not the others*
-✗ A: endothelium and RBCs
-✗ C: B cells and macrophages
-✗ D: macrophages and RBCs
-✗ E: B cells","spleen","lectures/l1-2/slide_027.jpg","27",""
-"A 31-year-old woman whose spleen was removed 3 years ago arrives with fever, confusion and shock.
-
-**Loss of which function best explains her illness?**
-A. Production of thrombopoietin
-B. Production of neutrophils
-C. Maturation of T cells
-D. Clearance of encapsulated bacteria from blood
-E. Filtration of lymph","**D. Clearance of encapsulated bacteria from blood**
-Asplenia → severe sepsis from **encapsulated bacteria**.
+**ข้อใดกล่าวถูกต้อง**
+A. วินิจฉัย Hodgkin lymphoma
+B. เซลล์นี้คือ Reed-Sternberg cell (owl-eye appearance)
+C. เซลล์นี้มาจาก T cell
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ B และ C","**D. ถูกทั้งข้อ A และ B**
+**RS cell** is diagnostic of **Hodgkin lymphoma**, derived from **B cells**.
 
 *Why not the others*
-✗ A: not a splenic function
-✗ B: bone marrow
-✗ C: thymus
-✗ E: lymph nodes","spleen","lectures/l1-2/slide_033.jpg","33",""
-"A 57-year-old man with alcoholic cirrhosis has a spleen 8 cm below the ribs. Hb 9.8 g/dL, WBC 2,400/µL, platelets 55,000/µL. Marrow has normal to increased cellularity.
-
-**What is the most likely cause of the cytopenias?**
-A. Hypersplenism
-B. EDTA-dependent platelet clumping
-C. Acute leukemia
-D. Aplastic anemia
-E. Iron deficiency","**A. Hypersplenism**
-A large spleen **pools and destroys** cells while the marrow stays active.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: derived from B cells
+✗ E: ข้อ C ผิด","lymph-node","images/cells/rs.jpg","60","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Red pulp ของ Spleen**
+A. กำจัด old erythrocytes
+B. ประกอบด้วย splenic cords และ splenic sinusoids
+C. เป็น T cell zone
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+**Red pulp** (eosinophilic): cords + sinusoids, filter blood and remove old RBC.
 
 *Why not the others*
-✗ B: affects only the platelet count
-✗ C: blasts would be present
-✗ D: marrow would be hypocellular
-✗ E: does not lower all three lines","spleen","lectures/l1-2/slide_032.jpg","32",""
-"A patient has splenomegaly caused by raised pressure in the splenic vein rather than by cell destruction or infiltration.
-
-**Which condition is the most likely cause?**
-A. Chronic myeloid leukemia
-B. Hereditary spherocytosis
-C. Gaucher disease
-D. Malaria
-E. Portal vein thrombosis","**E. Portal vein thrombosis**
-**Congestive splenomegaly**: cirrhosis with portal hypertension, portal vein thrombosis.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: T cell zone คือ PALS ใน white pulp
+✗ E: ข้อ C ผิด","spleen","lectures/l1-2/slide_024.jpg","24",""
+"**ข้อใดจับคู่โครงสร้างกับเซลล์ได้ถูกต้อง**
+A. Marginal zone – B cells และ macrophages
+B. PALS – T cells
+C. Splenic cords – immature T cells
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+White pulp: **PALS = T cell zone**, splenic nodule = B cells; marginal zone = loose B cells + macrophages.
 
 *Why not the others*
-✗ A: myeloproliferative
-✗ B: extravascular hemolysis
-✗ C: infiltrative
-✗ D: infectious","spleen","lectures/l1-2/slide_030.jpg","30",""
-"A 9-year-old girl has bone pain and marked splenomegaly. Marrow shows macrophages filled with stored lipid.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: macrophages, lymphocytes, plasma cells, RBC
+✗ E: ข้อ C ผิด","spleen","lectures/l1-2/slide_027.jpg","27",""
+"ผู้ป่วยเคยตัดม้าม (splenectomy) มา 3 ปี มาด้วยไข้สูง และ shock
 
-**Which mechanism explains the splenomegaly?**
-A. Congestion
-B. Extravascular hemolysis
+**การสูญเสียหน้าที่ใดของม้ามอธิบายได้ดีที่สุด**
+A. Filter lymph
+B. T cell maturation
+C. Platelet storage
+D. Host defense ต่อ encapsulated bacteria
+E. Recycling iron","**D. Host defense ต่อ encapsulated bacteria**
+Spleen: host defense, especially against **encapsulated bacteria**.
+
+*Why not the others*
+✗ A: หน้าที่ของ lymph node
+✗ B: หน้าที่ของ thymus
+✗ C: ทำให้ platelet สูง ไม่ใช่สาเหตุของการติดเชื้อ
+✗ E: ไม่เกี่ยวกับการติดเชื้อ","spleen","lectures/l1-2/slide_033.jpg","33",""
+"ชายอายุ 57 ปี cirrhosis คลำม้ามได้ 8 cm Hb 9.8 g/dl, WBC 2,400/µl, platelet 55,000/µl Bone marrow ปกติ
+
+**ข้อใดถูกต้อง**
+A. Pancytopenia เกิดจาก bone marrow failure
+B. เกิด hypersplenism ร่วมด้วย
+C. เป็น congestive splenomegaly
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ B และ C**
+**Hypersplenism**: enlarged spleen + premature destruction → anemia, leukopenia, thrombocytopenia.
+
+*Why not the others*
+✗ A: bone marrow ปกติ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ A ผิด","spleen","lectures/l1-2/slide_032.jpg","32",""
+"**ข้อใดจับคู่สาเหตุของ Splenomegaly ได้ถูกต้อง**
+A. Infection – malaria
+B. Congestive – portal vein thrombosis
+C. Hematological – hereditary spherocytosis
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+Causes: infection, congestive, infiltrative, hematological disorders.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ B","spleen","lectures/l1-2/slide_030.jpg","30",""
+"**Splenomegaly จาก Gaucher's disease จัดอยู่ในกลุ่มสาเหตุใด**
+A. Congestive splenomegaly
+B. Infiltrative disorders
 C. Infection
-D. Infiltration
-E. Lymphoma","**D. Infiltration**
-**Gaucher disease** is infiltrative, like amyloidosis.
+D. Extravascular hemolysis
+E. Myeloproliferative disorders","**B. Infiltrative disorders**
+**Infiltrative**: Gaucher's disease, amyloidosis.
 
 *Why not the others*
-✗ A: needs portal hypertension
-✗ B: macrophages would contain RBC products
-✗ C: no organism or fever
-✗ E: malignant lymphocytes would be present","spleen","lectures/l1-2/slide_030.jpg","30",""
-"A healthy 25-year-old man donates blood. His smear is normal.
-
-**Which description fits his mature RBCs?**
-A. Biconcave, 6–8 µm, pallor one third of the diameter
-B. Biconcave, 3–5 µm, no pallor
-C. Spherical, 6–8 µm, no pallor
-D. Oval, 14–20 µm, folded nucleus
-E. Biconcave, 10–12 µm, nucleus present","**A. Biconcave, 6–8 µm, pallor one third of the diameter**
-RBC: **6–8 µm, biconcave, no nucleus, central pallor ~1/3**.
+✗ A: cirrhosis with portal hypertension, portal vein thrombosis
+✗ C: bacterial endocarditis, malaria, infectious mononucleosis
+✗ D: thalassemia, hereditary spherocytosis
+✗ E: myelofibrosis, CML, PV, ET","spleen","lectures/l1-2/slide_030.jpg","30",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ mature RBC**
+A. Central pallor ประมาณ 1/3 ของเส้นผ่านศูนย์กลาง
+B. Life span ประมาณ 120 days
+C. ผิวเซลล์มี ABO และ Rh antigen
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+RBC: 6–8 µm, biconcave, no nucleus, **pallor 1/3, 120 days, ABO/Rh**.
 
 *Why not the others*
-✗ B: 3–5 µm is platelet size
-✗ C: spherocytes
-✗ D: monocyte size
-✗ E: neither size nor nucleus is normal","rbc","lectures/l1-2/slide_039.jpg","39",""
-"Five days after a large gastrointestinal bleed, a 50-year-old man's smear shows many blue-gray RBCs and a few nucleated RBCs.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ B","rbc","lectures/l1-2/slide_039.jpg","39",""
+"ผู้ป่วยมี GI bleeding มา 5 วัน
 
-**What does this indicate?**
-A. Iron overload
-B. Loss of the spleen
-C. Marrow failure
-D. Laboratory staining error only
-E. Increased marrow RBC production","**E. Increased marrow RBC production**
-**Polychromasia and NRCs** = the marrow is responding to anemia.
-
-*Why not the others*
-✗ A: does not cause polychromasia
-✗ B: does not explain polychromasia
-✗ C: young cells would be absent
-✗ D: nucleated RBCs confirm a real change","rbc","lectures/l1-2/slide_041.jpg","41",""
-"A 38-year-old man returns from travel with cough and itching. The cell pictured makes up 22% of his leukocytes.
-
-**Which condition is the most likely cause?**
-A. Bacterial pneumonia
-B. Helminth infection
-C. Iron deficiency
-D. Aplastic anemia
-E. Viral infection","**B. Helminth infection**
-**Eosinophilia → parasites or allergy**. Major basic protein attacks larvae.
+**Peripheral blood น่าจะพบเซลล์ใดเพิ่มขึ้น**
+A. Nucleated red blood cell
+B. Megaloblast
+C. Polychromasia
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+Anemia → RBC production ↑ → **polychromasia/reticulocyte, NRC**.
 
 *Why not the others*
-✗ A: raises neutrophils
-✗ C: does not change WBC types
-✗ D: lowers all cell types
-✗ E: usually raises lymphocytes","wbc","images/cells/eos.jpg","44","front"
-"The cell pictured releases a substance that causes itching and vasodilation, and another that prevents clotting.
-
-**Which pair is correct?**
-A. Lysozyme and elastase
-B. Collagenase and proteinase 3
-C. Histamine and heparin
-D. Major basic protein and histamine
-E. Antibody and heparin","**C. Histamine and heparin**
-**Basophil granules**: histamine (hypersensitivity) + heparin (anticoagulant).
+✗ A: ถูก แต่ไม่ครบ
+✗ B: พบใน bone marrow ของ megaloblastic anemia
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","rbc","lectures/l1-2/slide_041.jpg","41",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์เม็ดเลือดขาวชนิดนี้**
+A. Granules มี major basic protein
+B. ปกติพบ 20-40% ของ WBC
+C. เพิ่มขึ้นใน parasitic infections และ allergic disorders
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+**Eosinophil**: bilobed, orange-red granules (MBP), **2–6%** of WBC.
 
 *Why not the others*
-✗ A: neutrophil granules
-✗ B: neutrophil granules
-✗ D: major basic protein is from eosinophils
-✗ E: antibody is from plasma cells","wbc","images/cells/baso.jpg","44","front"
-"A 20-year-old with bacterial tonsillitis has WBC 16,000/µL. The predominant cell is shown.
-
-**Which statement about this cell is correct?**
-A. It becomes a macrophage in tissue
-B. It contains mainly major basic protein
-C. It is the largest leukocyte
-D. It normally makes up 40–70% of leukocytes
-E. It makes antibodies","**D. It normally makes up 40–70% of leukocytes**
-**Neutrophil**: first responder, phagocytosis, raised in bacterial infection.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: 20–40% คือ lymphocyte
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","wbc","images/cells/eos.jpg","44","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ granules ของเซลล์ชนิดนี้**
+A. Heparin เป็น anticoagulant
+B. Major basic protein ทำลาย nematode larva
+C. Histamine ทำให้เกิด hypersensitivity reactions
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+**Basophil** (0–1%): dark-purple granules = histamine + heparin.
 
 *Why not the others*
-✗ A: monocyte
-✗ B: eosinophil
-✗ C: monocyte
-✗ E: B cell / plasma cell","wbc","images/cells/neut.jpg","44","front"
-"The cell pictured leaves the blood and settles in the brain, where it acts as the local phagocyte.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เป็นของ eosinophil
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","wbc","images/cells/baso.jpg","44","front"
+"ผู้ป่วยอายุ 20 ปี bacterial tonsillitis WBC 16,000/µl เซลล์ส่วนใหญ่ดังรูป
 
-**What is the tissue form called?**
-A. Plasma cell
-B. Alveolar macrophage
-C. Microglia
-D. Osteoclast
-E. Kupffer cell","**C. Microglia**
-**Monocyte → macrophage**: liver Kupffer, lung alveolar, brain microglia, bone osteoclast.
-
-*Why not the others*
-✗ A: derived from B cells
-✗ B: lung
-✗ D: bone
-✗ E: liver","wbc","images/cells/mono.jpg","50","front"
-"A patient with a viral infection has many large mononuclear cells with abundant pale blue cytoplasm and a few azurophilic granules. The nucleus is round.
-
-**Which function does this cell line perform?**
-A. Release of major basic protein
-B. Destroys virus-infected cells
-C. Primary hemostasis
-D. Oxygen transport
-E. Phagocytosis of bacteria","**B. Destroys virus-infected cells**
-**Lymphocytes** provide innate/adaptive immunity: antibodies and killing of infected or cancer cells.
+**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์นี้**
+A. Granules มี lysozyme, collagenase และ elastase
+B. เมื่อเข้า tissue จะเปลี่ยนเป็น macrophage
+C. ปกติพบ 40-70% ของ WBC
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+**Neutrophilia** in inflammation and bacterial infection.
 
 *Why not the others*
-✗ A: eosinophils
-✗ C: platelets
-✗ D: RBCs
-✗ E: neutrophils and monocytes","wbc","lectures/l1-2/slide_051.jpg","51",""
-"A 66-year-old woman with a urinary infection has WBC 21,000/µL. Smear: 70% segmented neutrophils, 14% bands, 3% metamyelocytes.
-
-**What is the best explanation?**
-A. Failure of neutrophil production
-B. Normal finding at this age
-C. Allergic reaction
-D. Acute leukemia
-E. Release of immature neutrophils from the marrow in response to infection","**E. Release of immature neutrophils from the marrow in response to infection**
-**Left shift**: bands and metamyelocytes appear in blood.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เป็น monocyte
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","wbc","images/cells/neut.jpg","44","front"
+"**ข้อใดจับคู่ตำแหน่งกับเซลล์ที่พัฒนามาจากเซลล์ในรูปได้ถูกต้อง**
+A. Bone – Osteoblast
+B. Liver – Kupffer cell
+C. Neural tissue – Microglia
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+**Monocyte → macrophage**: Kupffer cell, alveolar macrophage, microglia, **osteoclast**.
 
 *Why not the others*
-✗ A: count is high
-✗ B: bands and metamyelocytes are not normal in this number
-✗ C: raises eosinophils and basophils
-✗ D: needs blasts of at least 20%","wbc","lectures/l1-2/slide_052.jpg","52",""
-"A 33-year-old man has WBC 9,000/µL: neutrophils 60%, lymphocytes 28%, monocytes 7%, eosinophils 5%, basophils 0%.
+✗ A: bone = osteoclast
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด","wbc","images/cells/mono.jpg","50","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Agranulocytes**
+A. Nucleus แบ่งเป็น 2-5 lobes
+B. พบ azurophilic granules ได้ แต่ไม่มี specific granules
+C. ได้แก่ lymphocyte และ monocyte
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ B และ C**
+Agranulocytes = **mononuclear cells**, azurophilic granules only.
 
-**What is the best interpretation?**
-A. Normal WBC count and differential
-B. Eosinophilia
-C. Lymphopenia
-D. Abnormal because basophils are absent
-E. Leukocytosis with neutrophilia","**A. Normal WBC count and differential**
+*Why not the others*
+✗ A: เป็น neutrophil; agranulocyte เป็น mononuclear cell
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ A ผิด","wbc","lectures/l1-2/slide_051.jpg","51",""
+"หญิงอายุ 66 ปี urinary tract infection WBC 21,000/µl segmented neutrophil 70%, band 14%, metamyelocyte 3%
+
+**ข้อใดอธิบายได้ถูกต้องที่สุด**
+A. เป็นค่าปกติในผู้สูงอายุ
+B. เป็น acute leukemia
+C. เกิดจาก allergic reaction
+D. เกิดจาก bone marrow failure
+E. Bone marrow ปล่อย immature neutrophil ออกมาตอบสนองต่อ infection","**E. Bone marrow ปล่อย immature neutrophil ออกมาตอบสนองต่อ infection**
+Band and metamyelocyte in blood = **shift to the left**.
+
+*Why not the others*
+✗ A: WBC ปกติ 4,000–11,000
+✗ B: ไม่พบ blast
+✗ C: allergy เพิ่ม eosinophil และ basophil
+✗ D: จะได้ WBC ต่ำ","wbc","lectures/l1-2/slide_052.jpg","52",""
+"ผล WBC 9,000/µl: neutrophil 60%, lymphocyte 28%, monocyte 7%, eosinophil 5%, basophil 0%
+
+**ข้อใดแปลผลถูกต้องที่สุด**
+A. Neutrophilia
+B. Lymphopenia
+C. Eosinophilia
+D. Basophil ต่ำผิดปกติ
+E. ปกติทุกค่า","**E. ปกติทุกค่า**
 WBC **4,000–11,000**; N 40–70, L 20–40, M 4–10, E 2–6, B 0–1%.
 
 *Why not the others*
-✗ B: normal is 2–6%
-✗ C: normal is 20–40%
-✗ D: normal is 0–1%
-✗ E: both values are in range","wbc","lectures/l1-2/slide_043.jpg","43",""
-"A 7-year-old boy has petechiae 2 weeks after a cold. Platelets are 12,000/µL and several platelets are as large as RBCs. Hb and WBC are normal.
+✗ A: ปกติ 40–70%
+✗ B: ปกติ 20–40%
+✗ C: ปกติ 2–6%
+✗ D: ปกติ 0–1%","wbc","lectures/l1-2/slide_043.jpg","43",""
+"หญิงอายุ 16 ปี เลือดกำเดาไหลบ่อย มี petechiae ที่ขา ไม่ซีด ไม่มีไข้
 
-**What do the large platelets suggest?**
-A. Normal platelets
-B. Vitamin B12 deficiency
-C. Marrow failure
-D. Improper blood mixing
-E. Increased peripheral platelet destruction","**E. Increased peripheral platelet destruction**
-**Giant platelets** are seen with increased platelet destruction.
-
-*Why not the others*
-✗ A: normal size is 3–5 µm
-✗ B: macrocytic RBCs
-✗ C: other lines would also fall
-✗ D: clumps, not single giant platelets","platelet","lectures/l1-2/slide_055.jpg","55",""
-"A 48-year-old man with massive splenomegaly has a platelet count of 85,000/µL. Marrow megakaryocytes are normal.
-
-**Which mechanism contributes most?**
-A. Dilution by plasma
-B. Reduced thrombopoietin receptors
-C. Spread of platelets into lymph nodes
-D. Increased splenic pooling
-E. Endomitosis failure","**D. Increased splenic pooling**
-The spleen normally holds **1/3 of platelets**; a large spleen holds more.
+**เซลล์ชนิดใดน่าจะผิดปกติ และเซลล์นี้มาจากเซลล์ใด**
+A. RBC – Pronormoblast
+B. Neutrophil – Myeloblast
+C. Platelet – Megakaryocyte
+D. Platelet – Monoblast
+E. Lymphocyte – Lymphoblast","**C. Platelet – Megakaryocyte**
+Bleeding, petechiae, epistaxis → **platelet** ต่ำ; platelet มาจาก cytoplasm ของ **megakaryocyte**.
 
 *Why not the others*
-✗ A: does not give an isolated low platelet count
-✗ B: not suggested
-✗ C: not a storage site
-✗ E: megakaryocytes would be abnormal","platelet","lectures/l1-2/slide_055.jpg","55",""
-"A 16-year-old girl has nosebleeds and pinpoint red spots on her legs. She has no pallor, fever or jaundice.
+✗ A: จะมาด้วยซีด
+✗ B: จะมาด้วยไข้ ติดเชื้อ
+✗ D: monoblast → monocyte
+✗ E: เกี่ยวกับ immunity","blood","lectures/l1-2/slide_056.jpg","56",""
+"ชายอายุ 48 ปี ม้ามโตมาก platelet 85,000/µl Bone marrow พบ megakaryocyte ปกติ
 
-**Which cell type is most likely abnormal?**
-A. Lymphocyte
-B. Platelet
-C. RBC
-D. Neutrophil
-E. Monocyte","**B. Platelet**
-**Petechiae and epistaxis** = failure of primary hemostasis.
-
-*Why not the others*
-✗ A: would cause infections
-✗ C: would cause pallor and fatigue
-✗ D: would cause infections
-✗ E: does not cause bleeding","blood","lectures/l1-2/slide_056.jpg","56",""
-"Bacteria enter the body by two routes: one species through a skin wound into lymph, another directly into blood.
-
-**Which organs first filter each route (lymph / blood)?**
-A. Spleen / lymph node
-B. Thymus / spleen
-C. Lymph node / spleen
-D. Lymph node / thymus
-E. Bone marrow / spleen","**C. Lymph node / spleen**
-**Lymph node filters lymph; spleen filters blood.** Both are secondary lymphoid organs.
+**กลไกใดอธิบาย thrombocytopenia ได้ดีที่สุด**
+A. Increased splenic platelet pooling
+B. Endomitosis ผิดปกติ
+C. TPO ลดลงจาก bleeding
+D. Platelet ถูกเก็บใน lymph node
+E. Megakaryocyte ถูกแทนที่ด้วย fat","**A. Increased splenic platelet pooling**
+**Hypersplenism** → splenic pooling ↑ → thrombocytopenia.
 
 *Why not the others*
-✗ A: reversed
-✗ B: thymus does not filter antigen
-✗ D: thymus does not filter blood
-✗ E: marrow does not filter lymph","lymphoid-organs","lectures/l1-2/slide_033.jpg","33",""
-"A newborn mouse has its thymus removed. As an adult, T cells are absent but B cells are present.
-
-**Why do B cells still develop?**
-A. They mature in the bone marrow
-B. They mature in Hassall's corpuscles
-C. They mature in the liver after birth
-D. They mature in the PALS
-E. They mature in the spleen red pulp","**A. They mature in the bone marrow**
-Primary lymphoid organs: **bone marrow (B cells)** and **thymus (T cells)**.
+✗ B: megakaryocyte ปกติ
+✗ C: bleeding ทำให้ TPO เพิ่ม
+✗ D: เก็บที่ spleen
+✗ E: เป็น aplastic anemia","platelet","lectures/l1-2/slide_055.jpg","55",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Secondary lymphoid organs**
+A. Lymph node กรอง lymph
+B. Thymus เป็นที่เริ่มต้น adaptive immune response
+C. Spleen กรอง blood
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**D. ถูกทั้งข้อ A และ C**
+Secondary organs: lymphocytes interact with antigens → **adaptive immune responses**.
 
 *Why not the others*
-✗ B: part of the thymus
-✗ C: a fetal site
-✗ D: T-cell zone
-✗ E: site of RBC removal","lymphoid-organs","lectures/l1-2/slide_002.jpg","2",""
+✗ A: ถูก แต่ไม่ครบ
+✗ B: thymus เป็น primary, antigen-independent
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","lymphoid-organs","lectures/l1-2/slide_033.jpg","33",""
+"หนูทดลองถูกตัด thymus ตั้งแต่แรกเกิด
+
+**ข้อใดคือผลที่คาดว่าจะพบ**
+A. Outer cortex ของ lymph node ไม่มี B cell
+B. T cell ลดลงมาก แต่ B cell ยังพบได้
+C. Paracortex ของ lymph node มีเซลล์ลดลง
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+Primary lymphoid organs: **bone marrow (B cells), thymus (T cells)**; paracortex = T cell area.
+
+*Why not the others*
+✗ A: B cell เจริญใน bone marrow
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด","lymphoid-organs","lectures/l1-2/slide_002.jpg","2",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Platelet**
+A. มี nucleus 2 lobes
+B. พบ giant platelet เมื่อมี platelet destruction เพิ่มขึ้น
+C. ปกติ 1/3 ของ platelet เก็บที่ spleen
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+Platelet: fragments of megakaryocyte cytoplasm, no nucleus, stored in the spleen.
+
+*Why not the others*
+✗ A: platelet ไม่มี nucleus
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด","platelet","lectures/l1-2/slide_055.jpg","55",""
 "A 20-year-old female was diagnosed with Hodgkin's lymphoma. What is the cell derived from?
 A. T-cell
 B. B-cell

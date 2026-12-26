@@ -1,305 +1,5 @@
 "front","back","tags","image","slide","show"
-"A 28-year-old woman with menorrhagia has IDA. She is stable.
-
-**How should she take ferrous sulfate?**
-A. Morning, empty stomach, with vitamin C
-B. With an antacid to protect the stomach
-C. Only until Hb is normal
-D. With tea after meals
-E. Together with omeprazole","**A. Morning, empty stomach, with vitamin C**
-**Acidic environment required**.
-
-*Why not the others*
-✗ B: antacid lowers absorption
-✗ C: 3 to 6 months are needed
-✗ D: tea lowers absorption
-✗ E: take at a different time","iron high-yield","lectures/l10/slide_008.jpg","8",""
-"Which 325-mg tablet contains the most elemental iron?
-
-**Choose the best answer.**
-A. Ferrous sulfate
-B. Deferasirox
-C. Cyanocobalamin
-D. Ferrous fumarate
-E. Ferrous gluconate","**D. Ferrous fumarate**
-**106 mg** in fumarate.
-
-*Why not the others*
-✗ A: 65 mg
-✗ B: removes iron
-✗ C: a vitamin, no iron
-✗ E: 38 mg","iron","lectures/l10/slide_008.jpg","8",""
-"A patient starts oral iron today.
-
-**What is the first sign of response?**
-A. Normal Hb
-B. Reticulocytosis
-C. Normal ferritin
-D. Hb ↑ 1 g/dl
-E. Clear stool","**B. Reticulocytosis**
-Reticulocytosis **4–5 days**, before Hb rises.
-
-*Why not the others*
-✗ A: 6–8 weeks
-✗ C: needs 3 to 6 months
-✗ D: from the second week
-✗ E: stool becomes dark","iron high-yield","lectures/l10/slide_009.jpg","9",""
-"A patient with IDA cannot tolerate three different oral iron salts.
-
-**What is the next treatment?**
-A. Erythropoietin SC
-B. Folic acid
-C. A higher dose of ferrous sulfate
-D. Deferoxamine SC
-E. Ferric carboxymaltose IV","**E. Ferric carboxymaltose IV**
-**Intolerance of oral iron**.
-
-*Why not the others*
-✗ A: for renal anemia
-✗ B: not the missing substance
-✗ C: adverse effects are dose-dependent
-✗ D: an iron chelator","iron high-yield","lectures/l10/slide_010.jpg","10",""
-"A 45-year-old man has anti-intrinsic factor antibodies, MCV 122 and paresthesia.
-
-**What is the best treatment?**
-A. Meat, milk and eggs only
-B. Oral folic acid alone
-C. Lifelong intramuscular vitamin B12
-D. Prednisolone
-E. Intramuscular vitamin B12 for 2 weeks only","**C. Lifelong intramuscular vitamin B12**
-**Pernicious anemia = lifelong B12**.
-
-*Why not the others*
-✗ A: for diet-related deficiency
-✗ B: may exacerbate neurological complications
-✗ D: for AIHA
-✗ E: must be lifelong","b12 high-yield","lectures/l10/slide_013.jpg","13",""
-"A patient takes a drug for diabetes for many years and has vitamin B12 deficiency.
-
-**Which drug is the cause?**
-A. Metformin
-B. Deferiprone
-C. Phenytoin
-D. Methotrexate
-E. Danazol","**A. Metformin**
-Toxin exposure: nitrous oxide, **metformin**.
-
-*Why not the others*
-✗ B: agranulocytosis
-✗ C: folate deficiency
-✗ D: folate deficiency
-✗ E: hepatitis, masculinization","b12 high-yield","lectures/l10/slide_012.jpg","12",""
-"A smear shows this cell. Folate is low and vitamin B12 is low.
-
-**What is the correct order of treatment?**
-A. Folic acid first, vitamin B12 after 8 weeks
-B. ATG first
-C. Oral iron first
-D. Vitamin B12 before or alongside folic acid
-E. Folic acid only","**D. Vitamin B12 before or alongside folic acid**
-Protects from **neurological complications**.
-
-*Why not the others*
-✗ A: may exacerbate the nerve damage
-✗ B: for aplastic anemia
-✗ C: MCV is not low
-✗ E: does not correct B12 deficiency","folate b12 high-yield","images/cells/hyperseg1.jpg","15",""
-"A woman with rheumatoid arthritis takes methotrexate. MCV 115, vitamin B12 normal.
-
-**Which supplement does she need?**
-A. Deferasirox
-B. Folic acid 1 to 5 mg daily
-C. Hydroxocobalamin IM
-D. Eltrombopag
-E. Ferrous fumarate","**B. Folic acid 1 to 5 mg daily**
-Methotrexate → **folate deficiency**.
-
-*Why not the others*
-✗ A: for iron overload
-✗ C: B12 is normal
-✗ D: for aplastic anemia
-✗ E: MCV would be low","folate high-yield","lectures/l10/slide_014.jpg","14",""
-"A 24-year-old man has pancytopenia. The marrow is shown. ANC 300, platelets 9,000. His brother is a matched donor.
-
-**What is the best treatment?**
-A. Vitamin B12
-B. Oxymetholone alone
-C. Cyclosporine alone
-D. Observation with regular CBC
-E. Hematopoietic stem cell transplantation","**E. Hematopoietic stem cell transplantation**
-Severe AA, **< 50 years with MSD**.
-
-*Why not the others*
-✗ A: not a deficiency
-✗ B: for non-severe AA
-✗ C: for non-severe AA
-✗ D: only non-severe without symptoms","aplastic high-yield","images/cells/aa_marrow.jpg","19",""
-"A 63-year-old woman has severe aplastic anemia and no donor.
-
-**What is the first-line treatment?**
-A. Rituximab
-B. Eltrombopag monotherapy
-C. Anti-thymocyte globulin and cyclosporine
-D. Eculizumab
-E. Erythropoietin","**C. Anti-thymocyte globulin and cyclosporine**
-**ATG + CsA (± eltrombopag)**.
-
-*Why not the others*
-✗ A: for AIHA
-✗ B: given with ATG + CsA
-✗ D: for PNH
-✗ E: for renal anemia","aplastic high-yield","lectures/l10/slide_019.jpg","19",""
-"Romiplostim raises the platelet count.
-
-**Which receptor does it stimulate?**
-A. Thrombopoietin receptor
-B. Erythropoietin receptor
-C. Complement C5
-D. Glucocorticoid receptor
-E. Transferrin receptor","**A. Thrombopoietin receptor**
-**Thrombopoietin-receptor agonist** → megakaryocyte ↑.
-
-*Why not the others*
-✗ B: ESA
-✗ C: eculizumab blocks it, not a receptor
-✗ D: prednisolone
-✗ E: carries iron into the cell","aplastic high-yield","lectures/l10/slide_022.jpg","22",""
-"A 13-year-old boy takes danazol.
-
-**Which adverse effect is special for his age?**
-A. Serum sickness
-B. Neisserial infection
-C. Agranulocytosis
-D. Premature closure of epiphysis
-E. Dark stool","**D. Premature closure of epiphysis**
-Age **< 15 years**.
-
-*Why not the others*
-✗ A: ATG
-✗ B: eculizumab
-✗ C: deferiprone
-✗ E: oral iron","aplastic adverse-effect high-yield","lectures/l10/slide_022.jpg","22",""
-"A patient has morning hemoglobinuria. Red cells have no CD55 and CD59.
-
-**Which drug stops the intravascular hemolysis?**
-A. Deferiprone
-B. Eculizumab
-C. Prednisolone
-D. Cyclosporine
-E. Rituximab","**B. Eculizumab**
-Binds **C5**, no MAC.
-
-*Why not the others*
-✗ A: chelates iron
-✗ C: first-line in warm AIHA
-✗ D: for aplastic anemia
-✗ E: for AIHA","pnh high-yield","lectures/l10/slide_026.jpg","26",""
-"A patient with PNH has iron deficiency.
-
-**What is the reason?**
-A. Low intrinsic factor
-B. Iron stored in macrophages
-C. Iron chelation by eculizumab
-D. High hepcidin from CKD
-E. Iron loss through hemoglobinuria","**E. Iron loss through hemoglobinuria**
-Intravascular hemolysis → **hemoglobinuria**.
-
-*Why not the others*
-✗ A: lowers B12 absorption
-✗ B: occurs in inflammation
-✗ C: eculizumab binds C5
-✗ D: not in this patient","pnh high-yield","lectures/l10/slide_025.jpg","25",""
-"A patient has jaundice, clumping of red cells in the cold and an IgM antibody.
-
-**What is the first advice?**
-A. Avoid fava beans
-B. Avoid nitrous oxide
-C. Avoid cold
-D. Splenectomy
-E. Take iron with vitamin C","**C. Avoid cold**
-**Cold type AIHA**.
-
-*Why not the others*
-✗ A: G6PD deficiency
-✗ B: lowers B12
-✗ D: listed for warm type
-✗ E: for IDA","aiha high-yield","images/cells/coldtube.jpg","29",""
-"A woman with warm AIHA has taken prednisolone for 6 months.
-
-**Which problem should be checked?**
-A. High blood sugar
-B. Serum sickness
-C. Neisserial infection
-D. Low blood sugar
-E. Yersinia infection","**A. High blood sugar**
-S/E: **high blood sugar, osteoporosis, Cushingoid**.
-
-*Why not the others*
-✗ B: ATG
-✗ C: eculizumab
-✗ D: the opposite
-✗ E: deferoxamine","aiha adverse-effect high-yield","lectures/l10/slide_030.jpg","30",""
-"A CKD patient receives erythropoietin 3 times/wk.
-
-**What is the Hb goal?**
-A. 7–8 g/dL
-B. 8–9 g/dL
-C. 10–11.5 g/dL
-D. 13.5–15 g/dL
-E. 16–17 g/dL","**C. 10–11.5 g/dL**
-Avoid if **Hb > 13**.
-
-*Why not the others*
-✗ A: too low
-✗ B: too low
-✗ D: avoid above 13
-✗ E: higher risk of thrombosis","renal high-yield","lectures/l10/slide_034.jpg","34",""
-"A 70-year-old with CKD and colon cancer asks about ESA.
-
-**Which risk matters most for the cancer?**
-A. Dark stool
-B. Progression of tumor
-C. Agranulocytosis
-D. Masculinization
-E. Bone growth retardation","**B. Progression of tumor**
-ESA: thrombosis, stroke, **progression of tumor**.
-
-*Why not the others*
-✗ A: oral iron
-✗ C: deferiprone
-✗ D: anabolic steroid
-✗ E: deferoxamine","renal adverse-effect high-yield","lectures/l10/slide_034.jpg","34",""
-"A child with thalassemia uses a pump under the skin for 10 hours, 6 days a week.
-
-**Which drug is this?**
-A. Iron sucrose
-B. Deferasirox
-C. Deferiprone
-D. Eltrombopag
-E. Deferoxamine","**E. Deferoxamine**
-**SC or IV 8–12 hr, 5–7 days/week**.
-
-*Why not the others*
-✗ A: gives iron
-✗ B: oral, once daily
-✗ C: oral, 3 times daily
-✗ D: oral, for aplastic anemia","chelator high-yield","lectures/l10/slide_037.jpg","37",""
-"Which chelator removes iron only in the feces?
-
-**Choose the best answer.**
-A. Danazol
-B. Ferrous gluconate
-C. Deferasirox
-D. Deferiprone
-E. Deferoxamine","**C. Deferasirox**
-DFX: **fecal**.
-
-*Why not the others*
-✗ A: not a chelator
-✗ B: an iron salt
-✗ D: urinary
-✗ E: urinary + fecal","chelator high-yield","lectures/l10/slide_037.jpg","37",""
-"A 28-year-old male with beta-thalassemia/HbE disease, receiving regular blood transfusions, developed progressive iron overload as evidenced by elevated ferritin and abnormal T2* cardiac MRI. He began oral deferiprone therapy three months ago. Hemoglobin 8.5 g/dL, WBC 1×10⁹/L, neutrophils 5%, lymphocytes 85%, platelets 180×10⁹/L. The patient reported no infection, fever, or bleeding.
+"A 28-year-old male with beta-thalassemia/HbE disease, receiving regular blood transfusions, developed progressive iron overload as evidenced by elevated ferritin and abnormal T2* cardiac MRI. He began oral deferiprone therapy three months ago. At follow-up, cardiac function showed mild improvement. Laboratory results revealed hemoglobin 8.5 g/dL (13.5–17.5), WBC 1×10⁹/L (4–11), neutrophils 5% (40–75%), lymphocytes 85% (20–45%), and platelets 180×10⁹/L. The patient reported no infection, fever, or bleeding.
 
 **What is the most significant complication to monitor with deferiprone therapy?**
 A. Aplastic crisis
@@ -307,15 +7,16 @@ B. Thrombocytopenia
 C. Acute renal failure
 D. Acute hemolytic crisis
 E. Agranulocytosis","**E. Agranulocytosis**
-Serious, dose-dependent adverse effect of deferiprone. **Regular blood count monitoring** is essential.
+ANC = 1,000 × 5% = **50/µL**. Deferiprone needs **weekly CBC monitoring**; stop the drug.
 
 *Why not the others*
-✗ A: only neutrophils are very low
-✗ B: platelets are normal
-✗ C: not a listed adverse effect of deferiprone
-✗ D: not caused by deferiprone
-*Question in the lecture*","lecture-question high-yield","lectures/l10/slide_038.jpg","38",""
-"A 38-year-old woman presents with severe fatigue, dizziness, and shortness of breath. Examination reveals jaundice of the skin and sclerae. She reports no recent infections. Hemoglobin 6.5 g/dL, MCV 115 fL, PBS shows normochromic normocytic RBCs, microspherocytes 1+. Reticulocyte 12%, total bilirubin 5 mg/dL, direct bilirubin 0.5 mg/dL, direct antiglobulin test positive.
+✗ A: not a characteristic toxicity of deferiprone
+✗ B: platelets are normal (180×10⁹/L)
+✗ C: creatinine ↑ is seen with deferasirox
+✗ D: not a characteristic toxicity
+
+*Post-test question*","post-test lecture-question high-yield","lectures/l10/slide_038.jpg","38",""
+"A 38-year-old woman presents with severe fatigue, dizziness, and shortness of breath. Examination reveals jaundice of the skin and sclerae. She reports no recent infections. Laboratory findings: Hemoglobin 6.5 g/dL, MCV 105 fL, PBS shows normochromic normocytic RBCs, microspherocytes 1+. Reticulocyte counts 12%, total bilirubin 5 mg/dL, direct bilirubin 0.5 mg/dL, direct antiglobulin test positive.
 
 **What is the most appropriate first-line definitive treatment for this patient?**
 A. Immediate platelet transfusion
@@ -323,15 +24,16 @@ B. High-dose oral corticosteroids (e.g., prednisolone)
 C. IVIG
 D. Splenectomy
 E. Intramuscular vitamin B12 injections","**B. High-dose oral corticosteroids (e.g., prednisolone)**
-**Warm AIHA**.
+**Warm AIHA** → corticosteroids first.
 
 *Why not the others*
-✗ A: platelets are not the problem
-✗ C: not first-line
-✗ D: not first-line
-✗ E: reticulocytes are high and DAT is positive
-*Question in the lecture*","lecture-question high-yield","lectures/l10/slide_040.jpg","40",""
-"A 71-year-old woman with chronic kidney disease (Cr 2.2 mg/dL) presents with normocytic anemia (Hb 9.5 g/dL). Iron studies are initially normal. Her anemia is primarily attributed to erythropoietin (Epo) deficiency secondary to the renal disease.
+✗ A: platelets are not low
+✗ C: second-line or severe cases
+✗ D: after steroid failure or relapse
+✗ E: treats megaloblastic anemia
+
+*Post-test question*","post-test lecture-question high-yield","lectures/l10/slide_040.jpg","40",""
+"A 71-year-old woman with chronic kidney disease (Cr 2.2 mg/dL) presents with normocytic anemia (Hb 9.5 g/dL). Iron studies are initially normal. Her anemia is primarily attributed to Erythropoietin (Epo) deficiency secondary to the renal disease.
 
 **Which class of drug is indicated to stimulate erythroid progenitor cells in her treatment?**
 A. Iron supplement
@@ -339,11 +41,327 @@ B. Folic acid
 C. Erythropoiesis-stimulating agent (ESA)
 D. Glucocorticoids
 E. Immunosuppressive therapy","**C. Erythropoiesis-stimulating agent (ESA)**
-Stimulates the division and differentiation of **erythroid progenitor cells**.
+**ESA** replaces the missing EPO; monitor iron because ESA increases iron demand.
 
 *Why not the others*
-✗ A: iron studies are normal
-✗ B: anemia is normocytic
-✗ D: for AIHA
-✗ E: for aplastic anemia
-*Question in the lecture*","lecture-question high-yield","lectures/l10/slide_042.jpg","42",""
+✗ A: does not replace EPO
+✗ B: treats folate deficiency
+✗ D: for immune-mediated anemia
+✗ E: for aplastic anemia, AIHA
+
+*Post-test question*","post-test lecture-question high-yield","lectures/l10/slide_042.jpg","42",""
+"A 28-year-old woman presents with fatigue for 3 months and menorrhagia. She is hemodynamically stable. Laboratory results revealed hemoglobin 8.8 g/dL (12–15), MCV 68 fL (80–100), ferritin 6 ng/mL, WBC 6×10⁹/L (4–11), and platelets 420×10⁹/L. She also takes omeprazole after dinner.
+
+**What is the most appropriate instruction for ferrous sulfate in this patient?**
+A. Together with omeprazole to protect the stomach
+B. After meals with an antacid
+C. In the morning on an empty stomach with vitamin C, apart from omeprazole
+D. Until hemoglobin is normal, then stop at once
+E. Red blood cell transfusion first, then no iron","**C. In the morning on an empty stomach with vitamin C, apart from omeprazole**
+Oral iron needs an **acidic environment**.
+
+*Why not the others*
+✗ A: PPI removes the acidic environment
+✗ B: antacid lowers absorption
+✗ D: needs 3–6 months to replete iron stores
+✗ E: transfusion is for hemodynamic instability","iron high-yield","lectures/l10/slide_008.jpg","8",""
+"A 34-year-old pregnant woman has hemoglobin 9.6 g/dL (12–15), MCV 74 fL (80–100) and ferritin 8 ng/mL. She wants only one tablet per day and asks for the salt with the most elemental iron per tablet.
+
+**Which of the following is the best choice?**
+A. Ferrous fumarate 325 mg
+B. Ferrous sulfate 325 mg
+C. Ferrous gluconate 325 mg
+D. Ferrous gluconate 240 mg
+E. Deferasirox 325 mg","**A. Ferrous fumarate 325 mg**
+Ferrous fumarate 325 mg = **106 mg** elemental iron.
+
+*Why not the others*
+✗ B: 65 mg elemental iron
+✗ C: 38 mg elemental iron
+✗ D: 27 mg elemental iron
+✗ E: iron chelator","iron","lectures/l10/slide_008.jpg","8",""
+"A 45-year-old man with iron deficiency anemia started ferrous sulfate 5 days ago. He has dark stool and nausea but no abdominal pain. Laboratory results revealed hemoglobin 8.1 g/dL (8.0 before treatment), MCV 70 fL, and reticulocyte count 5% (1% before treatment). Stool occult blood is negative.
+
+**What is the best interpretation?**
+A. Treatment failure, change to intravenous iron
+B. Active GI bleeding, stop oral iron
+C. Vitamin B12 deficiency, add hydroxocobalamin
+D. Appropriate early response with expected adverse effects
+E. Iron overload, start deferoxamine","**D. Appropriate early response with expected adverse effects**
+**Reticulocytosis in 4–5 days**, Hb improves by week 2.
+
+*Why not the others*
+✗ A: Hb begins to improve by the second week
+✗ B: dark stool is an adverse effect of oral iron
+✗ C: MCV is low
+✗ E: treated only 5 days","iron high-yield","lectures/l10/slide_009.jpg","9",""
+"A 50-year-old woman with iron deficiency anemia is scheduled for hysterectomy in 2 weeks. She stopped three oral iron salts because of severe vomiting. Laboratory results revealed hemoglobin 8.6 g/dL (12–15), MCV 71 fL (80–100), ferritin 5 ng/mL, and creatinine 0.8 mg/dL.
+
+**What is the most appropriate treatment?**
+A. Ferrous fumarate at a higher dose
+B. Ferric carboxymaltose intravenously
+C. Erythropoietin subcutaneously
+D. Deferoxamine subcutaneously
+E. Folic acid orally","**B. Ferric carboxymaltose intravenously**
+IV iron: **intolerance of oral iron, need for rapid replacement (preoperative)**.
+
+*Why not the others*
+✗ A: intolerance of oral iron
+✗ C: no renal anemia
+✗ D: removes iron
+✗ E: MCV is low","iron high-yield","lectures/l10/slide_010.jpg","10",""
+"A 45-year-old man presents with fatigue and paresthesia of both feet. Laboratory results revealed hemoglobin 8.2 g/dL (13.5–17.5), MCV 122 fL (80–100), WBC 3×10⁹/L (4–11), platelets 110×10⁹/L, and positive anti-intrinsic factor antibodies.
+
+**What is the most appropriate long-term treatment?**
+A. Oral cyanocobalamin for 1 month
+B. Oral folic acid alone
+C. Prednisolone for 6 months
+D. Intramuscular vitamin B12 for 2 weeks only
+E. Lifelong intramuscular vitamin B12","**E. Lifelong intramuscular vitamin B12**
+**Pernicious anemia: lifelong B12** (IM, 1000 mcg).
+
+*Why not the others*
+✗ A: for diet-related deficiency
+✗ B: may exacerbate neurological complications
+✗ C: not the treatment of pernicious anemia
+✗ D: cause is permanent","b12 high-yield","lectures/l10/slide_013.jpg","13",""
+"A 62-year-old man with type 2 diabetes has taken the same oral drug for 10 years. He eats meat every day and has never had surgery. Laboratory results revealed hemoglobin 9.8 g/dL (13.5–17.5), MCV 114 fL (80–100), low serum vitamin B12, normal folate, and negative anti-intrinsic factor antibodies.
+
+**Which drug is the most likely cause?**
+A. Methotrexate
+B. Phenytoin
+C. Metformin
+D. Deferiprone
+E. Danazol","**C. Metformin**
+Toxin exposure for B12 deficiency: **nitrous oxide, metformin**.
+
+*Why not the others*
+✗ A: folate deficiency
+✗ B: folate deficiency
+✗ D: agranulocytosis
+✗ E: hepatitis, masculinization","b12 high-yield","lectures/l10/slide_012.jpg","12",""
+"A 55-year-old alcoholic man has a smooth tongue and numbness of the feet. The blood smear is shown. Laboratory results revealed hemoglobin 7.4 g/dL (13.5–17.5), MCV 124 fL (80–100), low serum folate, and low serum vitamin B12.
+
+**What is the most appropriate order of treatment?**
+A. Vitamin B12 before or alongside folic acid
+B. Folic acid alone, then check the MCV
+C. Folic acid first, vitamin B12 after 8 weeks
+D. Ferrous sulfate first, then vitamin B12
+E. Anti-thymocyte globulin first","**A. Vitamin B12 before or alongside folic acid**
+Concurrent deficiency: **initiate B12 before or alongside folic acid**.
+
+*Why not the others*
+✗ B: may exacerbate neurological complications
+✗ C: delays B12
+✗ D: no iron deficiency
+✗ E: for aplastic anemia","folate b12 high-yield","images/cells/hyperseg1.jpg","15",""
+"A 48-year-old woman with rheumatoid arthritis has taken weekly methotrexate for 2 years. Laboratory results revealed hemoglobin 9.4 g/dL (12–15), MCV 115 fL (80–100), WBC 3.8×10⁹/L (4–11), normal serum vitamin B12, and low folate. Neurologic examination is normal.
+
+**What is the most appropriate treatment for her anemia?**
+A. Hydroxocobalamin 1000 mcg IM monthly
+B. Ferrous sulfate 325 mg daily
+C. Eltrombopag
+D. Folic acid 1 to 5 mg daily
+E. Epoetin 3 times/wk","**D. Folic acid 1 to 5 mg daily**
+**Methotrexate, phenytoin** → folate deficiency.
+
+*Why not the others*
+✗ A: vitamin B12 is normal
+✗ B: MCV is high
+✗ C: for aplastic anemia
+✗ E: for renal anemia","folate high-yield","lectures/l10/slide_014.jpg","14",""
+"A 24-year-old man presents with gum bleeding and fever. The bone marrow is shown. Laboratory results revealed hemoglobin 6.8 g/dL (13.5–17.5), WBC 1.2×10⁹/L (4–11), neutrophils 0.3×10⁹/L, platelets 9×10⁹/L, and reticulocyte 15×10⁹/L. His brother is an HLA-matched donor.
+
+**What is the most appropriate definitive treatment?**
+A. Anti-thymocyte globulin and cyclosporine
+B. Hematopoietic stem cell transplantation
+C. Oxymetholone alone
+D. Eltrombopag alone
+E. Prednisolone","**B. Hematopoietic stem cell transplantation**
+**Severe AA + < 50 years + matched sibling donor → HSCT**.
+
+*Why not the others*
+✗ A: first-line when no matched sibling donor or older age
+✗ C: not first-line in severe AA
+✗ D: not first-line alone
+✗ E: treats AIHA","aplastic high-yield","images/cells/aa_marrow.jpg","19",""
+"A 63-year-old woman has severe aplastic anemia without a donor. She receives an intravenous immunosuppressive drug with cyclosporine. Ten days later she develops fever, rash, and joint pain. Hemoculture is negative.
+
+**Which drug most likely caused this reaction?**
+A. Cyclosporine
+B. Eltrombopag
+C. Danazol
+D. Eculizumab
+E. Anti-thymocyte globulin","**E. Anti-thymocyte globulin**
+ATG S/E: **serum sickness**.
+
+*Why not the others*
+✗ A: serum sickness is the adverse effect of ATG
+✗ B: thrombopoietin-receptor agonist
+✗ C: hepatitis, masculinization
+✗ D: headache, Neisserial infection","aplastic high-yield","lectures/l10/slide_019.jpg","19",""
+"A 57-year-old man with aplastic anemia still has platelets 8×10⁹/L (150–450), hemoglobin 7.9 g/dL, and neutrophils 0.6×10⁹/L after ATG and cyclosporine. The physician adds a drug that directly stimulates megakaryocytes and hematopoietic stem cells.
+
+**What is the mechanism of this drug?**
+A. Monoclonal antibody against C5
+B. Anti-CD20 monoclonal antibody
+C. Thrombopoietin-receptor agonist
+D. Erythropoietin-receptor agonist
+E. Anabolic steroid","**C. Thrombopoietin-receptor agonist**
+**Eltrombopag, romiplostim**.
+
+*Why not the others*
+✗ A: eculizumab
+✗ B: rituximab
+✗ D: ESA
+✗ E: oxymetholone, danazol","aplastic high-yield","lectures/l10/slide_022.jpg","22",""
+"A 13-year-old boy with non-severe aplastic anemia takes danazol. After one year, his voice is deep, ALT is 120 U/L (< 40), and hemoglobin has increased from 8 to 10 g/dL. His mother is worried because he has stopped growing.
+
+**What is the most likely explanation for his short stature?**
+A. Premature closure of epiphysis
+B. Bone growth retardation from deferoxamine
+C. Osteoporosis from glucocorticoids
+D. Iron overload of the pituitary
+E. Serum sickness","**A. Premature closure of epiphysis**
+Anabolic steroid S/E: **hepatitis, masculinization, premature closure of epiphysis in age < 15 years**.
+
+*Why not the others*
+✗ B: he does not take deferoxamine
+✗ C: he does not take glucocorticoids
+✗ D: not transfused
+✗ E: adverse effect of ATG","aplastic adverse-effect high-yield","lectures/l10/slide_022.jpg","22",""
+"A 32-year-old man has dark urine every morning. Laboratory results revealed hemoglobin 7.6 g/dL (13.5–17.5), LDH 1,900 U/L, direct antiglobulin test negative, and red cells without CD55 and CD59. He starts eculizumab. Three months later LDH is nearly normal, but mild anemia with C3d-coated red cells remains.
+
+**What best explains the remaining anemia?**
+A. Failure of eculizumab to block MAC
+B. Warm IgG autoantibody
+C. Agranulocytosis from eculizumab
+D. Extravascular hemolysis due to C3d deposition
+E. Vitamin B12 deficiency from eculizumab","**D. Extravascular hemolysis due to C3d deposition**
+Eculizumab binds **C5** → no MAC, but **C3d** stays on PNH red cells.
+
+*Why not the others*
+✗ A: LDH is nearly normal
+✗ B: no warm AIHA
+✗ C: adverse effect of deferiprone
+✗ E: not an adverse effect","pnh high-yield","lectures/l10/slide_026.jpg","26",""
+"A 29-year-old woman with paroxysmal nocturnal hemoglobinuria has received eculizumab for 4 months. She arrives with high fever, severe headache, and neck stiffness. WBC is 19×10⁹/L (4–11) with neutrophils 90%.
+
+**Which complication of the drug is most likely?**
+A. Yersinia infection
+B. Neisserial infection
+C. Serum sickness
+D. Agranulocytosis
+E. Stroke from high hemoglobin","**B. Neisserial infection**
+Eculizumab S/E: **headache, Neisserial infection**.
+
+*Why not the others*
+✗ A: deferoxamine
+✗ C: ATG
+✗ D: WBC is high; deferiprone
+✗ E: ESA","pnh high-yield","lectures/l10/slide_026.jpg","26",""
+"A 40-year-old man with paroxysmal nocturnal hemoglobinuria has hemoglobin 7.2 g/dL (13.5–17.5), MCV 72 fL (80–100), ferritin 9 ng/mL, and hemoglobinuria. He has no GI bleeding and eats a normal diet.
+
+**Which supplement is needed, and why?**
+A. Vitamin B12, because intrinsic factor is absent
+B. Folic acid, because methotrexate blocks it
+C. No iron, because hemolysis always gives iron overload
+D. Erythropoietin, because of renal anemia
+E. Iron, because it is lost through hemoglobinuria","**E. Iron, because it is lost through hemoglobinuria**
+PNH treatment: transfusion and **iron supplementation**.
+
+*Why not the others*
+✗ A: MCV is low
+✗ B: no methotrexate
+✗ C: ferritin is 9 ng/mL
+✗ D: no CKD","pnh high-yield","lectures/l10/slide_025.jpg","25",""
+"A 66-year-old woman has fatigue and blue fingers in winter. Her blood tubes at two temperatures are shown. Laboratory results revealed hemoglobin 8.4 g/dL (12–15), total bilirubin 3.2 mg/dL, direct bilirubin 0.4 mg/dL, and an IgM antibody.
+
+**What is the most appropriate treatment?**
+A. High-dose prednisolone as the first choice
+B. Splenectomy
+C. Avoid cold and give rituximab-based therapy if symptomatic
+D. Eltrombopag
+E. Danazol","**C. Avoid cold and give rituximab-based therapy if symptomatic**
+**Cold type AIHA**: avoid cold, rituximab-based therapy, plasma exchange (severe case).
+
+*Why not the others*
+✗ A: first-line in warm AIHA
+✗ B: listed for warm type AIHA
+✗ D: for aplastic anemia
+✗ E: listed for warm type AIHA","aiha high-yield","images/cells/coldtube.jpg","29",""
+"A 42-year-old woman with warm type AIHA relapses each time prednisolone is reduced. She now has a round face, fasting blood sugar 210 mg/dL, and a vertebral fracture. Hemoglobin is 7.9 g/dL (12–15) and direct antiglobulin test is positive.
+
+**What is the most appropriate next treatment?**
+A. Rituximab
+B. Continue high-dose prednisolone for 1 year
+C. Eculizumab
+D. Ferrous sulfate
+E. Deferasirox","**A. Rituximab**
+Steroid S/E: **high blood sugar, osteoporosis, Cushingoid**. Next: target therapy, immunosuppression, splenectomy.
+
+*Why not the others*
+✗ B: serious adverse effects already
+✗ C: blocks C5 in PNH
+✗ D: no iron deficiency
+✗ E: iron chelator","aiha adverse-effect high-yield","lectures/l10/slide_030.jpg","30",""
+"A 60-year-old man with chronic kidney disease (GFR 22 mL/min) receives erythropoietin 3 times/wk with iron supplement. Laboratory results revealed hemoglobin 13.6 g/dL (9.0 g/dL three months ago), ferritin 300 ng/mL, and BP 168/98 mmHg.
+
+**What is the most appropriate management?**
+A. Increase ESA until hemoglobin is 15 g/dL
+B. Continue the same dose, because hemoglobin is normal
+C. Add oxymetholone
+D. Stop ESA for now, because hemoglobin is above goal
+E. Start deferoxamine","**D. Stop ESA for now, because hemoglobin is above goal**
+Goal **Hb 10–11.5 g/dL**; high Hb and BP raise the risk of thrombosis and stroke.
+
+*Why not the others*
+✗ A: avoid if Hb > 13 g/dL
+✗ B: goal is 10–11.5 g/dL
+✗ C: for aplastic anemia
+✗ E: no transfusional iron overload","renal high-yield","lectures/l10/slide_034.jpg","34",""
+"A 70-year-old woman with chronic kidney disease (Cr 3.1 mg/dL) and colon cancer under treatment has hemoglobin 9.1 g/dL (12–15), MCV 88 fL, and normal iron studies. She had a stroke last year. Her physician hesitates to give an ESA.
+
+**What is the best reason?**
+A. ESA causes agranulocytosis
+B. ESA increases the risk of stroke and progression of tumor
+C. ESA causes serum sickness
+D. ESA causes premature closure of epiphysis
+E. ESA does not work in renal anemia","**B. ESA increases the risk of stroke and progression of tumor**
+ESA: **thrombosis, cardiovascular disease, HT, stroke, progression of tumor**.
+
+*Why not the others*
+✗ A: deferiprone
+✗ C: ATG
+✗ D: anabolic steroid
+✗ E: it is the treatment of renal anemia","renal adverse-effect high-yield","lectures/l10/slide_034.jpg","34",""
+"A 12-year-old girl with transfusion-dependent thalassemia uses an iron chelator by subcutaneous pump for 10 hours, 6 days a week. She now has high-frequency hearing loss, blurred vision, and is shorter than her friends. WBC is 7×10⁹/L (4–11) and creatinine is normal.
+
+**Which iron chelator is she taking?**
+A. Deferiprone
+B. Deferasirox
+C. Ferric carboxymaltose
+D. Romiplostim
+E. Deferoxamine","**E. Deferoxamine**
+**DFO**: SC/IV 8–12 hr; local reaction, visual/auditory, bone growth retardation, Yersinia infection.
+
+*Why not the others*
+✗ A: oral, agranulocytosis and arthralgia
+✗ B: oral once daily, creatinine ↑ and rash
+✗ C: gives iron
+✗ D: not an iron chelator","chelator high-yield","lectures/l10/slide_037.jpg","37",""
+"A 35-year-old man with transfusion-dependent thalassemia cannot use a pump and lives far from a hospital, so weekly CBC is impossible. Ferritin is 3,200 ng/mL, WBC 6×10⁹/L (4–11), and creatinine 0.7 mg/dL.
+
+**Which is the most suitable iron chelator, and what should be monitored?**
+A. Deferiprone – weekly CBC
+B. Deferoxamine – vision and hearing
+C. Deferasirox – creatinine and liver enzyme
+D. Deferasirox – serum sickness
+E. Deferiprone – creatinine only","**C. Deferasirox – creatinine and liver enzyme**
+**DFX**: oral once daily, fecal excretion, creatinine ↑, liver enzyme ↑, rash.
+
+*Why not the others*
+✗ A: weekly monitoring is impossible
+✗ B: needs SC or IV infusion
+✗ D: serum sickness = ATG
+✗ E: agranulocytosis must be monitored","chelator high-yield","lectures/l10/slide_037.jpg","37",""

@@ -1,454 +1,529 @@
 "front","back","tags","image","slide","show"
-"A 9-week-old embryo is examined after a miscarriage. The researcher wants to find the organ that has taken over blood cell production from the yolk sac and will reach its peak at 4–6 months.
+"**ในทารกแรกเกิด อวัยวะใดทำหน้าที่ในการสร้างเซลล์เม็ดเลือดแดง**
+A. Bone marrow
+B. York sac
+C. Liver
+D. Spleen
+E. Lymph node","**A. Bone marrow**
+Medullary hemopoiesis starts in the 4th month → **at birth → adult = bone marrow**.
 
-**Which organ is it?**
+*Why not the others*
+✗ B: yolk sac สร้างเลือดช่วง 2–3 weeks after fertilization
+✗ C: หลักช่วง fetus (max 4–6 months)
+✗ D: สร้างช่วง fetus (hepatic hemopoiesis)
+✗ E: สร้างช่วง fetus (hepatic hemopoiesis)
+
+*Post-test question*","post-test","lectures/l1-1/slide_032.jpg","32",""
+"**ข้อใดต่อไปนี้ คือคุณสมบัติของ Stem cell**
+A. Differentiation
+B. Self-renewal
+C. Quiescence
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ A, B และ C","**E. ถูกทั้งข้อ A, B และ C**
+Stem cell: **self-renewal, differentiation, quiescence (G0 phase)**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ C (Quiescence)
+
+*Post-test question*","post-test hematopoiesis","lectures/l1-1/slide_010.jpg","10",""
+"**อวัยวะใดทำหน้าที่ในการสร้าง hematopoietic cell จนถึง elderly**
 A. Liver
 B. Spleen
-C. Bone marrow
-D. Thymus
-E. Lymph node","**A. Liver**
-Yolk sac (2–3 weeks) → **liver (from 5–6 weeks, peak 4–6 months)** → bone marrow (from the 4th month).
+C. Vertebra
+D. Radius
+E. Tibia","**C. Vertebra**
+Flat bones (**pelvis, vertebrae, sternum**) keep red marrow until elderly.
 
 *Why not the others*
-✗ B: contributes only a small amount
-✗ C: starts in the 4th month and dominates near birth
-✗ D: site of T-cell maturation, not general hematopoiesis
-✗ E: minor contributor in this period","hematopoiesis","lectures/l1-1/slide_007.jpg","7",""
-"A 70-year-old man receives radiation to several bones for metastatic prostate cancer. His physician worries about marrow suppression.
+✗ A: สร้างช่วง fetus
+✗ B: สร้างช่วง fetus
+✗ D: long bone กลายเป็น yellow marrow
+✗ E: long bone กลายเป็น yellow marrow
 
-**Radiation to which site would remove the most active marrow?**
-A. Shaft of the tibia
-B. Shaft of the femur
-C. Radius
-D. Ribs
-E. Pelvis","**E. Pelvis**
-**Pelvis and vertebrae** keep the highest cellularity in old age, followed by sternum, then ribs.
-
-*Why not the others*
-✗ A: inactive after about age 20
-✗ B: mostly yellow marrow by the mid-20s
-✗ C: limb bone with yellow marrow in adults
-✗ D: active, but much less than the pelvis","hematopoiesis marrow","lectures/l1-1/slide_006.jpg","6",""
-"A 34-year-old woman receives a platelet transfusion and a red cell transfusion on the same day. Assume that all transfused cells survive for their full normal lifespan.
-
-**Which pair of lifespans is correct (RBC / platelet)?**
-A. 7–10 days / 120 days
-B. 30 days / 7–10 days
-C. 60 days / 30 days
-D. 120 days / 7–10 days
-E. 120 days / 6–12 hours","**D. 120 days / 7–10 days**
-**RBC 120 days, platelet 7–10 days**, granulocyte 6–12 hours in circulation.
+*Post-test question*","post-test","lectures/l1-1/slide_066.jpg","66",""
+"**ข้อใดถูกต้องที่สุดเกี่ยวกับ Bone marrow**
+A. สามารถเพิ่ม capacity ได้มากถึง 20 เท่า
+B. Red marrow จะมีปริมาณมากขึ้นตามอายุ
+C. ตำแหน่งที่เหมาะสมในการเจาะ bone marrow ในเด็ก คือ iliac crest
+D. M:E ratio ที่เหมาะสม คือ 2-4 : 1
+E. ปริมาณ Stem cells ใน bone marrow คือ 10 %","**D. M:E ratio ที่เหมาะสม คือ 2-4 : 1**
+Normal **M:E ratio = 2–4 : 1**.
 
 *Why not the others*
-✗ A: values are reversed
-✗ B: RBCs live about 120 days
-✗ C: both values are wrong
-✗ E: 6–12 hours is the granulocyte time in blood","hematopoiesis","lectures/l1-1/slide_008.jpg","8",""
-"A 45-year-old woman receives a drug that kills only cells in the cell cycle. Blood counts fall and then recover fully within weeks.
+✗ A: เพิ่มได้ 6–8 เท่า
+✗ B: red marrow ลดลง yellow marrow เพิ่มขึ้นตามอายุ
+✗ C: เด็กเล็ก (<1-2 yrs) เจาะที่ medial condyle of tibia
+✗ E: stem cell compartment < 0.01%
 
-**Which property of hematopoietic stem cells best explains why they survived?**
-A. Loss of the nucleus
-B. Expression of hemoglobin
-C. Endomitosis
-D. Quiescence in G0 phase
-E. Commitment to one lineage","**D. Quiescence in G0 phase**
-Most stem cells rest in **G0**. Survivors self-renew and differentiate to rebuild the marrow.
-
-*Why not the others*
-✗ A: occurs in late erythroid cells
-✗ B: found only in the erythroid line
-✗ C: megakaryocyte process
-✗ E: describes progenitors such as CFU-G","hematopoiesis","lectures/l1-1/slide_010.jpg","10",""
-"A 58-year-old man with end-stage kidney disease has Hb 7.8 g/dL, normal WBC and normal platelets. Reticulocytes are low.
-
-**Replacement of which factor is most appropriate?**
-A. M-CSF
-B. Erythropoietin
-C. G-CSF
-D. Thrombopoietin
-E. Interferon","**B. Erythropoietin**
-The kidney makes **EPO**. Loss of EPO causes anemia with a low reticulocyte count.
+*Post-test question*","post-test marrow-exam","lectures/l1-1/slide_048.jpg","48",""
+"**โรค/ภาวะใดต่อไปนี้เหมาะสมในการทำ Bone marrow examination**
+A. Thalassemia
+B. Pancytopenia
+C. Iron deficiency anemia
+D. Anemia of inflammation
+E. Coagulation disorders","**B. Pancytopenia**
+Indications: **pancytopenia**, thrombocytopenia, leukoerythroblastic blood picture, unknown fever/splenomegaly, staging.
 
 *Why not the others*
-✗ A: stimulates monocytes
-✗ C: raises granulocytes
-✗ D: stimulates platelets, which are normal
-✗ E: an inhibitor of hematopoiesis","hematopoiesis","lectures/l1-1/slide_011.jpg","11",""
-"A 27-year-old man has fever and lobar pneumonia. WBC is 19,000/µL, mostly neutrophils.
+✗ A: hemolytic anemia ไม่จำเป็น
+✗ C: ไม่จำเป็น
+✗ D: anemia of systemic disease ไม่จำเป็น
+✗ E: ไม่จำเป็น
 
-**Which mechanism best explains the high neutrophil count?**
-A. TNF-mediated stimulation of all stem cells
-B. Increased thrombopoietin
-C. Cytokine release stimulating granulopoiesis
-D. Longer neutrophil circulation of 120 days
-E. Increased renal EPO","**C. Cytokine release stimulating granulopoiesis**
-Infection → **cytokines (e.g. G-CSF)** → more granulocytes.
-
-*Why not the others*
-✗ A: TNF is listed as an inhibitor
-✗ B: response to bleeding; increases platelets
-✗ D: that is the RBC lifespan
-✗ E: response to hypoxia; increases RBC","hematopoiesis","lectures/l1-1/slide_029.jpg","29",""
-"A technician compares two cells of the same lineage. Cell X is larger, with deep blue cytoplasm and fine, loose chromatin. Cell Y is smaller, with pink cytoplasm and dense chromatin.
-
-**What causes the blue color in cell X?**
-A. Hemoglobin
-B. High RNA content
-C. Glycogen
-D. Iron granules
-E. Specific granules","**B. High RNA content**
-Immature cells are rich in **RNA**, which binds the basic dye. Basophilia fades with maturation.
+*Post-test question*","post-test marrow-exam","lectures/l1-1/slide_046.jpg","46",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์ชนิดนี้ที่พบใน Bone marrow**
+A. Eccentric nucleus
+B. พบ Perinuclear halo
+C. สร้าง antibody
+D. พัฒนามาจาก B-lymphocyte
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+**Plasma cell**: eccentric nucleus + perinuclear halo; activated B cell → plasma cell → antibody.
 
 *Why not the others*
-✗ A: makes cytoplasm pink
-✗ C: does not stain blue with Wright's stain
-✗ D: need an iron stain to show
-✗ E: appear later and are lineage-specific","maturation","lectures/l1-1/slide_012.jpg","12",""
-"A drug that blocks mitosis is given to an erythroid culture. The investigator wants to know the most mature stage that is directly affected.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ถูก แต่ไม่ครบ
 
-**Which stage is it?**
+*Post-test question*","post-test marrow-cells","images/cells/pt_l1_plasma.jpg","55","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์ชนิดนี้ที่พบใน Bone marrow**
+A. ทำลายเนื้อเยื่อกระดูก
+B. สร้างเนื้อเยื่อกระดูก
+C. สร้างสาร Histamine
+D. เซลล์ตัวอ่อนของ Platelets
+E. สร้าง Reticular fibers","**A. ทำลายเนื้อเยื่อกระดูก**
+**Osteoclast**: multinuclear cell 80–100 µm, bone resorption.
+
+*Why not the others*
+✗ B: osteoblast
+✗ C: mast cell
+✗ D: megakaryocyte มี nucleus เดียวแบบ multi-lobed
+✗ E: reticulum cell
+
+*Post-test question*","post-test marrow-cells","images/cells/pt_l1_osteoclast.jpg","59","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Hepatic hemopoiesis**
+A. เริ่มที่ 5-6 สัปดาห์ และ maximum ที่ 4-6 เดือน
+B. เกิดที่ mesenchyme ของ yolk sac
+C. สร้างได้ทั้ง erythroid, leukocyte และ megakaryocyte
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ A และ C","**E. ถูกทั้งข้อ A และ C**
+Hepatic: **5–6 weeks, max 4–6 months**, in **liver, spleen, lymph node**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เป็น mesoblastic period
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ B ผิด","hematopoiesis","lectures/l1-1/slide_007.jpg","7",""
+"ผู้ป่วยชายอายุ 70 ปี ได้รับ radiation ที่กระดูกเพื่อรักษามะเร็ง
+
+**ตำแหน่งใดกระทบต่อการสร้างเม็ดเลือดมากที่สุด**
+A. Shaft of femur
+B. Shaft of tibia
+C. Pelvis
+D. Radius
+E. Skull","**C. Pelvis**
+Active red marrow in elderly: flat bone, most in **pelvis และ vertebrae**.
+
+*Why not the others*
+✗ A: long bone เป็น yellow marrow ในผู้สูงอายุ
+✗ B: yellow marrow
+✗ D: yellow marrow
+✗ E: เป็น flat bone แต่ red marrow น้อยกว่า pelvis","hematopoiesis marrow","lectures/l1-1/slide_006.jpg","6",""
+"**ข้อใดจับคู่ lifespan ของเซลล์เม็ดเลือดได้ถูกต้อง**
+A. RBC – 90 days
+B. Platelet – 7-10 days
+C. Granulocyte ใน circulation – 6-12 hours
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+**RBC 120 days, granulocyte 6–12 hours, platelet 7–10 days**.
+
+*Why not the others*
+✗ A: RBC = 120 days
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด","hematopoiesis","lectures/l1-1/slide_008.jpg","8",""
+"หลังได้รับยาที่ทำลายเฉพาะเซลล์ที่กำลังแบ่งตัว ผู้ป่วยมี blood counts ต่ำลง แล้วกลับมาปกติในหลายสัปดาห์ต่อมา
+
+**คุณสมบัติใดของ stem cell อธิบายการรอดของเซลล์ได้ดีที่สุด**
+A. Quiescence (G0 phase)
+B. Differentiation
+C. Self-renewal
+D. Endomitosis
+E. Loss of basophilia","**A. Quiescence (G0 phase)**
+Resting cells in **G0** are not in the cell cycle, so they survive.
+
+*Why not the others*
+✗ B: เปลี่ยนเป็นเซลล์อื่นได้ ไม่ได้ทำให้รอดจากยา
+✗ C: ทำให้จำนวนกลับมา แต่ไม่ใช่เหตุที่รอด
+✗ D: เป็นคุณสมบัติของ megakaryocyte
+✗ E: เป็น cytoplasmic differentiation","hematopoiesis","lectures/l1-1/slide_010.jpg","10",""
+"**ข้อใดจับคู่ growth factor กับผลได้ถูกต้อง**
+A. EPO – เพิ่มการสร้าง RBC
+B. TPO – เพิ่มการสร้าง platelet
+C. IFN และ TNF – กระตุ้น hematopoiesis
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ A และ C","**D. ถูกทั้งข้อ A และ B**
+Stimulators: GM-CSF, G-CSF, SCF, **EPO, TPO**, IL. Inhibitors: **IFN, TNF**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: เป็น inhibitors
+✗ E: ข้อ C ผิด","hematopoiesis","lectures/l1-1/slide_011.jpg","11",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ feedback mechanisms ของ hematopoiesis**
+A. Bleeding ทำให้ TPO เพิ่มขึ้น
+B. Hypoxia ทำให้ไตสร้าง EPO เพิ่มขึ้น
+C. Infection ทำให้ cytokine กระตุ้น granulopoiesis
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+Hematopoiesis responds to **physiologic needs**: hypoxia → EPO, infection → cytokine, bleeding → TPO.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ C","hematopoiesis","lectures/l1-1/slide_029.jpg","29",""
+"**เมื่อเซลล์เม็ดเลือดเจริญเป็นตัวแก่ (maturation) ข้อใดถูกต้อง**
+A. Cytoplasm ติดสีน้ำเงินเข้มขึ้น
+B. ขนาดเซลล์เล็กลง ยกเว้น megakaryocyte
+C. Nuclear chromatin เปลี่ยนจาก fine, loose เป็น rough, dense
+D. ถูกทั้งข้อ B และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ B และ C**
+Mature: **basophilia ↓, chromatin dense, cell size ↓** (except megakaryocyte).
+
+*Why not the others*
+✗ A: loss of basophilia (RNA ลดลง)
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ A ผิด","maturation","lectures/l1-1/slide_012.jpg","12",""
+"**ข้อใดคือ last mitotic stage ของ erythroid series และเริ่มสร้าง Hb จนเห็น cytoplasm เปลี่ยนสี**
 A. Pronormoblast
 B. Basophilic normoblast
-C. Polychromatic normoblast
-D. Orthochromatic normoblast
-E. Reticulocyte","**C. Polychromatic normoblast**
-**Polychromatic normoblast = last mitotic erythroid stage**.
+C. Orthochromatic normoblast
+D. Polychromatic normoblast
+E. Reticulocyte","**D. Polychromatic normoblast**
+**Polychromatic normoblast** = last mitotic erythroid stage.
 
 *Why not the others*
-✗ A: divides, but is the earliest of these
-✗ B: divides, but is not the last one
-✗ D: can no longer divide
-✗ E: has no nucleus","erythroid","lectures/l1-1/slide_015.jpg","15",""
-"A 19-year-old man with G6PD deficiency had hemolysis 5 days ago. His blood is mixed with a supravital stain and shown here.
+✗ A: ตัวอ่อนที่สุด ยังแบ่งตัวต่อได้อีกหลาย stage
+✗ B: cytoplasm ยังเป็นสีน้ำเงิน และยังไม่ใช่ stage สุดท้ายที่แบ่งตัว
+✗ C: แบ่งตัวไม่ได้แล้ว
+✗ E: ไม่มี nucleus","erythroid","lectures/l1-1/slide_015.jpg","15",""
+"จากรูป ย้อมด้วย vital stain
 
-**Which statement about the stained cells is correct?**
-A. They contain residual RNA and mature within about 1 day in blood
-B. They indicate marrow failure
-C. They contain denatured hemoglobin (Heinz bodies)
-D. They are infected with malaria
-E. They contain a nucleus and can divide","**A. They contain residual RNA and mature within about 1 day in blood**
-**Reticulocytes** show an RNA network with vital stain. They rise when the marrow responds to hemolysis or bleeding.
-
-*Why not the others*
-✗ B: marrow failure gives a LOW reticulocyte count
-✗ C: Heinz bodies are round inclusions at the membrane, not a network
-✗ D: rings or gametocytes are different and seen with Wright/Giemsa
-✗ E: reticulocytes have no nucleus","erythroid","images/cells/retic.jpg","17","front"
-"A smear stained with Wright's stain shows several large, blue-gray RBCs without a nucleus in a patient with acute blood loss.
-
-**Which test would confirm what these cells are?**
-A. Hemoglobin electrophoresis
-B. Bone marrow biopsy
-C. Prussian blue stain for iron
-D. Osmotic fragility test
-E. Supravital stain for reticulocytes","**E. Supravital stain for reticulocytes**
-**Polychromasia (Wright) = reticulocytes (vital stain)**. Same cells, different stain.
+**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์ชนิดนี้**
+A. เห็น RNA ที่เหลืออยู่ใน cytoplasm
+B. เมื่อย้อม Wright's stain เรียกว่า Polychromasia
+C. อยู่ใน circulation 1 day ก่อนเป็น mature RBC
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+**Reticulocyte (vital stain) = polychromasia (Wright's stain)**; 1–2 days in marrow, then 1 day in circulation.
 
 *Why not the others*
-✗ A: finds abnormal hemoglobins
-✗ B: not needed
-✗ C: shows iron stores or sideroblasts
-✗ D: used for spherocytes","erythroid","lectures/l1-1/slide_017.jpg","17",""
-"A 6-year-old girl with β-thalassemia major has Hb 4.8 g/dL. The cells with a small round dark nucleus and pink cytoplasm are shown.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ C","erythroid","images/cells/retic.jpg","17","front"
+"ผู้ป่วยเสียเลือดเฉียบพลัน Wright's stain พบ RBC ขนาดใหญ่ สีเทาน้ำเงิน ไม่มี nucleus จำนวนมาก
 
-**Which cells are they?**
-A. Pronormoblasts
-B. Small lymphocytes
-C. Plasma cells
-D. Orthochromatic normoblasts
-E. Megakaryoblasts","**D. Orthochromatic normoblasts**
-**Nucleated RBCs** in blood show severe marrow stress, typical of severe hemolytic anemia.
-
-*Why not the others*
-✗ A: large, deep blue cytoplasm, fine chromatin
-✗ B: thin rim of blue cytoplasm, not pink
-✗ C: larger, eccentric nucleus, blue cytoplasm
-✗ E: 20–30 µm with loose chromatin","erythroid","images/cells/nrc.jpg","16","front"
-"A marrow smear shows a granulocyte precursor with a round nucleus and, for the first time in the series, pink-lilac specific granules.
-
-**Which statement about this cell is correct?**
-A. It is a band form
-B. It is the last granulocytic stage able to divide
-C. It is a metamyelocyte
-D. It contains no granules
-E. It is a promyelocyte","**B. It is the last granulocytic stage able to divide**
-**Myelocyte**: specific (secondary) granules appear, and it is the **final mitotic stage**.
+**ควรย้อมสีใดเพื่อนับเซลล์ชนิดนี้**
+A. Prussian blue stain
+B. Vital stain
+C. Wright's stain ซ้ำ
+D. ไม่ต้องย้อม เพราะเป็น NRC
+E. PAP stain","**B. Vital stain**
+Polychromasia = **reticulocyte**, counted with **vital stain**.
 
 *Why not the others*
-✗ A: band nucleus is U-shaped
-✗ C: nucleus is indented and it cannot divide
-✗ D: describes a myeloblast
-✗ E: has primary granules only","granulocytic","lectures/l1-1/slide_021.jpg","21",""
-"A 41-year-old woman has bruising. Marrow shows large cells full of azurophilic granules. Specific granules are absent.
+✗ A: ใช้ดู iron
+✗ C: ไม่เห็นเส้นใย RNA
+✗ D: NRC ต้องมี nucleus
+✗ E: ไม่ใช่สีสำหรับ reticulocyte","erythroid","lectures/l1-1/slide_017.jpg","17",""
+"ผู้ป่วยเด็ก β-thalassemia ซีดมาก พบเซลล์ในรูปใน peripheral blood
 
-**Maturation has most likely stopped at which stage?**
-A. Promyelocyte
+**เซลล์ชนิดนี้คือเซลล์ใด และบ่งบอกถึงภาวะใด**
+A. Small lymphocyte – viral infection
+B. Plasma cell – multiple myeloma
+C. Myeloblast – acute leukemia
+D. Reticulocyte – recovery ปกติ
+E. Nucleated red blood cell – severe hemolytic anemia","**E. Nucleated red blood cell – severe hemolytic anemia**
+Orthochromatic normoblast in blood = **NRC**, seen in **severe hemolytic anemia**.
+
+*Why not the others*
+✗ A: lymphocyte ไม่มี cytoplasm สีชมพูของ Hb
+✗ B: plasma cell มี eccentric nucleus และ halo
+✗ C: blast มี nucleolus 2–5 อัน chromatin ละเอียด
+✗ D: reticulocyte ไม่มี nucleus","erythroid","images/cells/nrc.jpg","16","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Myelocyte**
+A. เริ่มพบ specific (secondary) granules
+B. Nucleus เว้าเป็นรูปเกือกม้า
+C. เป็น final mitotic stage ของ granulocyte
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+**Myelocyte**: round nucleus, first specific granules, final mitotic granulocyte stage.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เป็น band form
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","granulocytic","lectures/l1-1/slide_021.jpg","21",""
+"Bone marrow พบเซลล์ขนาดใหญ่จำนวนมาก มี azurophilic granules เต็ม cytoplasm แต่ไม่พบ specific granules
+
+**เซลล์ชนิดนี้คือเซลล์ใด**
+A. Myeloblast
 B. Myelocyte
-C. Metamyelocyte
-D. Myeloblast
-E. Segmented neutrophil","**A. Promyelocyte**
-**Primary (azurophilic) granules** are the mark of the **promyelocyte**; specific granules appear at the myelocyte stage.
+C. Promyelocyte
+D. Metamyelocyte
+E. Basophil","**C. Promyelocyte**
+**Promyelocyte** = azurophilic (primary) granules.
 
 *Why not the others*
-✗ B: has specific granules
-✗ C: indented nucleus with specific granules
-✗ D: normally has no granules
-✗ E: mature cell","granulocytic","lectures/l1-1/slide_020.jpg","20",""
-"A 62-year-old man has fatigue and fever. Marrow blasts are 65% of nucleated cells. The blasts have fine chromatin and 3–4 nucleoli.
+✗ A: ยังไม่มี granules, nucleolus 2–5 อัน
+✗ B: มี specific granules แล้ว
+✗ D: มี specific granules, nucleus เริ่มเว้า
+✗ E: mature cell มี specific granules สีม่วงดำ","granulocytic","lectures/l1-1/slide_020.jpg","20",""
+"จากรูป พบเซลล์ชนิดนี้ 65% ของ nucleated cells ใน Bone marrow
 
-**What is the most likely cell type?**
-A. Prolymphocyte
-B. Pronormoblast
-C. Myeloblast
-D. Lymphoblast
-E. Plasma cell","**C. Myeloblast**
-**2–5 nucleoli → myeloblast**. Blasts ≥20% = acute leukemia.
-
-*Why not the others*
-✗ A: a single prominent nucleolus
-✗ B: deep blue cytoplasm; erythroid
-✗ D: usually 0–2 nucleoli
-✗ E: eccentric nucleus and perinuclear halo","granulocytic marrow-disease","images/cells/myeloblast.jpg","20","front"
-"A drug blocks endomitosis in the bone marrow.
-
-**Which finding is most likely?**
-A. Microcytic anemia
-B. Neutropenia
-C. Monocytosis
-D. Lymphopenia
-E. Thrombocytopenia","**E. Thrombocytopenia**
-Megakaryocytes need **endomitosis** to become large and polyploid before they release platelets.
+**ข้อใดกล่าวถูกต้อง**
+A. Bone marrow เป็น hypocellular
+B. เข้าเกณฑ์ acute leukemia ตาม WHO
+C. เป็น myeloblast มี nucleolus 2-5 อัน
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**E. ถูกทั้งข้อ B และ C**
+**Blasts ≥ 20% = acute leukemia**; myeloblast มี nucleolus 2–5 อัน.
 
 *Why not the others*
-✗ A: RBC precursors use ordinary mitosis
-✗ B: granulocytes do not use endomitosis
-✗ C: not related
-✗ D: lymphocytes do not use endomitosis","other-series","lectures/l1-1/slide_025.jpg","25",""
-"A 4-year-old boy has bone pain and pallor. Marrow shows 80% blasts with little cytoplasm and one indistinct nucleolus. No granules are seen.
+✗ A: acute leukemia เป็น hypercellular marrow
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ข้อ A ผิด","granulocytic marrow-disease","images/cells/myeloblast.jpg","20","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Megakaryocytic series**
+A. Megakaryocyte มี multi-lobed nucleus
+B. Megakaryocyte มีขนาดใหญ่ขึ้นจาก endomitosis
+C. Platelet เกิดจาก cytoplasm ของ megakaryocyte
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**E. ถูกทุกข้อ**
+Megakaryoblast 20–30 µm → **endomitosis** → megakaryocyte 50–150 µm → **platelet**.
 
-**Which cell is most likely?**
-A. Megakaryocyte
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
+✗ D: ขาดข้อ B","other-series","lectures/l1-1/slide_025.jpg","25",""
+"เด็กชายอายุ 4 ปี ซีด ปวดกระดูก Bone marrow พบ blast 80% cytoplasm น้อย ไม่มี granules และมี nucleolus 0-1 อัน
+
+**Blast ชนิดนี้น่าจะเป็นเซลล์ใด**
+A. Lymphoblast
 B. Myeloblast
-C. Basophilic normoblast
-D. Lymphoblast
-E. Monocyte","**D. Lymphoblast**
-**Lymphoblast: nucleolus 0–2**; myeloblast: 2–5.
-
-*Why not the others*
-✗ A: giant multilobed cell
-✗ B: usually 2–5 nucleoli
-✗ C: clumped chromatin, erythroid
-✗ E: folded nucleus with diffuse fine granules","other-series","lectures/l1-1/slide_027.jpg","27",""
-"A large mononuclear cell in blood has pale cytoplasm with a small CLUSTER of azurophilic granules.
-
-**Which cell is it?**
-A. Plasma cell
-B. Monocyte
-C. Large lymphocyte
-D. Neutrophil
-E. Basophil","**C. Large lymphocyte**
-Azurophilic granules: **clustered in large lymphocytes** (e.g. NK cells), **diffuse in monocytes**.
-
-*Why not the others*
-✗ A: no azurophilic granules; perinuclear halo
-✗ B: granules are fine and diffuse, cytoplasm gray-blue
-✗ D: segmented nucleus
-✗ E: coarse dark granules cover the nucleus","other-series","lectures/l1-1/slide_028.jpg","28",""
-"MRI of a healthy 65-year-old man shows that the shafts of both femurs are filled with fat signal.
-
-**What is the best interpretation?**
-A. Myelofibrosis
-B. Aplastic anemia
-C. Osteoclast failure
-D. Metastatic cancer
-E. Normal conversion of red to yellow marrow","**E. Normal conversion of red to yellow marrow**
-With age **red marrow becomes yellow**, starting in the limbs. Active marrow stays in the axial skeleton.
-
-*Why not the others*
-✗ A: fibrous, not fatty
-✗ B: would affect all marrow and cause pancytopenia
-✗ C: gives dense bone
-✗ D: replaces fat signal, not the reverse","marrow","lectures/l1-1/slide_035.jpg","35",""
-"Two patients have hemolysis. Patient 1 destroys RBCs at 4 times the normal rate, patient 2 at 12 times. Both have healthy marrow and enough iron and folate.
-
-**What is expected?**
-A. Only patient 2 develops significant anemia
-B. Neither develops anemia
-C. Only patient 1 develops anemia
-D. Both develop aplastic marrow
-E. Both have the same degree of anemia","**A. Only patient 2 develops significant anemia**
-Marrow can raise output **6–8 times**. Hemolysis above that limit causes anemia.
-
-*Why not the others*
-✗ B: 12× exceeds reserve
-✗ C: 4× is within reserve
-✗ D: marrow becomes hyperactive, not aplastic
-✗ E: compensation differs","marrow","lectures/l1-1/slide_039.jpg","39",""
-"An 8-month-old girl has pancytopenia. Bone marrow aspiration is planned.
-
-**Which site is most appropriate?**
-A. Clavicle
-B. Proximal tibia, medial side
-C. Sternum
-D. Rib
-E. Femoral shaft","**B. Proximal tibia, medial side**
-Under 1–2 years: **tibia**. Older children and adults: **posterior superior iliac spine / iliac crest**.
-
-*Why not the others*
-✗ A: not a standard site
-✗ C: not used in infants; risk to the heart and great vessels
-✗ D: thin; risk of pneumothorax
-✗ E: thick cortex; not a standard site","marrow-exam","lectures/l1-1/slide_042.jpg","42",""
-"A 59-year-old man needs both marrow aspiration AND biopsy to evaluate pancytopenia.
-
-**Which site is best?**
-A. Tibial tubercle
-B. Vertebral body
-C. Sternum
-D. Posterior superior iliac spine
-E. Greater trochanter","**D. Posterior superior iliac spine**
-**PSIS / iliac crest** is wide, thick and safe for both procedures.
-
-*Why not the others*
-✗ A: used in infants
-✗ B: active marrow but unsafe
-✗ C: aspiration only; biopsy is dangerous
-✗ E: not a standard site","marrow-exam","lectures/l1-1/slide_043.jpg","43",""
-"A 64-year-old woman has anemia, tear drop cells and splenomegaly. Myelofibrosis is suspected.
-
-**Which test is most likely to give the diagnosis?**
-A. Serum ferritin
-B. Bone marrow biopsy
-C. Lymph node aspiration
-D. Flow cytometry of the aspirate
-E. Repeat aspiration from the sternum","**B. Bone marrow biopsy**
-**Biopsy** assesses architecture, cellularity, **fibrosis** and infiltrative processes.
-
-*Why not the others*
-✗ A: does not show marrow fibrosis
-✗ C: does not assess marrow
-✗ D: no aspirate is available
-✗ E: fibrosis will again give a dry tap","marrow-exam","lectures/l1-1/slide_040.jpg","40",""
-"Four patients are referred for marrow examination.
-
-**In which patient is it LEAST necessary?**
-A. 28-year-old woman with heavy periods, MCV 68 fL and low ferritin
-B. 45-year-old with fever of unknown origin and splenomegaly
-C. 50-year-old with unexplained pancytopenia
-D. 60-year-old with blasts in the blood
-E. 65-year-old with lymphoma who needs staging","**A. 28-year-old woman with heavy periods, MCV 68 fL and low ferritin**
-Uncomplicated **iron deficiency anemia** does not need marrow examination.
-
-*Why not the others*
-✗ B: accepted indication
-✗ C: a clear indication
-✗ D: needs marrow for diagnosis
-✗ E: staging and follow-up are indications","marrow-exam","lectures/l1-1/slide_047.jpg","47",""
-"A marrow aspirate shows 300 myeloid cells and 300 erythroid cells. The patient has jaundice, Hb 7.5 g/dL and high reticulocytes. WBC is normal.
-
-**What is the best interpretation?**
-A. Normal M:E ratio
-B. High M:E ratio from infection
-C. High M:E ratio from chronic myeloid leukemia
-D. Low M:E ratio from pure red cell aplasia
-E. Low M:E ratio from erythroid hyperplasia","**E. Low M:E ratio from erythroid hyperplasia**
-M:E is 1:1 (normal **2–4:1**). Hemolysis drives erythroid hyperplasia.
-
-*Why not the others*
-✗ A: normal is 2–4:1
-✗ B: infection raises the ratio
-✗ C: ratio would be much higher
-✗ D: that gives a HIGH ratio","marrow-exam","lectures/l1-1/slide_048.jpg","48",""
-"A marrow biopsy from a healthy 80-year-old kidney donor and a 20-year-old athlete are compared.
-
-**Which cellularities are expected (80-year-old / 20-year-old)?**
-A. 5% / 40%
-B. 20% / 80%
-C. 50% / 50%
-D. 80% / 20%
-E. 80% / 80%","**B. 20% / 80%**
-Normal cellularity ≈ **100 − age**.
-
-*Why not the others*
-✗ A: both too low
-✗ C: cellularity changes with age
-✗ D: reversed
-✗ E: too high for age 80","marrow-exam","lectures/l1-1/slide_049.jpg","49",""
-"A 69-year-old woman has bone pain, anemia and high serum protein. A representative marrow field is shown.
-
-**Which cell is increased?**
-A. Osteoblast
-B. Mast cell
-C. Plasma cell
+C. Monoblast
 D. Pronormoblast
-E. Lymphoblast","**C. Plasma cell**
-**Eccentric nucleus + perinuclear halo** = plasma cell.
+E. Megakaryoblast","**A. Lymphoblast**
+**Lymphoblast: nucleolus 0–2 อัน**.
 
 *Why not the others*
-✗ A: larger (20–30 µm) and in clusters
-✗ B: packed with dark granules
-✗ D: large central nucleus with fine chromatin
-✗ E: fine chromatin, central nucleus","marrow-cells","images/cells/plasma.jpg","55","front"
-"A child with high serum calcium has a marrow smear showing the giant cell pictured (about 90 µm).
-
-**What is the main function of this cell?**
-A. Bone resorption
-B. Histamine release
-C. Platelet production
-D. Bone formation
-E. Antibody production","**A. Bone resorption**
-**Osteoclast**: many separate nuclei, 80–100 µm.
+✗ B: nucleolus 2–5 อัน
+✗ C: อยู่ใน monocytic series
+✗ D: อยู่ใน erythroid series, cytoplasm น้ำเงินเข้ม
+✗ E: ขนาด 20–30 µm อยู่ใน megakaryocytic series","other-series","lectures/l1-1/slide_027.jpg","27",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ azurophilic granules**
+A. พบแบบ diffuse ใน monocyte
+B. เริ่มพบครั้งแรกในระยะ myelocyte
+C. พบแบบ cluster ใน large lymphocyte
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**D. ถูกทั้งข้อ A และ C**
+Azurophilic (primary) granules: **cluster = large lymphocyte, diffuse = monocyte**.
 
 *Why not the others*
-✗ B: mast cell
-✗ C: megakaryocyte has ONE multilobed nucleus
-✗ D: osteoblast, single nucleus
-✗ E: plasma cell","marrow-cells","images/cells/osteoclast.jpg","59","front"
-"A 25-year-old man has 3 weeks of fatigue, nosebleeds and fever. Hb 6.5 g/dL, WBC 1,200/µL, platelets 9,000/µL. The spleen is not palpable. Marrow biopsy shows about 90% fat with few normal cells.
-
-**What is the most likely diagnosis?**
-A. Myelofibrosis
-B. Acute leukemia
-C. Hypersplenism
-D. Aplastic anemia
-E. Myelodysplastic syndrome","**D. Aplastic anemia**
-**Pancytopenia + hypocellular fatty marrow = aplastic anemia**.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: เริ่มพบใน promyelocyte
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","other-series","lectures/l1-1/slide_028.jpg","28",""
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับ Red marrow และ Yellow marrow**
+A. Yellow marrow คือ fat cells (inactive)
+B. เมื่ออายุมากขึ้น yellow marrow เพิ่มขึ้น
+C. Red marrow ในผู้ใหญ่พบมากที่ shaft ของ long bone
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+Age ↑ → **yellow marrow ↑, red marrow ↓** (คงอยู่ใน flat bone).
 
 *Why not the others*
-✗ A: fibrosis and a large spleen
-✗ B: marrow would be packed with blasts
-✗ C: spleen enlarged, marrow cellular
-✗ E: usually cellular marrow with dysplasia","marrow-disease","lectures/l1-1/slide_063.jpg","63",""
-"A 70-year-old man has anemia and thrombocytopenia. Marrow is hypercellular with 34% myeloblasts.
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: อยู่ที่ flat bone
+✗ E: ข้อ C ผิด","marrow","lectures/l1-1/slide_035.jpg","35",""
+"ผู้ป่วยรายที่ 1 มี RBC destruction เพิ่มขึ้น 4 เท่า รายที่ 2 เพิ่มขึ้น 12 เท่า ทั้งสองรายมี bone marrow ปกติ
 
-**Which finding establishes acute leukemia rather than myelodysplastic syndrome?**
-A. Thrombocytopenia
-B. Blasts of 20% or more
-C. Age over 60
-D. Anemia
-E. Hypercellular marrow","**B. Blasts of 20% or more**
-WHO threshold: **blasts ≥20%**.
-
-*Why not the others*
-✗ A: nonspecific
-✗ C: common in both
-✗ D: nonspecific
-✗ E: seen in both and in many other conditions","marrow-disease","lectures/l1-1/slide_062.jpg","62",""
-"A 52-year-old woman is found to have platelets of 1,150,000/µL on a routine check. Hb and WBC are normal; ferritin and CRP are normal.
-
-**Proliferation of which marrow cell is most likely?**
-A. Macrophage
-B. Myeloblast
-C. Plasma cell
-D. Megakaryocyte
-E. Orthochromatic normoblast","**D. Megakaryocyte**
-**Essential thrombocythemia**: increased megakaryocytes with high platelets.
+**ข้อใดถูกต้องที่สุด**
+A. ไม่ซีดทั้งสองราย เพราะ marrow เพิ่มได้ถึง 20 เท่า
+B. รายที่ 1 จะซีดมากกว่ารายที่ 2
+C. ซีดเท่ากันทั้งสองราย
+D. รายที่ 2 จะซีด เพราะเกิน reserve capacity
+E. ทั้งสองรายเป็น aplastic anemia","**D. รายที่ 2 จะซีด เพราะเกิน reserve capacity**
+Reserve capacity = **6–8 times**.
 
 *Why not the others*
-✗ A: does not make platelets
-✗ B: would cause cytopenias and circulating blasts
-✗ C: does not make platelets
-✗ E: erythroid line; Hb is normal","marrow-disease","lectures/l1-1/slide_065.jpg","65",""
+✗ A: เพิ่มได้ 6–8 เท่า
+✗ B: 4 เท่ายังอยู่ใน capacity
+✗ C: รายที่ 1 ชดเชยได้
+✗ E: marrow ปกติ","marrow","lectures/l1-1/slide_039.jpg","39",""
+"เด็กอายุ 8 เดือน มี pancytopenia แพทย์ต้องการเจาะ bone marrow aspiration
+
+**ข้อใดถูกต้อง**
+A. ตำแหน่งที่เหมาะสมคือ medial condyle of tibia
+B. ตำแหน่งที่เหมาะสมคือ sternum
+C. ปริมาตรที่ดูดคือ 0.2-0.5 ml
+D. ถูกทั้งข้อ A และ C
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ C**
+<1–2 yrs: **medial condyle of tibia (tibial tubercle)**, volume **0.2–0.5 ml**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: sternum ใช้เฉพาะ aspiration ใน children and adult
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","marrow-exam","lectures/l1-1/slide_042.jpg","42",""
+"ผู้ป่วยหญิงอายุ 59 ปี ต้องทำทั้ง bone marrow aspiration และ biopsy
+
+**ตำแหน่งใดเหมาะสมที่สุด**
+A. Sternum
+B. Posterior superior iliac spine
+C. Medial condyle of tibia
+D. Vertebra
+E. Shaft of femur","**B. Posterior superior iliac spine**
+Adult: **posterior superior iliac spine / iliac crest** for both.
+
+*Why not the others*
+✗ A: use aspiration only
+✗ C: ใช้ใน infants <1–2 yrs
+✗ D: มี red marrow แต่ไม่ใช่ตำแหน่งเจาะ
+✗ E: yellow marrow","marrow-exam","lectures/l1-1/slide_043.jpg","43",""
+"**ข้อใดเป็นข้อบ่งชี้ที่ต้องอาศัย Bone marrow biopsy มากกว่า aspiration**
+A. ประเมิน fibrosis
+B. ประเมิน architecture และ cellularity
+C. ส่งตรวจ flow cytometry และ cytogenetics
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+**Biopsy**: architecture, cellularity, fibrosis, infiltrative processes. **Aspiration**: morphology, flow cytometry, cytogenetics.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ใช้ aspiration
+✗ E: ข้อ C ผิด","marrow-exam","lectures/l1-1/slide_040.jpg","40",""
+"**ผู้ป่วยรายใดไม่จำเป็นต้องทำ Bone marrow examination**
+A. ชายอายุ 45 ปี ไข้ไม่ทราบสาเหตุร่วมกับ splenomegaly
+B. หญิงอายุ 50 ปี pancytopenia
+C. ชายอายุ 60 ปี leukoerythroblastic blood picture
+D. หญิงอายุ 65 ปี lymphoma รอ staging
+E. หญิงอายุ 28 ปี iron deficiency anemia จาก hypermenorrhea","**E. หญิงอายุ 28 ปี iron deficiency anemia จาก hypermenorrhea**
+Not necessary in hemolytic anemia, **IDA**, anemia of systemic disease, coagulation disorders.
+
+*Why not the others*
+✗ A: evaluation of unknown origin symptoms
+✗ B: เป็น indication
+✗ C: เป็น indication
+✗ D: clinical stage & follow up","marrow-exam","lectures/l1-1/slide_047.jpg","47",""
+"Bone marrow aspirate พบ myeloid cells 300 ตัว และ erythroid cells 300 ตัว ผู้ป่วยซีด เหลือง reticulocyte สูง WBC ปกติ
+
+**ข้อใดแปลผลถูกต้อง**
+A. M:E ratio ปกติ
+B. M:E ratio เพิ่มขึ้น จาก infection
+C. M:E ratio ลดลง จาก erythroid hyperplasia
+D. M:E ratio เพิ่มขึ้น จาก leukemia
+E. M:E ratio ลดลง จาก granulocytic hypoplasia","**C. M:E ratio ลดลง จาก erythroid hyperplasia**
+300 : 300 = **1 : 1** (normal 2–4 : 1); hemolysis → erythroid ↑.
+
+*Why not the others*
+✗ A: ปกติ 2–4 : 1
+✗ B: ค่าได้ 1 : 1 คือลดลง
+✗ D: ค่าได้ 1 : 1 คือลดลง
+✗ E: WBC ปกติ และมี reticulocyte สูง","marrow-exam","lectures/l1-1/slide_048.jpg","48",""
+"**Bone marrow biopsy ของคนปกติอายุ 80 ปี ควรมี cellularity ประมาณเท่าใด**
+A. 20%
+B. 40%
+C. 50%
+D. 70%
+E. 80%","**A. 20%**
+Cellularity ≈ **100 − age** = 100 − 80.
+
+*Why not the others*
+✗ B: ใกล้เคียงคนอายุ 60 ปี
+✗ C: ใกล้เคียงคนอายุ 50 ปี
+✗ D: คนอายุ 30 ปี
+✗ E: คนอายุ 20 ปี","marrow-exam","lectures/l1-1/slide_049.jpg","49",""
+"ผู้ป่วยหญิงอายุ 69 ปี ปวดกระดูก Bone marrow พบเซลล์ในรูปเพิ่มขึ้น
+
+**เซลล์ใดมีลักษณะคล้ายเซลล์นี้มากที่สุดใน Bone marrow จนต้องแยกจากกัน**
+A. Osteoclast
+B. Osteoblast
+C. Megakaryocyte
+D. Fat cell
+E. Mast cell","**B. Osteoblast**
+เซลล์ในรูปคือ plasma cell. **Osteoblast** (20–30 µm) ก็มี eccentric nucleus คล้าย plasma cell.
+
+*Why not the others*
+✗ A: multinuclear cell 80–100 µm
+✗ C: multi-lobed nucleus 50–150 µm
+✗ D: ไม่มี cytoplasm สีน้ำเงิน
+✗ E: granules เต็มเซลล์ คล้าย basophil","marrow-cells","images/cells/plasma.jpg","55","front"
+"**ข้อใดกล่าวถูกต้องเกี่ยวกับเซลล์ชนิดนี้ที่พบใน Bone marrow**
+A. เรียกอีกชื่อว่า Tissue basophil
+B. หลั่งสาร histamine
+C. ทำหน้าที่ bone resorption
+D. ถูกทั้งข้อ A และ B
+E. ถูกทั้งข้อ A และ C","**D. ถูกทั้งข้อ A และ B**
+**Mast cell (tissue basophil)**: same function as basophil, secretes histamine.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: เป็น osteoclast
+✗ E: ข้อ C ผิด","marrow-cells","images/cells/mast.jpg","56","front"
+"ชายอายุ 25 ปี Hb 6.5 g/dl, WBC 1,200/µl, platelet 9,000/µl คลำม้ามไม่ได้ Bone marrow พบ fat ประมาณ 90%
+
+**ข้อใดถูกต้อง**
+A. Bone marrow เป็น hypocellular
+B. Cellularity ปกติสำหรับอายุ
+C. วินิจฉัย Aplastic anemia
+D. ถูกทั้งข้อ A และ C
+E. ถูกทั้งข้อ B และ C","**D. ถูกทั้งข้อ A และ C**
+**Pancytopenia + hypocellular marrow = aplastic anemia**.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: อายุ 25 ปี ควรได้ประมาณ 75%
+✗ C: ถูก แต่ไม่ครบ
+✗ E: ข้อ B ผิด","marrow-disease","lectures/l1-1/slide_063.jpg","63",""
+"**ข้อใดจับคู่ Bone marrow finding กับโรคได้ถูกต้อง**
+A. Dysplastic changes – Myelodysplastic syndromes
+B. Blasts ≥ 20% – Acute leukemia
+C. Hypocellular marrow – Polycythemia vera
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+Hypercellular: leukemia, **PV**, recovery from chemotherapy. Hypocellular: aplastic anemia, chemotherapy effect.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: PV เป็น hypercellular
+✗ E: ข้อ C ผิด","marrow-disease","lectures/l1-1/slide_062.jpg","62",""
+"หญิงอายุ 52 ปี platelet 1,150,000/µl RBC และ WBC ปกติ
+
+**Bone marrow น่าจะพบเซลล์ใดเพิ่มขึ้น และเป็นโรคใด**
+A. Megakaryocyte – Essential thrombocythemia
+B. Myeloblast – Acute leukemia
+C. Plasma cell – Multiple myeloma
+D. Fat cell – Aplastic anemia
+E. Erythroblast – Hemolytic anemia","**A. Megakaryocyte – Essential thrombocythemia**
+**ET**: megakaryocytes ↑ → platelet ↑.
+
+*Why not the others*
+✗ B: WBC ปกติ และ platelet สูง
+✗ C: ไม่ได้ทำให้ platelet สูง
+✗ D: จะเป็น pancytopenia
+✗ E: RBC ปกติ","marrow-disease","lectures/l1-1/slide_065.jpg","65",""
 "เด็กชายคลอดตอน 32 สัปดาห์ มีอาการตัวเหลือง ซีด เข้าตู้อบแล้วไม่มีอาการตัวเหลือง แต่อาการซีดยังอยู่ ผิดปกติที่อวัยวะไหน
 A. Spleen
 B. Bone marrow

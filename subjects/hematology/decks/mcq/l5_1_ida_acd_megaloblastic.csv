@@ -1,334 +1,316 @@
 "front","back","tags","image","slide","show"
-"A 68-year-old man has fatigue. Hb 9.1 g/dL, MCV 70 fL, ferritin 6 ng/mL. A stool test for occult blood is negative.
-
-**What is the best next step?**
-A. Colonoscopy
-B. Blood transfusion
-C. Oral iron and review in 6 months
-D. Bone marrow iron stain
-E. Hemoglobin typing","**A. Colonoscopy**
-IDA in an older man = **GI cancer until proven otherwise**. A negative stool test does not exclude it.
-
-*Why not the others*
-✗ B: he is stable
-✗ C: delays a cancer diagnosis
-✗ D: not needed when ferritin is low
-✗ E: ferritin already proves iron deficiency","IDA","lectures/l5-1/slide_027.jpg","27",""
-"A 22-year-old blood donor has Hb 13 g/dL, MCV 88 fL, normal serum iron and TIBC, ferritin 10 ng/mL.
-
-**Which stage of iron deficiency is this?**
-A. Iron-deficient erythropoiesis
-B. Iron deficiency anemia
-C. Functional iron deficiency
-D. Storage iron depletion
-E. No deficiency","**D. Storage iron depletion**
-Only **ferritin** is low; everything else is normal.
-
-*Why not the others*
-✗ A: serum iron ↓, TIBC ↑
-✗ B: Hb would be low
-✗ C: ferritin would not be low
-✗ E: ferritin is below every cutoff","IDA","lectures/l5-1/slide_019.jpg","19",""
-"A woman has ferritin 9 ng/mL, serum iron 35 µg/dL, TIBC 460 µg/dL, Hb 12.4 g/dL and MCV 84 fL.
-
-**What is the best description?**
-A. Iron-deficient erythropoiesis
-B. Anemia of chronic disease
+"**จากรูปเซลล์เม็ดเลือดขาวลักษณะนี้ สามารถพบได้ในโรคใด**
+A. Aplastic anemia
+B. Megaloblastic anemia
 C. Iron deficiency anemia
-D. Storage iron depletion only
-E. Thalassemia trait","**A. Iron-deficient erythropoiesis**
-Transport iron is now low, but RBCs are **still normal** = stage 2.
+D. Renal disease","**B. Megaloblastic anemia**
+**Hypersegmented neutrophil** (5 lobes > 5% or ≥ 6 lobes > 1%) = impaired DNA synthesis.
 
 *Why not the others*
-✗ B: ferritin is low
-✗ C: Hb is normal
-✗ D: SI and TIBC would be normal
-✗ E: iron studies would be normal","IDA","lectures/l5-1/slide_020.jpg","20",""
-"A researcher gives mice a drug that blocks hepcidin.
+✗ A: neutrophil ลดลง แต่รูปร่างปกติ
+✗ C: hypochromic microcytic RBC
+✗ D: normochromic normocytic RBC
 
-**What happens to iron?**
-A. Iron absorption stops
-B. Iron is trapped in macrophages
-C. Transferrin production stops
-D. Iron is lost in urine
-E. More iron enters plasma from enterocytes and macrophages","**E. More iron enters plasma from enterocytes and macrophages**
-Hepcidin closes **ferroportin**. No hepcidin = gate open.
+*Post-test question*","post-test megaloblastic","images/cells/pt_l5_hyperseg.jpg","57","front"
+"ผู้ป่วยรายหนึ่งมีอาการซีด ผลการตรวจทางห้องปฏิบัติการ ดังนี้ CBC: Hb 8.5 g/dl, WBC และ Platelet count มีค่าปกติ Blood smear: hypochromic microcytic RBC
 
-*Why not the others*
-✗ A: that is high hepcidin
-✗ B: that is high hepcidin
-✗ C: not its target
-✗ D: not the mechanism","iron","lectures/l5-1/slide_009.jpg","9",""
-"A 48-year-old man had a gastric bypass that skips the duodenum. Two years later he has microcytic anemia.
-
-**Why did he become iron deficient?**
-A. Iron is absorbed mainly in the duodenum
-B. Iron is absorbed mainly in the jejunum
-C. Iron is absorbed mainly in the colon
-D. Iron is absorbed mainly in the ileum
-E. Intrinsic factor is needed for iron","**A. Iron is absorbed mainly in the duodenum**
-Less acid and a **bypassed duodenum** → less iron.
+**จากข้อมูลดังกล่าว โรคหรือภาวะใดสัมพันธ์กับผู้ป่วยรายนี้**
+A. Aplastic anemia
+B. Megaloblastic anemia
+C. Iron deficiency anemia
+D. Renal disease","**C. Iron deficiency anemia**
+**Hypochromic microcytic RBC** + WBC, platelet ปกติ = IDA.
 
 *Why not the others*
-✗ B: that is folate
-✗ C: no
-✗ D: that is B₁₂
-✗ E: needed for B₁₂","iron","lectures/l5-1/slide_008.jpg","8",""
-"A 55-year-old man has a mechanical aortic valve. Hb 9 g/dL, LDH high, haptoglobin low, schistocytes on smear. MCV has slowly dropped to 74 fL and ferritin is 8 ng/mL.
+✗ A: pancytopenia, normocytic
+✗ B: macrocytic
+✗ D: normocytic
 
-**How did he lose iron?**
-A. By poor duodenal absorption
-B. As hemoglobin and hemosiderin in urine
-C. By low intake
-D. By increased hepcidin
-E. By iron trapping in macrophages","**B. As hemoglobin and hemosiderin in urine**
-Chronic **intravascular hemolysis** loses iron through the kidney.
+*Post-test question*","post-test IDA","images/cells/ida.jpg","26",""
+"ผู้ป่วยชายอายุ 68 ปี อ่อนเพลีย CBC: Hb 9.1 g/dl, MCV 70 fl, WBC และ platelet ปกติ Serum ferritin 6 ng/ml
 
-*Why not the others*
-✗ A: no reason for it
-✗ C: does not explain hemolysis
-✗ D: hepcidin is low in deficiency
-✗ E: ferritin would be high","IDA","lectures/l5-1/slide_012.jpg","12",""
-"A 29-year-old woman has heavy periods and craves ice. The smear is shown.
-
-**Which set of results fits best?**
-A. Ferritin ↑, TIBC ↓, transferrin saturation 80%
-B. Ferritin normal, TIBC normal, RDW normal
-C. Ferritin ↓, TIBC ↑, RDW ↑
-D. Ferritin ↑, TIBC ↓, RDW normal
-E. Ferritin normal, MMA ↑, RDW ↑","**C. Ferritin ↓, TIBC ↑, RDW ↑**
-Pale small cells + pica + menorrhagia = **IDA**.
+**ควรส่งตรวจใดเพิ่มเติมเพื่อหาสาเหตุ**
+A. Hb typing
+B. Anti-intrinsic factor antibodies
+C. Upper/lower GI endoscopy
+D. Bone marrow examination","**C. Upper/lower GI endoscopy**
+ชายหรือหญิงวัยหมดประจำเดือน: **assume GI bleeding/cancer until proven otherwise**.
 
 *Why not the others*
-✗ A: iron overload
-✗ B: thalassemia trait
-✗ D: chronic disease
-✗ E: B₁₂ deficiency","IDA","images/cells/ida.jpg","26","front"
-"A 30-year-old woman with IDA starts ferrous sulfate.
+✗ A: ferritin ต่ำยืนยัน IDA แล้ว
+✗ B: ใช้ใน pernicious anemia
+✗ D: ไม่จำเป็นใน IDA","IDA","lectures/l5-1/slide_027.jpg","27",""
+"ผู้บริจาคเลือดอายุ 22 ปี CBC: Hb 13 g/dl, MCV 88 fl Serum ferritin 10 ng/ml, serum iron, TIBC และ transferrin saturation ปกติ
 
-**Which test changes first if treatment works?**
-A. Ferritin
-B. Hemoglobin
-C. Reticulocyte count
-D. MCV
-E. Platelet count","**C. Reticulocyte count**
-Rises in **48–72 hours**.
+**ผู้ป่วยรายนี้อยู่ในระยะใด**
+A. Storage iron depletion
+B. Iron deficient erythropoiesis
+C. Iron deficiency anemia
+D. Functional iron deficiency","**A. Storage iron depletion**
+ระยะแรก: **ferritin ลดลงอย่างเดียว**, transferrin saturation และ RBC ปกติ.
 
 *Why not the others*
-✗ A: the last to be refilled
-✗ B: rises over weeks
-✗ D: normalizes over weeks to months
-✗ E: not used to follow treatment","IDA","lectures/l5-1/slide_031.jpg","31",""
-"A 35-year-old woman with celiac disease takes oral iron correctly for IDA. After 6 weeks Hb rises only 0.3 g/dL.
+✗ B: serum iron ต้องลดลง และ TIBC เพิ่ม
+✗ C: Hb ต้องลดลง
+✗ D: พบใน ACD, ferritin ไม่ต่ำ","IDA","lectures/l5-1/slide_019.jpg","19",""
+"ผู้ป่วยหญิง CBC: Hb 12.4 g/dl, MCV 84 fl ผล iron study: ferritin 9 ng/ml, serum iron 35 µg/dl, TIBC 460 µg/dl
 
-**What is the best next step?**
-A. Give monthly transfusions
-B. Double the oral dose
-C. Start erythropoietin
-D. Give intravenous iron
-E. Add vitamin B₁₂","**D. Give intravenous iron**
-**IV iron**: malabsorption, not response to oral iron.
+**จากข้อมูลดังกล่าว ผู้ป่วยรายนี้อยู่ในภาวะใด**
+A. Storage iron depletion
+B. Iron deficiency anemia
+C. Anemia of chronic disease
+D. Iron deficient erythropoiesis","**D. Iron deficient erythropoiesis**
+Serum iron ↓, **TIBC ↑**, transferrin saturation 8% แต่ **RBC ยังปกติ**.
 
 *Why not the others*
-✗ A: treats the number, not the cause
-✗ B: it still cannot be absorbed
-✗ C: kidney function is not the problem
-✗ E: not the cause of microcytosis","IDA","lectures/l5-1/slide_031.jpg","31",""
-"A woman with IDA has taken iron for 3 weeks. The smear shows small pale cells mixed with normal cells.
-
-**What is the best explanation?**
-A. Megaloblastic anemia
-B. Hemolysis from iron
-C. Response to treatment
-D. Wrong diagnosis
-E. Lead poisoning","**C. Response to treatment**
-Old microcytes + new normal cells = **two populations**; RDW rises.
+✗ A: serum iron และ TIBC ยังปกติ
+✗ B: Hb < 12 และ MCV < 80
+✗ C: TIBC ลดลง","IDA","lectures/l5-1/slide_020.jpg","20",""
+"**ถ้าผู้ป่วยมี Hepcidin เพิ่มขึ้น จะเกิดผลข้อใด**
+A. Iron absorption เพิ่มขึ้น และ serum iron เพิ่มขึ้น
+B. Iron absorption ลดลง และ iron ถูกเก็บใน macrophage
+C. TIBC เพิ่มขึ้น และ ferritin ลดลง
+D. EPO เพิ่มขึ้น และ reticulocyte เพิ่มขึ้น","**B. Iron absorption ลดลง และ iron ถูกเก็บใน macrophage**
+**Hepcidin ↑ (IL-6)** → functional iron deficiency.
 
 *Why not the others*
-✗ A: cells would be large and oval
-✗ B: iron does not do this
-✗ D: this is the expected course
-✗ E: needs stippling","IDA","images/cells/dimorphic.jpg","32","front"
-"A 50-year-old woman has active rheumatoid arthritis. Hb 9.8 g/dL, MCV 85 fL, ferritin 320 ng/mL, TIBC 190 µg/dL.
+✗ A: เกิดเมื่อ hepcidin ลดลง เช่น IDA
+✗ C: เป็น IDA
+✗ D: inflammation กด EPO","iron","lectures/l5-1/slide_009.jpg","9",""
+"ผู้ป่วยชายผ่าตัด bypass duodenum มา 2 ปี CBC: Hb 9 g/dl, MCV 72 fl Blood smear: hypochromic microcytic RBC
 
-**Which molecule starts this process?**
-A. Interleukin-5
-B. Erythroferrone
-C. Intrinsic factor
-D. Thrombopoietin
-E. Interleukin-6","**E. Interleukin-6**
-**IL-6 → hepcidin ↑ → iron locked** in macrophages.
+**สาเหตุของ anemia คือข้อใด**
+A. ลดการดูดซึม folate ที่ jejunum
+B. ลดการดูดซึม vitamin B12 ที่ ileum
+C. ลดการดูดซึม iron ที่ duodenum
+D. ขาด intrinsic factor","**C. ลดการดูดซึม iron ที่ duodenum**
+Iron: **duodenum**; folate: jejunum; vitamin B12: ileum.
 
 *Why not the others*
-✗ A: eosinophils
-✗ B: lowers hepcidin
-✗ C: B₁₂ absorption
-✗ D: platelets","ACD","lectures/l5-1/slide_036.jpg","36",""
-"A 60-year-old man with tuberculosis has serum iron 25 µg/dL.
+✗ A: ให้ macrocytic
+✗ B: ให้ macrocytic
+✗ D: ให้ macrocytic","iron","lectures/l5-1/slide_008.jpg","8",""
+"ผู้ป่วยชายใส่ mechanical valve CBC: Hb 9 g/dl, MCV 74 fl Blood smear พบ schistocyte ferritin 8 ng/ml, LDH สูง
 
-**Which extra result supports anemia of chronic disease rather than iron deficiency?**
-A. Low hepcidin
-B. Low TIBC
-C. Low serum iron
-D. High soluble transferrin receptor
-E. Low transferrin saturation","**B. Low TIBC**
-In IDA the body makes more transferrin, so TIBC is **high**.
+**ผู้ป่วยรายนี้เสีย iron ไปทางใด**
+A. Hemoglobinuria/hemosiderinuria จาก chronic intravascular hemolysis
+B. Hepcidin สูงจาก inflammation
+C. Duodenal malabsorption
+D. Macrophage เก็บ iron ไว้","**A. Hemoglobinuria/hemosiderinuria จาก chronic intravascular hemolysis**
+Mechanical valve dysfunction, PNH = **chronic intravascular hemolysis** → iron loss.
 
 *Why not the others*
-✗ A: iron deficiency
-✗ C: low in both
-✗ D: iron deficiency
-✗ E: can be low in both","ACD","lectures/l5-1/slide_039.jpg","39",""
-"A woman with Crohn disease has Hb 8.7 g/dL, MCV 75 fL, CRP high, ferritin 70 ng/mL and TSAT 8%.
+✗ B: ferritin จะไม่ต่ำ
+✗ C: ไม่อธิบาย schistocyte และ LDH สูง
+✗ D: เป็น extravascular/ACD","IDA","lectures/l5-1/slide_012.jpg","12",""
+"ผู้ป่วยหญิงอายุ 29 ปี menorrhagia ชอบเคี้ยวน้ำแข็ง Blood smear ดังรูป
 
-**Which test best shows that she also has true iron deficiency?**
-A. Repeat ferritin tomorrow
-B. ESR
-C. Serum iron
-D. Soluble transferrin receptor
-E. Hemoglobin electrophoresis","**D. Soluble transferrin receptor**
-**Not changed by inflammation**; high = real deficiency.
+**ผล iron study ข้อใดสัมพันธ์กับผู้ป่วยรายนี้**
+A. Ferritin ↑, serum iron ↓, TIBC ↓, transferrin saturation ↓
+B. Ferritin ↑, serum iron ↑, TIBC ↓, transferrin saturation ↑
+C. Ferritin ↓, serum iron ปกติ, TIBC ปกติ, transferrin saturation ปกติ
+D. Ferritin ↓, serum iron ↓, TIBC ↑, transferrin saturation ↓","**D. Ferritin ↓, serum iron ↓, TIBC ↑, transferrin saturation ↓**
+**Pica + menorrhagia + hypochromic microcytic RBC, pencil cell** = IDA.
 
 *Why not the others*
-✗ A: still raised by inflammation
-✗ B: shows inflammation only
-✗ C: low in both
-✗ E: looks for thalassemia","ACD","lectures/l5-1/slide_039.jpg","39",""
-"A 58-year-old man with osteomyelitis for 3 months has Hb 9.9 g/dL, ferritin 500 ng/mL, TIBC 180 µg/dL.
+✗ A: ACD
+✗ B: iron มากเกิน
+✗ C: storage iron depletion ยังไม่ซีด","IDA","images/cells/ida.jpg","26","front"
+"ผู้ป่วย IDA เริ่มกิน FeSO4 ครบ 3 วัน
 
-**What is the best treatment of the anemia?**
-A. Treat the infection
+**ค่าใดจะเพิ่มขึ้นก่อน ถ้าตอบสนองต่อการรักษา**
+A. Hb
+B. Reticulocyte count
+C. Serum ferritin
+D. MCV","**B. Reticulocyte count**
+Reticulocyte เพิ่มใน **48–72 hrs**.
+
+*Why not the others*
+✗ A: เพิ่มหลัง reticulocyte
+✗ C: iron store เติมเต็มช้ากว่า
+✗ D: เปลี่ยนหลังมี RBC ใหม่จำนวนมาก","IDA","lectures/l5-1/slide_031.jpg","31",""
+"ผู้ป่วยหญิง celiac disease และ IDA กิน FeSO4 สม่ำเสมอ 6 สัปดาห์ Hb เพิ่มจาก 8.0 เป็น 8.3 g/dl ไม่มี blood loss
+
+**ควรรักษาอย่างไร**
+A. เพิ่มขนาด FeSO4 เป็น 2 เท่า
+B. Blood transfusion
+C. Intravenous iron injection
+D. Hydroxocobalamin intramuscular","**C. Intravenous iron injection**
+**IV iron: malabsorption, not response to oral iron**.
+
+*Why not the others*
+✗ A: ปัญหาคือการดูดซึม
+✗ B: ใช้ใน severe
+✗ D: ใช้ใน vitamin B12 deficiency","IDA","lectures/l5-1/slide_031.jpg","31",""
+"ผู้ป่วยหญิง IDA ได้รับ iron มา 3 สัปดาห์ Blood smear ดังรูป
+
+**ลักษณะนี้หมายถึงข้อใด**
+A. RBC 2 populations จากการตอบสนองต่อการรักษา
+B. Rouleaux formation จาก plasma protein สูง
+C. Agglutination จาก autoantibody
+D. Macroovalocyte จากขาด vitamin B12","**A. RBC 2 populations จากการตอบสนองต่อการรักษา**
+**IDA after treatment**: RBC เดิมตัวเล็กซีด + RBC ใหม่ปกติ → RDW สูง.
+
+*Why not the others*
+✗ B: RBC ไม่ได้เรียงเป็นแถว
+✗ C: RBC ไม่ได้เกาะกลุ่ม
+✗ D: RBC ใหม่มีขนาดปกติ","IDA","images/cells/dimorphic.jpg","32","front"
+"ผู้ป่วยหญิงอายุ 50 ปี rheumatoid arthritis CBC: Hb 9.8 g/dl, MCV 85 fl Ferritin 320 ng/ml, TIBC 190 µg/dl
+
+**ข้อใดเพิ่มขึ้นและเป็นต้นเหตุของ anemia ในผู้ป่วยรายนี้**
+A. Transferrin และ TIBC
+B. EPO และ reticulocyte
+C. Homocysteine และ MMA
+D. IL-6 และ hepcidin","**D. IL-6 และ hepcidin**
+**ACD/AI**: cytokine (IL-6) → hepcidin ↑ → iron ถูกเก็บใน macrophage.
+
+*Why not the others*
+✗ A: ลดลงใน ACD
+✗ B: ถูกกดใน ACD
+✗ C: เพิ่มใน vitamin B12 deficiency","ACD","lectures/l5-1/slide_036.jpg","36",""
+"ผู้ป่วยชาย tuberculosis CBC: Hb 9.5 g/dl, MCV 79 fl, serum iron 25 µg/dl
+
+**ผลใดช่วยแยก ACD ออกจาก IDA ได้ดีที่สุด**
+A. Serum iron ลดลง
+B. TIBC ลดลง และ ferritin สูง
+C. Transferrin saturation ลดลง
+D. Hb ลดลง","**B. TIBC ลดลง และ ferritin สูง**
+**IDA: TIBC ↑, ferritin ↓; ACD: TIBC ↓, ferritin ↑ or N**.
+
+*Why not the others*
+✗ A: ลดลงทั้งสองโรค
+✗ C: ลดลงได้ทั้งสองโรค
+✗ D: ลดลงทั้งสองโรค","ACD","lectures/l5-1/slide_039.jpg","39",""
+"ผู้ป่วยหญิง Crohn's disease CBC: Hb 8.7 g/dl, MCV 75 fl CRP สูง ferritin 70 ng/ml, TSAT 8%
+
+**จากข้อมูลดังกล่าว ภาวะใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. ACD อย่างเดียว
+B. Storage iron depletion
+C. IDA + ACD
+D. Megaloblastic anemia","**C. IDA + ACD**
+Inflammation: **ferritin < 100 ng/ml + TSAT < 20%** = มี iron deficiency ร่วม; ferritin เป็น acute phase reactant.
+
+*Why not the others*
+✗ A: ferritin ไม่ควรต่ำกว่า 100 ร่วมกับ TSAT < 20%
+✗ B: Hb ยังปกติ
+✗ D: MCV สูง","ACD","lectures/l5-1/slide_039.jpg","39",""
+"ผู้ป่วยชาย chronic infection 3 เดือน CBC: Hb 9.9 g/dl, MCV 86 fl Ferritin 500 ng/ml, TIBC 180 µg/dl
+
+**การรักษา anemia ที่เหมาะสมที่สุดคือข้อใด**
+A. รักษา infection ที่เป็นสาเหตุ
 B. Oral iron
-C. Stem cell transplant
-D. Splenectomy
-E. Vitamin B₁₂","**A. Treat the infection**
-Remove the cause → IL-6 and hepcidin fall → iron is released.
+C. Folic acid
+D. Bone marrow transplant","**A. รักษา infection ที่เป็นสาเหตุ**
+แก้ที่ต้นเหตุของ **ACD** → cytokine และ hepcidin ลดลง.
 
 *Why not the others*
-✗ B: hepcidin blocks absorption
-✗ C: marrow is healthy
-✗ D: not useful
-✗ E: no deficiency","ACD","lectures/l5-1/slide_040.jpg","40",""
-"A 61-year-old woman has numb feet. Hb 7.8 g/dL, MCV 121 fL, vitamin B₁₂ low. Pernicious anemia is suspected.
+✗ B: hepcidin สูง ดูดซึมไม่ได้ และ iron store ไม่ขาด
+✗ C: ไม่ใช่ megaloblastic anemia
+✗ D: ใช้ใน severe aplastic anemia","ACD","lectures/l5-1/slide_040.jpg","40",""
+"ผู้ป่วยหญิงอายุ 61 ปี ชาปลายเท้า CBC: Hb 7.8 g/dl, WBC 3,000/µl, platelet 110,000/µl, MCV 121 fl Serum B12 ต่ำ
 
-**Which antibody supports the diagnosis?**
-A. Anti-intrinsic factor
-B. Anti-tissue transglutaminase
-C. Anti-RBC (Coombs)
-D. Anti-dsDNA
-E. Anti-mitochondrial","**A. Anti-intrinsic factor**
-**Pernicious anemia** = lack of intrinsic factor; autoantibodies to **intrinsic factor and parietal cells**.
+**ควรส่งตรวจใดเพื่อยืนยัน Pernicious anemia**
+A. Direct Coombs' test
+B. Soluble transferrin receptor
+C. Bone marrow iron stain
+D. Anti-intrinsic factor antibodies","**D. Anti-intrinsic factor antibodies**
+**Pernicious anemia**: auto Ab ต่อ intrinsic factor และ gastric parietal cells.
 
 *Why not the others*
-✗ B: celiac disease
-✗ C: AIHA
-✗ D: SLE
-✗ E: primary biliary cholangitis","megaloblastic","lectures/l5-1/slide_047.jpg","47",""
-"A 49-year-old alcoholic man has MCV 118 fL. Homocysteine is high, methylmalonic acid is normal.
+✗ A: ใช้ใน AIHA
+✗ B: ใช้ใน iron deficiency
+✗ C: ใช้ใน iron deficiency","megaloblastic","lectures/l5-1/slide_047.jpg","47",""
+"ผู้ป่วยชาย alcoholism CBC: Hb 8.9 g/dl, MCV 118 fl Homocysteine สูง MMA ปกติ
 
-**What is the diagnosis?**
-A. Vitamin B₁₂ deficiency
-B. Alcohol effect only
-C. Iron deficiency
-D. Hypothyroidism
-E. Folate deficiency","**E. Folate deficiency**
-**MMA is normal** in folate deficiency and high in B₁₂ deficiency.
+**จากข้อมูลดังกล่าว โรคหรือภาวะใดสัมพันธ์กับผู้ป่วยรายนี้**
+A. Vitamin B12 deficiency
+B. Folic acid deficiency
+C. Pernicious anemia
+D. Anemia of chronic disease","**B. Folic acid deficiency**
+**Homocysteine ↑ + MMA ปกติ = folate**; ↑ ทั้งคู่ = vitamin B12.
 
 *Why not the others*
-✗ A: MMA would be high
-✗ B: homocysteine points to a vitamin deficiency
-✗ C: MCV would be low
-✗ D: not this pattern","megaloblastic","lectures/l5-1/slide_059.jpg","59",""
-"A 70-year-old man has numb feet, an abnormal gait and memory problems. MCV 119 fL, methylmalonic acid high.
+✗ A: MMA สูงด้วย
+✗ C: MMA สูงด้วย
+✗ D: normocytic","megaloblastic","lectures/l5-1/slide_059.jpg","59",""
+"ผู้ป่วยชายอายุ 70 ปี ชาเท้า เดินเซ ความจำแย่ลง CBC: Hb 8.2 g/dl, MCV 119 fl MMA สูง
 
-**Which treatment prevents further damage?**
-A. Vitamin B₆
-B. Folic acid alone
-C. Oral iron
-D. Prednisolone
-E. Intramuscular vitamin B₁₂","**E. Intramuscular vitamin B₁₂**
-**Subacute combined degeneration of spinal cord**. Neurologic damage can be irreversible if prolonged.
+**การรักษาใดเหมาะสมที่สุด**
+A. Folic acid oral อย่างเดียว
+B. FeSO4 oral
+C. Hydroxocobalamin intramuscular
+D. Prednisolone","**C. Hydroxocobalamin intramuscular**
+**Subacute combined degeneration of spinal cord**; irreversible if prolonged.
 
 *Why not the others*
-✗ A: not the cause
-✗ B: corrects blood but nerves get worse
-✗ C: wrong deficiency
-✗ D: not inflammatory","megaloblastic","lectures/l5-1/slide_053.jpg","53",""
-"A 45-year-old woman takes methotrexate for psoriasis. This cell is seen on the smear.
+✗ A: อาการทางระบบประสาทอาจแย่ลง
+✗ B: ไม่ใช่ iron deficiency
+✗ D: ใช้ใน AIHA","megaloblastic","lectures/l5-1/slide_053.jpg","53",""
+"ผู้ป่วยหญิงใช้ methotrexate มานาน CBC: Hb 9 g/dl, MCV 116 fl Blood smear ดังรูป
 
-**Which deficiency has the drug caused?**
-A. Iron
-B. Folate
-C. Erythropoietin
-D. G6PD
-E. Vitamin B₁₂","**B. Folate**
-**Methotrexate, trimethoprim, phenytoin** → folate deficiency → impaired DNA synthesis → **hypersegmented neutrophil**.
+**กลไกของความผิดปกติในรูปคือข้อใด**
+A. Impaired DNA synthesis จาก folate deficiency
+B. Impaired heme synthesis จาก iron deficiency
+C. Stem cell defect จาก radiation
+D. RBC membrane defect","**A. Impaired DNA synthesis จาก folate deficiency**
+Methotrexate, trimethoprim, phenytoin → folate ↓ → **hypersegmented neutrophil**.
 
 *Why not the others*
-✗ A: small pale cells
-✗ C: CKD: normocytic
-✗ D: bite cells
-✗ E: lack of IF, ileal resection, vegan diet","megaloblastic","images/cells/hyperseg.jpg","57","front"
-"A man who eats raw freshwater fish has MCV 120 fL and abdominal discomfort.
+✗ B: RBC ตัวเล็ก
+✗ C: hypocellular marrow
+✗ D: spherocyte","megaloblastic","images/cells/hyperseg.jpg","57","front"
+"ผู้ป่วยชอบกินปลาน้ำจืดดิบ CBC: Hb 9.5 g/dl, MCV 120 fl
 
-**Which organism is likely?**
-A. *Taenia solium*
-B. *Plasmodium falciparum*
-C. *Diphyllobothrium latum*
-D. *Trichuris trichiura*
-E. *Ancylostoma duodenale*","**C. *Diphyllobothrium latum***
-The **fish tapeworm** takes vitamin B₁₂.
+**พยาธิชนิดใดสัมพันธ์กับผู้ป่วยรายนี้**
+A. Hookworm
+B. Trichuris trichiura
+C. Plasmodium spp.
+D. Diphyllobothrium latum","**D. Diphyllobothrium latum**
+**Fish tapeworm** แย่ง vitamin B12.
 
 *Why not the others*
-✗ A: cysticercosis
-✗ B: hemolysis
-✗ D: blood loss, iron deficiency
-✗ E: hookworm → iron deficiency","megaloblastic","lectures/l5-1/slide_047.jpg","47",""
-"A woman became a strict vegan 3 months ago. She now has MCV 115 fL. She also drinks a lot of alcohol.
+✗ A: เสียเลือด → IDA
+✗ B: เสียเลือด → IDA
+✗ C: hemolysis ไม่ใช่พยาธิจากปลา","megaloblastic","lectures/l5-1/slide_047.jpg","47",""
+"ผู้ป่วยหญิงเริ่มกิน vegan มา 3 เดือน และดื่มสุราเป็นประจำ CBC: Hb 9.8 g/dl, MCV 115 fl
 
-**Why is folate deficiency more likely than B₁₂ deficiency?**
-A. Vegans do not eat folate
-B. B₁₂ stores last for years, folate stores for months
-C. Folate is found only in meat
-D. B₁₂ deficiency does not raise MCV
-E. Alcohol raises B₁₂","**B. B₁₂ stores last for years, folate stores for months**
-B₁₂ **2–4 years**; folate **2–3 months**.
+**เหตุใด folate deficiency จึงน่าจะเป็นสาเหตุมากกว่า vitamin B12 deficiency**
+A. Folate store อยู่ได้ 2-4 ปี แต่ vitamin B12 store อยู่ได้ 2-3 เดือน
+B. Folate store อยู่ได้ 2-3 เดือน แต่ vitamin B12 store อยู่ได้ 2-4 ปี
+C. Vegan ไม่ได้รับ folate จากอาหาร
+D. Vitamin B12 deficiency ไม่ทำให้ MCV สูง","**B. Folate store อยู่ได้ 2-3 เดือน แต่ vitamin B12 store อยู่ได้ 2-4 ปี**
+Body stores: **folate 2–3 months, vitamin B12 2–4 years**.
 
 *Why not the others*
-✗ A: plants are rich in folate
-✗ C: it is in green leaves
-✗ D: it does
-✗ E: no","megaloblastic","lectures/l5-1/slide_044.jpg","44",""
-"A 66-year-old woman has MCV 126 fL, WBC 2,500/µL, platelets 80,000/µL, indirect bilirubin and LDH high. Reticulocytes 0.8%.
+✗ A: สลับกัน
+✗ C: folate พบมากในผักใบเขียว
+✗ D: ทำให้ MCV สูงเช่นกัน","megaloblastic","lectures/l5-1/slide_044.jpg","44",""
+"ผู้ป่วยหญิงอายุ 66 ปี CBC: Hb 6.8 g/dl, WBC 2,500/µl, platelet 80,000/µl, MCV 126 fl reticulocyte 0.8% indirect bilirubin และ LDH สูง
 
-**What explains the high LDH with a low reticulocyte count?**
-A. Liver failure
-B. RBC precursors die inside the marrow
-C. Marrow replaced by fat
-D. Loss of blood
-E. Hemolysis by antibody","**B. RBC precursors die inside the marrow**
-**Ineffective erythropoiesis**: full marrow, empty blood.
+**ข้อใดอธิบายผลตรวจทั้งหมดได้ดีที่สุด**
+A. Bone marrow hypocellularity
+B. Acute blood loss
+C. Ineffective erythropoiesis (intramedullary cell death)
+D. Extravascular hemolysis","**C. Ineffective erythropoiesis (intramedullary cell death)**
+**Megaloblastic anemia**: เซลล์ตายใน bone marrow → LDH ↑, unconjugated bilirubin ↑, reticulocyte ↓.
 
 *Why not the others*
-✗ A: does not explain MCV and pancytopenia
-✗ C: LDH would not be high
-✗ D: LDH and bilirubin would be normal
-✗ E: reticulocytes would be high","megaloblastic","lectures/l5-1/slide_058.jpg","58",""
-"A 29-year-old man on long-term phenytoin has MCV 114 fL and a normal neurologic exam.
+✗ A: megaloblastic anemia มี erythroid hyperplasia
+✗ B: reticulocyte สูง MCV ปกติ
+✗ D: reticulocyte สูง","megaloblastic","lectures/l5-1/slide_058.jpg","58",""
+"ผู้ป่วยชายกิน phenytoin มานาน CBC: Hb 9.6 g/dl, MCV 114 fl ยังไม่ทราบระดับ vitamin B12 และ folate
 
-**What should be given?**
-A. Iron
-B. Folic acid
-C. Hydroxyurea
-D. Erythropoietin
-E. Vitamin K","**B. Folic acid**
-**Phenytoin** lowers folate. Check B₁₂ too before giving folate alone.
+**ควรให้การรักษาใดก่อนทราบผล**
+A. Folate และ vitamin B12
+B. Folate อย่างเดียว
+C. Iron อย่างเดียว
+D. Erythropoietin","**A. Folate และ vitamin B12**
+ถ้าไม่แน่ใจว่าขาดตัวไหน **ควรให้ทั้ง folate และ vitamin B12**.
 
 *Why not the others*
-✗ A: MCV is high
-✗ C: raises MCV further
-✗ D: kidneys are normal
-✗ E: clotting factor problem","megaloblastic","lectures/l5-1/slide_051.jpg","51",""
+✗ B: ถ้าขาด vitamin B12 อาการทางระบบประสาทจะแย่ลง
+✗ C: MCV สูง ไม่ใช่ IDA
+✗ D: ใช้ใน renal anemia","megaloblastic","lectures/l5-1/slide_051.jpg","51",""
 "A 70-year-old woman has a 10-year history of diabetes, rheumatoid arthritis for 3-4 years. She looks pale. Hct 30%. Blood smear: hypochromic microcytic RBC.
 
 **Which laboratory results will be increased in this patient?**
