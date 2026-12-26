@@ -14,37 +14,37 @@ E. Medulla of the thymus","**E. Medulla of the thymus**
 ✗ B: has PALS and follicles
 ✗ C: has HEVs and T cells
 ✗ D: has cords and sinuses","thymus","images/cells/hassall.jpg","11","front"
-"A mutation prevents developing T cells from recognizing self-MHC. The thymocytes die before leaving the outer, dark-staining zone.
+"A pathologist looks at the dark-staining outer zone of the thymus. It is packed with immature T lymphocytes (thymocytes).
 
-**Which process has failed?**
+**Which process takes place here, together with proliferation?**
 A. Positive selection in the medulla
 B. Somatic hypermutation in the germinal center
 C. Positive selection in the cortex
 D. Negative selection in the medulla
 E. Antigen presentation in the paracortex","**C. Positive selection in the cortex**
-**Cortex = positive selection**; **medulla = negative selection**. ➕ Positive selection keeps T cells that bind self-MHC.
+**Cortex = proliferation and positive selection**; **medulla = negative selection**.
 
 *Why not the others*
 ✗ A: wrong location
 ✗ B: a B-cell process
 ✗ D: removes strongly self-reactive T cells later
 ✗ E: involves mature T cells","thymus","lectures/l1-2/slide_007.jpg","7",""
-"A 30-year-old woman develops several autoimmune diseases. Her T cells strongly attack her own tissues. The thymus is normal in size.
+"A T lymphocyte has left the thymic cortex and now lies close to a Hassall's corpuscle.
 
-**A defect in which step best explains this?**
+**Which step takes place here?**
 A. Negative selection in the thymic medulla
 B. Removal of RBCs in the red pulp
 C. B-cell maturation in lymph node follicles
 D. Positive selection in the thymic cortex
 E. Thymosin production","**A. Negative selection in the thymic medulla**
-**Negative selection** in the medulla deletes self-reactive T cells.
+**Medulla = negative selection**; mature T lymphocytes, Hassall's corpuscle, macrophages and dendritic cells (APC).
 
 *Why not the others*
 ✗ B: unrelated
 ✗ C: not a T-cell step
-✗ D: failure gives too few T cells
-✗ E: would impair T-cell development in general","thymus","lectures/l1-2/slide_009.jpg","9",""
-"A 4-month-old boy has had oral thrush, Pneumocystis pneumonia and seizures from low calcium. No thymic shadow is seen.
+✗ D: takes place in the cortex
+✗ E: a hormone for T-cell development, not a selection step","thymus","lectures/l1-2/slide_009.jpg","9",""
+"A 4-month-old boy has repeated infections. No thymic shadow is seen, and T cells are deficient.
 
 **Which abnormality is most likely?**
 A. Loss of the spleen
@@ -52,7 +52,7 @@ B. G6PD deficiency
 C. Reed–Sternberg cell proliferation
 D. Deletion on chromosome 22
 E. Glu→Val change in β-globin","**D. Deletion on chromosome 22**
-**DiGeorge syndrome** → no thymus → **T-cell deficiency**.
+**DiGeorge's syndrome (chromosome 22)** → **T cell deficiency**, ↑ susceptibility to infections.
 
 *Why not the others*
 ✗ A: infections with encapsulated bacteria
@@ -97,7 +97,7 @@ B. Medullary sinuses
 C. Central arteriole
 D. Afferent lymphatic vessels in the hilum
 E. High endothelial venules in the paracortex","**E. High endothelial venules in the paracortex**
-**HEVs** sit in the T-cell-rich **paracortex**. ➕ They let lymphocytes cross from blood.
+**HEVs** sit in the T-cell-rich **paracortex**.
 
 *Why not the others*
 ✗ A: exit route
@@ -190,7 +190,7 @@ E. Filtration of lymph","**D. Clearance of encapsulated bacteria from blood**
 Asplenia → severe sepsis from **encapsulated bacteria**.
 
 *Why not the others*
-✗ A: ➕ mainly the liver
+✗ A: not a splenic function
 ✗ B: bone marrow
 ✗ C: thymus
 ✗ E: lymph nodes","spleen","lectures/l1-2/slide_033.jpg","33",""
@@ -247,7 +247,7 @@ B. Biconcave, 3–5 µm, no pallor
 C. Spherical, 6–8 µm, no pallor
 D. Oval, 14–20 µm, folded nucleus
 E. Biconcave, 10–12 µm, nucleus present","**A. Biconcave, 6–8 µm, pallor one third of the diameter**
-Compare the RBC with the nucleus of a small lymphocyte to judge size (➕).
+RBC: **6–8 µm, biconcave, no nucleus, central pallor ~1/3**.
 
 *Why not the others*
 ✗ B: 3–5 µm is platelet size
@@ -266,7 +266,7 @@ E. Increased marrow RBC production","**E. Increased marrow RBC production**
 
 *Why not the others*
 ✗ A: does not cause polychromasia
-✗ B: would show Howell–Jolly bodies (➕)
+✗ B: does not explain polychromasia
 ✗ C: young cells would be absent
 ✗ D: nucleated RBCs confirm a real change","rbc","lectures/l1-2/slide_041.jpg","41",""
 "A 38-year-old man returns from travel with cough and itching. The cell pictured makes up 22% of his leukocytes.
@@ -382,7 +382,7 @@ B. Vitamin B12 deficiency
 C. Marrow failure
 D. Improper blood mixing
 E. Increased peripheral platelet destruction","**E. Increased peripheral platelet destruction**
-**Giant platelets** are young platelets released to replace those destroyed (here likely ITP).
+**Giant platelets** are seen with increased platelet destruction.
 
 *Why not the others*
 ✗ A: normal size is 3–5 µm

@@ -45,24 +45,25 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 
 | Lecture | 🔑 Memorization | 🩺 Clinically applied | ✅ MCQ | 🎓 Advanced USMLE | 📝 Siewing notes |
 | --- | --- | --- | --- | --- | --- |
-| L1.1 Hematopoiesis & bone marrow | 56 | 21 | 37 | 12 | 9 pages |
-| L1.2 Lymphoid organs & blood cells | 40 | 20 | 31 | 12 | 7 pages |
-| L2 RBC structure, metabolism & hemoglobin | 44 | 22 | 36 | 15 | 8 pages |
-| L3.1 Blood collection | 25 | 10 | 15 | 8 | 3 pages |
-| L3.2 CBC | 42 | 20 | 32 | 13 | 6 pages |
-| L4 Introduction to anemia | 41 | 14 | 19 | 11 | 23 pages (L4–L6 combined) |
-| L5.1 IDA, ACD, megaloblastic | 44 | 18 | 27 | 14 | L4–L6 |
-| L5.2 Aplastic, renal, acute blood loss | 24 | 10 | 15 | 10 | L4–L6 |
+| L1.1 Hematopoiesis & bone marrow | 56 | 21 | 37 | 11 | 10 pages |
+| L1.2 Lymphoid organs & blood cells | 40 | 20 | 31 | 8 | 8 pages |
+| L2 RBC structure, metabolism & hemoglobin | 44 | 21 | 36 | 10 | 6 pages |
+| L3.1 Blood collection | 25 | 10 | 15 | 6 | 3 pages |
+| L3.2 CBC | 42 | 20 | 32 | 10 | 6 pages |
+| L4 Introduction to anemia | 41 | 14 | 19 | 10 | 27 pages (L4–L6 combined) |
+| L5.1 IDA, ACD, megaloblastic | 44 | 18 | 27 | 10 | L4–L6 |
+| L5.2 Aplastic, renal, acute blood loss | 24 | 10 | 14 | 8 | L4–L6 |
 | L5.3 Case study | 10 | 10 | – | – | L4–L6 |
-| L6 Hemolytic anemia & cases | 64 | 25 | 22 | 18 | L4–L6 |
-| L9 VHF & atypical lymphocyte | 37 | 18 | 14 | 10 | 6 pages |
+| L6 Hemolytic anemia & cases | 63 | 24 | 22 | 14 | L4–L6 |
+| L9 VHF & atypical lymphocyte | 37 | 15 | 14 | 10 | 8 pages |
 
-- Notes also has a 5-page cram sheet for L1–L6 and L9 (ทวนก่อนสอบ); `decks/mock/` has three mixed mock exams: `l1_l3_mock_exam_1.csv` (40 questions), `l1_l5_mock_exam_2.csv` (30) and `l1_l9_mock_exam_3.csv` (30).
+- Notes also has a 5-page cram sheet for L1–L6 and L9 (ทวนก่อนสอบ); `decks/mock/` has three mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26) and `l1_l9_mock_exam_3.csv` (30).
 - One notes PDF can cover several lectures: `tools/add_notes.py --covers l4,l5-1` writes `covers` in `notes.json`, and cards of those lectures link to it.
 - The contact slides of L5.2, L5.3, L6 and L9 are left out of the Lectures tab.
 - MCQs are USMLE-style vignettes; the back gives the key point and why each other option is wrong.
 - The 38 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`.
-- ➕ marks a fact that is not in the slides.
+- Notes, cards and questions use only what the slides teach, in the slides' own wording and language.
+- The earlier version with extra USMLE facts (➕) is kept on the branch `hematology-usmle-version`, with its Word files in `archive/hematology-usmle-docx/`.
 - `images/cells/` holds single cells cropped from the slides for picture questions (`show` = `front`);
   `images/l3-1/` and `images/l3-2/` are single slides cut from the 9-per-page handouts (`p2_7.jpg` = page 2, 7th slide).
 

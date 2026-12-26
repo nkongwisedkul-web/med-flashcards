@@ -12,7 +12,7 @@ Cytoskeletal: **spectrin, ankyrin, protein 4.2**","membrane","lectures/l2/slide_
 "Net ATP from anaerobic glycolysis per glucose","**2 ATP** (4 made − 2 used)","metabolism high-yield","lectures/l2/slide_011.jpg","11",""
 "HMP shunt: purpose + share of glucose-6-phosphate","Makes **NADPH** → protects from **oxidative injury** (H₂O₂)
 **5–10%** normally; up to **30×** in oxidative stress","metabolism high-yield","lectures/l2/slide_012.jpg","12",""
-"Rate-limiting enzyme of the HMP shunt","**G6PD**","metabolism high-yield","lectures/l2/slide_013.jpg","13",""
+"Key enzyme of the HMP pathway","**Glucose-6-phosphate dehydrogenase (G6PD)**","metabolism high-yield","lectures/l2/slide_013.jpg","13",""
 "How NADPH protects the RBC","NADPH → keeps **glutathione reduced (GSH)** via glutathione reductase
 GSH + H₂O₂ → H₂O via **glutathione peroxidase**","metabolism high-yield","lectures/l2/slide_013.jpg","13",""
 "G6PD deficiency: result + triggers","**Acute hemolytic crisis**
@@ -37,9 +37,8 @@ Portland **ζ₂γ₂**","hemoglobin","lectures/l2/slide_020.jpg","20",""
 "Why the Hb–O₂ curve is sigmoidal","**Cooperative binding**: O₂ on one heme raises the affinity of the others","o2-curve high-yield","lectures/l2/slide_021.jpg","21",""
 "RIGHT shift: causes and effect","**↑H⁺ (↓pH), ↑CO₂, ↑2,3-BPG, ↑temperature**
 ↓ affinity, **↑P50**, more O₂ released","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""
-"LEFT shift: causes and effect","**↑pH, ↓CO₂, ↓2,3-BPG, ↓temperature, HbF**
-↑ affinity, **↓P50**, less O₂ released
-➕ Also CO","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""
+"LEFT shift: causes and effect","**↑pH (↓H⁺), ↓CO₂, ↓2,3-BPG, ↓temperature, HbF**
+↑ O₂ affinity, **decreased P50**","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""
 "Bohr effect","**↑CO₂ or ↑H⁺ → lower O₂ affinity** (T state stabilized) → O₂ released in tissue","o2-curve high-yield","lectures/l2/slide_024.jpg","24",""
 "When does 2,3-BPG rise?","**Chronic hypoxia** (COPD, high altitude) and **chronic anemia**","o2-curve high-yield","lectures/l2/slide_026.jpg","26",""
 "Why HbF holds O₂ more tightly than HbA","It binds **2,3-BPG weakly** → left shift","o2-curve high-yield","lectures/l2/slide_027.jpg","27",""

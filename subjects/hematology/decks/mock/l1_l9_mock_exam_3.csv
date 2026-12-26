@@ -1,19 +1,4 @@
 "front","back","tags","image","slide","show"
-"A 20-year-old woman has cervical nodes and lymphocytosis. The smear is shown.
-
-**What are the blue-edged cells mostly?**
-A. Myeloblasts
-B. Infected monocytes
-C. Malignant B cells
-D. Plasma cell cancer
-E. Activated T cells","**E. Activated T cells**
-They attack **EBV-infected B cells** ➕.
-
-*Why not the others*
-✗ A: high N:C
-✗ B: no
-✗ C: varied shape = reactive
-✗ D: older, rouleaux","mock-exam-3 L9","images/cells/nlatyp.jpg","l9/77","front"
 "A 40-year-old woman has Hb 8 g/dL, Hct 24%, reticulocytes 10%, indirect bilirubin 3.5 mg/dL and LDH 700 U/L.
 
 **What is the next best test?**
@@ -37,14 +22,14 @@ B. One vaccine covers all species
 C. Bodies of the dead can transmit it
 D. It spreads mainly before symptoms
 E. It spreads by mosquitoes","**C. Bodies of the dead can transmit it**
-**Ebola**: any body fluid, also after death.
+**Ebola**: “shepherd’s crook”. **Corpse handling** is a risk factor.
 
 *Why not the others*
 ✗ A: RNA
 ✗ B: Zaire only
-✗ D: after symptoms start ➕
+✗ D: spreads by direct contact with body fluids
 ✗ E: direct contact","mock-exam-3 L9","","l9/40",""
-"A man with a sulfa drug reaction is blue. SpO₂ 85%, PaO₂ normal, blood brown. G6PD is normal.
+"A man with a sulfonamide reaction is cyanotic, and his blood is chocolate-colored. G6PD is normal.
 
 **What is the treatment?**
 A. Exchange transfusion first
@@ -52,7 +37,7 @@ B. Deferoxamine
 C. Hyperbaric oxygen
 D. Hydroxocobalamin
 E. Methylene blue","**E. Methylene blue**
-Reduces **Fe³⁺** in MetHb; needs NADPH, so G6PD must work.
+**Methylene blue** converts Fe³⁺ → Fe²⁺. It is unsafe in G6PD deficiency.
 
 *Why not the others*
 ✗ A: only if the drug fails
@@ -179,7 +164,7 @@ E. Boiling milk","**D. Keep rats away from food**
 ✗ B: mosquito, night biters
 ✗ C: CCHF
 ✗ E: no","mock-exam-3 L9","","l9/16",""
-"A 28-year-old man has red-brown urine. Dipstick blood 3+, RBC 1/HPF, haptoglobin 0, CK normal, pink plasma.
+"A 28-year-old man has red-brown urine. Dipstick blood 3+, RBC 1/HPF, haptoglobin 0, pink plasma.
 
 **What is in his urine?**
 A. Urobilinogen
@@ -217,7 +202,7 @@ B. IgM
 C. IgG
 D. IgE
 E. IgD","**B. IgM**
-A big pentamer that bridges cells: **cold agglutinin**.
+**Cold agglutinin**: IgM, anti-I. Warm to 37 °C.
 
 *Why not the others*
 ✗ A: not typical
@@ -269,7 +254,7 @@ E. The diagnosis is right and iron works","**E. The diagnosis is right and iron 
 ✗ B: expected response
 ✗ C: Hb would fall
 ✗ D: continue to fill stores","mock-exam-3 L5.1","","l5-1/31",""
-"A man has teardrop cells, a big spleen and a dry marrow tap.
+"A man has tear drop cells and a big spleen. His marrow is replaced by fibrosis.
 
 **What is the most likely diagnosis?**
 A. Hereditary spherocytosis
@@ -277,7 +262,7 @@ B. Myelofibrosis
 C. Dengue
 D. G6PD deficiency
 E. Aplastic anemia","**B. Myelofibrosis**
-Scarred marrow squeezes cells into **teardrops**.
+**Tear drop cells** + marrow fibrosis = primary **myelofibrosis**.
 
 *Why not the others*
 ✗ A: spherocytes
@@ -292,7 +277,7 @@ B. Naproxen
 C. Diclofenac
 D. Aspirin
 E. Paracetamol","**E. Paracetamol**
-Does not affect **platelets**.
+Severe dengue: **avoid aspirin/NSAIDs**.
 
 *Why not the others*
 ✗ A: bleeding
@@ -329,7 +314,7 @@ Gene defect in **ADAMTS13**; plasma supplies the enzyme.
 ✗ B: spherocytes, no low platelets
 ✗ C: no schistocytes
 ✗ E: platelets normal","mock-exam-3 L6","","l6/104",""
-"A 60-year-old has pancytopenia. Marrow aspirate is dry.
+"A 60-year-old has pancytopenia. The marrow aspirate contains almost no cells.
 
 **What should be done?**
 A. Stop the work-up
@@ -337,7 +322,7 @@ B. Lymph node biopsy
 C. Core biopsy
 D. Flow cytometry of urine
 E. Repeat at the sternum","**C. Core biopsy**
-Shows **fibrosis or packed marrow** when the tap is dry.
+**Biopsy** assesses architecture, cellularity, fibrosis and infiltrative processes.
 
 *Why not the others*
 ✗ A: needs a diagnosis
@@ -434,18 +419,33 @@ EDTA **pseudothrombocytopenia**; multiply by 1.1.
 ✗ C: no schistocytes
 ✗ D: count is false
 ✗ E: not needed","mock-exam-3 L3.2","","l3-2/4",""
-"A man cleans a cabin full of deer mouse droppings.
+"A 32-year-old woman has PNH.
 
-**What is the best way to prevent infection?**
-A. Sweep it dry
-B. Yellow fever vaccine
-C. Use mosquito repellent
-D. Wet the area with disinfectant before cleaning
-E. Take ribavirin first","**D. Wet the area with disinfectant before cleaning**
-Prevents **aerosol** of hantavirus.
+**What is the most common complication?**
+A. Pigmented gallstones only in childhood
+B. Deafness
+C. Kernicterus
+D. Splenic rupture
+E. Thrombosis","**E. Thrombosis**
+**Thrombosis** is the most common complication → anticoagulant.
 
 *Why not the others*
-✗ A: makes aerosol
-✗ B: different virus
-✗ C: not mosquito-borne
-✗ E: no proven use","mock-exam-3 L9","","l9/22",""
+✗ A: HS
+✗ B: Lassa fever
+✗ C: newborn with G6PD deficiency
+✗ D: hemolysis is intravascular","mock-exam-3 L6","","l6/121",""
+"A health worker from West Africa has fever, facial swelling and bleeding gums. Lassa fever is confirmed on day 3.
+
+**Which drug should be started early?**
+A. Yellow fever vaccine
+B. Ribavirin
+C. Favipiravir
+D. Aspirin
+E. Inmazeb","**B. Ribavirin**
+**Lassa: ribavirin**, most effective when given early, plus supportive care.
+
+*Why not the others*
+✗ A: prevents yellow fever only
+✗ C: preferred in SFTS
+✗ D: not an antiviral
+✗ E: Ebola, Zaire strain","mock-exam-3 L9","","l9/18",""

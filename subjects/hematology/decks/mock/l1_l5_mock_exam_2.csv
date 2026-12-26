@@ -7,7 +7,7 @@ B. ATP
 C. Transferrin
 D. 2,3-BPG
 E. NADPH","**E. NADPH**
-**G6PD deficiency** → no NADPH → glutathione stays oxidized.
+**G6PD deficiency** → NADPH ↓ → GSH ↓ → oxidative damage → Heinz bodies.
 
 *Why not the others*
 ✗ A: macrocytic
@@ -59,21 +59,6 @@ E. Platelet transfusion","**B. Repeat the count in a citrate tube**
 ✗ C: not real thrombocytopenia
 ✗ D: Hb and WBC are not low
 ✗ E: the real count is normal","mock-exam-2 L3.2","","l3-2/4",""
-"A 55-year-old man has taken metformin for 12 years. He has burning feet and MCV 104 fL.
-
-**Before blaming diabetes for the neuropathy, what should be checked?**
-A. Hemoglobin typing
-B. Ferritin
-C. Vitamin B₁₂
-D. Lead level
-E. Erythropoietin","**C. Vitamin B₁₂**
-**Metformin** lowers B₁₂ absorption ➕.
-
-*Why not the others*
-✗ A: not related
-✗ B: MCV is high
-✗ D: MCV would be low
-✗ E: not related","mock-exam-2 L5.1","","l5-1/47",""
 "A 45-year-old woman with aplastic anemia needs brain surgery for a bleed. Platelets are 40,000/µL.
 
 **Which platelet target is used?**
@@ -104,21 +89,6 @@ E. 30 fL, lead poisoning","**D. 60 fL, iron deficiency or thalassemia**
 ✗ B: wrong calculation
 ✗ C: B₁₂ gives high MCV
 ✗ E: wrong calculation","mock-exam-2 L3.2","","l3-2/2",""
-"A man treated with high-dose methotrexate gets mouth ulcers and pancytopenia.
-
-**Which drug bypasses the blocked enzyme?**
-A. Deferoxamine
-B. Leucovorin (folinic acid)
-C. Hydroxocobalamin
-D. Pyridoxine
-E. Folic acid","**B. Leucovorin (folinic acid)**
-Already reduced, so it does **not need DHFR** ➕.
-
-*Why not the others*
-✗ A: binds iron
-✗ C: does not bypass DHFR
-✗ D: not related
-✗ E: still needs DHFR","mock-exam-2 L5.1","","l5-1/50",""
 "A patient with chronic anemia has high 2,3-BPG in RBCs.
 
 **What is the effect?**
@@ -164,21 +134,6 @@ Stores last **2–4 years**.
 ✗ B: no
 ✗ D: no
 ✗ E: 2–3 months","mock-exam-2 L5.1","","l5-1/45",""
-"A 23-year-old man received chloramphenicol eye drops and tablets. Six weeks later he has severe pancytopenia with an empty marrow.
-
-**Which statement about this reaction is correct?**
-A. It is treated with folate
-B. It causes hypercellular marrow
-C. It always reverses in a few days
-D. It occurs only in G6PD deficiency
-E. It is idiosyncratic and can appear after the drug is stopped","**E. It is idiosyncratic and can appear after the drug is stopped**
-Rare, **not dose-related**, often irreversible ➕.
-
-*Why not the others*
-✗ A: no
-✗ B: the marrow is empty
-✗ C: that is the dose-related suppression
-✗ D: no","mock-exam-2 L5.2","","l5-2/9",""
 "A 2-year-old boy drinks 1 liter of cow's milk a day. Hb 7.5 g/dL, MCV 60 fL, RDW 20%.
 
 **What is the best treatment?**
@@ -187,7 +142,7 @@ B. Folic acid
 C. Urgent marrow biopsy
 D. Vitamin B₁₂ injection
 E. Oral iron and less milk","**E. Oral iron and less milk**
-Milk is low in iron, **blocks absorption** and can cause gut bleeding ➕.
+Milk **reduces iron absorption**; infants and children need more iron. Oral iron + correction of the cause.
 
 *Why not the others*
 ✗ A: RDW and diet point to IDA
@@ -289,10 +244,10 @@ E. Vitamin B₁₂","**E. Vitamin B₁₂**
 **What is the best explanation?**
 A. He has hereditary spherocytosis
 B. He has PNH
-C. Old deficient cells have already been destroyed
+C. Reticulocytes have higher G6PD activity, so the test is falsely normal
 D. He has iron deficiency
-E. He does not have G6PD deficiency","**C. Old deficient cells have already been destroyed**
-Young RBCs still have enzyme → **false normal** ➕. Repeat in 2–3 months.
+E. He does not have G6PD deficiency","**C. Reticulocytes have higher G6PD activity, so the test is falsely normal**
+**False negative**: reticulocytes ↑ (young RBC have higher enzyme activities) → ทำซ้ำที่ **3–4 สัปดาห์**.
 
 *Why not the others*
 ✗ A: no spherocytes
@@ -314,7 +269,7 @@ Non-heme iron needs **acid**; heme iron less so.
 ✗ C: no
 ✗ D: hepcidin does this
 ✗ E: he is a man","mock-exam-2 L5.1","","l5-1/8",""
-"A 50-year-old man has pancytopenia. Aspiration gives a dry tap.
+"A 50-year-old man has pancytopenia. The marrow aspirate contains almost no cells.
 
 **What should be done next?**
 A. Repeat aspiration at the sternum many times
@@ -322,7 +277,7 @@ B. Splenectomy
 C. Start iron
 D. Start steroids
 E. Core biopsy of the marrow","**E. Core biopsy of the marrow**
-A dry tap can be **fibrosis, packed marrow or empty marrow**. Only a biopsy tells.
+**Bone marrow biopsy is essential**: architecture, cellularity, fibrosis, infiltrative processes.
 
 *Why not the others*
 ✗ A: gives the same problem
@@ -367,7 +322,7 @@ B. Take three tablets a day
 C. Take one tablet every other day
 D. Transfuse RBCs
 E. Stop iron and eat more vegetables","**C. Take one tablet every other day**
-A dose raises **hepcidin** for about a day ➕, so alternate-day dosing absorbs well with fewer side effects.
+Oral iron **วันละเม็ดหรือวันเว้นวัน** (once daily or every other day).
 
 *Why not the others*
 ✗ A: blocks absorption
@@ -389,21 +344,6 @@ E. MCV ↓ → Hb ↓ → ferritin ↓ → serum iron ↓","**A. Ferritin ↓ �
 ✗ C: Hb falls late
 ✗ D: ferritin is first
 ✗ E: reversed","mock-exam-2 L5.1","","l5-1/22",""
-"A 50-year-old woman with celiac disease has this smear. She never had surgery.
-
-**What does the finding (arrows) suggest?**
-A. Oxidative stress
-B. Lead exposure
-C. Poor splenic function
-D. Sideroblastic anemia
-E. Vitamin B₆ deficiency","**C. Poor splenic function**
-**Hyposplenism** occurs in celiac disease ➕. Vaccinate against encapsulated bacteria.
-
-*Why not the others*
-✗ A: Heinz bodies
-✗ B: stippling
-✗ D: Pappenheimer bodies
-✗ E: no","mock-exam-2 L4","images/cells/howelljolly.jpg","l4/5","front"
 "A 30-year-old man has WBC 1,600/µL with 85% lymphocytes. All lymphocytes look mature.
 
 **What does ""relative lymphocytosis"" mean here?**
@@ -434,18 +374,18 @@ E. B₁₂ deficiency, aplastic anemia, acute leukemia","**D. B₁₂ deficiency
 ✗ B: blasts = leukemia
 ✗ C: MCV 125 is megaloblastic
 ✗ E: 5% cellularity is not leukemia","mock-exam-2 L5.2","","l5-2/13",""
-"A 30-year-old woman uses nitrous oxide for fun every weekend. She has numb legs. The smear shows this cell.
+"A 31-year-old woman has serum iron 45 µg/dL and TIBC 450 µg/dL.
 
-**What does nitrous oxide do?**
-A. Oxidizes hemoglobin to Fe³⁺
-B. Inactivates vitamin B₁₂
-C. Suppresses EPO
-D. Destroys the spleen
-E. Blocks iron absorption","**B. Inactivates vitamin B₁₂**
-It oxidizes the **cobalt** in B₁₂ ➕ → megaloblastic change and cord damage.
+**What is her transferrin saturation, and what does it suggest?**
+A. 10%; iron deficiency
+B. 45%; normal
+C. 25%; anemia of chronic disease
+D. 90%; iron overload
+E. 10%; normal","**A. 10%; iron deficiency**
+TSAT = SI ÷ TIBC × 100 = 45 ÷ 450 = **10%** (<20%).
 
 *Why not the others*
-✗ A: nitrites do this
-✗ C: no
-✗ D: no
-✗ E: no","mock-exam-2 L5.1","images/cells/hyperseg.jpg","l5-1/57","front"
+✗ B: this is the serum iron value
+✗ C: wrong calculation; TIBC is high-normal
+✗ D: wrong calculation
+✗ E: normal is 30–50%","mock-exam-2 L5.1","","l5-1/13",""

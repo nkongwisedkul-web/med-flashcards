@@ -36,7 +36,7 @@ Cells and platelets are already trapped in the clot.","clumping high-yield","ima
 "A child with thalassemia has WBC 32,000/µL by machine but no fever. The smear shows many nucleated RBCs.
 
 **Explain the WBC.**","**NRCs were counted as WBC**
-➕ Corrected WBC = WBC × 100 ÷ (100 + NRC per 100 WBC)","analyzer high-yield","images/l3-2/p4_1.jpg","4",""
+They still have a nucleus and are not lysed by the lysing agent.","analyzer high-yield","images/l3-2/p4_1.jpg","4",""
 "A patient with extensive burns has many RBC fragments and a platelet count of 420,000/µL. The smear shows few platelets.
 
 **Explain.**","**RBC fragments were counted as platelets**
@@ -57,7 +57,7 @@ Expected Hct ≈ Hb × 3 = 45%, so the pair does not match.","analyzer","images/
 "A teenager in the rainy season has 4 days of fever, WBC 2,300/µL, platelets 60,000/µL and rising Hct.
 
 **Likely diagnosis?**","**Dengue hemorrhagic fever**
-Rising Hct shows plasma leakage (➕).","interpretation high-yield","images/l3-2/p6_9.jpg","6",""
+Low WBC, low platelets, hemoconcentration.","interpretation high-yield","images/l3-2/p6_9.jpg","6",""
 "MCV is 88 fL, but RDW is 24%. The smear has both small and large RBCs.
 
 **How can MCV be normal?**","**It is an average**
@@ -68,7 +68,8 @@ A mixed population is revealed by the high RDW.","indices high-yield","images/l3
 Warming excluded a cold agglutinin.","indices high-yield","images/l3-2/p2_9.jpg","2",""
 "A man returns from the forest with fever and chills.
 
-**Which film finds the parasite, and which shows the species best?**","**Thick film finds it; thin film shows morphology** (➕ species)","smear high-yield","images/l3-2/p5_5.jpg","5",""
+**Which film is used to look for malaria?**","**Thick film**
+Thin film is used for cell morphology.","smear high-yield","images/l3-2/p5_5.jpg","5",""
 "The analyzer gives platelets 28,000/µL in an outpatient with no bleeding.
 
 **What must be done before calling this critical value?**","**Check the smear for platelet clumps**","critical high-yield","images/l3-2/p7_1.jpg","7",""

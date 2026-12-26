@@ -19,17 +19,17 @@ E. Band 3 loss","**A. IgM antibody against the I antigen**
 **What is the best next step?**
 A. Osmotic fragility test
 B. Start prednisone
-C. Stop the drug and repeat the assay in weeks to months
+C. Stop the drug and repeat the assay in 3–4 weeks
 D. Exclude G6PD deficiency
-E. Splenectomy","**C. Stop the drug and repeat the assay in weeks to months**
-Old deficient cells are gone; **reticulocytes** give a false normal result.
+E. Splenectomy","**C. Stop the drug and repeat the assay in 3–4 weeks**
+**Reticulocytes ↑**: young RBC have higher enzyme activities → false negative. ทำซ้ำที่ **3–4 สัปดาห์**.
 
 *Why not the others*
 ✗ A: bite cells, not spherocytes
 ✗ B: DAT is negative
 ✗ D: false negative during hemolysis
 ✗ E: wrong disease","G6PD advanced-USMLE","","100",""
-"A 41-year-old woman has a headache, then a seizure. Hb 7.9, platelets 9,000, creatinine 1.3, LDH 1,900, many schistocytes. PT, aPTT and fibrinogen are normal. ADAMTS13 result will take 3 days.
+"A 41-year-old woman has a headache, then a seizure. Hb 7.9, platelets 9,000, creatinine 1.3, LDH 1,900, many schistocytes. PT and aPTT are normal. ADAMTS13 result will take 3 days.
 
 **What should be done now?**
 A. IV immunoglobulin alone
@@ -37,7 +37,7 @@ B. Wait for the ADAMTS13 result
 C. Platelet transfusion to 50,000
 D. Plasma exchange and glucocorticoids
 E. Eculizumab first","**D. Plasma exchange and glucocorticoids**
-**TTP is an emergency**. Exchange removes antibody and gives ADAMTS13.
+**TTP**: life-threatening, 80% mortality if left untreated → plasma exchange, corticosteroids.
 
 *Why not the others*
 ✗ A: for ITP, which has no schistocytes
@@ -52,14 +52,14 @@ B. Ciprofloxacin
 C. Red cell transfusion
 D. Stopping loperamide
 E. Isotonic fluids with careful balance","**B. Ciprofloxacin**
-Antibiotics may raise **Shiga toxin** release.
+HUS: **avoid antibiotics and anti-motility drugs**. Supportive care, hemodialysis.
 
 *Why not the others*
 ✗ A: used for severe AKI
 ✗ C: used for severe anemia
 ✗ D: this is right: antimotility drugs are harmful
 ✗ E: supportive, helpful","MAHA advanced-USMLE","","108",""
-"A 34-year-old man has 3 days of abdominal swelling and right upper pain. Ultrasound shows hepatic vein thrombosis. Hb 8.1, WBC 2,900, platelets 88,000, LDH 1,400, DAT negative, no schistocytes.
+"A 34-year-old man has dark morning urine and a new thrombosis. Hb 8.1, WBC 2,900, platelets 88,000, LDH 1,400, DAT negative, no schistocytes.
 
 **Which test gives the diagnosis?**
 A. Flow cytometry for CD55 and CD59
@@ -67,43 +67,13 @@ B. Factor V Leiden
 C. Hb electrophoresis
 D. ADAMTS13 activity
 E. EMA binding","**A. Flow cytometry for CD55 and CD59**
-**PNH**: hemolysis + cytopenia + clot in an unusual vein.
+**PNH**: hemolysis + pancytopenia + **thrombosis** (most common complication).
 
 *Why not the others*
 ✗ B: does not explain hemolysis
 ✗ C: does not explain pancytopenia
 ✗ D: needs schistocytes
 ✗ E: hereditary spherocytosis","PNH advanced-USMLE","","121",""
-"A woman with PNH starts eculizumab. Hemoglobinuria stops.
-
-**Which infection is she now at highest risk for?**
-A. *Neisseria meningitidis*
-B. Cytomegalovirus
-C. *Aspergillus fumigatus*
-D. *Pneumocystis jirovecii*
-E. *Giardia lamblia*","**A. *Neisseria meningitidis***
-C5 block stops the **MAC** ➕ → vaccinate before treatment.
-
-*Why not the others*
-✗ B: T-cell defects
-✗ C: severe neutropenia
-✗ D: T-cell defects
-✗ E: IgA deficiency","PNH advanced-USMLE","","127",""
-"A 7-year-old girl with hereditary spherocytosis (usual Hb 10, retic 9%) has fever and a rash. Hb is now 4.6, retic 0.2%. Spleen size has not changed.
-
-**What is the most likely cause?**
-A. Splenic sequestration
-B. Gallstone obstruction
-C. Parvovirus B19 infection
-D. New warm autoantibody
-E. Folate deficiency","**C. Parvovirus B19 infection**
-**Aplastic crisis** ➕: virus kills erythroid precursors, so retic falls.
-
-*Why not the others*
-✗ A: retic up, spleen suddenly bigger
-✗ B: does not drop Hb
-✗ D: retic would be high
-✗ E: slow, high MCV","HS advanced-USMLE","","42",""
 "An adult with severe HS had a splenectomy. Hb is now 13.5 g/dL.
 
 **What will the smear show?**
@@ -142,14 +112,14 @@ B. Transfuse the least incompatible units now
 C. Emergency splenectomy
 D. Wait for a compatible unit
 E. Give oral iron","**B. Transfuse the least incompatible units now**
-Do not delay in **life-threatening** anemia. The bank looks for alloantibodies at the same time.
+Transfusion should not be delayed in **life-threatening anemia**, even when no compatible blood is found (panagglutination). Work with the blood bank.
 
 *Why not the others*
 ✗ A: take days to work
 ✗ C: not first, and unsafe now
 ✗ D: may never be found
 ✗ E: iron is not lost","AIHA advanced-USMLE","","156",""
-"A 45-year-old man recycles batteries. He has colic, constipation and wrist drop. Hb 10, MCV 74, ferritin normal.
+"A 45-year-old man recycles batteries. He has abdominal pain, constipation and memory loss. Hb 10, MCV 74, ferritin normal.
 
 **Which substances build up?**
 A. Methylmalonic acid
@@ -164,21 +134,6 @@ Lead blocks **ALA dehydratase and ferrochelatase**.
 ✗ B: alkaptonuria
 ✗ D: porphyria cutanea tarda
 ✗ E: acute intermittent porphyria","lead advanced-USMLE","","129",""
-"A 26-year-old man has cola-colored urine after a marathon. Dipstick blood 3+, 0–1 RBC/HPF. Hb and haptoglobin are normal; CK is 48,000 U/L; plasma is clear.
-
-**What is in the urine?**
-A. Intact red cells
-B. Conjugated bilirubin
-C. Hemosiderin
-D. Hemoglobin
-E. Myoglobin","**E. Myoglobin**
-**Rhabdomyolysis** ➕: CK high, haptoglobin normal, plasma clear.
-
-*Why not the others*
-✗ A: none on microscopy
-✗ B: does not turn the blood pad positive
-✗ C: seen in sediment, chronic
-✗ D: plasma would be pink and haptoglobin low","lab advanced-USMLE","","15",""
 "A healthy woman's father has G6PD deficiency. Her partner is normal.
 
 **What is the chance that her son is affected?**
@@ -194,7 +149,7 @@ She is an **obligate carrier**; each son has a 1 in 2 chance.
 ✗ B: only if the mother is homozygous
 ✗ C: chance for any child, sex unknown
 ✗ D: true if the father of the child only is affected","G6PD advanced-USMLE","","93",""
-"A 30-year-old man used a benzocaine spray. He is blue, SpO₂ 85%, and blood is chocolate brown. His brother has favism.
+"A 30-year-old man used a benzocaine spray. He is cyanotic, and his blood is chocolate-colored. His brother has G6PD deficiency.
 
 **What must be checked before giving methylene blue?**
 A. Blood lead
@@ -202,28 +157,13 @@ B. Cold agglutinin titer
 C. ADAMTS13
 D. G6PD status
 E. Serum ferritin","**D. G6PD status**
-The drug needs **NADPH**; without it, it fails and causes hemolysis. Ascorbic acid is an option ➕.
+**Methylene blue is unsafe in G6PD deficiency** (hemolysis).
 
 *Why not the others*
 ✗ A: not related
 ✗ B: not related
 ✗ C: TTP
 ✗ E: not related","G6PD advanced-USMLE","","97",""
-"A 29-year-old woman has a placental abruption. She bleeds from the IV site. Platelets 40,000, schistocytes.
-
-**Which pattern of PT, aPTT, fibrinogen and D-dimer fits?**
-A. PT ↑, aPTT normal, fibrinogen normal, D-dimer normal
-B. PT ↑, aPTT ↑, fibrinogen ↓, D-dimer ↑
-C. PT normal, aPTT normal, fibrinogen ↑, D-dimer normal
-D. PT normal, aPTT normal, fibrinogen normal, D-dimer normal
-E. PT normal, aPTT ↑, fibrinogen normal, D-dimer normal","**B. PT ↑, aPTT ↑, fibrinogen ↓, D-dimer ↑**
-**DIC**: factors are used up.
-
-*Why not the others*
-✗ A: early vitamin K or warfarin
-✗ C: pregnancy or inflammation
-✗ D: TTP/HUS or ITP pattern
-✗ E: hemophilia","MAHA advanced-USMLE","","113",""
 "A 62-year-old man with an old mechanical aortic valve has Hb 9.1, MCV 72, schistocytes, haptoglobin 0. Colonoscopy is normal.
 
 **Why is his MCV low?**

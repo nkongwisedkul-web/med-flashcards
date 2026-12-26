@@ -1,20 +1,5 @@
 "front","back","tags","image","slide","show"
-"A 5-month-old boy has pancytopenia, blindness and a large liver and spleen. X-rays show very dense bones with almost no marrow cavity.
-
-**Failure of which cell is the primary cause?**
-A. Osteoclast
-B. Myeloblast
-C. Plasma cell
-D. Osteoblast
-E. Megakaryocyte","**A. Osteoclast**
-**Osteopetrosis** ➕: no bone resorption → marrow cavity is filled with bone → pancytopenia. Liver and spleen take over again (**extramedullary hematopoiesis**). Osteoclasts come from the monocyte line.
-
-*Why not the others*
-✗ B: would not make bone dense
-✗ C: makes antibody
-✗ D: builds bone; its failure gives weak, not dense, bone
-✗ E: would lower platelets only","sites advanced-USMLE","","59",""
-"A 64-year-old woman treated for breast cancer 3 years ago has back pain. Hb 8.6 g/dL, WBC 13,000/µL, platelets 90,000/µL. Smear: nucleated RBCs, myelocytes and teardrop cells. Aspiration gives a dry tap.
+"A 64-year-old woman treated for breast cancer 3 years ago has back pain. Hb 8.6 g/dL, WBC 13,000/µL, platelets 90,000/µL. Smear: nucleated RBCs, myelocytes and tear drop cells.
 
 **What best explains the blood smear?**
 A. Iron deficiency anemia
@@ -22,7 +7,7 @@ B. Vitamin B₁₂ deficiency
 C. Replacement of marrow by metastatic tumor
 D. Hemolytic anemia
 E. Reaction to bacterial infection","**C. Replacement of marrow by metastatic tumor**
-Immature red **and** white cells in blood = **leukoerythroblastic picture** = marrow is being pushed out. Dry tap → do a **biopsy**.
+**Leukoerythroblastic blood picture** = an indication for marrow examination. **Metastatic carcinoma** gives infiltration and fibrosis → do a biopsy.
 
 *Why not the others*
 ✗ A: marrow is not infiltrated
@@ -52,58 +37,28 @@ B. Bone marrow biopsy
 C. Give G-CSF
 D. Give thrombopoietin
 E. Double the erythropoietin dose","**A. Give iron**
-EPO orders the factory to work, but **iron** is the raw material. Low ferritin + low MCV = iron deficiency, the most common reason for a poor EPO response ➕.
+Iron deficiency is common in renal anemia: check **ferritin, SI, TIBC, TSAT** and give iron supplements with the ESA.
 
 *Why not the others*
 ✗ B: not needed for iron deficiency
 ✗ C: acts on neutrophils
 ✗ D: acts on platelets
 ✗ E: does not help without iron","regulation advanced-USMLE","","11",""
-"A 35-year-old man bleeds heavily from an ulcer. On day 1, Hb is 8 g/dL and reticulocytes are 1%. On day 7, Hb is 9 g/dL and reticulocytes are 9%.
+"A 28-year-old woman has fever. WBC 1,100/µL, neutrophils 3%, Hb 13 g/dL, platelets 240,000/µL. In her marrow only the granulocytic series is missing.
 
-**Why was the reticulocyte count low on day 1?**
-A. Vital stain does not work in acute bleeding
-B. The marrow needs several days to produce new cells
-C. Reticulocytes were destroyed in the spleen
-D. EPO is not released in bleeding
-E. He has aplastic anemia","**B. The marrow needs several days to produce new cells**
-EPO rises within hours, but going from progenitor to reticulocyte takes about **5–7 days**. A low count on day 1 does not mean marrow failure.
-
-*Why not the others*
-✗ A: staining is not affected
-✗ C: there is no hemolysis
-✗ D: hypoxia raises renal EPO
-✗ E: the marrow responded on day 7","erythroid advanced-USMLE","","29",""
-"A 28-year-old woman takes methimazole for Graves disease. She has fever and mouth ulcers. WBC 1,100/µL, neutrophils 3%, Hb 13 g/dL, platelets 240,000/µL.
-
-**Besides stopping the drug and giving antibiotics, which factor speeds recovery?**
+**Which factor stimulates the missing series?**
 A. Thrombopoietin
 B. Interferon
 C. Erythropoietin
 D. Tumor necrosis factor
 E. G-CSF","**E. G-CSF**
-**Agranulocytosis**: only the granulocyte line is lost, so use the granulocyte factor.
+**G-CSF** stimulates the granulocytic series (CFU-G).
 
 *Why not the others*
 ✗ A: platelets are normal
 ✗ B: inhibits hematopoiesis
 ✗ C: Hb is normal
 ✗ D: inhibits hematopoiesis","regulation advanced-USMLE","","11",""
-"A 55-year-old man with cirrhosis has platelets of 62,000/µL and splenomegaly. Even after his splenic blood flow is reduced, platelets stay low.
-
-**Reduced production of which substance contributes?**
-A. Interleukin-7
-B. M-CSF
-C. Vitamin K
-D. Erythropoietin
-E. Thrombopoietin","**E. Thrombopoietin**
-TPO is made mainly in the **liver** ➕. In cirrhosis platelets fall for two reasons: pooling in the spleen and low TPO.
-
-*Why not the others*
-✗ A: for lymphoid cells
-✗ B: for monocytes
-✗ C: needed for clotting factors, not for the platelet count
-✗ D: made in the kidney; for RBCs","megakaryocyte advanced-USMLE","","11",""
 "A 26-year-old woman has petechiae and platelets of 9,000/µL. Hb and WBC are normal. The spleen is not enlarged. Marrow shows increased megakaryocytes.
 
 **What is the mechanism of her low platelets?**
@@ -112,44 +67,14 @@ B. Marrow aplasia
 C. Splenic pooling
 D. Peripheral destruction
 E. Marrow infiltration","**D. Peripheral destruction**
-Many megakaryocytes = the factory works hard, so platelets are being **destroyed outside** (ITP). Low megakaryocytes would mean a production problem.
+Megakaryocytes in the marrow are increased, so production is working: **increased platelet destruction**.
 
 *Why not the others*
 ✗ A: megakaryocytes would not increase
 ✗ B: all lines and megakaryocytes would be low
 ✗ C: the spleen is normal size
 ✗ E: megakaryocytes would be reduced","megakaryocyte advanced-USMLE","images/cells/mega.jpg","25","front"
-"A 38-year-old man has bleeding gums. Platelets 14,000/µL, PT prolonged, fibrinogen low. Marrow is full of promyelocytes with rod-shaped inclusions. A vitamin A derivative is started.
-
-**How does this drug work?**
-A. It makes the blocked cells mature
-B. It blocks BCR-ABL
-C. It replaces clotting factors
-D. It stimulates megakaryocytes
-E. It lyses blasts directly","**A. It makes the blocked cells mature**
-**Acute promyelocytic leukemia**, t(15;17) ➕. Granules released by promyelocytes trigger **DIC**. All-trans retinoic acid lets the arrested cells differentiate.
-
-*Why not the others*
-✗ B: that is imatinib, for CML
-✗ C: that is plasma
-✗ D: that is a TPO agonist
-✗ E: that is classic chemotherapy","granulocytic advanced-USMLE","","20",""
-"A 70-year-old woman with pneumonia has WBC 48,000/µL: segmented 72%, bands 15%, metamyelocytes 3%, basophils 0%. Neutrophils have toxic granules. The spleen is not palpable. Leukocyte alkaline phosphatase is high.
-
-**What is the most likely diagnosis?**
-A. Chronic lymphocytic leukemia
-B. Myelofibrosis
-C. Chronic myeloid leukemia
-D. Leukemoid reaction
-E. Acute myeloid leukemia","**D. Leukemoid reaction**
-Infection + toxic granules + **high LAP** + no basophilia ➕ = reactive.
-
-*Why not the others*
-✗ A: lymphocytes would dominate
-✗ B: teardrop cells and large spleen
-✗ C: low LAP, basophilia, big spleen, all stages seen
-✗ E: needs blasts ≥ 20%","granulocytic advanced-USMLE","","21",""
-"A 74-year-old man has Hb 8.1 g/dL, MCV 108 fL, WBC 2,600/µL and platelets 70,000/µL. B₁₂ and folate are normal. Neutrophils have two lobes and few granules. Marrow is hypercellular with 7% blasts.
+"A 74-year-old man has Hb 8.1 g/dL, MCV 108 fL, WBC 2,600/µL and platelets 70,000/µL. B₁₂ and folate are normal. Marrow is hypercellular with dysplastic changes and 7% blasts.
 
 **Why are the blood counts low although the marrow is full?**
 A. Mature cells are destroyed by antibody
@@ -157,25 +82,85 @@ B. Abnormal precursors die in the marrow
 C. The spleen stores all the cells
 D. Fat has replaced the marrow
 E. Blasts have reached the leukemia level","**B. Abnormal precursors die in the marrow**
-**Myelodysplastic syndrome**: ineffective hematopoiesis. Hypercellular marrow + cytopenia + dysplasia + blasts **< 20%**.
+**Myelodysplastic syndrome**: ineffective erythropoiesis (intramedullary cell death). Blasts **<20%**, so not acute leukemia.
 
 *Why not the others*
 ✗ A: does not explain dysplasia
 ✗ C: no splenomegaly described
 ✗ D: that is aplastic anemia
 ✗ E: needs 20% or more","pathology advanced-USMLE","","62",""
-"A 6-year-old girl with hereditary spherocytosis has a fever and red cheeks. One week later Hb is 4.5 g/dL, reticulocytes 0.1%. WBC and platelets are normal.
+"A 55-year-old man with chronic lung disease has PaO₂ of 52 mm Hg and Hb 18.4 g/dL.
 
-**Which marrow finding is expected?**
-A. Blasts of 40%
-B. Fat with all lines missing
-C. High M:E ratio with very few erythroid precursors
-D. Fibrosis with few cells
-E. Low M:E ratio with erythroid hyperplasia","**C. High M:E ratio with very few erythroid precursors**
-**Aplastic crisis by parvovirus B19** ➕: it infects erythroid precursors. Myeloid count is normal and erythroid is near zero, so M:E goes up (normal 2–4:1). Low retic is the clue.
+**Which response explains his high Hb?**
+A. Increased renal EPO production
+B. Increased TPO after bleeding
+C. Increased IFN and TNF
+D. Cytokine release after infection
+E. Longer RBC lifespan","**A. Increased renal EPO production**
+**Hypoxia increases renal EPO production** → more erythroid cells.
 
 *Why not the others*
-✗ A: other lines would be low
-✗ B: that is aplastic anemia, with pancytopenia
-✗ D: other lines would be low
-✗ E: seen in active hemolysis, where retic is high","erythroid advanced-USMLE","","48",""
+✗ B: stimulates platelet production
+✗ C: inhibitors of hematopoiesis
+✗ D: stimulates granulopoiesis
+✗ E: it stays 120 days","regulation advanced-USMLE","","29",""
+"A 62-year-old woman has lymphoma. The hematologist wants to see the pattern of infiltration and the marrow architecture, not only cell morphology.
+
+**Which procedure and site are best?**
+A. Aspiration at the sternum
+B. Biopsy at the posterior superior iliac spine
+C. Aspiration at the tibial tubercle
+D. Biopsy at the sternum
+E. Venipuncture for a blood smear","**B. Biopsy at the posterior superior iliac spine**
+**Biopsy**: architecture, cellularity, fibrosis, infiltrative processes. Adult site: **PSIS, iliac crest**.
+
+*Why not the others*
+✗ A: shows cell morphology and maturation, not architecture
+✗ C: site for infants and young children
+✗ D: sternum: use aspiration only
+✗ E: does not show the marrow","marrow-exam advanced-USMLE","","40",""
+"Marrow biopsies from two men are compared. One is 30 years old, the other is 80. Both reports say ""cellularity 20%"".
+
+**What is the correct interpretation?**
+A. Normal in both
+B. Hypocellular in both
+C. Hypocellular in the 30-year-old, normal in the 80-year-old
+D. Hypercellular in the 80-year-old only
+E. Normal in the 30-year-old, hypocellular in the 80-year-old","**C. Hypocellular in the 30-year-old, normal in the 80-year-old**
+Normal cellularity is roughly **100 minus the patient's age**: 70% at 30, 20% at 80.
+
+*Why not the others*
+✗ A: 70% is expected at 30
+✗ B: 20% is expected at 80
+✗ D: 20% is the expected value
+✗ E: the reverse","marrow-exam advanced-USMLE","","49",""
+"A marrow smear from a 48-year-old woman is stained for iron. Most of the iron lies in large non-hematopoietic cells that also release cytokines.
+
+**Which cells are they?**
+A. Mast cells
+B. Macrophages
+C. Plasma cells
+D. Osteoclasts
+E. Osteoblasts","**B. Macrophages**
+**Macrophage**: mononuclear phagocyte system, cytokines, **iron storage**.
+
+*Why not the others*
+✗ A: tissue basophil
+✗ C: eccentric nucleus, perinuclear halo
+✗ D: bone resorption, multinuclear
+✗ E: bone formation","marrow-cells advanced-USMLE","","51",""
+"A 45-year-old man received chemotherapy 4 weeks ago. His blood counts are now rising. Marrow is 90% cellular with normal maturation and 1% blasts.
+
+**What is the best explanation?**
+A. Direct chemotherapy effect
+B. Acute leukemia
+C. Myelofibrosis
+D. Recovery from chemotherapy
+E. Aplastic anemia","**D. Recovery from chemotherapy**
+**Hypercellular marrow**: leukemia, polycythemia vera, **recovery from chemotherapy**.
+
+*Why not the others*
+✗ A: gives a hypocellular marrow
+✗ B: needs blasts ≥20%
+✗ C: fibrosis
+✗ E: hypocellular marrow","pathology advanced-USMLE","","62",""
