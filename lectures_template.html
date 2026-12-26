@@ -149,6 +149,13 @@ const src = (L, n) => `${CFG.dir}/${L.id}/${CFG.file}_${pad(n)}.jpg`;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 let cur = LECTURES[0], grid = store.get(CFG.kind + "-grid", false), vn = 1;
 // slides per sheet on screen (lecture slides only); a lecture with "nup" in lectures.json already has that many slides on each page
+// The lecture chosen here or on the flashcard page is shared by all pages of the subject. "lecs" = the lectures a set of notes covers.
+const covers = (L, id) => (L.lecs || [L.id]).includes(id);
+const chosen = () => store.get("lecture-v1", "");
+function choose(L) {
+  if (L.lecs && !L.lecs.length) return;   // e.g. the cram sheet: belongs to no lecture
+  if (!covers(L, chosen())) store.set("lecture-v1", (L.lecs || [L.id])[0]);
+}
 let sheet = CFG.kind === "lec" ? store.get("lec-sheet", 1) : 1;
 
 let group = "";
@@ -159,6 +166,7 @@ function drawGroups() {
     if (b.dataset.g === group) return;
     const pos = store.get(CFG.kind + "-pos", {}), last = store.get(CFG.kind + "-last-" + b.dataset.g, "");
     const L = LECTURES.find(x => x.id === last && x.group === b.dataset.g) || LECTURES.find(x => x.group === b.dataset.g);
+    choose(L);
     open(L.id, pos[L.id] > 1 ? pos[L.id] : 0);
   });
 }
@@ -166,7 +174,7 @@ function drawNav() {
   if (cur.group !== group) { group = cur.group || ""; drawGroups(); }
   $("lecs").innerHTML = LECTURES.filter(L => !group || L.group === group).map(L => `<button data-id="${L.id}" class="${L === cur ? "on" : ""}">
     <span class="c">${L.code}</span> <span style="font-size:12px">· ${L.pdfPages || L.slides} ${CFG.unit.toLowerCase()}s</span><span class="t">${esc(L.title)}</span></button>`).join("");
-  $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.id));
+  $("lecs").querySelectorAll("button").forEach(b => b.onclick = () => { open(b.dataset.id); choose(cur); });
   const on = $("lecs").querySelector(".on"); if (on) on.scrollIntoView({ inline: "center", block: "nearest" });
 }
 const perSheet = () => grid || cur.nup ? 1 : sheet;
@@ -391,10 +399,16 @@ function fromHash() {
   return false;
 }
 window.addEventListener("hashchange", fromHash);
-if (!fromHash() && LECTURES.length) {
-  const last = store.get(CFG.kind + "-last", LECTURES[0].id);
-  open(last, store.get(CFG.kind + "-pos", {})[last] > 1 ? store.get(CFG.kind + "-pos", {})[last] : 0);
+function openChosen() {   // the chosen lecture, else the last one read here
+  const want = chosen(), L = LECTURES.find(x => covers(x, want));
+  const id = L ? L.id : store.get(CFG.kind + "-last", LECTURES[0].id), pos = store.get(CFG.kind + "-pos", {})[id];
+  open(id, pos > 1 ? pos : 0);
+  if (want && !L) $("sub").textContent += ` · เลคเชอร์ที่เลือกไว้ยังไม่มี${CFG.kind === "lec" ? "สไลด์" : "สรุป"} จึงเปิด ${cur.code} แทน`;
 }
+if (!fromHash() && LECTURES.length) openChosen();
+// Back button: another lecture may have been chosen on the page we come back from
+let left = ""; window.addEventListener("pagehide", () => { left = chosen(); });
+window.addEventListener("pageshow", e => { if (e.persisted && chosen() && chosen() !== left && !covers(cur, chosen())) openChosen(); });
 </script>
 </body>
 </html>

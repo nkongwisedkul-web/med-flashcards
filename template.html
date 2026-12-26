@@ -28,6 +28,12 @@
   nav.tabs { display:flex; gap:8px; justify-content:center; padding:14px 16px 0; flex-wrap:wrap; }
   nav.tabs button { border-radius:99px; padding:8px 18px; font-weight:600; }
   nav.tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .lecpick { display:flex; gap:10px; justify-content:center; align-items:center; padding:16px 16px 0; }
+  .lecpick label { font-weight:700; white-space:nowrap; }
+  .lecpick select { flex:0 1 460px; min-width:0; font-weight:600; border:2px solid var(--accent); border-radius:10px; }
+  .lecpick select:disabled { opacity:.55; border-color:var(--line); cursor:default; }
+  .lecnote { text-align:center; color:var(--accent); font-size:14px; font-weight:600; margin:8px 16px 0; }
+  [hidden] { display:none !important; }
   .sec-desc { text-align:center; color:var(--muted); font-size:14px; margin:8px 0 0; }
   .card.vignette .front { font-size:17px; font-weight:400; line-height:1.6; }
   .card.vignette .front b { color:var(--ink); }
@@ -112,9 +118,9 @@
   <h1>🧠 /*__SUBJECT__*/ <span class="sub">Flashcards</span></h1>
   <a class="leclink" id="leclink" href="lectures.html" hidden>📖 Lectures</a>
   <a class="leclink" id="notelink" href="notes.html" hidden>📝 Notes</a>
-  <select id="deck"></select>
-  <select id="tag"></select>
-  <select id="mode">
+  <select id="deck" autocomplete="off"></select>
+  <select id="tag" autocomplete="off"></select>
+  <select id="mode" autocomplete="off">
     <option value="due">Study: not yet known</option>
     <option value="all">Study: all cards</option>
   </select>
@@ -123,12 +129,14 @@
   <button id="print" title="Print every question shown here (or save as PDF) with your answers, the key and explanations" hidden>🖨️ Print / PDF</button>
 </header>
 <nav class="groups" id="groups" hidden></nav>
+<div class="lecpick" id="lecpick"><label for="lec">📚 เลคเชอร์</label><!-- autocomplete off: the page restores its own choices, the browser must not --><select id="lec" autocomplete="off" title="เลือกครั้งเดียว ใช้กับทุกหมวด รวมทั้งหน้า Lectures และ Notes"></select></div>
 <nav class="tabs" id="tabs"></nav>
+<p class="lecnote" id="lecnote" hidden></p>
 <p class="sec-desc" id="secdesc"></p>
 <main>
   <div class="jump">
-    <label for="part">Part</label><select id="part"></select>
-    <label for="qnum">Question</label><select id="qnum"></select>
+    <label for="part">Part</label><select id="part" autocomplete="off"></select>
+    <label for="qnum">Question</label><select id="qnum" autocomplete="off"></select>
   </div>
   <div class="meta"><span id="pos"></span><span id="score"></span></div>
   <div class="bar"><div id="progress"></div></div>
@@ -213,6 +221,19 @@ let group = groups[groups.length - 1] || "";
 const inGroup = c => !group || c.group === group;
 const order = s => { const k = Object.keys(SECTION_INFO).indexOf(s); return k < 0 ? 99 : k; };
 let sections = [], section = "";
+// The chosen lecture ("" = all) applies to every section, and is shared with the Lectures and Notes pages.
+const LEC = NS + "lecture-v1";
+let lec = "";
+const lecByGroup = {};   // last choice in each exam group
+const lecGroup = id => (CARDS.find(c => c.lec === id) || {}).group;
+const savedLec = () => { try { return JSON.parse(localStorage.getItem(LEC)); } catch (e) { return null; } };   // null = never chosen
+function setLec(id, share = true) {
+  lec = id; lecByGroup[group] = id;
+  if (share) try { localStorage.setItem(LEC, JSON.stringify(id)); } catch (e) {}
+}
+// a mock exam is one paper over many lectures, so it is always shown whole
+const wholeSection = () => section === "mock";
+const inLec = c => !lec || wholeSection() || c.lec === lec;
 function setGroup(g) {
   group = g;
   sections = [...new Set(CARDS.filter(inGroup).map(c => c.section))].sort((a, b) => order(a) - order(b));
@@ -223,7 +244,8 @@ function drawGroups() {
   $("groups").innerHTML = `<div class="seg">` + groups.map(g =>
     `<button data-g="${g}" class="${g === group ? "on" : ""}">${g}<span class="n">${new Set(CARDS.filter(c => c.group === g && c.lec).map(c => c.lec)).size} lectures</span></button>`).join("") + `</div>`;
   $("groups").querySelectorAll("button").forEach(b => b.onclick = () => {
-    setGroup(b.dataset.g); drawGroups(); drawTabs(); fillFilters(); rebuild(); });
+    if (b.dataset.g === group) return;
+    setGroup(b.dataset.g); setLec(lecByGroup[group] || ""); drawGroups(); drawTabs(); fillFilters(); rebuild(); });
 }
 setGroup(group);
 const secName = s => (SECTION_INFO[s] || [s.charAt(0).toUpperCase() + s.slice(1)])[0];
@@ -239,14 +261,28 @@ function fillSelect(el, label, values) {
   el.innerHTML = `<option value="">${label}</option>` +
     values.map(v => `<option value="${v}">${v}</option>`).join("");
 }
+function fillLectures() {
+  const ids = new Set(CARDS.filter(inGroup).map(c => c.lec));
+  $("lec").innerHTML = `<option value="">ทุกเลคเชอร์</option>` + Object.entries(LECTURES).filter(([id]) => ids.has(id))
+    .map(([id, L]) => `<option value="${id}">${L.code} · ${L.title}</option>`).join("");
+  $("lec").value = lec;
+  $("lecpick").hidden = ids.size < 2;
+  $("lec").disabled = wholeSection();
+  $("lecnote").hidden = !(lec && wholeSection());
+  if (lec) $("lecnote").textContent = `Mock exam เป็นข้อสอบรวมหลายเลคเชอร์ จึงแสดงครบทั้งชุด · หมวดอื่นยังเป็น ${LECTURES[lec].code}`;
+}
 function fillFilters() {
-  const inSec = CARDS.filter(c => inGroup(c) && c.section === section);
-  fillSelect($("deck"), "All decks", [...new Set(inSec.map(c => c.deck))]);
+  fillLectures();
+  const inSec = CARDS.filter(c => inGroup(c) && c.section === section && inLec(c));
+  const decks = [...new Set(inSec.map(c => c.deck))];
+  fillSelect($("deck"), "All decks", decks);
+  // with all lectures shown, the deck menu would only repeat the lecture menu
+  $("deck").hidden = decks.length < 2 || !(lec || wholeSection() || inSec.some(c => !c.lec));
   fillSelect($("tag"), "All tags", [...new Set(inSec.flatMap(c => c.tags))].sort());
   fillParts();
 }
 function fillParts() {
-  const inDeck = CARDS.filter(c => inGroup(c) && c.section === section && (!$("deck").value || c.deck === $("deck").value));
+  const inDeck = CARDS.filter(c => inGroup(c) && c.section === section && inLec(c) && (!$("deck").value || c.deck === $("deck").value));
   const parts = [...new Map(inDeck.map(c => [c.part, c])).values()];
   const many = !$("deck").value && new Set(inDeck.map(c => c.deck)).size > 1;
   $("part").innerHTML = `<option value="">All parts</option>` + parts.map(c =>
@@ -266,7 +302,7 @@ function jumpTo(id) {
 }
 
 function pool() {
-  return CARDS.filter(c => inGroup(c) && c.section === section &&
+  return CARDS.filter(c => inGroup(c) && c.section === section && inLec(c) &&
     (!$("deck").value || c.deck === $("deck").value) &&
     (!$("part").value || c.part === $("part").value) &&
     (!$("tag").value || c.tags.includes($("tag").value)));
@@ -285,6 +321,12 @@ function render() {
   $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
   if (!queue.length) {
     $("pos").textContent = "";
+    saveView();
+    if (lec && !p.length && !$("tag").value) {
+      $("stage").innerHTML = `<div class="card"><div class="empty">${LECTURES[lec].code} ยังไม่มีข้อในหมวด ${secName(section)}<br>
+        ลองเปลี่ยนหมวด หรือเลือกเลคเชอร์อื่นด้านบน</div></div>`;
+      return;
+    }
     $("stage").innerHTML = `<div class="card"><div class="empty">🎉 Nothing left here.<br>
       Switch to “all cards”, pick another tag, or reset progress.</div></div>`;
     return;
@@ -344,6 +386,7 @@ function mark(ok) {
   else move(1);
 }
 
+$("lec").onchange = () => { setLec($("lec").value); fillFilters(); rebuild(); };
 $("deck").onchange = () => { fillParts(); rebuild(); };
 $("part").onchange = $("tag").onchange = $("mode").onchange = () => rebuild();
 $("qnum").onchange = () => jumpTo($("qnum").value);
@@ -429,23 +472,34 @@ $("svpane").addEventListener("touchend", e => { if (svx === null || !sv) return;
 const VIEW = NS + "flashcards-view-v1";
 function saveView() {
   const c = queue[i];
-  try { localStorage.setItem(VIEW, JSON.stringify({ group, section, deck: $("deck").value, part: $("part").value,
+  try { localStorage.setItem(VIEW, JSON.stringify({ group, section, lec, deck: $("deck").value, part: $("part").value,
     tag: $("tag").value, mode: $("mode").value, id: c ? c.id : "" })); } catch (e) {}
 }
 function restoreView() {
   let v = null; try { v = JSON.parse(localStorage.getItem(VIEW)); } catch (e) {}
-  if (!v) return false;
+  if (!v && !savedLec()) return false;
+  v = v || {};
   if (groups.includes(v.group)) setGroup(v.group);
-  else if (!v.group && groups.length) setGroup(groups[0]);   // saved before groups existed
-  if (!sections.includes(v.section)) return false;
-  section = v.section; drawGroups(); drawTabs(); fillFilters();
+  else if (v.section && !v.group && groups.length) setGroup(groups[0]);   // saved before groups existed
+  let id = savedLec();
+  if (id === null) {   // saved before lectures could be chosen: the deck tells which lecture it was
+    const ids = new Set(CARDS.filter(c => v.deck && c.section === v.section && c.deck === v.deck).map(c => c.lec));
+    id = ids.size === 1 && v.section !== "mock" ? [...ids][0] || "" : "";
+  }
+  if (id && lecGroup(id) === undefined) id = "";   // no cards for this lecture (any more)
+  if (id && lecGroup(id) !== group) setGroup(lecGroup(id));   // chosen on the Lectures page, other exam group
+  setLec(id, false);
+  if (sections.includes(v.section)) section = v.section;
+  drawGroups(); drawTabs(); fillFilters();
   const set = (el, val) => { if ([...el.options].some(o => o.value === val)) el.value = val; };
   set($("deck"), v.deck); fillParts(); set($("part"), v.part); set($("tag"), v.tag); set($("mode"), v.mode);
   rebuild();
-  if (v.id && CARDS.some(c => c.id === v.id && c.section === section && inGroup(c))) jumpTo(v.id);
+  if (v.id && pool().some(c => c.id === v.id)) jumpTo(v.id);
   return true;
 }
 window.addEventListener("pagehide", saveView);
+// Back button: the page comes back as it was, but another lecture may have been chosen on the Lectures or Notes page
+window.addEventListener("pageshow", e => { if (e.persisted && savedLec() !== null && savedLec() !== lec) restoreView(); });
 document.addEventListener("visibilitychange", () => { if (document.hidden) saveView(); });
 $("leclink").addEventListener("click", saveView);
 $("notelink").addEventListener("click", saveView);

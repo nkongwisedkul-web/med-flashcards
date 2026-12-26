@@ -57,7 +57,7 @@ class FlashcardTests(unittest.TestCase):
         self.assertTrue((fc.DIST / "lectures" / "l9" / "slide_001.jpg").is_file())
         self.assertTrue((fc.DIST / "lectures" / "l9" / "print.pdf").is_file())   # for the print button
         self.assertIn("TSH receptor", (fc.DIST / "lectures.html").read_text(encoding="utf-8"))
-        self.assertIn('{"l9": {"code": "L9", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('{"l9": {"code": "L9", "title": "Thyroid", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
 
     def test_card_links_to_matching_slide(self):
         m = fc.SlideMatcher(["Title slide", "Outline: insulin glucagon thyroid adrenal",

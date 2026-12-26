@@ -146,7 +146,7 @@ The app shows each section as a tab.
 
 You write cards in simple **CSV files** (editable in Excel, Google Sheets, Numbers or any text editor). One Python script turns them into:
 
-- **`dist/index.html`** — the Home page; **`dist/endocrine/index.html`** — a study app that runs in any browser (phone or computer): flip cards, shuffle, filter by deck or tag, mark *Know it / Again*. Progress is saved in your browser.
+- **`dist/index.html`** — the Home page; **`dist/endocrine/index.html`** — a study app that runs in any browser (phone or computer): flip cards, shuffle, filter by lecture, deck or tag, mark *Know it / Again*. Progress is saved in your browser.
 - **`dist/anki/<deck>.txt`** — files ready to import into **Anki**.
 
 No packages to install, just Python 3.9 or newer.
@@ -167,7 +167,10 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 - Tap a slide for full screen: swipe or ←/→ to move, **Zoom** (or double-tap) to enlarge, Esc to close.
 - Every card shows **📖 ดูสไลด์ … ในเลคเชอร์**. It opens the slide the card is about **on top of the card** (← → for neighbouring slides);
   **← กลับไปที่ flashcard** closes it and the card is still there, answered, so you just press Next.
-- The flashcard page remembers your section, deck, filters and card, so reloading or coming back from the Lectures page resumes where you were.
+- **📚 เลคเชอร์** (above the section tabs) is chosen once per subject and stays when you switch between Memorization, Clinical, MCQ, …;
+  the Lectures and Notes pages open the same lecture, and choosing one there changes it on the flashcard page too. Mock exams mix
+  lectures, so they are always shown whole. The deck menu appears only when a lecture has several decks (or for the mock exams).
+- The flashcard page remembers your section, lecture, deck, filters and card, so reloading or coming back from the Lectures page resumes where you were.
 - Which slide: a card with a slide picture links to that slide;
   for the others, `build` finds the slide whose text best matches the card's question and answer (works for decks named `l<N>_…`).
   If a card points to the wrong slide, add a `slide` column to its CSV and type the right slide number there (it overrides the match).
@@ -312,7 +315,7 @@ python flashcards.py new memorize/l5_adrenal
 python flashcards.py new clinical/l5_adrenal
 ```
 
-New decks show up in the app's deck selector. If you create a new folder (e.g. `decks/pharm/`), it becomes a new section tab.
+New decks show up in the app under their lecture (`l6_…` → L6). If you create a new folder (e.g. `decks/pharm/`), it becomes a new section tab.
 
 ### Useful commands
 
