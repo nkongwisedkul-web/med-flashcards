@@ -267,11 +267,8 @@ def build_subject() -> dict:
             lec, slide = card_slide(dict(c, front=mcq["stem"]) if mcq else c, deck, matchers)
             extra = {"lec": lec, "slide": slide} if lec else {}
             nid = deck_lecture(deck, note_matchers)
-            if not nid and lec:  # mixed-lecture deck: notes of the card's own lecture (l21-2 -> l21)
-                nid = next((n for n in (lec, lec.split("-")[0]) if n in note_matchers), "")
-            if not nid:  # one set of notes for several lectures ("covers" in notes.json)
-                own = lec or deck_lecture(deck, lec_all)
-                nid = next((N["id"] for N in notes if own and own in N.get("covers", [])), "")
+            if not nid:  # mixed-lecture deck, or one set of notes for several lectures
+                nid = notes_of(lec or deck_lecture(deck, lec_all), notes)
             if nid:  # summary-notes page that best matches this card
                 q = dict(c, front=mcq["stem"]) if mcq else c
                 extra["npage"] = note_matchers[nid].best(q["front"], q["back"]) or 1
@@ -299,7 +296,7 @@ def build_subject() -> dict:
             })
         write_anki(deck, cards)
 
-    lec_ids = {L["id"]: {"code": L["code"], "slides": L["slides"]} for L in lectures}
+    lec_ids = {L["id"]: {"code": L["code"], "title": L["title"], "slides": L["slides"]} for L in lectures}
     page = subject_page(TEMPLATE.read_text(encoding="utf-8")).replace(
         "/*__CARDS__*/[]", json.dumps(payload, ensure_ascii=False)).replace(
         "/*__LECTURES__*/{}", json.dumps(lec_ids, ensure_ascii=False)).replace(
@@ -489,6 +486,13 @@ def load_lectures() -> list[dict]:
     return load_index(LECTURE_INDEX)
 
 
+def notes_of(lec: str, notes: list[dict]) -> str:
+    """Id of the notes for a lecture: its own, its parent's (l21-2 -> l21) or a combined set ("covers" in notes.json)."""
+    ids = {N["id"] for N in notes}
+    own = next((n for n in (lec, lec.split("-")[0]) if n in ids), "")
+    return own or next((N["id"] for N in notes if lec and lec in N.get("covers", [])), "")
+
+
 def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
     """Copy page pictures to dist/<dir>/ and write dist/<name>.html (lectures or notes)."""
     cfg = VIEWERS[name]
@@ -498,6 +502,10 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
     groups = load_groups()
     for L in items:
         L["group"] = group_of(L["id"], groups)
+    if name == "notes":   # which lectures each set of notes is for, so the chosen lecture opens the right notes
+        lecs = [L["id"] for L in load_lectures()]
+        for N in items:
+            N["lecs"] = [x for x in lecs if notes_of(x, items) == N["id"]]
     for L in items:
         out = DIST / cfg["dir"] / L["id"]
         out.mkdir(parents=True, exist_ok=True)
