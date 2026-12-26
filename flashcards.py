@@ -500,12 +500,16 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
     for L in items:
         out = DIST / cfg["dir"] / L["id"]
         out.mkdir(parents=True, exist_ok=True)
-        for n in range(1, L["slides"] + 1):
-            p = folder / L["id"] / f"{cfg['file']}_{n:03d}.jpg"
+        names = [f"{cfg['file']}_{n:03d}.jpg" for n in range(1, L["slides"] + 1)]
+        if L.get("hd"):   # bigger copies for the print button
+            (out / "hd").mkdir(exist_ok=True)
+            names += [f"hd/{name}" for name in names]
+        for rel in names:
+            p = folder / L["id"] / rel
             if not p.is_file():
                 print(f"  ! picture missing: {p.relative_to(ROOT)}", file=sys.stderr)
                 continue
-            dst = out / p.name
+            dst = out / rel
             if not dst.exists() or dst.stat().st_mtime < p.stat().st_mtime:
                 shutil.copy2(p, dst)
     page = (subject_page(LECTURE_TEMPLATE.read_text(encoding="utf-8"))

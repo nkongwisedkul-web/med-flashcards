@@ -8,7 +8,8 @@ Then run: python flashcards.py build
 import glob, json, re, subprocess, sys, tempfile
 from pathlib import Path
 
-WIDTH = 1400   # same size as the existing slides
+WIDTH = 1400     # same size as the existing slides
+HD_WIDTH = 2400  # bigger copy in <id>/hd/, only used by the print button (1400 is blurry on a full A4 page)
 
 
 def code_key(code: str):
@@ -44,18 +45,20 @@ def main(argv: list) -> None:
     root = Path(__file__).resolve().parent.parent / "subjects" / subject
     out = root / "lectures" / lid
     out.mkdir(parents=True, exist_ok=True)
-    for f in out.glob("slide_*.jpg"):
+    (out / "hd").mkdir(exist_ok=True)
+    for f in [*out.glob("slide_*.jpg"), *out.glob("hd/slide_*.jpg")]:
         f.unlink()
 
     tmp = tempfile.mkdtemp()
-    subprocess.run(["pdftoppm", "-scale-to-x", str(WIDTH), "-scale-to-y", "-1", "-jpeg", "-jpegopt", "quality=80",
+    subprocess.run(["pdftoppm", "-scale-to-x", str(HD_WIDTH), "-scale-to-y", "-1", "-jpeg", "-jpegopt", "quality=95",
                     pdf, f"{tmp}/p"], check=True, stderr=subprocess.DEVNULL)
     pages = sorted(glob.glob(f"{tmp}/p-*.jpg"), key=lambda f: int(re.search(r"-(\d+)\.jpg$", f).group(1)))
     if not pages:
         sys.exit(f"{pdf}: no pages found")
     for n, f in enumerate(pages, 1):
         im = Image.open(f).convert("RGB")
-        im.save(out / f"slide_{n:03d}.jpg", quality=80)
+        im.save(out / "hd" / f"slide_{n:03d}.jpg", quality=80, optimize=True)
+        im.resize((WIDTH, round(WIDTH * im.height / im.width)), Image.LANCZOS).save(out / f"slide_{n:03d}.jpg", quality=80)
     texts = [" ".join(subprocess.run(["pdftotext", "-f", str(k), "-l", str(k), pdf, "-"],
                                      capture_output=True, text=True).stdout.split()) for k in range(1, len(pages) + 1)]
     w, h = Image.open(out / "slide_001.jpg").size
@@ -63,10 +66,10 @@ def main(argv: list) -> None:
     idx = root / "lectures" / "lectures.json"
     items = json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []
     place(items, {"id": lid, "code": code, "title": title, "by": by, "slides": len(pages),
-                  "w": w, "h": h, "text": texts})
+                  "w": w, "h": h, "hd": True, "text": texts})
     idx.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
     print(subject, lid, len(pages), "slides", (w, h),
-          sum(p.stat().st_size for p in out.glob("*.jpg")) // 1024, "KB")
+          sum(p.stat().st_size for p in out.rglob("*.jpg")) // 1024, "KB")
 
 
 if __name__ == "__main__":

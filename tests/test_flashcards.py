@@ -49,11 +49,14 @@ class FlashcardTests(unittest.TestCase):
         import json
         (fc.LECTURES / "l9").mkdir(parents=True)
         (fc.LECTURES / "l9" / "slide_001.jpg").write_bytes(b"jpg")
+        (fc.LECTURES / "l9" / "hd").mkdir()
+        (fc.LECTURES / "l9" / "hd" / "slide_001.jpg").write_bytes(b"big jpg")
         fc.LECTURE_INDEX.write_text(json.dumps([{"id": "l9", "code": "L9", "title": "Thyroid",
-            "by": "x", "slides": 1, "w": 1400, "h": 788, "text": ["TSH receptor"]}]), encoding="utf-8")
+            "by": "x", "slides": 1, "w": 1400, "h": 788, "hd": True, "text": ["TSH receptor"]}]), encoding="utf-8")
         fc.append_cards("clinical/l9_demo", [{"front": "Q", "back": "A"}])
         fc.build_subject()
         self.assertTrue((fc.DIST / "lectures" / "l9" / "slide_001.jpg").is_file())
+        self.assertTrue((fc.DIST / "lectures" / "l9" / "hd" / "slide_001.jpg").is_file())   # print copies
         self.assertIn("TSH receptor", (fc.DIST / "lectures.html").read_text(encoding="utf-8"))
         self.assertIn('{"l9": {"code": "L9", "slides": 1}}', (fc.DIST / "index.html").read_text(encoding="utf-8"))
 
