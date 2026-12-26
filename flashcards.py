@@ -233,6 +233,7 @@ def embed_image(rel: str) -> str:
 def build() -> None:
     """Build every subject into dist/<id>/, then the Home page dist/index.html."""
     DIST_ROOT.mkdir(exist_ok=True)
+    shutil.copytree(ROOT / "vendor", DIST_ROOT / "vendor", dirs_exist_ok=True)   # pdf-lib (print button)
     stats, uploads = [], []
     for subject in load_subjects():
         use_subject(subject)
@@ -501,9 +502,8 @@ def build_viewer(name: str, folder: Path, index: Path) -> list[dict]:
         out = DIST / cfg["dir"] / L["id"]
         out.mkdir(parents=True, exist_ok=True)
         names = [f"{cfg['file']}_{n:03d}.jpg" for n in range(1, L["slides"] + 1)]
-        if L.get("hd"):   # bigger copies for the print button
-            (out / "hd").mkdir(exist_ok=True)
-            names += [f"hd/{name}" for name in names]
+        if L.get("pdf"):   # original pages with real text, for the print button
+            names.append("print.pdf")
         for rel in names:
             p = folder / L["id"] / rel
             if not p.is_file():

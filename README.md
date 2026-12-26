@@ -155,8 +155,8 @@ The site also has a **Lectures** page (`lectures.html`, button at the top of the
 - Pick a lecture (L1–L4, L5.1, L5.2, L6–L21.3) from the row of chips.
 - Scroll through the slides, or switch to **▦ Grid** to skim thumbnails.
 - Tap **🖨️ พิมพ์** to make an A4 PDF handout of the open lecture, then open it to print, share it or download it. The menu next to it sets how many per A4 sheet (1, 2, 4, 6 or 9; default 9 slides). The Notes page has the same button (default 2 spreads per sheet); paper orientation is picked automatically so pictures come out as big as possible.
-  The page builds the PDF itself and puts the JPEG files in unchanged, because printing the web page let Safari shrink them until the text was blurry.
-- `"hd": true` in `lectures.json` means `lectures/<id>/hd/` holds 2400 px copies of the slides (4000 px for 9-slide pages). Only the print button loads them, for 1 or 2 slides per sheet. `tools/add_lecture.py` makes them for new uploads. Endocrine and Finance slides exist only at 1400 px until their PDFs are uploaded again.
+  The page builds the PDF itself with `vendor/pdf-lib.min.js`, because printing the web page let Safari shrink the pictures until the text was blurry.
+- `"pdf": true` in `lectures.json` / `notes.json` means `<id>/print.pdf` holds the original pages (same numbering as the pictures). The print button then uses real text and fonts instead of pictures. `tools/add_lecture.py` and `tools/add_notes.py` make it for new uploads; Endocrine and Finance print the 1400–2200 px pictures until their PDFs are uploaded again.
 - **1 หน้า / 4 ใน 1 / 9 ใน 1** shows 1, 4 or 9 slides per sheet on screen. A lecture whose PDF pages already hold 9 slides has
   `"nup": 9` in `lectures.json`: these buttons and the print menu are hidden for it, and it prints one page per sheet.
 - **Search** finds a word on any slide of any lecture; tap a result to open that slide.
