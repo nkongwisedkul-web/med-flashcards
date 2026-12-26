@@ -10,7 +10,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | Subject | Folder | Site |
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
-| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L6, L9) |
+| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L9) |
 | 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
@@ -50,18 +50,20 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L2 RBC structure, metabolism & hemoglobin | 44 | 21 | 36 | 10 | 6 pages |
 | L3.1 Blood collection | 25 | 10 | 15 | 6 | 3 pages |
 | L3.2 CBC | 42 | 20 | 32 | 10 | 6 pages |
-| L4 Introduction to anemia | 41 | 14 | 19 | 10 | 27 pages (L4–L6 combined) |
-| L5.1 IDA, ACD, megaloblastic | 44 | 18 | 27 | 10 | L4–L6 |
-| L5.2 Aplastic, renal, acute blood loss | 24 | 10 | 14 | 8 | L4–L6 |
-| L5.3 Case study | 10 | 10 | – | – | L4–L6 |
-| L6 Hemolytic anemia & cases | 63 | 24 | 22 | 14 | L4–L6 |
+| L4 Introduction to anemia | 41 | 14 | 19 | 10 | 30 pages (L4–L7 combined) |
+| L5.1 IDA, ACD, megaloblastic | 44 | 18 | 27 | 10 | L4–L7 |
+| L5.2 Aplastic, renal, acute blood loss | 24 | 10 | 14 | 8 | L4–L7 |
+| L5.3 Case study | 10 | 10 | – | – | L4–L7 |
+| L6 Hemolytic anemia & cases | 63 | 24 | 22 | 14 | L4–L7 |
+| L7 Thalassemia case study | 27 | 10 | 13 | 8 | L4–L7 |
+| L8 Benign WBC disorders | 51 | 15 | 20 | 10 | 10 pages |
 | L9 VHF & atypical lymphocyte | 37 | 15 | 14 | 10 | 8 pages |
 
-- Notes also has a 5-page cram sheet for L1–L6 and L9 (ทวนก่อนสอบ); `decks/mock/` has three mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26) and `l1_l9_mock_exam_3.csv` (30).
+- Notes also has a 6-page cram sheet for L1–L9 (ทวนก่อนสอบ); `decks/mock/` has four mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30) and `l1_l9_mock_exam_4.csv` (22).
 - One notes PDF can cover several lectures: `tools/add_notes.py --covers l4,l5-1` writes `covers` in `notes.json`, and cards of those lectures link to it.
 - The contact slides of L5.2, L5.3, L6 and L9 are left out of the Lectures tab.
 - MCQs are USMLE-style vignettes; the back gives the key point and why each other option is wrong.
-- The 38 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`.
+- The 40 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`.
 - Notes, cards and questions use only what the slides teach, in the slides' own wording and language.
 - The earlier version with extra USMLE facts (➕) is kept on the branch `hematology-usmle-version`, with its Word files in `archive/hematology-usmle-docx/`.
 - `images/cells/` holds single cells cropped from the slides for picture questions (`show` = `front`);
