@@ -77,23 +77,15 @@
   #viewer .nav { display:flex; justify-content:center; gap:12px; padding:10px; }
   #viewer .nav button { background:#2b2a30; color:#fff; border-color:#444; min-width:110px; }
   @media (max-width:600px) { .res img { width:84px; } #slides.grid { grid-template-columns:repeat(2, 1fr); } }
-  /* 9 slides per page handout (print / save as PDF) */
-  #print { display:none; }
+  /* print handout: progress, then the finished PDF */
   #busy { position:fixed; inset:0; z-index:30; background:rgba(0,0,0,.55); color:#fff; display:none; align-items:center; justify-content:center; font-weight:700; font-size:18px; text-align:center; padding:20px; }
   #busy.on { display:flex; }
-  @media print {
-    body > *:not(#print) { display:none !important; }
-    body { background:#fff; }
-    #print { display:block; color:#000; }
-    #print .pg { width:var(--pw); height:var(--ph); display:flex; flex-direction:column; page-break-after:always; break-after:page; overflow:hidden; }
-    #print .pg:last-child { page-break-after:auto; break-after:auto; }
-    #print .ph { font:600 9pt/1.2 system-ui,sans-serif; display:flex; justify-content:space-between; border-bottom:.3mm solid #999; padding-bottom:1mm; margin-bottom:3mm; }
-    #print .g9 { flex:1; display:grid; grid-template-columns:repeat(var(--cols), 1fr); grid-template-rows:repeat(var(--rows), 1fr); gap:4mm; min-height:0; }
-    #print .c { display:flex; flex-direction:column; min-height:0; min-width:0; }
-    #print .c div { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
-    #print .c img { max-width:100%; max-height:100%; object-fit:contain; border:.3mm solid #bbb; }
-    #print .c span { font:8pt system-ui,sans-serif; color:#444; text-align:center; padding-top:.8mm; }
-  }
+  #ready { position:fixed; inset:0; z-index:30; background:rgba(0,0,0,.55); display:none; align-items:center; justify-content:center; padding:20px; }
+  #ready.on { display:flex; }
+  #ready .box { background:var(--card); border-radius:14px; padding:20px; width:min(380px, 100%); display:flex; flex-direction:column; gap:10px; text-align:center; }
+  #ready b { font-size:18px; } #ready p { margin:0 0 4px; font-size:14px; color:var(--muted); overflow-wrap:anywhere; }
+  #ready a { text-decoration:none; font-weight:700; border-radius:8px; padding:10px 12px; border:1px solid var(--accent); }
+  #ready a.main { background:var(--accent); color:#fff; }
 </style>
 </head>
 <body>
@@ -109,7 +101,7 @@
     <input id="goto" type="number" min="1" placeholder="#" title="ไปที่หน้า">
     <div class="seg3" id="sheet" role="group" aria-label="จำนวนสไลด์ต่อแผ่นบนจอ"><button data-n="1">1 หน้า</button><button data-n="4">4 ใน 1</button><button data-n="9">9 ใน 1</button></div>
     <button id="view" title="สลับมุมมอง">▦ Grid</button>
-    <button id="nine" title="พิมพ์ / บันทึกเป็น PDF">🖨️ พิมพ์</button>
+    <button id="nine" title="สร้าง PDF สำหรับพิมพ์">🖨️ พิมพ์</button>
     <select id="per" title="จำนวนต่อหน้ากระดาษ A4"></select>
   </div>
 </header>
@@ -120,8 +112,14 @@
   <div class="lechead"><h2 id="title"></h2><p id="sub"></p></div>
   <div id="slides"></div>
 </main>
-<div id="print"></div>
 <div id="busy"></div>
+<div id="ready" role="dialog" aria-modal="true" aria-labelledby="rtitle"><div class="box">
+  <b id="rtitle">PDF พร้อมแล้ว</b><p id="rname"></p>
+  <a class="main" id="ropen" target="_blank" rel="noopener">🖨️ เปิด PDF เพื่อพิมพ์</a>
+  <button id="rshare" hidden>แชร์ / พิมพ์ / บันทึกลงไฟล์</button>
+  <a id="rsave">⬇️ ดาวน์โหลด</a>
+  <button id="rclose">ปิด</button>
+</div></div>
 <div id="viewer">
   <div class="bar"><a data-fc href="index.html" style="color:#fff;background:#7e1a9b;border-radius:8px;padding:7px 12px;text-decoration:none;font-weight:700">← Flashcard</a><span id="vtitle"></span><button id="vzoom">🔍 Zoom</button><button id="vclose">✕</button></div>
   <div id="pane"><img id="vimg" alt=""></div>
@@ -249,13 +247,16 @@ $("pane").addEventListener("touchstart", e => { tx = e.touches.length === 1 && !
 $("pane").addEventListener("touchend", e => { if (tx === null) return; const d = e.changedTouches[0].clientX - tx;
   if (Math.abs(d) > 60) view(vn + (d < 0 ? 1 : -1)); tx = null; });
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && $("ready").classList.contains("on")) { $("ready").classList.remove("on"); return; }
   if (!$("viewer").classList.contains("open")) return;
   if (e.key === "ArrowRight") view(vn + 1);
   else if (e.key === "ArrowLeft") view(vn - 1);
   else if (e.key === "Escape") closeView();
 });
 
-// print handout: N pictures per A4 sheet, wait for every picture, then open the print dialog (→ Save as PDF)
+// print handout: N pictures per A4 sheet, built here as a PDF file, because window.print() let Safari shrink
+// the pictures to about 130 dpi. A lecture with "pdf" in its json has its original pages in <id>/print.pdf: those keep real
+// text and fonts, sharp at any size. The others use the JPEG files unchanged.
 const PER = [1, 2, 4, 6, 9];
 $("per").innerHTML = PER.map(n => `<option value="${n}">${CFG.kind === "lec" ? `${n} สไลด์/แผ่น` : `${n} ภาพ (${2 * n} หน้า)/แผ่น`}</option>`).join("");
 $("per").value = store.get(CFG.kind + "-per", CFG.kind === "lec" ? 9 : 2);
@@ -272,32 +273,105 @@ function layout(n, w, h) {
     }
   return best;
 }
-let pstyle = null;
-$("nine").onclick = async () => {
-  const L = cur, per = cur.nup ? 1 : +$("per").value, lay = layout(per, L.w, L.h), m = 8;
-  if (!pstyle) { pstyle = document.createElement("style"); document.head.appendChild(pstyle); }
-  pstyle.textContent = `@page { size: A4 ${lay.land ? "landscape" : "portrait"}; margin: ${m}mm; }
-    #print { --pw:${lay.pw - 2 * m}mm; --ph:${lay.ph - 2 * m - 1}mm; --cols:${lay.c}; --rows:${lay.r}; }`;
-  const ns = Array.from({ length: L.slides }, (_, k) => k + 1), pages = Math.ceil(ns.length / per);
-  let html = "";
-  for (let p = 0; p < pages; p++) {
-    html += `<section class="pg"><div class="ph"><span>${esc(L.code + " " + L.title)}</span><span>แผ่น ${p + 1}/${pages}</span></div><div class="g9">` +
-      ns.slice(p * per, p * per + per).map(n => `<div class="c"><div><img src="${src(L, n)}" alt=""></div><span>${CFG.unit} ${lab(L, n)}</span></div>`).join("") +
-      `</div></section>`;
+const MM = 72 / 25.4;
+const pdfLib = () => window.PDFLib ? Promise.resolve() : new Promise((ok, no) => {   // loaded on the first print
+  const el = document.createElement("script"); el.src = "../vendor/pdf-lib.min.js";
+  el.onload = ok; el.onerror = () => { el.remove(); no(new Error("pdf-lib")); }; document.head.appendChild(el); });
+async function getBytes(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return r.arrayBuffer();
+}
+// a line of text as a 600 dpi picture (keeps Thai right without putting a font in the PDF); w/h in mm
+const cv = document.createElement("canvas");
+async function textPic(doc, text, pt, weight, color, maxMm) {
+  const k = 600 / 72, font = `${weight} ${pt * k}px system-ui,-apple-system,"Segoe UI",sans-serif`, c = cv.getContext("2d");
+  c.font = font;
+  const full = c.measureText(text).width, fit = Math.min(1, maxMm * MM * k / full);
+  cv.width = Math.ceil(full * fit) + 4; cv.height = Math.ceil(pt * k * 1.5);
+  c.fillStyle = "#fff"; c.fillRect(0, 0, cv.width, cv.height);
+  c.font = font; c.fillStyle = color; c.textBaseline = "alphabetic"; c.scale(fit, 1); c.fillText(text, 2, pt * k * 1.12);
+  const blob = await new Promise(r => cv.toBlob(r, "image/jpeg", .9));
+  const w = cv.width / k / MM, h = cv.height / k / MM;
+  return { im: await doc.embedJpg(await blob.arrayBuffer()), w, h };
+}
+// what to draw for every slide / picture: a list of parts { im | page, x, w, h } side by side, sizes relative to each other
+async function sources(doc, L, progress) {
+  if (L.pdf) {
+    progress(0);
+    const file = await PDFLib.PDFDocument.load(await getBytes(`${CFG.dir}/${L.id}/print.pdf`), { updateMetadata: false });
+    const boxes = file.getPages().map(p => p.getMediaBox());
+    const pages = await doc.embedPages(file.getPages(), boxes.map(b => ({ left: b.x, bottom: b.y, right: b.x + b.width, top: b.y + b.height })));
+    progress(L.slides);
+    const part = (k, x) => ({ page: pages[k], x, w: boxes[k].width, h: boxes[k].height }), gap = 10;
+    return Array.from({ length: L.slides }, (_, k) => {
+      if (!L.spread) return [part(k, 0)];
+      const a = part(2 * k, 0);   // a notes picture = two pages next to each other
+      return 2 * k + 1 < pages.length ? [a, part(2 * k + 1, a.w + gap)] : [a, { x: a.w + gap, w: a.w, h: a.h }];
+    });
   }
-  $("print").innerHTML = html;
-  const imgs = [...$("print").querySelectorAll("img")];
-  let done = 0;
+  const raw = new Array(L.slides); let next = 0, done = 0; progress(0);
+  await Promise.all(Array.from({ length: 6 }, async () => {   // 6 downloads at a time
+    while (next < L.slides) { const k = next++; raw[k] = await getBytes(src(L, k + 1)); progress(++done); }
+  }));
+  const out = [];
+  for (const b of raw) { const im = await doc.embedJpg(b); out.push([{ im, x: 0, w: im.width, h: im.height }]); }
+  return out;
+}
+async function handout(L, per, name, progress) {
+  await pdfLib();
+  const { PDFDocument, rgb } = PDFLib, doc = await PDFDocument.create(), grey = rgb(.6, .6, .6);
+  doc.setTitle(name);
+  const lay = layout(per, L.w, L.h), m = 8, gap = 4, top = 16, cap = 4.5, W = lay.pw - 2 * m;
+  const cw = (W - gap * (lay.c - 1)) / lay.c, ch = (lay.ph - top - m - gap * (lay.r - 1)) / lay.r;
+  const parts = await sources(doc, L, progress), count = Math.ceil(L.slides / per);
+  const head = await textPic(doc, `${L.code} ${L.title}`, 9, 600, "#000", W - 30);
+  for (let p = 0; p < count; p++) {
+    const pg = doc.addPage([lay.pw * MM, lay.ph * MM]);
+    const box = (x, y, w, h) => ({ x: x * MM, y: (lay.ph - y - h) * MM, width: w * MM, height: h * MM });   // mm from the top left
+    const line = (x1, y1, x2, y2) => pg.drawLine({ start: { x: x1 * MM, y: (lay.ph - y1) * MM }, end: { x: x2 * MM, y: (lay.ph - y2) * MM }, thickness: .8, color: grey });
+    const no = await textPic(doc, `แผ่น ${p + 1}/${count}`, 9, 600, "#000", 28);
+    pg.drawImage(head.im, box(m, m, head.w, head.h)); pg.drawImage(no.im, box(lay.pw - m - no.w, m, no.w, no.h));
+    line(m, m + 5.5, lay.pw - m, m + 5.5);
+    for (let k = p * per; k < Math.min(L.slides, (p + 1) * per); k++) {
+      const q = k - p * per, x = m + (q % lay.c) * (cw + gap), y = top + Math.floor(q / lay.c) * (ch + gap);
+      const last = parts[k][parts[k].length - 1], pw = last.x + last.w, ph = parts[k][0].h;
+      const sc = Math.min(cw / pw, (ch - cap) / ph), w = pw * sc, h = ph * sc, x0 = x + (cw - w) / 2, y0 = y + (ch - cap - h) / 2;
+      for (const t of parts[k]) {
+        const at = box(x0 + t.x * sc, y0, t.w * sc, t.h * sc);
+        if (t.page) pg.drawPage(t.page, at); else if (t.im) pg.drawImage(t.im, at);
+      }
+      if (L.pdf && L.spread) { const mid = x0 + w / 2; line(mid, y0 + 2, mid, y0 + h - 2); }
+      pg.drawRectangle({ ...box(x0, y0, w, h), borderColor: grey, borderWidth: .8 });
+      const t = await textPic(doc, `${CFG.unit} ${lab(L, k + 1)}`, 8, 400, "#444", cw);
+      pg.drawImage(t.im, box(x + (cw - t.w) / 2, y0 + h + .4, t.w, t.h));
+    }
+  }
+  return { bytes: await doc.save(), count };
+}
+let pdfUrl = "";
+$("nine").onclick = async () => {
+  const L = cur, per = L.nup ? 1 : +$("per").value;
+  const name = `${L.code} ${L.title} ${CFG.kind === "lec" ? "slides" : "notes"} (${per} per page)`;
   $("busy").classList.add("on");
-  const tick = () => $("busy").textContent = `กำลังเตรียม ${L.code} (${per} ${CFG.kind === "lec" ? "สไลด์" : "ภาพ"}/แผ่น)… ${done}/${imgs.length}`;
-  tick();
-  await Promise.all(imgs.map(im => (im.complete && im.naturalWidth ? Promise.resolve() :
-    new Promise(r => { im.onload = im.onerror = r; })).then(() => { done++; tick(); })));
-  $("busy").classList.remove("on");
-  const prevTitle = document.title;
-  document.title = `${L.code} ${L.title} ${CFG.kind === "lec" ? "slides" : "notes"} (${per} per page)`;   // default PDF file name
-  setTimeout(() => { window.print(); document.title = prevTitle; }, 50);
+  try {
+    const { bytes, count } = await handout(L, per, name, d =>
+      $("busy").textContent = `กำลังเตรียม ${L.code} (${per} ${CFG.kind === "lec" ? "สไลด์" : "ภาพ"}/แผ่น)… ${d}/${L.slides}`);
+    const file = new File([bytes], name.replace(/[\\/:*?"<>|]+/g, "-") + ".pdf", { type: "application/pdf" });
+    if (pdfUrl) URL.revokeObjectURL(pdfUrl);
+    pdfUrl = URL.createObjectURL(file);
+    $("rname").textContent = `${name} · ${count} แผ่น · ${(file.size / 1e6).toFixed(1)} MB`;
+    $("ropen").href = $("rsave").href = pdfUrl; $("rsave").download = file.name;
+    $("rshare").hidden = !(matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [file] }));
+    $("rshare").onclick = () => navigator.share({ files: [file] }).catch(() => {});   // closing the share sheet is not an error
+    $("ready").classList.add("on"); $("ropen").focus();
+  } catch (e) {
+    console.error(e);
+    alert("เตรียม PDF ไม่สำเร็จ ลองเช็กอินเทอร์เน็ตแล้วกดพิมพ์อีกครั้ง");
+  } finally { $("busy").classList.remove("on"); }
 };
+$("rclose").onclick = () => $("ready").classList.remove("on");
+$("ready").onclick = e => { if (e.target === $("ready")) $("ready").classList.remove("on"); };
 
 let timer; $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 200); };
 $("goto").onchange = () => { const n = toPic(cur, +$("goto").value); if (n >= 1 && n <= cur.slides) scrollToSlide(n); };

@@ -4,11 +4,12 @@ Usage: python tools/add_notes.py NOTES.pdf l4 L4 "Physiology & Functions of the 
        add --single to keep one page per picture;
        add --covers l4,l5-1 when one PDF summarizes several lectures (their cards then link to it);
        add -s hematology (or --subject hematology) for another subject (default endocrine).
-Needs pdftoppm/pdftotext (poppler) and Pillow. Then run: python flashcards.py build
+Needs pdftoppm/pdftotext (poppler), Pillow and PyMuPDF. Then run: python flashcards.py build
 """
 import json, re, subprocess, sys, tempfile, glob
 from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw
+from print_pdf import make_print_pdf
 
 argv = sys.argv[1:]
 subject = "endocrine"
@@ -43,6 +44,7 @@ pad = 20
 box = (max(0, box[0] - pad), max(0, box[1] - pad), min(W, box[2] + pad), min(H, box[3] + pad))
 texts = [" ".join(subprocess.run(["pdftotext", "-f", str(k), "-l", str(k), pdf, "-"],
                                  capture_output=True, text=True).stdout.split()) for k in range(1, len(pages) + 1)]
+make_print_pdf(pdf, out / "print.pdf", crop=tuple(v * 72 / 170 for v in box))   # real text for the print button
 crop = lambda f: Image.open(f).convert("RGB").crop(box)
 
 groups = [pages[k:k + 2] for k in range(0, len(pages), 2)] if spread else [[p] for p in pages]
@@ -69,7 +71,7 @@ w, h = Image.open(out / "page_001.jpg").size
 idx = ROOT / "notes" / "notes.json"
 man = [m for m in (json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []) if m["id"] != lid]
 man.append({"id": lid, "code": code, "title": title, "by": source, "slides": len(groups),
-            "pdfPages": len(pages), "spread": spread, "w": w, "h": h, "text": spread_texts, **({"covers": covers} if covers else {})})
+            "pdfPages": len(pages), "spread": spread, "w": w, "h": h, "pdf": True, "text": spread_texts, **({"covers": covers} if covers else {})})
 man.sort(key=lambda m: (0, [float(x) for x in re.split(r"[.–-]", m["code"][1:])]) if re.fullmatch(r"L\d[\d.–-]*", m["code"])
          else (1, [0.0]))
 idx.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")

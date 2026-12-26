@@ -2,7 +2,7 @@
 
 Usage: python tools/add_lecture.py SLIDES.pdf l9 L9 "Clinical Correlation of Thyroid Diseases" "Lecturer name"
        add -s hematology (or --subject hematology) for another subject (default endocrine).
-Uploading the same id again replaces that lecture. Needs pdftoppm/pdftotext (poppler) and Pillow.
+Uploading the same id again replaces that lecture. Needs pdftoppm/pdftotext (poppler), Pillow and PyMuPDF.
 Then run: python flashcards.py build
 """
 import glob, json, re, subprocess, sys, tempfile
@@ -35,6 +35,7 @@ def place(items: list, entry: dict) -> list:
 
 
 def main(argv: list) -> None:
+    from print_pdf import make_print_pdf
     from PIL import Image   # only needed for converting (not for place(), used by the tests)
     subject = "endocrine"
     for flag in ("-s", "--subject"):
@@ -56,6 +57,7 @@ def main(argv: list) -> None:
     for n, f in enumerate(pages, 1):
         im = Image.open(f).convert("RGB")
         im.save(out / f"slide_{n:03d}.jpg", quality=80)
+    make_print_pdf(pdf, out / "print.pdf")   # real text for the print button
     texts = [" ".join(subprocess.run(["pdftotext", "-f", str(k), "-l", str(k), pdf, "-"],
                                      capture_output=True, text=True).stdout.split()) for k in range(1, len(pages) + 1)]
     w, h = Image.open(out / "slide_001.jpg").size
@@ -63,7 +65,7 @@ def main(argv: list) -> None:
     idx = root / "lectures" / "lectures.json"
     items = json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []
     place(items, {"id": lid, "code": code, "title": title, "by": by, "slides": len(pages),
-                  "w": w, "h": h, "text": texts})
+                  "w": w, "h": h, "pdf": True, "text": texts})
     idx.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
     print(subject, lid, len(pages), "slides", (w, h),
           sum(p.stat().st_size for p in out.glob("*.jpg")) // 1024, "KB")
