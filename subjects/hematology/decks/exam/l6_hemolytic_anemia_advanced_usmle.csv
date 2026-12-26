@@ -1,0 +1,271 @@
+"front","back","tags","image","slide","show"
+"A 58-year-old man has fatigue and purple fingers in winter. RBC 1.5 ×10⁶/µL, Hb 9.0 g/dL, Hct 18%, MCV 120 fL, MCHC 50 g/dL. After warming the tube to 37 °C, RBC is 2.9 and MCV 93.
+
+**What is the most likely underlying process?**
+A. IgM antibody against the I antigen
+B. IgG antibody against Rh antigens
+C. Biphasic IgG against P antigen
+D. Impaired DNA synthesis
+E. Band 3 loss","**A. IgM antibody against the I antigen**
+**Cold agglutinin**: clumps count as one big cell, so RBC reads low and MCV/MCHC high.
+
+*Why not the others*
+✗ B: warm AIHA: no change with warming
+✗ C: PCH: child after a viral infection
+✗ D: MCV would not correct with heat
+✗ E: MCHC up slightly, not 50, no change with warming","AIHA advanced-USMLE","","153",""
+"A 23-year-old man takes nitrofurantoin. Three days later: Hb 8 g/dL, reticulocytes 14%, bite cells, DAT negative. G6PD activity is normal.
+
+**What is the best next step?**
+A. Osmotic fragility test
+B. Start prednisone
+C. Stop the drug and repeat the assay in weeks to months
+D. Exclude G6PD deficiency
+E. Splenectomy","**C. Stop the drug and repeat the assay in weeks to months**
+Old deficient cells are gone; **reticulocytes** give a false normal result.
+
+*Why not the others*
+✗ A: bite cells, not spherocytes
+✗ B: DAT is negative
+✗ D: false negative during hemolysis
+✗ E: wrong disease","G6PD advanced-USMLE","","100",""
+"A 41-year-old woman has a headache, then a seizure. Hb 7.9, platelets 9,000, creatinine 1.3, LDH 1,900, many schistocytes. PT, aPTT and fibrinogen are normal. ADAMTS13 result will take 3 days.
+
+**What should be done now?**
+A. IV immunoglobulin alone
+B. Wait for the ADAMTS13 result
+C. Platelet transfusion to 50,000
+D. Plasma exchange and glucocorticoids
+E. Eculizumab first","**D. Plasma exchange and glucocorticoids**
+**TTP is an emergency**. Exchange removes antibody and gives ADAMTS13.
+
+*Why not the others*
+✗ A: for ITP, which has no schistocytes
+✗ B: mortality is high without treatment
+✗ C: may feed clots; only for severe bleeding
+✗ E: for atypical HUS","MAHA advanced-USMLE","","114",""
+"A 3-year-old boy had bloody diarrhea after a hamburger. Now he is pale and passes little urine. Platelets 45,000, creatinine 3.1, schistocytes.
+
+**Which treatment could make him worse?**
+A. Dialysis
+B. Ciprofloxacin
+C. Red cell transfusion
+D. Stopping loperamide
+E. Isotonic fluids with careful balance","**B. Ciprofloxacin**
+Antibiotics may raise **Shiga toxin** release.
+
+*Why not the others*
+✗ A: used for severe AKI
+✗ C: used for severe anemia
+✗ D: this is right: antimotility drugs are harmful
+✗ E: supportive, helpful","MAHA advanced-USMLE","","108",""
+"A 34-year-old man has 3 days of abdominal swelling and right upper pain. Ultrasound shows hepatic vein thrombosis. Hb 8.1, WBC 2,900, platelets 88,000, LDH 1,400, DAT negative, no schistocytes.
+
+**Which test gives the diagnosis?**
+A. Flow cytometry for CD55 and CD59
+B. Factor V Leiden
+C. Hb electrophoresis
+D. ADAMTS13 activity
+E. EMA binding","**A. Flow cytometry for CD55 and CD59**
+**PNH**: hemolysis + cytopenia + clot in an unusual vein.
+
+*Why not the others*
+✗ B: does not explain hemolysis
+✗ C: does not explain pancytopenia
+✗ D: needs schistocytes
+✗ E: hereditary spherocytosis","PNH advanced-USMLE","","121",""
+"A woman with PNH starts eculizumab. Hemoglobinuria stops.
+
+**Which infection is she now at highest risk for?**
+A. *Neisseria meningitidis*
+B. Cytomegalovirus
+C. *Aspergillus fumigatus*
+D. *Pneumocystis jirovecii*
+E. *Giardia lamblia*","**A. *Neisseria meningitidis***
+C5 block stops the **MAC** ➕ → vaccinate before treatment.
+
+*Why not the others*
+✗ B: T-cell defects
+✗ C: severe neutropenia
+✗ D: T-cell defects
+✗ E: IgA deficiency","PNH advanced-USMLE","","127",""
+"A 7-year-old girl with hereditary spherocytosis (usual Hb 10, retic 9%) has fever and a rash. Hb is now 4.6, retic 0.2%. Spleen size has not changed.
+
+**What is the most likely cause?**
+A. Splenic sequestration
+B. Gallstone obstruction
+C. Parvovirus B19 infection
+D. New warm autoantibody
+E. Folate deficiency","**C. Parvovirus B19 infection**
+**Aplastic crisis** ➕: virus kills erythroid precursors, so retic falls.
+
+*Why not the others*
+✗ A: retic up, spleen suddenly bigger
+✗ B: does not drop Hb
+✗ D: retic would be high
+✗ E: slow, high MCV","HS advanced-USMLE","","42",""
+"An adult with severe HS had a splenectomy. Hb is now 13.5 g/dL.
+
+**What will the smear show?**
+A. Rouleaux
+B. Schistocytes
+C. Spherocytes and Howell–Jolly bodies
+D. Normal red cells only
+E. Bite cells","**C. Spherocytes and Howell–Jolly bodies**
+The **membrane defect stays**; only destruction stops.
+
+*Why not the others*
+✗ A: high protein
+✗ B: MAHA
+✗ D: the gene defect remains
+✗ E: made by the spleen in G6PD","HS advanced-USMLE","","49",""
+"A 60-year-old woman has warm AIHA that returned after steroids and rituximab. A drug that blocks the neonatal Fc receptor is started.
+
+**How does this drug help?**
+A. Kills CD20 B cells
+B. Blocks complement C5
+C. Raises fetal Hb
+D. Blocks platelet–vWF binding
+E. Faster breakdown of IgG","**E. Faster breakdown of IgG**
+**FcRn** normally saves IgG from lysosomes. Block it → IgG falls.
+
+*Why not the others*
+✗ A: rituximab
+✗ B: eculizumab
+✗ C: hydroxyurea
+✗ D: caplacizumab","AIHA advanced-USMLE","","157",""
+"A man with warm AIHA has Hb 3.9 g/dL, chest pain and ST depression. The blood bank says all units are incompatible because of a panagglutinin.
+
+**What is the best next step?**
+A. Give steroids only
+B. Transfuse the least incompatible units now
+C. Emergency splenectomy
+D. Wait for a compatible unit
+E. Give oral iron","**B. Transfuse the least incompatible units now**
+Do not delay in **life-threatening** anemia. The bank looks for alloantibodies at the same time.
+
+*Why not the others*
+✗ A: take days to work
+✗ C: not first, and unsafe now
+✗ D: may never be found
+✗ E: iron is not lost","AIHA advanced-USMLE","","156",""
+"A 45-year-old man recycles batteries. He has colic, constipation and wrist drop. Hb 10, MCV 74, ferritin normal.
+
+**Which substances build up?**
+A. Methylmalonic acid
+B. Homogentisic acid
+C. ALA and zinc protoporphyrin
+D. Uroporphyrin
+E. Porphobilinogen only","**C. ALA and zinc protoporphyrin**
+Lead blocks **ALA dehydratase and ferrochelatase**.
+
+*Why not the others*
+✗ A: B₁₂ deficiency
+✗ B: alkaptonuria
+✗ D: porphyria cutanea tarda
+✗ E: acute intermittent porphyria","lead advanced-USMLE","","129",""
+"A 26-year-old man has cola-colored urine after a marathon. Dipstick blood 3+, 0–1 RBC/HPF. Hb and haptoglobin are normal; CK is 48,000 U/L; plasma is clear.
+
+**What is in the urine?**
+A. Intact red cells
+B. Conjugated bilirubin
+C. Hemosiderin
+D. Hemoglobin
+E. Myoglobin","**E. Myoglobin**
+**Rhabdomyolysis** ➕: CK high, haptoglobin normal, plasma clear.
+
+*Why not the others*
+✗ A: none on microscopy
+✗ B: does not turn the blood pad positive
+✗ C: seen in sediment, chronic
+✗ D: plasma would be pink and haptoglobin low","lab advanced-USMLE","","15",""
+"A healthy woman's father has G6PD deficiency. Her partner is normal.
+
+**What is the chance that her son is affected?**
+A. 75%
+B. 100%
+C. 25%
+D. 0%
+E. 50%","**E. 50%**
+She is an **obligate carrier**; each son has a 1 in 2 chance.
+
+*Why not the others*
+✗ A: no
+✗ B: only if the mother is homozygous
+✗ C: chance for any child, sex unknown
+✗ D: true if the father of the child only is affected","G6PD advanced-USMLE","","93",""
+"A 30-year-old man used a benzocaine spray. He is blue, SpO₂ 85%, and blood is chocolate brown. His brother has favism.
+
+**What must be checked before giving methylene blue?**
+A. Blood lead
+B. Cold agglutinin titer
+C. ADAMTS13
+D. G6PD status
+E. Serum ferritin","**D. G6PD status**
+The drug needs **NADPH**; without it, it fails and causes hemolysis. Ascorbic acid is an option ➕.
+
+*Why not the others*
+✗ A: not related
+✗ B: not related
+✗ C: TTP
+✗ E: not related","G6PD advanced-USMLE","","97",""
+"A 29-year-old woman has a placental abruption. She bleeds from the IV site. Platelets 40,000, schistocytes.
+
+**Which pattern of PT, aPTT, fibrinogen and D-dimer fits?**
+A. PT ↑, aPTT normal, fibrinogen normal, D-dimer normal
+B. PT ↑, aPTT ↑, fibrinogen ↓, D-dimer ↑
+C. PT normal, aPTT normal, fibrinogen ↑, D-dimer normal
+D. PT normal, aPTT normal, fibrinogen normal, D-dimer normal
+E. PT normal, aPTT ↑, fibrinogen normal, D-dimer normal","**B. PT ↑, aPTT ↑, fibrinogen ↓, D-dimer ↑**
+**DIC**: factors are used up.
+
+*Why not the others*
+✗ A: early vitamin K or warfarin
+✗ C: pregnancy or inflammation
+✗ D: TTP/HUS or ITP pattern
+✗ E: hemophilia","MAHA advanced-USMLE","","113",""
+"A 62-year-old man with an old mechanical aortic valve has Hb 9.1, MCV 72, schistocytes, haptoglobin 0. Colonoscopy is normal.
+
+**Why is his MCV low?**
+A. Globin chain defect
+B. Iron loss in urine
+C. Hidden colon cancer
+D. Vitamin B₁₂ deficiency
+E. Hepcidin excess","**B. Iron loss in urine**
+Chronic **intravascular hemolysis** → hemosiderinuria → iron deficiency.
+
+*Why not the others*
+✗ A: new onset at 62
+✗ C: colonoscopy is normal
+✗ D: high MCV
+✗ E: schistocytes point elsewhere","mechanism advanced-USMLE","","125",""
+"A 68-year-old man has Hb 7.5, spherocytes, DAT IgG 3+, and WBC 60,000 with small mature lymphocytes and smudge cells.
+
+**What is the link between the two problems?**
+A. Autoantibody made because of B-cell lymphoma/leukemia
+B. Marrow replacement
+C. Lymphocytes eat red cells
+D. EBV infection
+E. *Mycoplasma* infection","**A. Autoantibody made because of B-cell lymphoma/leukemia**
+**CLL** is a classic cause of warm AIHA.
+
+*Why not the others*
+✗ B: retic would be low, DAT negative
+✗ C: not the mechanism
+✗ D: young, atypical lymphocytes
+✗ E: cold IgM, C3 only","AIHA advanced-USMLE","","64",""
+"A 5-year-old has red urine after playing in snow, one week after a viral cold. DAT is positive for C3 only. Antibody binds at 4 °C and lyses cells at 37 °C.
+
+**What is the antibody?**
+A. IgG against ADAMTS13
+B. IgM against I antigen
+C. IgG against Rh
+D. IgG against P antigen
+E. IgA against transglutaminase","**D. IgG against P antigen**
+**Paroxysmal cold hemoglobinuria** (Donath–Landsteiner).
+
+*Why not the others*
+✗ A: TTP
+✗ B: cold agglutinin: clumps, not biphasic lysis
+✗ C: warm AIHA
+✗ E: celiac disease","AIHA advanced-USMLE","","69",""
