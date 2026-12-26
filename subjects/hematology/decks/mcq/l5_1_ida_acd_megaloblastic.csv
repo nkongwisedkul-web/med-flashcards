@@ -119,15 +119,15 @@ Rises in **48–72 hours**.
 ✗ B: rises over weeks
 ✗ D: normalizes over weeks to months
 ✗ E: not used to follow treatment","IDA","lectures/l5-1/slide_031.jpg","31",""
-"A 35-year-old woman takes oral iron correctly for IDA. After 6 weeks Hb rises only 0.3 g/dL. She has bloating, loose stools and an itchy rash on her elbows.
+"A 35-year-old woman with celiac disease takes oral iron correctly for IDA. After 6 weeks Hb rises only 0.3 g/dL.
 
 **What is the best next step?**
 A. Give monthly transfusions
 B. Double the oral dose
 C. Start erythropoietin
-D. Test for celiac disease and give IV iron
-E. Add vitamin B₁₂","**D. Test for celiac disease and give IV iron**
-**Malabsorption** in the duodenum; the rash is dermatitis herpetiformis ➕.
+D. Give intravenous iron
+E. Add vitamin B₁₂","**D. Give intravenous iron**
+**IV iron**: malabsorption, not response to oral iron.
 
 *Why not the others*
 ✗ A: treats the number, not the cause
@@ -209,15 +209,15 @@ Remove the cause → IL-6 and hepcidin fall → iron is released.
 ✗ C: marrow is healthy
 ✗ D: not useful
 ✗ E: no deficiency","ACD","lectures/l5-1/slide_040.jpg","40",""
-"A 61-year-old woman with vitiligo has numb feet. Hb 7.8 g/dL, MCV 121 fL. Biopsy of the stomach shows atrophic gastritis of the body.
+"A 61-year-old woman has numb feet. Hb 7.8 g/dL, MCV 121 fL, vitamin B₁₂ low. Pernicious anemia is suspected.
 
-**Which antibody is most specific?**
+**Which antibody supports the diagnosis?**
 A. Anti-intrinsic factor
 B. Anti-tissue transglutaminase
 C. Anti-RBC (Coombs)
 D. Anti-dsDNA
 E. Anti-mitochondrial","**A. Anti-intrinsic factor**
-**Pernicious anemia**. Anti-parietal cell is common but less specific ➕.
+**Pernicious anemia** = lack of intrinsic factor; autoantibodies to **intrinsic factor and parietal cells**.
 
 *Why not the others*
 ✗ B: celiac disease
@@ -239,7 +239,7 @@ E. Folate deficiency","**E. Folate deficiency**
 ✗ B: homocysteine points to a vitamin deficiency
 ✗ C: MCV would be low
 ✗ D: not this pattern","megaloblastic","lectures/l5-1/slide_059.jpg","59",""
-"A 70-year-old man falls in the dark. Vibration and position sense are lost in both feet, and reflexes are brisk. MCV 119 fL.
+"A 70-year-old man has numb feet, an abnormal gait and memory problems. MCV 119 fL, methylmalonic acid high.
 
 **Which treatment prevents further damage?**
 A. Vitamin B₆
@@ -247,7 +247,7 @@ B. Folic acid alone
 C. Oral iron
 D. Prednisolone
 E. Intramuscular vitamin B₁₂","**E. Intramuscular vitamin B₁₂**
-**Subacute combined degeneration**. Delay = permanent damage.
+**Subacute combined degeneration of spinal cord**. Neurologic damage can be irreversible if prolonged.
 
 *Why not the others*
 ✗ A: not the cause
@@ -256,19 +256,19 @@ E. Intramuscular vitamin B₁₂","**E. Intramuscular vitamin B₁₂**
 ✗ D: not inflammatory","megaloblastic","lectures/l5-1/slide_053.jpg","53",""
 "A 45-year-old woman takes methotrexate for psoriasis. This cell is seen on the smear.
 
-**Which enzyme is blocked by the drug?**
-A. G6PD
-B. Ferrochelatase
-C. Pyruvate kinase
-D. Dihydrofolate reductase
-E. Methylmalonyl-CoA mutase","**D. Dihydrofolate reductase**
-No THF → no thymidine → **DNA synthesis stops** → hypersegmented neutrophils.
+**Which deficiency has the drug caused?**
+A. Iron
+B. Folate
+C. Erythropoietin
+D. G6PD
+E. Vitamin B₁₂","**B. Folate**
+**Methotrexate, trimethoprim, phenytoin** → folate deficiency → impaired DNA synthesis → **hypersegmented neutrophil**.
 
 *Why not the others*
-✗ A: oxidant defense
-✗ B: blocked by lead
-✗ C: RBC energy
-✗ E: needs B₁₂","megaloblastic","images/cells/hyperseg.jpg","57","front"
+✗ A: small pale cells
+✗ C: CKD: normocytic
+✗ D: bite cells
+✗ E: lack of IF, ileal resection, vegan diet","megaloblastic","images/cells/hyperseg.jpg","57","front"
 "A man who eats raw freshwater fish has MCV 120 fL and abdominal discomfort.
 
 **Which organism is likely?**

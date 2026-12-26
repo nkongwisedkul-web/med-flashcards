@@ -196,19 +196,19 @@ E. Warm the tube to 37 °C, mix and re-run","**E. Warm the tube to 37 °C, mix a
 ✗ D: solves platelet clumping","clumping","images/cells/cold.jpg","5","front"
 "A 3-year-old with severe thalassemia has WBC 45,000/µL by analyzer. He has no fever. Smear: 80 nucleated RBCs per 100 WBC.
 
-**What is the true WBC count?**
-A. 9,000/µL
-B. 25,000/µL
-C. 36,000/µL
-D. 45,000/µL
-E. 81,000/µL","**B. 25,000/µL**
-Nucleated RBCs resist lysis and are **counted as WBC**. ➕ 45,000 × 100 ÷ 180 = **25,000/µL**.
+**What best explains the high WBC count?**
+A. Lipemia made the sample cloudy
+B. Too much EDTA was in the tube
+C. Nucleated RBCs were counted as WBC
+D. RBC fragments were counted as WBC
+E. RBCs swelled in the diluent","**C. Nucleated RBCs were counted as WBC**
+**NRC** have a nucleus and are **not lysed by the lysing agent** → WBC เพิ่ม.
 
 *Why not the others*
-✗ A: subtracting 80% is not correct
-✗ C: subtracting 20% is not correct
-✗ D: NRCs were counted as WBC
-✗ E: correction must lower the count","analyzer","images/l3-2/p4_1.jpg","4",""
+✗ A: raises Hb, not WBC
+✗ B: RBCs shrink: MCV falls
+✗ D: fragments are counted as platelets
+✗ E: hyperglycemia: MCV and Hct rise","analyzer","images/l3-2/p4_1.jpg","4",""
 "A 42-year-old woman has kidney failure, confusion and many fragmented RBCs. The analyzer reports platelets 160,000/µL, but the smear shows 2 platelets per oil field.
 
 **What is the best explanation?**

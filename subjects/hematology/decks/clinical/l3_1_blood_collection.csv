@@ -2,35 +2,33 @@
 "A patient on warfarin needs PT/INR.
 
 **Which tube color and additive?**","**Light blue, sodium citrate**","tubes high-yield","images/l3-1/p1_8.jpg","1",""
-"A patient with suspected diabetes needs plasma glucose, but the laboratory is 2 hours away.
+"A patient with suspected diabetes needs a blood sugar.
 
-**Which tube, and why?**","**Gray (NaF)**
-Fluoride stops glycolysis, so blood cells do not use up the glucose (➕).","tubes high-yield","images/l3-1/p1_8.jpg","1",""
+**Which tube?**","**Gray (NaF)**","tubes high-yield","images/l3-1/p1_8.jpg","1",""
 "An inpatient has saline running into the left forearm. CBC is ordered.
 
 **Where do you draw?**","**The other arm**
-Blood near an infusion is diluted: false low Hb, WBC and platelets.","venipuncture high-yield","images/l3-1/p2_6.jpg","2",""
-"A student pulls out the needle while the tourniquet is still tight. The arm swells and turns blue.
+ไม่ควรเจาะเลือดจากบริเวณที่มีการให้ IV infusion หรือ blood transfusion","venipuncture high-yield","images/l3-1/p2_6.jpg","2",""
+"A student pulls out the needle while the tourniquet is still tight.
 
-**What was the mistake?**","**The tourniquet must come off BEFORE the needle** → hematoma","venipuncture high-yield","images/l3-1/p2_3.jpg","2",""
+**What was the mistake?**","**Remove the tourniquet BEFORE removing the needle**","venipuncture high-yield","images/l3-1/p2_3.jpg","2",""
 "The tourniquet stayed on for 5 minutes while the student searched for a vein.
 
-**Effect on the CBC?**","**Hemoconcentration → falsely high Hct/Hb** (➕ direction)
-Limit: 1–2 minutes.","venipuncture","images/l3-1/p2_6.jpg","2",""
+**What is the time limit, and which CBC value can be affected?**","**Not longer than 1–2 minutes**
+Prolonged tourniquet is a cause of error in **hematocrit**.","venipuncture","images/l3-1/p2_6.jpg","2",""
 "A 5-day-old needs a small blood sample.
 
-**Which site, and which part of it?**","**Heel, medial or lateral side**
-The center and back of the heel lie close to bone (➕).","capillary high-yield","images/l3-1/p2_9.jpg","2",""
+**Which site?**","**Heel or big toe**","capillary high-yield","images/l3-1/p2_9.jpg","2",""
 "A man has burns on both arms. He needs glucose checks four times a day.
 
 **Which method?**","**Capillary puncture (POCT)** on an unburned finger","capillary high-yield","images/l3-1/p3_1.jpg","3",""
 "A finger-prick smear shows platelet clumps. The student used the first drop and squeezed hard.
 
 **Two corrections?**","**Wipe away the first drop; do not squeeze**
-Tissue fluid activates platelets and dilutes the sample.","capillary high-yield","images/l3-1/p3_4.jpg","3",""
-"A patient's blood sample is hemolyzed. The student punctured while the skin was still wet with alcohol.
+Platelets activate on contact with tissue fluid.","capillary high-yield","images/l3-1/p3_4.jpg","3",""
+"A student is about to puncture while the skin is still wet with alcohol.
 
-**Correction?**","**Let the alcohol dry completely**","venipuncture","images/l3-1/p2_6.jpg","2",""
+**Correction?**","**รอให้ alcohol แห้งสนิท (let it dry completely)**","venipuncture","images/l3-1/p2_6.jpg","2",""
 "After drawing blood, a nurse recaps the needle using both hands and is stuck.
 
 **Safer options?**","**Sharps container at once, or the one-hand technique**","safety high-yield","images/l3-1/p4_1.jpg","4",""

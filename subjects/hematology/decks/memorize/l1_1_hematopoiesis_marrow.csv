@@ -24,10 +24,9 @@ Platelet **7–10 days**","hematopoiesis high-yield","lectures/l1-1/slide_008.jp
 "EPO vs TPO: what does each stimulate?","**EPO** → RBC
 **TPO** → platelets (megakaryocytes)","hematopoiesis high-yield","lectures/l1-1/slide_011.jpg","11",""
 "Inhibitors of hematopoiesis","**IFN, TNF**","hematopoiesis","lectures/l1-1/slide_011.jpg","11",""
-"Growth factors for granulocytes / monocytes","**G-CSF** → granulocytes
-**M-CSF** → monocytes
-**GM-CSF** → both
-**SCF** → stem cells","hematopoiesis","lectures/l1-1/slide_011.jpg","11",""
+"Stimulators of hematopoiesis","**GM-CSF, M-CSF, G-CSF, SCF**
+**EPO, TPO**
+**IL-2, IL-3, IL-4, IL-6, IL-7**","hematopoiesis","lectures/l1-1/slide_011.jpg","11",""
 "Feedback: hypoxia / infection / bleeding","Hypoxia → **↑ renal EPO** → RBC
 Infection → **cytokines** → granulopoiesis
 Bleeding → **↑ TPO** → platelets","hematopoiesis high-yield","lectures/l1-1/slide_029.jpg","29",""
@@ -39,16 +38,14 @@ Size: **smaller**","maturation high-yield","lectures/l1-1/slide_012.jpg","12",""
 "Erythroid series in order","BFU-E → CFU-E → **pronormoblast → basophilic → polychromatic → orthochromatic normoblast → reticulocyte → RBC**","erythroid high-yield","lectures/l1-1/slide_013.jpg","13",""
 "LAST erythroid stage that can divide","**Polychromatic normoblast**
 Also where Hb production begins (per the slide)","erythroid high-yield","lectures/l1-1/slide_015.jpg","15",""
-"Orthochromatic normoblast: key features","Small, **dense (pyknotic) nucleus**, pink cytoplasm
+"Orthochromatic normoblast: key features","Dense, packed chromatin; pink cytoplasm
 **Cannot divide**; next step is losing the nucleus","erythroid","lectures/l1-1/slide_015.jpg","15",""
-"Nucleated RBC (NRC) in peripheral blood suggests","**Severe hemolytic anemia** / marrow under strong stress
-Never normal in adult blood","erythroid high-yield","lectures/l1-1/slide_016.jpg","16",""
+"Nucleated RBC (NRC) in peripheral blood suggests","**Severe hemolytic anemia**","erythroid high-yield","lectures/l1-1/slide_016.jpg","16",""
 "Polychromasia vs reticulocyte","**Same cell, different stain**
 **Wright** → polychromasia (blue-gray cell)
 **Vital stain** → reticulocyte (RNA network visible)","erythroid high-yield","lectures/l1-1/slide_017.jpg","17",""
 "Reticulocyte: time in marrow and in blood","**1–2 days in marrow**, then **1 day in circulation** → mature RBC","erythroid","lectures/l1-1/slide_017.jpg","17",""
-"Normal central pallor of an RBC","About **1/3 of the diameter**
-➕ >1/3 = hypochromic; none = spherocyte","erythroid high-yield","lectures/l1-1/slide_018.jpg","18",""
+"Normal central pallor of an RBC","About **1/3 of the diameter**","erythroid high-yield","lectures/l1-1/slide_018.jpg","18",""
 "Granulocytic series in order","CFU-GM → CFU-G → **myeloblast → promyelocyte → myelocyte → metamyelocyte → band → segmented**","granulocytic high-yield","lectures/l1-1/slide_019.jpg","19",""
 "Myeloblast: nucleoli and granules","**2–5 nucleoli**, fine chromatin, **no granules**","granulocytic high-yield","lectures/l1-1/slide_020.jpg","20",""
 "Primary (azurophilic) granules first appear in","**Promyelocyte**","granulocytic high-yield","lectures/l1-1/slide_020.jpg","20",""
@@ -76,9 +73,9 @@ Proliferation and differentiation **2–10%**
 Maturation and end cells **90%**","marrow","lectures/l1-1/slide_052.jpg","52",""
 "Marrow aspiration vs biopsy: what each shows","**Aspiration** → cell morphology, maturation, flow cytometry, cytogenetics
 **Biopsy** → architecture, cellularity, fibrosis, infiltration","marrow-exam high-yield","lectures/l1-1/slide_040.jpg","40",""
-"Marrow aspiration site: infant (<1–2 years)","**Tibia** (medial side, near the tibial tubercle)","marrow-exam high-yield","lectures/l1-1/slide_042.jpg","42",""
+"Marrow aspiration site: infant (<1–2 years)","**Medial condyle of tibia (tibial tubercle)**","marrow-exam high-yield","lectures/l1-1/slide_042.jpg","42",""
 "Marrow aspiration site: children and adults","**Posterior superior iliac spine / iliac crest**
-Sternum: **aspiration only, never biopsy**","marrow-exam high-yield","lectures/l1-1/slide_042.jpg","42",""
+Sternum: **aspiration only**","marrow-exam high-yield","lectures/l1-1/slide_042.jpg","42",""
 "Volume for marrow aspiration","**0.2–0.5 mL**","marrow-exam","lectures/l1-1/slide_042.jpg","42",""
 "When bone marrow examination is usually NOT needed","**Hemolytic anemia, iron deficiency anemia, anemia of systemic disease, coagulation disorders**
 Except when other complications are involved","marrow-exam high-yield","lectures/l1-1/slide_047.jpg","47",""

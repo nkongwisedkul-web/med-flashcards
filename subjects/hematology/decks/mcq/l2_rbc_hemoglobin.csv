@@ -82,7 +82,7 @@ B. Cytochrome b5 reductase
 C. Cytoskeletal protein linked to the membrane
 D. ABO carbohydrate antigen
 E. Porphyrin ring of heme","**C. Cytoskeletal protein linked to the membrane**
-**Spectrin, ankyrin, band 3, protein 4.2** maintain the biconcave shape. ➕ Hereditary spherocytosis.
+**Spectrin, ankyrin, band 3, protein 4.2** maintain RBC shape. Defects → **hereditary spherocytosis**.
 
 *Why not the others*
 ✗ A: sickle cell disease
@@ -131,7 +131,7 @@ E. Gower hemoglobins last until 1 year","**A. The main hemoglobin at birth is α
 
 *Why not the others*
 ✗ B: maternal RBCs do not supply the fetus
-✗ C: free α chains damage the cell (➕)
+✗ C: O₂ transport needs the tetramer: 2 alpha + 2 non-alpha chains
 ✗ D: HbA₂ is very low at birth
 ✗ E: only embryonic","hemoglobin","lectures/l2/slide_020.jpg","20",""
 "Myoglobin has a hyperbolic O₂ curve and hemoglobin has a sigmoidal curve.
@@ -295,7 +295,7 @@ E. Vaso-occlusive bone crisis","**D. Splenic sequestration crisis**
 Sickled cells are **trapped in the spleen** → sudden anemia and shock.
 
 *Why not the others*
-✗ A: reticulocytes would be LOW (➕)
+✗ A: no large spleen
 ✗ B: cyanosis, no large spleen
 ✗ C: chest pain and a lung infiltrate
 ✗ E: pain without shock or sudden splenic growth","sickle","lectures/l2/slide_035.jpg","35",""
@@ -314,7 +314,7 @@ Sickling increases with **low O₂, ↑CO₂, ↓pH, dehydration, ↑2,3-BPG and
 ✗ C: raises O₂ affinity, so less deoxy-HbS
 ✗ D: protective
 ✗ E: protective","sickle","lectures/l2/slide_033.jpg","33",""
-"A 49-year-old woman receives benzocaine spray before endoscopy. Ten minutes later she is cyanotic. Pulse oximetry is 85% and does not rise with oxygen. PaO₂ is normal and the blood looks brown.
+"A 49-year-old woman receives benzocaine spray before endoscopy. Ten minutes later she is cyanotic, and her blood is chocolate-colored.
 
 **What is the most likely cause?**
 A. CO binding to heme
@@ -322,14 +322,14 @@ B. Oxidation of heme iron to Fe³⁺
 C. Right-to-left cardiac shunt
 D. Polymerization of hemoglobin
 E. Pulmonary embolism","**B. Oxidation of heme iron to Fe³⁺**
-**Methemoglobinemia**: “chocolate” blood, cyanosis that does not respond to O₂, normal PaO₂.
+**Methemoglobinemia**: “chocolate cyanosis”, chocolate-colored blood; Fe³⁺ is unable to carry oxygen.
 
 *Why not the others*
 ✗ A: exposure to smoke; blood is bright red
 ✗ C: PaO₂ would be low
 ✗ D: sickle cell disease
 ✗ E: PaO₂ would be low","methb","lectures/l2/slide_039.jpg","39",""
-"A farm worker exposed to nitrates has a methemoglobin level of 38%, confusion and dyspnea. G6PD activity is normal.
+"A farm worker exposed to nitrates has a methemoglobin level of 38%, confusion and dyspnea.
 
 **After removing the exposure and giving O₂, what is the best treatment?**
 A. Methylene blue
@@ -337,7 +337,7 @@ B. Sodium nitrite
 C. Folic acid
 D. Hydroxyurea
 E. Hyperbaric oxygen as first choice","**A. Methylene blue**
-**Methylene blue** helps reduce **Fe³⁺ → Fe²⁺**. ➕ It needs NADPH, so it is avoided in G6PD deficiency.
+**Methylene blue** converts **Fe³⁺ → Fe²⁺**.
 
 *Why not the others*
 ✗ B: creates more methemoglobin
@@ -367,7 +367,7 @@ B. Methemoglobin reductase activity
 C. Hemoglobin electrophoresis
 D. Carboxyhemoglobin level by co-oximetry
 E. PaO₂","**D. Carboxyhemoglobin level by co-oximetry**
-**CO** binds Hb 240× more strongly than O₂. Pulse oximetry can be falsely normal (➕).
+**CO** binds Hb with 240 times higher affinity than O₂ → **COHb**. Pulse oximetry can still read 98% (NL exam).
 
 *Why not the others*
 ✗ A: reads COHb as oxyHb
@@ -446,7 +446,7 @@ Adult: HbA **>95%**, HbA₂ **<3.5%**, HbF **1–2%**.
 
 *Why not the others*
 ✗ A: newborn pattern
-✗ C: HbA₂ too high (➕ β-thalassemia trait)
+✗ C: HbA₂ too high (normal <3.5%)
 ✗ D: sickle cell trait
 ✗ E: sickle cell disease","hemoglobin","lectures/l2/slide_020.jpg","20",""
 "A 20-year-old man work in high altitude for 6 months. The level of 2,3-BPG is increased. Which of the following will increase as a result of increased 2,3-BPG?

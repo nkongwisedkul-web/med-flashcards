@@ -14,22 +14,7 @@ CRC = 8 × 15 ÷ 40 = 3; Hct ≤15 → ÷ 2.5 → **RPI 1.2**. Normal LDH and ha
 ✗ B: the numbers are possible
 ✗ C: history is 4 months and RPI is low
 ✗ E: RPI <2, LDH and haptoglobin normal","retic advanced-USMLE","","3",""
-"A 6-year-old boy with hereditary spherocytosis usually has Hb 10 g/dL and reticulocytes 10%. After a week of fever and a facial rash, Hb is 5 g/dL, reticulocytes 0.2%, bilirubin lower than usual.
-
-**What happened?**
-A. The marrow became leukemic
-B. He developed iron deficiency
-C. Hemolysis increased
-D. The spleen trapped blood
-E. A virus stopped erythroid precursors","**E. A virus stopped erythroid precursors**
-**Aplastic crisis (parvovirus B19)** ➕. RBCs live only days in HS, so a short stop causes a big fall. Low retic + falling bilirubin = less being made, not more destroyed.
-
-*Why not the others*
-✗ A: other lines are not described as abnormal
-✗ B: too fast
-✗ C: retic and bilirubin would rise
-✗ D: sequestration has a high retic and a growing spleen","retic advanced-USMLE","","3",""
-"A 34-year-old woman has fever, confusion, Hb 7.8 g/dL, platelets 9,000/µL, creatinine 1.6 mg/dL. PT, aPTT and fibrinogen are normal. Coombs test is negative. The smear is shown.
+"A 34-year-old woman has fever, confusion, Hb 7.8 g/dL, platelets 9,000/µL, creatinine 1.6 mg/dL. PT and aPTT are normal. Coombs test is negative. The smear is shown.
 
 **What is the best next step?**
 A. Plasma exchange
@@ -37,7 +22,7 @@ B. Platelet transfusion
 C. High-dose steroid alone
 D. Fresh frozen plasma and cryoprecipitate for DIC
 E. Heparin","**A. Plasma exchange**
-**TTP** (low ADAMTS13) ➕: MAHA + low platelets + **normal** clotting tests. Do not wait for the ADAMTS13 result.
+**TTP** (ADAMTS13 deficiency): MAHA + low platelets + **normal PT/aPTT**. 80% mortality if left untreated.
 
 *Why not the others*
 ✗ B: may worsen thrombosis
@@ -52,44 +37,14 @@ B. Osmotic fragility test
 C. MCHC
 D. Direct antiglobulin (Coombs) test
 E. Serum haptoglobin","**D. Direct antiglobulin (Coombs) test**
-Both have spherocytes and high MCHC. **Coombs (+) = AIHA**, (−) = HS ➕.
+Both have spherocytes and high MCHC. **DAT + = AIHA**, DAT − = HS.
 
 *Why not the others*
 ✗ A: high in both
 ✗ B: abnormal in both
 ✗ C: high in both
 ✗ E: low in both","shapes advanced-USMLE","images/cells/spherocyte.jpg","4","front"
-"A 24-year-old Thai woman feels well. Hb 11.8 g/dL, MCV 66 fL, RBC 5.9 ×10⁶/µL, RDW 14%, ferritin 80 ng/mL. The smear is shown.
-
-**What is the best next step?**
-A. Colonoscopy
-B. Vitamin B₁₂ level
-C. Hemoglobin typing
-D. Oral iron for 3 months
-E. Bone marrow biopsy","**C. Hemoglobin typing**
-MCV ÷ RBC = 11 (<13) ➕ + normal RDW and ferritin → **thalassemia trait or HbE**. Test the partner before pregnancy.
-
-*Why not the others*
-✗ A: no iron deficiency
-✗ B: MCV is low
-✗ D: ferritin is normal
-✗ E: too invasive for this question","shapes advanced-USMLE","images/cells/target.jpg","4","front"
-"A 58-year-old man treated for tuberculosis has Hb 8.5 g/dL, MCV 74 fL, ferritin 900 ng/mL and transferrin saturation 75%. The smear is shown.
-
-**Which treatment prevents this problem?**
-A. Pyridoxine
-B. Vitamin C
-C. Ferrous sulfate
-D. Folic acid
-E. Erythropoietin","**A. Pyridoxine**
-**Isoniazid** lowers vitamin B₆ → heme cannot be made → **sideroblastic anemia** ➕ with iron overload and Pappenheimer bodies.
-
-*Why not the others*
-✗ B: increases iron absorption
-✗ C: iron is already too high
-✗ D: MCV is low
-✗ E: not the cause","inclusions advanced-USMLE","images/cells/pappenheimer.jpg","6","front"
-"A 40-year-old battery factory worker has constipation, foot drop and Hb 9.4 g/dL. MCV 72 fL, ferritin 180 ng/mL. The smear is shown.
+"A 40-year-old battery factory worker has constipation, memory loss and Hb 9.4 g/dL. MCV 72 fL, ferritin 180 ng/mL. The smear is shown.
 
 **Which two enzymes are inhibited?**
 A. G6PD and glutathione reductase
@@ -97,28 +52,13 @@ B. ALA synthase and catalase
 C. ALA dehydratase and ferrochelatase
 D. Pyruvate kinase and enolase
 E. Methionine synthase and methylmalonyl-CoA mutase","**C. ALA dehydratase and ferrochelatase**
-**Lead** ➕. Block of ferrochelatase → protoporphyrin ↑; block of RNA breakdown → stippling.
+**Lead** inhibits ALA dehydratase and ferrochelatase → ALA ↑, ZPP ↑, heme ↓. Smear: basophilic stippling.
 
 *Why not the others*
 ✗ A: oxidative hemolysis
 ✗ B: ALA synthase is limited by vitamin B₆
 ✗ D: glycolysis
 ✗ E: vitamin B₁₂","inclusions advanced-USMLE","images/cells/stippling.jpg","5","front"
-"A 70-year-old woman has back pain, Hb 8.9 g/dL, MCV 92 fL, calcium 12.4 mg/dL, creatinine 2.6 mg/dL. The smear is shown. A urine dipstick shows no protein, but a 24-hour urine contains 3 g of protein.
-
-**What is in the urine?**
-A. Myoglobin
-B. Albumin
-C. Hemoglobin
-D. Hemosiderin
-E. Immunoglobulin light chains","**E. Immunoglobulin light chains**
-**Multiple myeloma**: rouleaux + CRAB. Dipsticks detect albumin, not **Bence Jones protein** ➕.
-
-*Why not the others*
-✗ A: the dipstick would show blood
-✗ B: the dipstick would be positive
-✗ C: the dipstick would show blood
-✗ D: found in chronic intravascular hemolysis","distribution advanced-USMLE","images/cells/rouleaux.jpg","6","front"
 "A 48-year-old woman had a gastrectomy 6 years ago. Hb 8 g/dL, MCV 89 fL, RDW 24%, retic 0.6%. The smear shows small pale cells, large oval cells and hypersegmented neutrophils.
 
 **What is the diagnosis?**
@@ -134,7 +74,7 @@ Small + large = **normal average MCV**; the **high RDW** gives it away.
 ✗ C: cells look normal
 ✗ D: RDW is usually normal
 ✗ E: retic would be high","mcv advanced-USMLE","","3",""
-"A 73-year-old man has Hb 8.2 g/dL, MCV 112 fL, WBC 2,400/µL, platelets 65,000/µL. The smear is shown. Vitamin B₁₂, folate, TSH and liver tests are normal. Some neutrophils have only two lobes.
+"A 73-year-old man has Hb 8.2 g/dL, MCV 112 fL, WBC 2,400/µL, platelets 65,000/µL. The smear is shown. Vitamin B₁₂, folate, TSH and liver tests are normal.
 
 **What is the best next step?**
 A. Bone marrow examination with cytogenetics
@@ -142,7 +82,7 @@ B. Coombs test
 C. Colonoscopy
 D. Observation for 1 year
 E. Folic acid for 3 months","**A. Bone marrow examination with cytogenetics**
-Macrocytosis + cytopenias + bilobed neutrophils with normal vitamins = **myelodysplastic syndrome** ➕.
+**Pancytopenia** = indication for marrow examination. Macrocytic anemia with normal vitamins: think **MDS**.
 
 *Why not the others*
 ✗ B: no hemolysis described
@@ -157,10 +97,55 @@ B. High 2,3-BPG and cardiac output have compensated
 C. Iron deficiency raises O₂ solubility
 D. His fetal hemoglobin is high
 E. His blood volume is very low","**B. High 2,3-BPG and cardiac output have compensated**
-**Slow** loss (hookworm) gives time: the O₂ curve moves **right** and the heart pumps more.
+**Chronic** blood loss (hookworm): the body adapts. **2,3-BPG is elevated in chronic anemia** → right shift → more O₂ released.
 
 *Why not the others*
 ✗ A: this releases less O₂
 ✗ C: no
 ✗ D: it holds O₂ more tightly
 ✗ E: chronic anemia has near-normal volume","definition advanced-USMLE","","2",""
+"A 29-year-old Thai woman feels well. Hb 11.6 g/dL, MCV 62 fL, ferritin normal. The smear shows many target cells.
+
+**Which condition best fits?**
+A. Megaloblastic anemia
+B. Multiple myeloma
+C. Homozygous Hb E
+D. Hereditary spherocytosis
+E. Iron deficiency anemia","**C. Homozygous Hb E**
+**Target cell**: thalassemia, **homozygous Hb E**, liver disease, post splenectomy.
+
+*Why not the others*
+✗ A: MCV >100, macroovalocytes
+✗ B: rouleaux
+✗ D: spherocytes, MCHC ↑
+✗ E: ferritin would be low; pencil cells","shapes advanced-USMLE","","4",""
+"A 50-year-old man has sideroblastic anemia. Small dark granules are seen in his RBCs.
+
+**Which stain confirms that they are Pappenheimer bodies?**
+A. Wright's stain
+B. Direct antiglobulin test
+C. Prussian blue
+D. EMA binding test
+E. Supravital stain","**C. Prussian blue**
+**Pappenheimer bodies = iron granules** (confirm: Prussian blue).
+
+*Why not the others*
+✗ A: the routine stain; does not prove iron
+✗ B: AIHA
+✗ D: HS
+✗ E: reticulocytes, Heinz bodies","inclusions advanced-USMLE","","5",""
+"A 28-year-old woman is 24 weeks pregnant. Hb 10.6 g/dL, MCV 88 fL. She is well.
+
+**What is the correct interpretation by the WHO criteria?**
+A. Severe anemia
+B. Microcytic anemia
+C. Normal Hb for pregnancy
+D. Anemia, because Hb is below 13
+E. Anemia, not severe","**E. Anemia, not severe**
+Pregnant women: anemia **<11 g/dL**, severe **<7 g/dL**.
+
+*Why not the others*
+✗ A: severe is below 7
+✗ B: MCV 88 is normocytic
+✗ C: the cutoff is 11
+✗ D: 13 is the cutoff for men","definition advanced-USMLE","","1",""

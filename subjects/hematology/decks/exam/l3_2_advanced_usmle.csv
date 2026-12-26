@@ -1,19 +1,4 @@
 "front","back","tags","image","slide","show"
-"A 25-year-old Thai man has a routine check: Hb 12.6 g/dL, MCV 64 fL, RBC 6.4 ×10⁶/µL, RDW 13.8%. Ferritin is normal.
-
-**What is the most likely diagnosis?**
-A. Vitamin B₁₂ deficiency
-B. Acute blood loss
-C. Thalassemia trait
-D. Iron deficiency anemia
-E. Anemia of chronic disease","**C. Thalassemia trait**
-MCV very low but **RBC count high** and RDW normal. Mentzer index = 64 ÷ 6.4 = **10 (< 13)** ➕ → thalassemia. Next: Hb typing.
-
-*Why not the others*
-✗ A: MCV would be high
-✗ B: MCV would be normal
-✗ D: RBC low, RDW high, ferritin low, index > 13
-✗ E: RBC count would be low","indices advanced-USMLE","","2",""
 "A 63-year-old man is tired. Hb 8.4 g/dL, MCV 69 fL, RBC 3.6 ×10⁶/µL, RDW 20%, ferritin 6 ng/mL. He has no symptoms from the bowel.
 
 **What is the most important next step?**
@@ -22,7 +7,7 @@ B. Vitamin B₁₂ injection
 C. Bone marrow aspiration
 D. Hb electrophoresis
 E. Iron tablets only and discharge","**A. Colonoscopy and upper endoscopy**
-Iron deficiency in an older man = **bleeding from GI cancer until proven otherwise** ➕. Iron alone hides the cause.
+**Adult men and post-menopausal women**: assume GI bleeding/cancer until proven otherwise → always investigate the underlying cause.
 
 *Why not the others*
 ✗ B: MCV is low
@@ -37,7 +22,7 @@ B. Low ferritin
 C. High HbA₂
 D. Positive direct antiglobulin test
 E. High methylmalonic acid","**E. High methylmalonic acid**
-**B₁₂ deficiency** ➕: MMA **and** homocysteine rise. In folate deficiency only homocysteine rises, and there are no nerve signs.
+**Vitamin B₁₂ deficiency**: homocysteine ↑ and **MMA ↑**, with neurologic signs. Hypersegmented neutrophils = megaloblastic.
 
 *Why not the others*
 ✗ A: goes against hemolysis but does not find the cause
@@ -52,14 +37,14 @@ B. Inadequate marrow response, index about 0.1
 C. Strong marrow response, index about 13
 D. Normal marrow, index about 2.7
 E. Strong marrow response, index about 6","**A. Inadequate marrow response, index about 1.1**
-6 × (20 ÷ 45) ÷ 2.5 ≈ **1.1**. Below 2 = the marrow is **not** keeping up ➕. A raw 6% looks high only because RBCs are few.
+6 × (20 ÷ 45) ÷ 2.5 ≈ **1.1**. RPI <2 = the marrow can't produce enough RBCs.
 
 *Why not the others*
 ✗ B: calculation error
 ✗ C: multiplied the wrong way
 ✗ D: maturation factor was forgotten
 ✗ E: 6% is the raw value","indices advanced-USMLE","","6",""
-"A 36-year-old woman is confused. Temperature 38.2 °C, Hb 7.9 g/dL, platelets 11,000/µL, creatinine 1.6 mg/dL. Smear shows schistocytes. PT, aPTT and fibrinogen are normal.
+"A 36-year-old woman is confused. Temperature 38.2 °C, Hb 7.9 g/dL, platelets 11,000/µL, creatinine 1.6 mg/dL. Smear shows schistocytes. PT and aPTT are normal.
 
 **What is the best treatment?**
 A. Vitamin K
@@ -67,7 +52,7 @@ B. Platelet transfusion
 C. Heparin
 D. Repeat platelets in citrate and send home
 E. Plasma exchange","**E. Plasma exchange**
-**TTP** ➕ (low ADAMTS13): schistocytes + low platelets + **normal clotting tests**. Start at once.
+**TTP** (ADAMTS13 deficiency): schistocytes + low platelets + **normal PT/aPTT** → plasma exchange.
 
 *Why not the others*
 ✗ A: PT is normal
@@ -76,19 +61,19 @@ E. Plasma exchange","**E. Plasma exchange**
 ✗ D: schistocytes are real, this is not an artifact","platelet advanced-USMLE","","6",""
 "A 60-year-old man with septic shock bleeds from his IV sites. Platelets 32,000/µL, schistocytes on smear.
 
-**Which set of results is expected?**
-A. PT normal, aPTT long, fibrinogen normal
-B. PT normal, aPTT normal, fibrinogen normal
-C. PT long, aPTT long, fibrinogen low, D-dimer high
-D. PT short, aPTT short, D-dimer low
-E. PT long, aPTT normal, fibrinogen high","**C. PT long, aPTT long, fibrinogen low, D-dimer high**
-**DIC** ➕: clotting factors and platelets are used up everywhere. Clotting tests separate DIC (abnormal) from TTP (normal).
+**Which pattern of clotting tests is expected?**
+A. PT normal, aPTT abnormal
+B. PT abnormal, aPTT abnormal
+C. PT abnormal, aPTT normal
+D. PT and aPTT normal, platelets falsely low
+E. PT normal, aPTT normal","**B. PT abnormal, aPTT abnormal**
+**DIC** (sepsis, malignancy, trauma, pregnancy complication): **PT/aPTT abnormal**. TTP and HUS: normal.
 
 *Why not the others*
-✗ A: hemophilia or heparin
-✗ B: TTP or HUS
-✗ D: not seen in bleeding sepsis
-✗ E: early vitamin K or factor VII problem","platelet advanced-USMLE","","6",""
+✗ A: both are affected in DIC
+✗ C: both are affected in DIC
+✗ D: schistocytes and bleeding are real
+✗ E: TTP or HUS","platelet advanced-USMLE","","6",""
 "A 42-year-old woman with lupus has jaundice. Hb 7.1 g/dL, reticulocytes 12%, MCHC 37 g/dL. Smear shows spherocytes. Warming the tube changes nothing.
 
 **Which test gives the diagnosis?**
@@ -97,7 +82,7 @@ B. Hb electrophoresis
 C. Citrate platelet count
 D. Bone marrow aspiration
 E. Ferritin","**A. Direct antiglobulin (Coombs) test**
-Spherocytes have two big causes: **warm AIHA (DAT +)** and hereditary spherocytosis (DAT −) ➕. Lupus points to AIHA.
+Spherocyte: **DAT + = AIHA, DAT − = HS**. SLE is a cause of warm AIHA.
 
 *Why not the others*
 ✗ B: for HbS or thalassemia
@@ -112,7 +97,7 @@ B. Cloudy plasma falsely raises Hb
 C. RBCs swell in the diluent
 D. Too much EDTA
 E. RBCs stick together","**B. Cloudy plasma falsely raises Hb**
-Hb is read by light. **Lipemia** blocks light → Hb and MCHC false ↑. Hct 40 ÷ 3 ≈ true Hb 13. Fix: replace or blank the plasma.
+**Lipemia** ทำให้เลือดขุ่น → Hb เพิ่ม → MCHC เพิ่ม. Expected Hb ≈ Hct 40 ÷ 3 ≈ 13.
 
 *Why not the others*
 ✗ A: Hct would fall
@@ -127,7 +112,7 @@ B. Red cell transfusion
 C. Diuretics
 D. Isotonic crystalloid
 E. Aspirin","**D. Isotonic crystalloid**
-Rising Hct + falling platelets when fever stops = **plasma leakage** (critical phase). She needs volume.
+Hct ↑ = **hemoconcentration**, platelets ↓ → severe dengue (DSS). Cautious **IV fluid hydration**, avoid aspirin/NSAIDs.
 
 *Why not the others*
 ✗ A: not routine without serious bleeding
@@ -136,34 +121,19 @@ Rising Hct + falling platelets when fever stops = **plasma leakage** (critical p
 ✗ E: increases bleeding","interpretation advanced-USMLE","","6",""
 "A 55-year-old man had chemotherapy 9 days ago. Temperature 38.7 °C. WBC 1,200/µL: segmented 20%, bands 10%, lymphocytes 60%, monocytes 10%.
 
-**What is the ANC, and what should be done?**
-A. 1,200/µL; no treatment
-B. 360/µL; cultures and broad-spectrum antibiotics now
-C. 840/µL; antifungal drug only
-D. 240/µL; wait for culture results
-E. 360/µL; paracetamol and go home","**B. 360/µL; cultures and broad-spectrum antibiotics now**
-ANC = 1,200 × (20 + 10)% = **360** (< 500 = severe). **Febrile neutropenia** is an emergency: do not wait for culture results ➕.
+**What is the ANC, and is it a critical value?**
+A. 1,200/µL; not critical
+B. 360/µL; critical, severe neutropenia
+C. 840/µL; not critical
+D. 240/µL; critical, severe neutropenia
+E. 360/µL; not critical","**B. 360/µL; critical, severe neutropenia**
+ANC = 1,200 × (20 + 10)% = **360/µL**. **Severe neutropenia <500/µL** = critical value.
 
 *Why not the others*
 ✗ A: this is the total WBC
 ✗ C: this counts the wrong cells
-✗ D: bands must be added, and waiting is dangerous
-✗ E: severe neutropenia with fever needs admission","wbc advanced-USMLE","","7",""
-"A 62-year-old man itches after hot showers. Hb 19.6 g/dL, WBC 14,500/µL, platelets 610,000/µL. SpO₂ is 98%. Serum EPO is low.
-
-**What is the most likely cause?**
-A. Renal cell carcinoma
-B. JAK2 mutation in a stem cell
-C. High altitude
-D. Dehydration
-E. Smoking with high COHb","**B. JAK2 mutation in a stem cell**
-**Polycythemia vera** ➕: all three lines ↑ and **EPO low**. In hypoxia or kidney tumor only RBCs rise and EPO is high.
-
-*Why not the others*
-✗ A: EPO is high
-✗ C: SpO₂ low, EPO high
-✗ D: EPO is not low; WBC and platelets do not explain
-✗ E: EPO is high","interpretation advanced-USMLE","","6",""
+✗ D: bands must be added to the segmented neutrophils
+✗ E: below 500 is severe neutropenia","wbc advanced-USMLE","","7",""
 "A 31-year-old man has platelets of 41,000/µL with clumps on the smear. The same blood in a citrate tube gives 180,000/µL.
 
 **Which platelet count should be reported?**
@@ -179,18 +149,3 @@ E. 360,000/µL","**D. 198,000/µL**
 ✗ B: multiplied by 0.9
 ✗ C: citrate dilution was not corrected
 ✗ E: no such correction exists","platelet advanced-USMLE","","4",""
-"A 73-year-old man feels well. WBC 71,000/µL, 88% small mature-looking lymphocytes, and many smudge cells.
-
-**Which test is best for diagnosis?**
-A. BCR-ABL1
-B. Heterophile antibody test
-C. Flow cytometry of blood
-D. Platelet count in citrate
-E. Blood culture","**C. Flow cytometry of blood**
-**CLL** ➕: older patient, mature lymphocytes, smudge cells. Flow shows clonal B cells (CD5⁺ CD19⁺ CD23⁺).
-
-*Why not the others*
-✗ A: CML: granulocytes of all stages
-✗ B: mononucleosis: young, atypical lymphocytes
-✗ D: not the problem
-✗ E: well patient, lymphocytes not neutrophils","wbc advanced-USMLE","","6",""
