@@ -1,0 +1,340 @@
+"front","back","tags","image","slide","show"
+"A 25-year-old man is pale and jaundiced. LDH and indirect bilirubin are high. Reticulocytes are 12%.
+
+**Which other result is expected?**
+A. High ferritin only
+B. Bilirubin in urine
+C. Low haptoglobin
+D. Low urobilinogen
+E. Low MCHC","**C. Low haptoglobin**
+Haptoglobin binds **free Hb** and is cleared.
+
+*Why not the others*
+✗ A: not the key change
+✗ B: unconjugated bilirubin is not water soluble
+✗ D: it goes up
+✗ E: not a feature of hemolysis","retic !","lectures/l6/slide_017.jpg","17",""
+"A woman has anemia, jaundice and a palpable spleen. Urine is yellow. Smear shows spherocytes.
+
+**Where are her red cells destroyed?**
+A. Inside blood vessels
+B. Intestine
+C. Kidney
+D. Bone marrow
+E. Splenic macrophages","**E. Splenic macrophages**
+Splenomegaly, spherocytes, no hemoglobinuria = **extravascular**.
+
+*Why not the others*
+✗ A: would give hemoglobinuria
+✗ B: not a site of destruction
+✗ C: not a site of destruction
+✗ D: that is ineffective erythropoiesis","mechanism !","lectures/l6/slide_028.jpg","28",""
+"MCV is 122 fL, LDH is very high, indirect bilirubin is raised, and RPI is 0.7.
+
+**What is the best explanation?**
+A. Acute bleeding
+B. Ineffective erythropoiesis
+C. Hereditary spherocytosis
+D. G6PD deficiency
+E. Autoimmune hemolysis","**B. Ineffective erythropoiesis**
+Cells die **in the marrow**: low RPI separates it from true hemolysis.
+
+*Why not the others*
+✗ A: LDH is normal
+✗ C: RPI would be >2
+✗ D: RPI would be >2
+✗ E: RPI would be >2","mechanism !","lectures/l6/slide_009.jpg","9",""
+"A child has spherocytes, high MCHC and a negative DAT. His father had a splenectomy.
+
+**Which protein is most often defective?**
+A. Ankyrin
+B. α-spectrin
+C. Glycophorin A
+D. CD59
+E. β-globin","**A. Ankyrin**
+Most common in **HS**; vertical linkage is lost.
+
+*Why not the others*
+✗ B: most common in elliptocytosis
+✗ C: not a cause
+✗ D: PNH
+✗ E: hemoglobin disease","HS !","lectures/l6/slide_037.jpg","37",""
+"A boy has suspected hereditary spherocytosis.
+
+**Which result supports it best?**
+A. Heinz bodies
+B. Reduced EMA binding
+C. Positive DAT
+D. Decreased osmotic fragility
+E. CD55 loss","**B. Reduced EMA binding**
+EMA binds **band 3**; less membrane = less binding.
+
+*Why not the others*
+✗ A: G6PD deficiency
+✗ C: autoimmune hemolysis
+✗ D: thalassemia, target cells
+✗ E: PNH","HS !","lectures/l6/slide_048.jpg","48",""
+"A healthy man from southern Thailand has this smear.
+
+**What advantage may he have?**
+A. Protection from iron overload
+B. Protection from malaria
+C. Protection from EBV
+D. Protection from thrombosis
+E. Better oxygen release","**B. Protection from malaria**
+**Southeast Asian ovalocytosis**: stiff band 3 membrane.
+
+*Why not the others*
+✗ A: no link
+✗ C: no link
+✗ D: no link
+✗ E: no link","HE","images/cells/sao.jpg","60","front"
+"A woman with SLE has jaundice, Hb 7 g/dL and spherocytes.
+
+**Which test is most useful now?**
+A. G6PD assay
+B. Osmotic fragility
+C. Bone marrow biopsy
+D. Direct antiglobulin test
+E. Hb typing","**D. Direct antiglobulin test**
+Finds **IgG/C3 on red cells**: AIHA.
+
+*Why not the others*
+✗ A: spherocytes and SLE point to AIHA
+✗ B: high in any spherocytosis
+✗ C: not needed first
+✗ E: not a hemoglobin problem","AIHA !","lectures/l6/slide_072.jpg","72",""
+"After *Mycoplasma* pneumonia a man has anemia. His blood is shown at two temperatures.
+
+**Which DAT result fits?**
+A. IgG only
+B. IgA only
+C. IgM strongly positive
+D. C3 only
+E. Negative for both","**D. C3 only**
+**IgM** falls off in the warm; complement stays.
+
+*Why not the others*
+✗ A: warm AIHA
+✗ B: rare
+✗ C: routine DAT detects IgG and C3
+✗ E: complement is on the cells","AIHA !","images/cells/coldtube.jpg","69","front"
+"A man with G6PD deficiency needs treatment.
+
+**Which drug is most dangerous?**
+A. Paracetamol
+B. Chloroquine
+C. Primaquine
+D. Amoxicillin
+E. Aspirin","**C. Primaquine**
+A strong **oxidant**.
+
+*Why not the others*
+✗ A: probably safe at normal dose
+✗ B: probably safe
+✗ D: safe
+✗ E: probably safe at normal dose","G6PD !","lectures/l6/slide_097.jpg","97",""
+"A man has dark urine 2 days after dapsone. A supravital stain is shown.
+
+**What are the inclusions?**
+A. Denatured hemoglobin
+B. Ribosomal RNA
+C. Malaria parasites
+D. Iron granules
+E. DNA remnants","**A. Denatured hemoglobin**
+**Heinz bodies** from oxidant damage.
+
+*Why not the others*
+✗ B: reticulocytes, stippling
+✗ C: rings, on Wright or Giemsa
+✗ D: Pappenheimer bodies
+✗ E: Howell–Jolly bodies","G6PD !","images/cells/heinz.jpg","92","front"
+"A 30-year-old woman has fever, confusion, platelets 10,000 and schistocytes. PT and aPTT are normal.
+
+**What is the cause?**
+A. Low ADAMTS13 activity
+B. Shiga toxin
+C. Factor consumption
+D. Antiplatelet antibody
+E. PIGA mutation","**A. Low ADAMTS13 activity**
+**TTP**: ultra-large vWF forms platelet clots.
+
+*Why not the others*
+✗ B: HUS: child, bloody diarrhea, kidney
+✗ C: DIC: PT/aPTT long
+✗ D: ITP: no schistocytes
+✗ E: PNH: no schistocytes","MAHA !","lectures/l6/slide_106.jpg","106",""
+"A man has dark morning urine, pancytopenia and a clot. CD55 and CD59 are absent.
+
+**What destroys his red cells?**
+A. Splenic trapping alone
+B. Oxidant stress
+C. IgG and macrophages
+D. Fibrin strands
+E. Complement","**E. Complement**
+Without CD55/59 the **MAC** lyses cells.
+
+*Why not the others*
+✗ A: PNH is intravascular
+✗ B: G6PD deficiency
+✗ C: warm AIHA
+✗ D: MAHA","PNH !","lectures/l6/slide_118.jpg","118",""
+"Urine sediment stained with Prussian blue is shown.
+
+**What does it mean?**
+A. Extravascular hemolysis
+B. Acute bacterial cystitis
+C. Chronic intravascular hemolysis
+D. Glomerulonephritis
+E. Rhabdomyolysis","**C. Chronic intravascular hemolysis**
+**Hemosiderinuria**: tubular cells store iron, then shed.
+
+*Why not the others*
+✗ A: no free Hb in urine
+✗ B: no iron
+✗ D: red cell casts
+✗ E: myoglobin","PNH !","images/cells/hemosiderin.jpg","125","front"
+"A 29-year-old man presents with anemia, jaundice and passes dark urine after a fever for 3 days. PE: liver and spleen are not palpable. Hb 12 g/dL, WBC 12,000/µL (N 80%, L 20%), platelet 250,000/µL, reticulocyte count 10%, and haptoglobin was reduced.
+
+**Which of the following is primarily responsible for decreased haptoglobin?**
+A. Increase RE system activity
+B. Increase bilirubin in blood
+C. Inhibit erythropoietic synthesis
+D. Low haptoglobin synthesis
+E. Increase free hemoglobin","**E. Increase free hemoglobin**
+**Free Hb** binds haptoglobin and uses it up (intravascular).
+
+*Why not the others*
+✗ A: clears it, but free Hb comes first
+✗ B: a result, not the cause
+✗ C: retic is high
+✗ D: would be liver disease
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_079.jpg","79",""
+"A 5-year-old boy presents with fatigue and jaundice. He is mildly pale with mild hepatosplenomegaly. The laboratory result shows increased hemolysis in hypotonic solution.
+
+**Which of the following abnormalities is the cause in this patient? (NL 2022)**
+A. Autoimmune
+B. Splenectomy
+C. Globin chain defect
+D. RBC membrane defect
+E. Complement sensitivity","**D. RBC membrane defect**
+**Hereditary spherocytosis**.
+
+*Why not the others*
+✗ A: possible with spherocytes, but a child with this picture = HS
+✗ B: he has a spleen
+✗ C: osmotic fragility goes down
+✗ E: PNH
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_080.jpg","80",""
+"A 25-year-old woman presents with a history of jaundice and splenomegaly. The smear shows abnormal red cells. There is a family history of similar symptoms.
+
+**Which of the following is the likely cause of her symptoms? (NL 2024)**
+A. Enzyme deficiency
+B. RBC membrane abnormality
+C. Immune-mediated
+D. Bone marrow hypocellularity
+E. Defect of heme synthesis","**B. RBC membrane abnormality**
+Family history + splenomegaly = **HS**.
+
+*Why not the others*
+✗ A: G6PD: acute attacks, no big spleen
+✗ C: no family history
+✗ D: no jaundice
+✗ E: no jaundice
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_081.jpg","81",""
+"A woman presents with fatigue, moderate pallor and mild jaundice. CBC shows anemia with normal WBC and platelets; MCV is 90 fL. The smear shows microspherocytes 1+, anisocytosis and polychromasia 1+.
+
+**Which of the following is the most likely underlying cause? (NL 2024)**
+A. Iron deficiency anemia
+B. Thalassemia
+C. Megaloblastic anemia
+D. Immune-mediated hemolytic anemia
+E. Paroxysmal nocturnal hemoglobinuria","**D. Immune-mediated hemolytic anemia**
+Adult + **microspherocytes** + polychromasia = AIHA.
+
+*Why not the others*
+✗ A: MCV low, no jaundice
+✗ B: MCV low
+✗ C: MCV high
+✗ E: no spherocytes
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_082.jpg","82",""
+"A woman with hypertension has been taking methyldopa. She is fatigued and jaundiced. Her smear shows spherocytes.
+
+**Which of the following is the complication of this medication? (NL 2024)**
+A. Intravascular hemolysis
+B. Autoimmune hemolytic anemia
+C. RBC membrane abnormality
+D. Hypocellular bone marrow
+E. RBC enzyme deficiency","**B. Autoimmune hemolytic anemia**
+**Methyldopa** induces warm IgG autoantibody.
+
+*Why not the others*
+✗ A: it is extravascular
+✗ C: inherited
+✗ D: no jaundice
+✗ E: bite cells, not methyldopa
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_083.jpg","83",""
+"A 47-year-old man presents with fatigue, pallor, abdominal pain and memory loss. He works at a battery recycling plant. MCV 70 fL, Hb 11 g/dL.
+
+**Which of the following is the most likely cause of illness in this case?**
+A. Inhibit ferrochelatase
+B. Inhibit zinc protoporphyrin
+C. Inhibit ALA dehydratase
+D. Increase rRNA degradation
+E. Inhibition of both ferrochelatase and ALA dehydratase (A and C)","**E. Inhibition of both ferrochelatase and ALA dehydratase (A and C)**
+**Lead** blocks both enzymes.
+
+*Why not the others*
+✗ A: true, but only half
+✗ B: ZPP rises
+✗ C: true, but only half
+✗ D: degradation falls, so stippling appears
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_137.jpg","137",""
+"A 40-year-old man presents to the emergency department with sudden-onset jaundice and dark urine. He recently used medications for malaria prophylaxis.
+
+**Which of the following is most likely responsible for his symptoms? (NL 2024)**
+A. Drug induced hepatotoxicity
+B. Drug induced nephrotoxicity
+C. Red cell enzymopathy
+D. PNH
+E. Lead poisoning","**C. Red cell enzymopathy**
+**G6PD deficiency** triggered by an antimalarial.
+
+*Why not the others*
+✗ A: G6PD hemolysis fits better
+✗ B: no jaundice
+✗ D: not drug related
+✗ E: slow onset
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_138.jpg","138",""
+"A 10-year-old boy presents to the emergency department with sudden-onset jaundice and dark urine. He recently used certain medications.
+
+**Which of the following is the mode of inheritance of this disease? (NL 2024)**
+A. Autosomal recessive
+B. X-linked dominant
+C. X-linked recessive
+D. Mitochondrial inheritance
+E. Autosomal dominant","**C. X-linked recessive**
+**G6PD deficiency**.
+
+*Why not the others*
+✗ A: pyruvate kinase deficiency
+✗ B: no
+✗ D: no
+✗ E: hereditary spherocytosis
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_139.jpg","139",""
+"A painter presents with basophilic stippling on a blood smear.
+
+**This finding is most indicative of exposure to which toxic substance? (NL 2024)**
+A. Mercury poisoning
+B. Cadmium poisoning
+C. Arsenic poisoning
+D. Carbon monoxide poisoning
+E. Lead poisoning","**E. Lead poisoning**
+**Stippling** = undigested ribosomal RNA.
+
+*Why not the others*
+✗ A: tremor, kidney
+✗ B: kidney, bone
+✗ C: skin, nerves
+✗ D: headache, COHb
+*Exam question in the lecture*","NL-exam","lectures/l6/slide_140.jpg","140",""

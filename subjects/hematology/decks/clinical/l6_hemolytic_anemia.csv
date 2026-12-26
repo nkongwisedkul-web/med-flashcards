@@ -1,0 +1,83 @@
+"front","back","tags","image","slide","show"
+"Case 1: a 4-year-old boy gets an antibiotic and vitamin C for a cold. After 3 days: back pain, jaundice, black urine. Hb 7.2, retic 10%, DAT negative.
+
+**Most likely diagnosis?**","**G6PD deficiency**
+Boy + trigger + acute intravascular hemolysis + DAT negative.","case G6PD high-yield","lectures/l6/slide_143.jpg","143",""
+"Case 1: urine blood is 3+ but RBC is 2–3/HPF.
+
+**What is in the urine?**","**Hemoglobin** (hemoglobinuria)
+Dipstick detects heme, not only red cells.","case lab high-yield","lectures/l6/slide_146.jpg","146",""
+"Case 1: his G6PD screen is **normal** with retic 10%.
+
+**What do you do?**","**Repeat in 3–4 weeks**
+Reticulocytes have high G6PD → false normal.","case G6PD high-yield","lectures/l6/slide_148.jpg","148",""
+"Case 2: a 32-year-old woman is tired and jaundiced for 3 weeks. Spleen palpable, Hb 6.5, retic 8%, DAT 2+.
+
+**Diagnosis and first treatment?**","**Warm AIHA → corticosteroid**","case AIHA high-yield","lectures/l6/slide_155.jpg","155",""
+"Case 2: MCV is 126 fL.
+
+**Is this B₁₂ deficiency?**","**No.** Clumped red cells are counted as one, plus big reticulocytes","case AIHA high-yield","lectures/l6/slide_153.jpg","153",""
+"AIHA with Hb 4 and chest pain. Every unit is crossmatch-incompatible.
+
+**Transfuse?**","**Yes**, use the least incompatible unit and watch closely
+Do not delay life-saving blood.","AIHA treatment high-yield","lectures/l6/slide_156.jpg","156",""
+"A 9-year-old has jaundice, splenomegaly, MCHC 37. Mother had a cholecystectomy at 20. DAT negative.
+
+**Diagnosis?**","**Hereditary spherocytosis**","HS high-yield","lectures/l6/slide_041.jpg","41",""
+"A child with HS has fever, then Hb drops from 10 to 4. Retic 0.1%.
+
+**Cause?**","**Parvovirus B19** aplastic crisis ➕","HS high-yield","lectures/l6/slide_042.jpg","42",""
+"Spherocytes on smear. HS or AIHA?
+
+**Which test next?**","**DAT**: positive = AIHA, negative = HS","HS AIHA high-yield","lectures/l6/slide_077.jpg","77",""
+"A woman with SLE has Hb 7, spherocytes, retic 12%.
+
+**Which antibody class and where are cells destroyed?**","**IgG**, in the **spleen**","AIHA high-yield","lectures/l6/slide_069.jpg","69",""
+"A student with *Mycoplasma* pneumonia gets blue fingers in the cold and anemia.
+
+**DAT is positive for what?**","**C3 only** (IgM falls off when warm)","AIHA high-yield","lectures/l6/slide_069.jpg","69",""
+"The analyzer gives RBC 1.2, MCV 130, MCHC 48. The tube looks grainy.
+
+**Next step?**","**Warm the sample to 37 °C** and rerun
+Cold agglutinin artifact.","AIHA lab high-yield","lectures/l6/slide_074.jpg","74",""
+"A man takes primaquine and has dark urine 2 days later.
+
+**Smear and special stain?**","**Bite cells; Heinz bodies** on supravital stain","G6PD high-yield","lectures/l6/slide_092.jpg","92",""
+"A G6PD-deficient man has methemoglobinemia.
+
+**Which antidote is dangerous?**","**Methylene blue** (needs NADPH; causes hemolysis)
+Use ascorbic acid ➕","G6PD drug high-yield","lectures/l6/slide_097.jpg","97",""
+"A 3-day-old boy is deeply jaundiced. Uncle reacted to fava beans.
+
+**What are you afraid of?**","**Kernicterus** → phototherapy, test G6PD","G6PD high-yield","lectures/l6/slide_094.jpg","94",""
+"A 35-year-old woman is confused with fever. Plt 12,000, schistocytes, PT normal.
+
+**Next step?**","**Plasma exchange now**, before ADAMTS13 is back","MAHA high-yield","lectures/l6/slide_106.jpg","106",""
+"A 4-year-old has bloody diarrhea, then oliguria. Plt 40,000, schistocytes.
+
+**Diagnosis? Give antibiotics?**","**HUS. No antibiotics**
+Support and dialysis.","MAHA high-yield","lectures/l6/slide_108.jpg","108",""
+"Septic man bleeds from IV sites. Plt 30,000, PT and aPTT long, schistocytes.
+
+**Diagnosis?**","**DIC** → treat the sepsis","MAHA high-yield","lectures/l6/slide_113.jpg","113",""
+"Dark morning urine, abdominal pain with hepatic vein clot, pancytopenia.
+
+**Diagnosis and test?**","**PNH → flow cytometry for CD55/CD59**","PNH high-yield","lectures/l6/slide_121.jpg","121",""
+"A man with PNH has MCV 70.
+
+**Why?**","**Iron lost in urine** (hemoglobin and hemosiderin)","PNH high-yield","lectures/l6/slide_125.jpg","125",""
+"A battery worker has belly pain, constipation, wrist drop, and MCV 72.
+
+**Smear finding?**","**Basophilic stippling** → lead","lead high-yield","lectures/l6/slide_131.jpg","131",""
+"Jaundice, LDH 3,000, indirect bilirubin up, but RPI 0.6 and MCV 125.
+
+**What is happening?**","**Ineffective erythropoiesis** (B₁₂/folate): cells die in marrow","retic high-yield","lectures/l6/slide_009.jpg","9",""
+"This patient has jaundice and a positive DAT (IgG).
+
+**What cells do you see, and what disease?**","**Spherocytes** → warm AIHA","AIHA cell-ID high-yield","images/cells/aiha.jpg","77","front"
+"This smear was made from a cold tube.
+
+**What do you see?**","**Autoagglutination** (cold agglutinin)","AIHA cell-ID high-yield","images/cells/autoaggl.jpg","78","front"
+"This patient took dapsone 2 days ago.
+
+**Name the cells at the arrows.**","**Blister cells (eccentrocytes)** → G6PD","G6PD cell-ID high-yield","images/cells/ecc.jpg","102","front"
