@@ -1,0 +1,76 @@
+"front","back","tags","image","slide","show"
+"IDA: 3-step approach","**Identification → investigation → iron repletion**","iron","lectures/l10/slide_006.jpg","6",""
+"IDA: what must always be treated?","**Treat cause of IDA**","iron high-yield","lectures/l10/slide_007.jpg","7",""
+"IDA: when to give red blood cell transfusion?","**Hemodynamic instability, cardiovascular compromise and/or debilitating symptoms**","iron high-yield","lectures/l10/slide_007.jpg","7",""
+"Smear of a patient who needs iron","**Iron deficiency anemia** (pencil cell) → **oral iron**","iron","images/cells/pencil.jpg","7","front"
+"Elemental iron per tablet: gluconate, sulfate, fumarate","Gluconate 240 mg: **27**, 325 mg: **38**
+Sulfate 325 mg: **65**
+Fumarate 325 mg: **106**","iron high-yield","lectures/l10/slide_008.jpg","8",""
+"Oral iron: tablets per dose","Gluconate **1–3**, sulfate **1–2**, fumarate **1**
+Once per day or once every other day","iron","lectures/l10/slide_008.jpg","8",""
+"How to take oral iron","**Empty stomach**, morning before meals, consider **vitamin C**","iron high-yield","lectures/l10/slide_008.jpg","8",""
+"Oral iron: do not take at the same time as","**Antacid or proton pump inhibitor** (acidic environment required)","iron high-yield","lectures/l10/slide_008.jpg","8",""
+"Oral iron: adverse effects","**Nausea, constipation, diarrhea, vomiting, metallic taste, dark stool**","iron adverse-effect high-yield","lectures/l10/slide_009.jpg","9",""
+"Oral iron: response","Reticulocytosis **4–5 days**
+Hb **↑ 1 g/dl per week**, normal by **6–8 weeks**","iron high-yield","lectures/l10/slide_009.jpg","9",""
+"Oral iron: duration","**At least 3 to 6 months** to replete iron stores","iron high-yield","lectures/l10/slide_009.jpg","9",""
+"Oral iron prophylaxis: who?","Malabsorption, menorrhagia, pregnancy, gastrectomy, hemodialysis, preterm neonates, iron-poor diet","iron","lectures/l10/slide_009.jpg","9",""
+"Parenteral iron: when?","**Unresponsiveness to or intolerance of oral iron**
+**Need rapid replacement** (preoperative ID, symptomatic anemia)","iron high-yield","lectures/l10/slide_010.jpg","10",""
+"Intravenous iron formulations (3)","Iron dextran complex, ferric carboxymaltose, iron sucrose (Venofer)","iron","lectures/l10/slide_010.jpg","10",""
+"Name this cell. Which drugs?","**Hypersegmented neutrophil** → **vitamin B12 or folic acid**","megaloblastic high-yield","images/cells/hyperseg1.jpg","11","front"
+"Vitamin B12 deficiency: causes (4 groups)","**Pernicious anemia**
+**Gastric bypass surgery, terminal ileum damage**
+**Strict vegan diet**
+**Nitrous oxide, metformin**","b12 high-yield","lectures/l10/slide_012.jpg","12",""
+"Pernicious anemia: antibody","**Anti-intrinsic factor antibodies**","b12 high-yield","lectures/l10/slide_012.jpg","12",""
+"Diet-related B12 deficiency: treatment","**Cyanocobalamin oral, meat, milk, eggs**","b12 high-yield","lectures/l10/slide_013.jpg","13",""
+"Not diet-related B12 deficiency: treatment","**Hydroxocobalamin, intramuscular**","b12 high-yield","lectures/l10/slide_013.jpg","13",""
+"Pernicious anemia: how long to treat?","**Lifelong treatment of B12**","b12 high-yield","lectures/l10/slide_013.jpg","13",""
+"B12 injection schedule","**1000 mcg IM** daily or every other day 1–2 weeks → weekly 1–2 months → monthly (cyanocobalamin) or every 2–3 months (hydroxocobalamin)","b12 high-yield","lectures/l10/slide_013.jpg","13",""
+"Folate deficiency: causes","**Pregnancy, lactation, chronic hemolytic anemia, hemodialysis, malabsorption, methotrexate, phenytoin**, alcoholism","folate high-yield","lectures/l10/slide_014.jpg","14",""
+"Folic acid: dose","**1 to 5 mg daily, oral**","folate high-yield","lectures/l10/slide_015.jpg","15",""
+"Folate and B12 deficiency together: order of treatment","**B12 before or alongside folic acid**","folate b12 high-yield","lectures/l10/slide_015.jpg","15",""
+"Folic acid alone in B12 deficiency: danger","May exacerbate **neurological complications**","folate b12 high-yield","lectures/l10/slide_015.jpg","15",""
+"B12 / folate: time to response","Reticulocytosis **3–4 days**
+Improve **1–2 weeks**, resolve **4–8 weeks**","megaloblastic high-yield","lectures/l10/slide_016.jpg","16",""
+"Name this marrow. Drug treatments?","**Aplastic anemia** (hypocellular)
+ATG + CsA, thrombopoietin-receptor agonist, anabolic steroid","aplastic high-yield","images/cells/aa_marrow.jpg","20","front"
+"Severe aplastic anemia: criteria","Cellularity < 25% + 2 of: **ANC < 500, platelet < 20,000, reticulocyte < 60,000**","aplastic high-yield","lectures/l10/slide_018.jpg","18",""
+"Very severe aplastic anemia","As for severe, but **ANC < 200**","aplastic high-yield","lectures/l10/slide_018.jpg","18",""
+"Severe AA, < 50 years with matched sibling donor","**MSD-HSCT**","aplastic high-yield","lectures/l10/slide_019.jpg","19",""
+"Severe AA without matched sibling donor","**ATG + CsA** (± eltrombopag)","aplastic high-yield","lectures/l10/slide_019.jpg","19",""
+"Non-severe AA with symptoms","**Anabolic steroids or CsA**","aplastic high-yield","lectures/l10/slide_019.jpg","19",""
+"Anti-thymocyte globulin: S/E","**Serum sickness**","aplastic adverse-effect high-yield","lectures/l10/slide_021.jpg","21",""
+"Thrombopoietin-receptor agonists (2) and route","**Eltrombopag** (กิน), **romiplostim** (ฉีด)","aplastic high-yield","lectures/l10/slide_022.jpg","22",""
+"Anabolic steroids for AA (2)","**Oxymetholone, danazol**","aplastic high-yield","lectures/l10/slide_022.jpg","22",""
+"Anabolic steroid: S/E","**Hepatitis, masculinization, premature closure of epiphysis** (age < 15 years)","aplastic adverse-effect high-yield","lectures/l10/slide_022.jpg","22",""
+"PNH: gene and missing proteins","**PIGA** mutation → GPI protein deficiency → no **CD55 / CD59**","pnh high-yield","lectures/l10/slide_024.jpg","24",""
+"Eculizumab: target","**C5** → inhibits formation of the **MAC**","pnh high-yield","lectures/l10/slide_026.jpg","26",""
+"Eculizumab: S/E","Headache, **Neisserial infection**","pnh adverse-effect high-yield","lectures/l10/slide_026.jpg","26",""
+"Why does hemolysis continue on eculizumab?","**C3d** deposition → **extravascular hemolysis**","pnh","lectures/l10/slide_026.jpg","26",""
+"Why give iron in PNH?","Iron is lost through **hemoglobinuria**","pnh high-yield","lectures/l10/slide_025.jpg","25",""
+"DAT positive, IgG. Name the anemia and first drug","**Warm type AIHA** → **prednisolone**","aiha high-yield","images/cells/aiha.jpg","28","front"
+"Warm AIHA: other treatments","Rituximab, azathioprine, mycophenolate, cyclosporine, danazol, IVIg, splenectomy","aiha","lectures/l10/slide_028.jpg","28",""
+"RBC clump at 4 °C. Name the anemia and treatment","**Cold type AIHA**
+**Avoid cold, rituximab**, plasma exchange (severe case)","aiha high-yield","images/cells/coldtube.jpg","29","front"
+"Glucocorticoids: S/E","**High blood sugar, osteoporosis, Cushingoid appearance**","aiha adverse-effect high-yield","lectures/l10/slide_030.jpg","30",""
+"Anemia of CKD: GFR","**< 60 mL/min/1.73 m²**","renal high-yield","lectures/l10/slide_032.jpg","32",""
+"Renal anemia: main causes","**Low erythropoietin levels**
+**Iron dysregulation and inflammation**","renal high-yield","lectures/l10/slide_032.jpg","32",""
+"Renal anemia: treatment","**ESA** + iron supplement + vitamin B12 and folic supplement","renal high-yield","lectures/l10/slide_033.jpg","33",""
+"ESA: route and schedule","**IV or SC, 3 times/wk** (50–100 units/kg)","renal high-yield","lectures/l10/slide_034.jpg","34",""
+"ESA: Hb goal","**10–11.5 g/dL**, avoid if Hb > 13","renal high-yield","lectures/l10/slide_034.jpg","34",""
+"ESA: increased risks","**Thrombosis, cardiovascular disease, HT, stroke, progression of tumor**","renal adverse-effect high-yield","lectures/l10/slide_034.jpg","34",""
+"Iron chelators (3) and route","**Deferoxamine**: SC or IV
+**Deferiprone**: oral
+**Deferasirox**: oral","chelator high-yield","lectures/l10/slide_037.jpg","37",""
+"Deferiprone: most important adverse effect","**Agranulocytosis** → weekly monitor","chelator adverse-effect high-yield","lectures/l10/slide_037.jpg","37",""
+"Deferoxamine: adverse effects","**Local reaction**, visual/auditory, bone growth retardation, **Yersinia infection**","chelator adverse-effect high-yield","lectures/l10/slide_037.jpg","37",""
+"Deferasirox: adverse effects","**GI disturbance**, ↑ creatinine, ↑ liver enzyme, rash, visual/auditory","chelator adverse-effect high-yield","lectures/l10/slide_037.jpg","37",""
+"Route of iron excretion: DFO, DFP, DFX","DFO: **urinary + fecal**
+DFP: **urinary**
+DFX: **fecal**","chelator high-yield","lectures/l10/slide_037.jpg","37",""
+"Iron chelator schedule and half-life","DFO: 8–12 hr, 5–7 days/week (20–30 minutes)
+DFP: 3 times daily (3–4 hours)
+DFX: once daily (12–16 hours)","chelator","lectures/l10/slide_037.jpg","37",""

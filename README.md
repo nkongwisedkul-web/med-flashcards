@@ -10,7 +10,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | Subject | Folder | Site |
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
-| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L9) |
+| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L10) |
 | 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
@@ -58,12 +58,13 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L7 Thalassemia case study | 27 | 10 | 13 | 8 | L4–L7 |
 | L8 Benign WBC disorders | 51 | 15 | 20 | 10 | 10 pages |
 | L9 VHF & atypical lymphocyte | 37 | 15 | 14 | 10 | 8 pages |
+| L10 Drug used in anemia | 57 | 20 | 23 | 12 | 11 pages |
 
-- Notes also has a 6-page cram sheet for L1–L9 (ทวนก่อนสอบ); `decks/mock/` has four mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30) and `l1_l9_mock_exam_4.csv` (22).
+- Notes also has a 7-page cram sheet for L1–L10 (ทวนก่อนสอบ); `decks/mock/` has five mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30), `l1_l9_mock_exam_4.csv` (22) and `l1_l10_mock_exam_5.csv` (20).
 - One notes PDF can cover several lectures: `tools/add_notes.py --covers l4,l5-1` writes `covers` in `notes.json`, and cards of those lectures link to it.
 - The contact slides of L5.2, L5.3, L6 and L9 are left out of the Lectures tab.
 - MCQs are USMLE-style vignettes; the back gives the key point and why each other option is wrong.
-- The 40 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`.
+- The 40 exam questions printed in the slides (NL and others) are at the end of the MCQ decks, tag `NL-exam`; the three questions printed in L10 have the tag `lecture-question`.
 - Notes, cards and questions use only what the slides teach, in the slides' own wording and language.
 - The earlier version with extra USMLE facts (➕) is kept on the branch `hematology-usmle-version`, with its Word files in `archive/hematology-usmle-docx/`.
 - `images/cells/` holds single cells cropped from the slides for picture questions (`show` = `front`);
