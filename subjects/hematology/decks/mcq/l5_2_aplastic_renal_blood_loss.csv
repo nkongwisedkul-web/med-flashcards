@@ -1,169 +1,188 @@
 "front","back","tags","image","slide","show"
-"A 28-year-old man has fatigue, gum bleeding and fever. Hb 6.5 g/dL, WBC 1,500/µL (lymphocytes 85%), platelets 12,000/µL, retic 0.3%. There is no splenomegaly and no blasts are seen.
-
-**Which marrow finding is expected?**
-A. Many megaloblasts
-B. Sheets of plasma cells
-C. Few cells and mostly fat
-D. Dense fibrosis
-E. More than 20% blasts","**C. Few cells and mostly fat**
-**Aplastic anemia**: pancytopenia + low retic + no big spleen.
+"**Blood smear ของผู้ป่วยรายหนึ่งพบ Pancytopenia นักศึกษาคิดว่าควรทำการทดสอบใดเพิ่มเติมเพื่อการวินิจฉัยแยกโรค**
+A. Serum iron
+B. Blood glucose
+C. CSF analysis
+D. Bone marrow biopsy","**D. Bone marrow biopsy**
+Pancytopenia → **bone marrow biopsy** แยก aplastic anemia, leukemia, myelofibrosis, MDS.
 
 *Why not the others*
-✗ A: MCV would be high
-✗ B: myeloma
-✗ D: myelofibrosis has a large spleen and teardrops
-✗ E: acute leukemia","aplastic","lectures/l5-2/slide_014.jpg","14",""
-"A 40-year-old woman has aplastic anemia with cellularity 15%, ANC 350/µL, platelets 15,000/µL and retic 0.4%.
+✗ A: ใช้ใน microcytic anemia
+✗ B: ไม่เกี่ยวข้อง
+✗ C: ไม่เกี่ยวข้อง
 
-**How severe is it?**
-A. Very severe
-B. Non-severe
-C. Cannot be graded without cytogenetics
-D. Severe
-E. Moderate, because Hb was not given","**D. Severe**
-Cellularity <25% + **ANC <500, platelets <20,000, retic <1%**.
+*Post-test question*","post-test aplastic","lectures/l5-2/slide_016.jpg","16",""
+"ผู้ป่วยรายหนึ่ง Hb 9 g/dl, WBC 2,500/µl, PLT 80,000/µl ผลสเมียร์เลือดได้ดังรูป
 
-*Why not the others*
-✗ A: needs ANC **<200**
-✗ B: she meets all severe criteria
-✗ C: grading uses counts and cellularity
-✗ E: Hb level is not a severe criterion","aplastic","lectures/l5-2/slide_018.jpg","18",""
-"A 7-year-old boy has retarded growth, patchy abnormal skin pigment and a kidney defect. Blood shows pancytopenia.
-
-**What is the basic defect?**
-A. DNA repair
-B. GPI anchor
-C. Heme synthesis
-D. Spectrin
-E. Telomerase","**A. DNA repair**
-**Fanconi anemia**: autosomal recessive, **DNA repair defect**.
+**น่าจะเกิดจากภาวะในข้อใดต่อไปนี้**
+A. Pancytopenia
+B. Neutrophilia
+C. Reticulocytosis
+D. Hypochromic RBC","**A. Pancytopenia**
+RBC, WBC, platelet ต่ำทั้ง 3 ชนิด = **pancytopenia**.
 
 *Why not the others*
-✗ B: PNH
-✗ C: sideroblastic anemia
-✗ D: hereditary spherocytosis
-✗ E: dyskeratosis congenita","aplastic","lectures/l5-2/slide_008.jpg","8",""
-"A 35-year-old woman has pancytopenia. Which finding makes aplastic anemia unlikely?
+✗ B: WBC ต่ำ
+✗ C: ไม่พบ polychromasia
+✗ D: RBC ติดสีปกติ
 
-**Choose the best answer.**
+*Post-test question*","post-test aplastic","images/cells/pt_l5_pancytopenia.jpg","14","front"
+"ผู้ป่วยชายรายหนึ่ง มีประวัติเลือดออกในระบบทางเดินอาหารพบ CBC: HCT 30%, Hb 11.0 g/dl, WBC count ปกติ และพบ reticulocyte count 8%, MCV 84 fl
+
+**จากข้อมูลดังกล่าว โรคหรือภาวะใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. Aplastic anemia
+B. Renal anemia
+C. Iron deficiency anemia
+D. Acute blood loss","**D. Acute blood loss**
+**MCV ปกติ + reticulocyte ↑** หลังเสียเลือด = acute blood loss.
+
+*Why not the others*
+✗ A: reticulocyte ต่ำ และ pancytopenia
+✗ B: EPO ต่ำ reticulocyte ไม่สูง
+✗ C: MCV ต่ำ
+
+*Post-test question*","post-test blood-loss","lectures/l5-2/slide_030.jpg","30",""
+"ผู้ป่วยชายอายุ 28 ปี เลือดออกตามไรฟัน ไข้ CBC: Hb 6.5 g/dl, WBC 1,500/µl (lymphocyte 85%), platelet 12,000/µl reticulocyte 0.3% ไม่พบ blast คลำม้ามไม่ได้
+
+**Bone marrow น่าจะพบลักษณะใด**
+A. Hypercellular มี myeloblast 40%
+B. Erythroid hyperplasia มี megaloblast
+C. Hypocellular มี fat แทนที่
+D. Fibrosis","**C. Hypocellular มี fat แทนที่**
+**Aplastic anemia**: pancytopenia + relative lymphocytosis + reticulocyte ↓ + no splenomegaly.
+
+*Why not the others*
+✗ A: acute leukemia ต้องพบ blast
+✗ B: MCV สูง
+✗ D: primary myelofibrosis ม้ามโต","aplastic","lectures/l5-2/slide_014.jpg","14",""
+"ผู้ป่วยหญิง aplastic anemia Bone marrow cellularity 15% neutrophil 350/µl, platelet 15,000/µl, reticulocyte 0.4%
+
+**จัดความรุนแรงอยู่ในระดับใด**
+A. Severe aplastic anemia
+B. Very severe aplastic anemia
+C. Non severe aplastic anemia
+D. ยังวินิจฉัย aplastic anemia ไม่ได้","**A. Severe aplastic anemia**
+Severe: BM < 25% + 2/3 ของ **neutrophil < 500, platelet < 20,000, reticulocyte < 1%**.
+
+*Why not the others*
+✗ B: ANC < 200/µl
+✗ C: เข้าเกณฑ์ severe ครบ
+✗ D: cellularity < 25% และ pancytopenia","aplastic","lectures/l5-2/slide_018.jpg","18",""
+"เด็กชายอายุ 7 ปี ตัวเตี้ย ผิวหนังมี patchy pigment ไตผิดปกติ CBC: Hb 7.5 g/dl, WBC 2,000/µl, platelet 35,000/µl
+
+**โรคนี้เกิดจากความผิดปกติใด**
+A. PIG-A gene mutation
+B. ขาด intrinsic factor
+C. Spectrin defect
+D. DNA repair defect","**D. DNA repair defect**
+**Fanconi anemia**: autosomal recessive, random chromosome breaks.
+
+*Why not the others*
+✗ A: PNH เป็น acquired
+✗ B: pernicious anemia, MCV สูง
+✗ C: hereditary spherocytosis ไม่มี pancytopenia","aplastic","lectures/l5-2/slide_008.jpg","8",""
+"ผู้ป่วยหญิงอายุ 35 ปี CBC: Hb 8 g/dl, WBC 2,100/µl, platelet 40,000/µl
+
+**ลักษณะใดทำให้ aplastic anemia เป็นไปได้น้อยลง**
 A. Relative lymphocytosis
-B. Petechiae
-C. Spleen 5 cm below the costal margin
-D. Fever
-E. Low reticulocytes","**C. Spleen 5 cm below the costal margin**
-**No hepatosplenomegaly** in aplastic anemia → think leukemia, hypersplenism.
+B. ม้ามโต 5 cm
+C. Reticulocyte 0.4%
+D. Normochromic normocytic RBC","**B. ม้ามโต 5 cm**
+Aplastic anemia: **no hepatosplenomegaly** → คิดถึง hypersplenism, leukemia, myelofibrosis.
 
 *Why not the others*
-✗ A: expected
-✗ B: from low platelets
-✗ D: from neutropenia
-✗ E: expected","aplastic","lectures/l5-2/slide_011.jpg","11",""
-"A patient has pancytopenia. The marrow aspirate has very few cells.
-
-**Which test is needed to confirm the diagnosis?**
-A. Hemoglobin typing
-B. Bone marrow biopsy
-C. Coombs test
-D. Repeat CBC
-E. Serum ferritin","**B. Bone marrow biopsy**
-Aspirate may be only a poor sample; **biopsy shows true cellularity**.
+✗ A: พบใน aplastic anemia
+✗ C: พบใน aplastic anemia
+✗ D: พบใน aplastic anemia","aplastic","lectures/l5-2/slide_011.jpg","11",""
+"**สาเหตุใดของ pancytopenia ที่ Bone marrow เป็น hypercellular**
+A. Post-chemotherapy
+B. Aplastic anemia
+C. Megaloblastic anemia
+D. Fanconi anemia","**C. Megaloblastic anemia**
+Megaloblastic anemia: **erythroid hyperplasia** แต่ ineffective erythropoiesis.
 
 *Why not the others*
-✗ A: for thalassemia
-✗ C: for AIHA
-✗ D: does not show the marrow
-✗ E: not diagnostic","aplastic","lectures/l5-2/slide_016.jpg","16",""
-"A 32-year-old man with past aplastic anemia has dark morning urine and a thrombosis. Hb 8 g/dL, WBC 2,800/µL, platelets 70,000/µL.
+✗ A: hypocellular
+✗ B: hypocellular
+✗ D: hypocellular (bone marrow failure)","aplastic","lectures/l5-2/slide_016.jpg","16",""
+"ผู้ป่วยชายทำงานกับ insecticide และ benzene มา 10 ปี CBC: Hb 7.9 g/dl, WBC 1,800/µl (neutrophil 15%), platelet 22,000/µl MCV 90 fl
 
-**Which test gives the diagnosis?**
-A. Flow cytometry for CD55 and CD59
-B. Osmotic fragility
-C. Serum B₁₂
-D. Hemoglobin typing
-E. Marrow iron stain","**A. Flow cytometry for CD55 and CD59**
-**PNH**: morning hemoglobinuria + pancytopenia + thrombosis. 30% of newly diagnosed PNH evolve from aplastic anemia.
+**จากข้อมูลดังกล่าว โรคหรือภาวะใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. Secondary acquired aplastic anemia
+B. Congenital aplastic anemia
+C. Idiopathic aplastic anemia
+D. Renal anemia","**A. Secondary acquired aplastic anemia**
+Secondary: **chemical agents (benzene, insecticides)**, drugs, radiation, viruses.
 
 *Why not the others*
-✗ B: hereditary spherocytosis
-✗ C: does not explain the clot
-✗ D: thalassemia
-✗ E: not specific","aplastic","lectures/l5-2/slide_013.jpg","13",""
-"A 63-year-old man with diabetes has eGFR 18 mL/min. Hb 8.9 g/dL, MCV 90 fL, retic 0.5%, ferritin and TSAT normal.
+✗ B: มี chemical agent เป็นสาเหตุ
+✗ C: ทราบสาเหตุ
+✗ D: WBC และ platelet ปกติ","","lectures/l5-2/slide_033.jpg","33",""
+"ผู้ป่วยชายเคยเป็น aplastic anemia มีปัสสาวะสีเข้มตอนเช้าและ thrombosis CBC: Hb 8 g/dl, WBC 2,800/µl, platelet 70,000/µl
 
-**Which cells fail to do their job?**
-A. Marrow fat cells
-B. Hepatocytes that make hepcidin
-C. Gastric parietal cells
-D. Splenic macrophages
-E. Renal interstitial cells that make EPO","**E. Renal interstitial cells that make EPO**
-Low **EPO** → fewer RBCs, normal size.
+**โรคใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. Renal anemia
+B. Hypersplenism
+C. Megaloblastic anemia
+D. PNH","**D. PNH**
+**PNH** อยู่ใน differential diagnosis ของ pancytopenia; ส่ง CD55, CD59.
 
 *Why not the others*
-✗ A: aplastic anemia
-✗ B: hepcidin is high in CKD
-✗ C: B₁₂ deficiency, macrocytic
-✗ D: not the main cause","renal","lectures/l5-2/slide_022.jpg","22",""
-"In chronic kidney disease, why is iron poorly available even when stores are present?
+✗ A: ไม่มี hemoglobinuria และ pancytopenia
+✗ B: ไม่ทำให้ปัสสาวะสีเข้มตอนเช้า
+✗ C: ไม่มี thrombosis และ hemoglobinuria","aplastic","lectures/l5-2/slide_013.jpg","13",""
+"ผู้ป่วยชายอายุ 63 ปี eGFR 18 ml/min CBC: Hb 8.9 g/dl, WBC และ platelet ปกติ MCV 90 fl reticulocyte 0.5% Iron status ปกติ
 
-**Choose the best answer.**
-A. Ferritin cannot be made
-B. Inflammation raises hepcidin
-C. Transferrin is destroyed by urea
-D. EPO blocks ferroportin
-E. Iron is stored in the kidney","**B. Inflammation raises hepcidin**
-Hepcidin blocks absorption **and** recycling.
+**สาเหตุหลักของ anemia คือข้อใด**
+A. Vitamin B12 deficiency
+B. Erythropoietin (EPO) deficiency
+C. Stem cell defect
+D. Acute blood loss","**B. Erythropoietin (EPO) deficiency**
+**Renal anemia**: normochromic normocytic, EPO ↓.
 
 *Why not the others*
-✗ A: ferritin is often high
-✗ C: no
-✗ D: no
-✗ E: no","renal","lectures/l5-2/slide_023.jpg","23",""
-"A 25-year-old man arrives 40 minutes after a motorcycle crash. BP 84/50 mmHg, pulse 128/min. Hb 14.2 g/dL.
+✗ A: MCV สูง
+✗ C: จะเป็น pancytopenia
+✗ D: reticulocyte สูง","renal","lectures/l5-2/slide_022.jpg","22",""
+"ผู้ป่วย CKD stage 4 ได้รับ rHuEPO แต่ Hb ไม่เพิ่ม Ferritin 90 ng/ml, TSAT 12%
 
-**How should the Hb be interpreted?**
-A. It does not exclude major bleeding
-B. The laboratory made an error
-C. He has polycythemia
-D. He has not lost much blood
-E. Bleeding was chronic","**A. It does not exclude major bleeding**
-Whole blood is lost, so the **concentration stays normal** at first.
+**ข้อใดเป็นสาเหตุที่ควรแก้ไขก่อน**
+A. Folate มากเกินไป
+B. Aplastic anemia
+C. Iron deficiency
+D. Reticulocytosis","**C. Iron deficiency**
+CKD: blood loss, impaired absorption, **hepcidin ↑** → iron ไม่พอ → ให้ iron supplements.
 
 *Why not the others*
-✗ B: this is expected
-✗ C: no evidence
-✗ D: vital signs show shock
-✗ E: he would be anemic already","blood-loss","lectures/l5-2/slide_029.jpg","29",""
-"A woman had postpartum hemorrhage 4 days ago. She is now stable. Hb 8.4 g/dL.
+✗ A: ไม่ทำให้ดื้อต่อ EPO
+✗ B: WBC และ platelet ต้องต่ำ
+✗ D: เป็นผลของการตอบสนอง","renal","lectures/l5-2/slide_023.jpg","23",""
+"ผู้ป่วยชายอายุ 25 ปี อุบัติเหตุมา 40 นาที BP 84/50 mmHg, PR 128/min CBC: Hb 14.2 g/dl, Hct 42%
 
-**Which pattern is expected?**
-A. MCV low, ferritin high
-B. MCV normal, reticulocytes high
-C. MCV normal, reticulocytes very low
-D. MCV 125, hypersegmented neutrophils
-E. MCV low, reticulocytes low","**B. MCV normal, reticulocytes high**
-**Normocytic + polychromasia** a few days after bleeding.
+**ข้อใดแปลผลถูกต้องที่สุด**
+A. เสียเลือดมาก แต่ยังไม่เกิด hemodilution
+B. ไม่มีการเสียเลือด เพราะ Hb ปกติ
+C. ซีดเรื้อรังที่ compensate แล้ว
+D. Polycythemia จาก EPO สูง","**A. เสียเลือดมาก แต่ยังไม่เกิด hemodilution**
+**All RBC parameters are normal for the first 12 hr**; อันตรายคือ hypovolemic shock.
 
 *Why not the others*
-✗ A: chronic disease
-✗ C: aplastic anemia or CKD
-✗ D: B₁₂ or folate deficiency
-✗ E: chronic iron deficiency","blood-loss","lectures/l5-2/slide_030.jpg","30",""
-"A man bleeds slowly from hemorrhoids for 2 years.
+✗ B: RBC parameters ปกติใน 12 hr แรก
+✗ C: Hb ปกติและ shock
+✗ D: Hb ไม่สูง","blood-loss","lectures/l5-2/slide_029.jpg","29",""
+"ผู้ป่วยชายมีเลือดออกจาก hemorrhoids ทีละน้อยมา 2 ปี
 
-**What will finally happen?**
-A. Normocytic anemia with high ferritin
-B. Macrocytic anemia with high MMA
-C. Hypovolemic shock with normal Hb
-D. Pancytopenia with fatty marrow
-E. Microcytic anemia with low ferritin","**E. Microcytic anemia with low ferritin**
-Long blood loss **empties iron stores**.
+**CBC และ blood smear น่าจะพบข้อใด**
+A. MCV ปกติ, polychromasia มาก, ferritin ปกติ
+B. MCV สูง, hypersegmented neutrophil
+C. MCV ปกติ, relative lymphocytosis
+D. MCV ต่ำ, hypochromic microcytic RBC, ferritin ต่ำ","**D. MCV ต่ำ, hypochromic microcytic RBC, ferritin ต่ำ**
+Blood loss นาน → **deplete iron stores** → IDA.
 
 *Why not the others*
-✗ A: chronic disease
-✗ B: B₁₂ deficiency
-✗ C: acute blood loss
-✗ D: aplastic anemia","blood-loss","lectures/l5-2/slide_027.jpg","27",""
+✗ A: เป็น acute blood loss
+✗ B: megaloblastic anemia
+✗ C: aplastic anemia","blood-loss","lectures/l5-2/slide_027.jpg","27",""
 "A 35-year-old male presents with anemia and petechiae on both arms. His laboratory results show Hb 7 g/dL, Hct 22%, WBC 3000/µL (20% neutrophils, 80% lymphocytes), and platelet count 40,000/µL.
 
 **Which is the risk factor responsible for his laboratory results? (NL 2024)**

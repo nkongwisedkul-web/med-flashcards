@@ -1,274 +1,291 @@
 "front","back","tags","image","slide","show"
-"An 18-year-old man with β-thalassemia/Hb E has high fever without organ specific symptoms. He started deferiprone 2 months ago. WBC 1,800/µL, neutrophils 10%, platelets 400,000/µL.
-
-**What is the diagnosis?**
-A. Chronic myeloid leukemia
-B. Relative neutrophilia
-C. Leukemoid reaction
-D. Drug-induced agranulocytosis
-E. Aplastic anemia","**D. Drug-induced agranulocytosis**
-ANC = 1,800 × 10% = **180** (< 500) after **deferiprone**.
+"**Which of the following demonstrates fewer hyposegmented cells seen that response to severe infection, sometimes reaction to certain drugs?**
+A. Vacuolation
+B. Dohle Bodies
+C. Pelger-Huet Anomaly
+D. Pseudo Pelger-Huet Anomaly","**D. Pseudo Pelger-Huet Anomaly**
+**Pseudo** Pelger Hüet = acquired (infection, leukemia, MDS, chemotherapy), mixed with normal cells.
 
 *Why not the others*
-✗ A: WBC would be very high
-✗ B: neutrophils are low
-✗ C: WBC would be > 50,000
-✗ E: platelets are not low","agranulocytosis high-yield","lectures/l8/slide_056.jpg","56",""
-"A patient taking deferiprone has fever and an ANC of 180/µL.
+✗ A: cytoplasmic change from phagocytosis
+✗ B: cytoplasmic inclusion (RER + free ribosome)
+✗ C: inherited, almost all neutrophils are affected
 
-**What is the best management?**
-A. Give corticosteroids only
-B. Stop deferiprone, give empirical antibiotics and G-CSF
-C. Splenectomy
-D. Continue deferiprone and wait for cultures
-E. Lower the dose of deferiprone","**B. Stop deferiprone, give empirical antibiotics and G-CSF**
-**หยุดยาที่สงสัย + empirical antibiotic + G-CSF**.
-
-*Why not the others*
-✗ A: does not cover infection
-✗ C: for hypersplenism
-✗ D: the drug is the cause
-✗ E: remove the offending agent","agranulocytosis high-yield","lectures/l8/slide_058.jpg","58",""
-"An 80-year-old woman with pyelonephritis has WBC 54,900/µL, neutrophils 80%, band 16%. Hemoculture grows *E. coli*.
-
-**What is the WBC abnormality?**
-A. Pseudoneutrophilia
-B. Agranulocytosis
-C. Lymphocytosis
-D. Relative lymphocytosis
-E. Leukemoid reaction","**E. Leukemoid reaction**
-**WBC > 50,000** + band and segmented + sepsis.
-
-*Why not the others*
-✗ A: demargination, no band forms rushed out
-✗ B: neutrophils < 500
-✗ C: lymphocytes are 4%
-✗ D: % lymphocyte would be high","leukemoid high-yield","lectures/l8/slide_064.jpg","64",""
-"WBC is 70,000/µL. LAP score is very low and t(9;22) is present.
-
-**What is the diagnosis?**
-A. Infectious mononucleosis
-B. Pelger Hüet anomaly
-C. Chronic myeloid leukemia
-D. Leukemoid reaction
-E. Eosinophilia from allergy","**C. Chronic myeloid leukemia**
-**Low LAP + Philadelphia chromosome** = CML.
-
-*Why not the others*
-✗ A: atypical lymphocytes
-✗ B: a nuclear shape disorder
-✗ D: LAP very high, Ph absent
-✗ E: LAP is not used","leukemoid high-yield","lectures/l8/slide_019.jpg","19",""
-"WBC is 60,000/µL in a patient with severe infection.
-
-**Which finding fits a leukemoid reaction rather than CML?**
-A. Very high LAP score
-B. Myelocyte bulging in the blood picture
-C. Frequent splenomegaly
-D. t(9;22)
-E. Basophilia","**A. Very high LAP score**
-Leukemoid: **LAP very high**, no spleen, no Ph.
-
-*Why not the others*
-✗ B: CML
-✗ C: CML
-✗ D: CML
-✗ E: CML","leukemoid high-yield","lectures/l8/slide_019.jpg","19",""
-"A student’s WBC is 13,500/µL just before an examination. It is normal the next day.
-
-**What is the mechanism?**
-A. Increased production in the marrow
-B. Decreased survival
-C. Clonal disorder
-D. Demargination
-E. Increased margination","**D. Demargination**
-Stress → **marginating pool → circulating pool**.
-
-*Why not the others*
-✗ A: takes days
-✗ B: gives neutropenia
-✗ C: CML, does not go away
-✗ E: lowers the count","neutrophilia high-yield","lectures/l8/slide_013.jpg","13",""
-"The blood shows band forms, metamyelocytes and myelocytes.
-
-**What is this called?**
-A. Hypersegmentation
-B. Shift to the left
-C. Relative lymphocytosis
-D. Pelger Hüet anomaly
-E. Pseudoneutrophilia","**B. Shift to the left**
-**Immature neutrophils in blood**.
-
-*Why not the others*
-✗ A: too many lobes
-✗ C: about lymphocytes
-✗ D: too few lobes, mature cell
-✗ E: only moves mature cells","left-shift high-yield","lectures/l8/slide_015.jpg","15",""
-"A patient has absolute basophils of 400/µl.
-
-**Which disorder is a known cause?**
-A. Aplastic anemia
-B. Pertussis
-C. Typhoid fever
-D. Thyrotoxicosis
-E. Polycythemia vera","**E. Polycythemia vera**
-**Myeloproliferative disorders (CML, PV, ET)**, allergy, hypothyroidism.
+*Post-test question*","post-test morphology high-yield","lectures/l8/slide_042.jpg","42",""
+"**Which of the following is the most likely cause of Neutrophilia?**
+A. Post chemotherapy
+B. Aplastic anemia
+C. Thermal injury
+D. Chediak-Higashi disease","**C. Thermal injury**
+Inflammation (**thermal injury**, tissue necrosis) → increased production.
 
 *Why not the others*
 ✗ A: neutropenia
-✗ B: lymphocytosis
-✗ C: lymphopenia
-✗ D: lymphocytosis","basophil high-yield","lectures/l8/slide_025.jpg","25",""
-"A patient has monocytes of 1,500/µl.
+✗ B: neutropenia
+✗ D: congenital neutropenia
 
-**Which cause fits best?**
-A. Hypothyroidism
-B. Hay fever
-C. Active tuberculosis
-D. Old EDTA blood
-E. Rubella","**C. Active tuberculosis**
-**Intracellular infection and granulomatous disease**.
+*Post-test question*","post-test neutrophilia high-yield","lectures/l8/slide_014.jpg","14",""
+"**Which of the following organism is the most likely cause of Monocytosis?**
+A. Staphylococcus aureus
+B. Mycobacterium tuberculosis
+C. Dengue virus
+D. Opisthorchis viverrini","**B. Mycobacterium tuberculosis**
+Monocytosis: **intracellular infections (tuberculosis, brucellosis)**.
 
 *Why not the others*
-✗ A: basophilia
-✗ B: eosinophilia
-✗ D: vacuoles
-✗ E: lymphocytosis","monocyte high-yield","lectures/l8/slide_026.jpg","26",""
-"A child with pertussis has a CBC.
+✗ A: neutrophilia
+✗ C: relative lymphocytosis
+✗ D: eosinophilia
 
-**Which count is expected to be high?**
-A. Lymphocytes
-B. Band forms only
-C. Reticulocytes
-D. Eosinophils
-E. Basophils","**A. Lymphocytes**
-**Pertussis**, TB, syphilis, brucellosis → lymphocytosis.
+*Post-test question*","post-test monocyte high-yield","lectures/l8/slide_026.jpg","26",""
+"**Which of the following findings is most likely to be found in a patient with Infectious mononucleosis?**
+A. Basophilia
+B. Eosinophilia
+C. Lymphocytosis
+D. Hypersegmented neutrophils","**C. Lymphocytosis**
+Viral infection: **infectious mononucleosis, rubella** → lymphocytosis.
 
 *Why not the others*
-✗ B: severe bacterial inflammation
-✗ C: hemolysis, blood loss
-✗ D: allergy, parasite
-✗ E: allergy, CML","lymphocyte high-yield","lectures/l8/slide_028.jpg","28",""
-"A patient with dengue has WBC 2,500/µl with lymphocytes 70%.
+✗ A: allergy, myeloproliferative disorders
+✗ B: allergy, parasite
+✗ D: megaloblastic anemia
 
-**How is this described?**
-A. Lymphopenia
+*Post-test question*","post-test lymphocyte high-yield","lectures/l8/slide_028.jpg","28",""
+"**Which of the following is true about Leukemoid reaction?**
+A. Ph chromosome positive
+B. Numerous blast cells in blood smear
+C. Patient usually presented with spleenomegaly
+D. Has very high LAP score","**D. Has very high LAP score**
+**Leukemoid: LAP score very high**; CML: LAP low, Ph chromosome +.
+
+*Why not the others*
+✗ A: CML
+✗ B: acute leukemia
+✗ C: CML
+
+*Post-test question*","post-test leukemoid high-yield","lectures/l8/slide_019.jpg","19",""
+"**Which of the following is the name of cells A and B respectively?**
+A. Promyelocyte, Myeloblast
+B. Nuetrophil with toxic granule, Promyelocyte
+C. Basophil, Neutrophil with toxic granule
+D. Basophil, Promyelocyte","**D. Basophil, Promyelocyte**
+A = **basophil**; B = **promyelocyte** (azurophilic granules, large round nucleus).
+
+*Why not the others*
+✗ A: A is a mature basophil; myeloblast has no granules
+✗ B: A has large dark-purple granules covering the nucleus
+✗ C: B is a large immature cell with a round nucleus
+
+*Post-test question*","post-test morphology","images/cells/pt_l8_ab.jpg","6","front"
+"**A patient who started deferiprone 2 months ago has high fever, WBC 1,800/µl and neutrophils 10%. Which of the following is the most likely abnormality?**
+A. Relative neutrophilia
 B. Leukemoid reaction
-C. Monocytosis
-D. Relative lymphocytosis
-E. Absolute lymphocytosis","**D. Relative lymphocytosis**
-2,500 × 70% = **1,750/µl**, a normal absolute count.
+C. Agranulocytosis
+D. Monocytosis","**C. Agranulocytosis**
+Absolute neutrophil = 1,800 × 10% = **180/µl (< 500)**.
 
 *Why not the others*
-✗ A: needs < 1,500/µl
-✗ B: needs WBC > 50,000/µl
-✗ C: monocytes are not given
-✗ E: needs > 4,000/µl","lymphocyte high-yield","lectures/l8/slide_029.jpg","29",""
-"A patient has lymphocytes of 600/µl.
+✗ A: neutrophils are only 10%
+✗ B: WBC > 50,000/µl
+✗ D: monocyte > 800/µl","agranulocytosis high-yield","lectures/l8/slide_056.jpg","56",""
+"**Which of the following is the most appropriate first management of deferiprone-induced agranulocytosis with fever?**
+A. Stop deferiprone, empirical antibiotic and G-CSF
+B. Reduce the dose of deferiprone
+C. Wait for hemoculture before antibiotics
+D. Give epinephrine to increase neutrophils","**A. Stop deferiprone, empirical antibiotic and G-CSF**
+**Stop the suspected drug + empirical antibiotic + G-CSF**.
 
-**Which condition is a cause of lymphopenia?**
-A. Syphilis
-B. AIDS
-C. Infectious mononucleosis
-D. Thyrotoxicosis
-E. Chronic lymphocytic leukemia","**B. AIDS**
-**AIDS, hepatitis, typhoid; RA, SLE; steroid; Hodgkin’s disease**.
+*Why not the others*
+✗ B: the drug must be stopped
+✗ C: empirical antibiotic is needed
+✗ D: only causes demargination","agranulocytosis high-yield","lectures/l8/slide_058.jpg","58",""
+"**An 80-year-old woman with E. coli sepsis has WBC 54,900/µl, neutrophils 80% and band 16%. Which of the following is the most likely?**
+A. Pseudoneutrophilia
+B. Leukocytosis without left shift
+C. Agranulocytosis
+D. Leukemoid reaction","**D. Leukemoid reaction**
+**WBC > 50,000/µl** from bacterial infection.
+
+*Why not the others*
+✗ A: demargination does not give WBC > 50,000 with sepsis
+✗ B: band 16% = left shift
+✗ C: neutrophils are high","leukemoid high-yield","lectures/l8/slide_064.jpg","64",""
+"**Which of the following findings suggests chronic myeloid leukemia rather than leukemoid reaction?**
+A. High LAP score, t(9;22) and splenomegaly
+B. Low LAP score, t(9;22) and splenomegaly
+C. High LAP score, toxic granulation and Döhle bodies
+D. Low LAP score, atypical lymphocytes and pharyngitis","**B. Low LAP score, t(9;22) and splenomegaly**
+CML: **LAP ↓, translocation 9 & 22, splenomegaly**.
+
+*Why not the others*
+✗ A: LAP is low in CML
+✗ C: leukemoid reaction
+✗ D: not CML","leukemoid high-yield","lectures/l8/slide_019.jpg","19",""
+"**Which of the following causes neutrophilia by demargination?**
+A. Bacterial pneumonia with left shift
+B. Thermal injury
+C. Epinephrine
+D. Tissue necrosis","**C. Epinephrine**
+**Exercise, stress, excitement, epinephrine, glucocorticoid** → marginating pool → circulating pool (pseudoneutrophilia).
+
+*Why not the others*
+✗ A: increased production
+✗ B: increased production
+✗ D: increased production","neutrophilia high-yield","lectures/l8/slide_013.jpg","13",""
+"**Which of the following drugs can cause “shift to the left”?**
+A. Lithium
+B. Penicillin
+C. Chloramphenicol
+D. Quinidine","**A. Lithium**
+Left shift drugs: **G-CSF, lithium, corticosteroids**.
+
+*Why not the others*
+✗ B: neutropenia
+✗ C: neutropenia
+✗ D: neutropenia","left-shift high-yield","lectures/l8/slide_015.jpg","15",""
+"**Which of the following conditions is LEAST likely to show this blood smear?**
+A. Severe infection
+B. Chronic myeloid leukemia
+C. Stomach cancer
+D. Pelger Hüet anomaly","**D. Pelger Hüet anomaly**
+**Left shift** = band, metamyelocyte, myelocyte. Pelger Hüet = mature neutrophils with hyposegmented nuclei.
+
+*Why not the others*
+✗ A: causes left shift
+✗ B: causes left shift
+✗ C: causes left shift","left-shift high-yield","images/cells/leftshift.jpg","15","front"
+"**Which of the following is the most likely cause of an absolute basophil count of 400/µl?**
+A. Thyrotoxicosis
+B. Cushingoid state from steroid therapy
+C. Tuberculosis
+D. Hypothyroidism","**D. Hypothyroidism**
+Basophilia: allergy (IgE), **CML/PV/ET, hypothyroidism**.
 
 *Why not the others*
 ✗ A: lymphocytosis
-✗ C: lymphocytosis
-✗ D: lymphocytosis
-✗ E: lymphocytosis","lymphocyte high-yield","lectures/l8/slide_031.jpg","31",""
-"A neutrophil has an oval, light blue-gray inclusion in the cytoplasm.
-
-**What is the inclusion made of?**
-A. Nuclear remnant
-B. Azurophilic granules
-C. Denatured hemoglobin
-D. Iron granules
-E. RER and free ribosomes","**E. RER and free ribosomes**
-**Döhle body = RER + free ribosome**.
+✗ B: lymphopenia
+✗ C: monocytosis, lymphocytosis","basophil high-yield","lectures/l8/slide_025.jpg","25",""
+"**Which of the following pairs of organism and abnormal WBC is INCORRECT?**
+A. Leishmania spp. – monocytosis
+B. Dengue virus – absolute eosinophilia
+C. Bordetella pertussis – lymphocytosis
+D. Parasitic worm – eosinophilia","**B. Dengue virus – absolute eosinophilia**
+Dengue → **relative lymphocytosis** with atypical lymphocytes.
 
 *Why not the others*
-✗ A: Howell-Jolly body
-✗ B: toxic granulation
-✗ C: Heinz bodies
-✗ D: Pappenheimer bodies","morphology high-yield","images/cells/dohle1.jpg","35",""
-"Neutrophils of a septic patient have dark coarse granules.
-
-**What are they?**
-A. Iron
-B. Major basic protein
-C. Azurophilic granules
-D. Histamine granules
-E. Ribosomes","**C. Azurophilic granules**
-**Toxic granulation**: immature or abnormal azurophilic granules.
+✗ A: correct pair
+✗ C: correct pair
+✗ D: correct pair","monocyte high-yield","lectures/l8/slide_026.jpg","26",""
+"**A child with pertussis has WBC 25,000/µl. Which of the following is most likely increased?**
+A. Absolute basophil count
+B. Absolute eosinophil count
+C. Absolute lymphocyte count
+D. Band form neutrophils only","**C. Absolute lymphocyte count**
+**Pertussis**, TB, syphilis, brucellosis → lymphocytosis (> 4,000/µl).
 
 *Why not the others*
-✗ A: Pappenheimer bodies
+✗ A: allergy, myeloproliferative disorders
+✗ B: allergy, parasite
+✗ D: typical of severe bacterial infection","lymphocyte high-yield","lectures/l8/slide_028.jpg","28",""
+"**A patient with dengue has WBC 2,500/µl and lymphocytes 70%. Which of the following is true?**
+A. Relative lymphocytosis, absolute count 1,750/µl
+B. Absolute lymphocytosis, absolute count 1,750/µl
+C. Lymphopenia, absolute count 700/µl
+D. Relative lymphocytosis, absolute count 17,500/µl","**A. Relative lymphocytosis, absolute count 1,750/µl**
+2,500 × 70 ÷ 100 = **1,750/µl** = normal absolute count.
+
+*Why not the others*
+✗ B: absolute lymphocytosis is > 4,000/µl
+✗ C: calculation is wrong
+✗ D: calculation is wrong","lymphocyte high-yield","lectures/l8/slide_029.jpg","29",""
+"**Which of the following is the most likely cause of Lymphopenia?**
+A. Thyrotoxicosis
+B. Adrenal cortical insufficiency
+C. Rubella
+D. SLE","**D. SLE**
+Lymphopenia: **AIDS, hepatitis, typhoid; RA, SLE; steroid; Hodgkin's disease; radiation**.
+
+*Why not the others*
+✗ A: lymphocytosis
+✗ B: lymphocytosis
+✗ C: lymphocytosis","lymphocyte high-yield","lectures/l8/slide_031.jpg","31",""
+"**The inclusion in this neutrophil consists of which of the following?**
+A. Azurophilic granules
+B. RER and free ribosome
+C. Nuclear remnant
+D. Phagocytosed microorganism","**B. RER and free ribosome**
+**Döhle body**: oval, light blue-gray; infection, burn, chemotherapy, pregnancy.
+
+*Why not the others*
+✗ A: toxic granulation
+✗ C: Howell-Jolly body in RBC
+✗ D: found in vacuoles","morphology high-yield","images/cells/dohle1.jpg","35",""
+"**Which of the following is true about the granules in this neutrophil?**
+A. They contain histamine and heparin
+B. They contain major basic protein
+C. They are immature or abnormal azurophilic granules
+D. They are composed of free ribosome","**C. They are immature or abnormal azurophilic granules**
+**Toxic granulation**: severe infection, inflammation, toxic condition, chemotherapy.
+
+*Why not the others*
+✗ A: basophil
 ✗ B: eosinophil
-✗ D: basophil
-✗ E: Döhle bodies","morphology high-yield","images/cells/toxic1.jpg","37",""
-"A patient with myelodysplastic syndrome has bilobed neutrophils. Earlier smears were normal.
-
-**What is this?**
-A. Pseudo Pelger Hüet anomaly
-B. Hypersegmented neutrophil
-C. Pyknotic cell
-D. Pelger Hüet anomaly
-E. Toxic granulation","**A. Pseudo Pelger Hüet anomaly**
-Acquired hyposegmentation = **pseudo** Pelger Hüet.
+✗ D: Döhle bodies","morphology high-yield","images/cells/toxic1.jpg","37",""
+"**Which of the following can cause this artifact in a healthy person's blood?**
+A. Iron deficiency
+B. Old EDTA blood
+C. Pregnancy
+D. Autosomal dominant mutation","**B. Old EDTA blood**
+**Vacuoles**: phagocytic reaction, antibiotics, toxin, radiation, **old EDTA blood**.
 
 *Why not the others*
-✗ B: ≥ 6 lobes
-✗ C: a dead neutrophil
-✗ D: inherited, autosomal dominant
-✗ E: cytoplasmic change","morphology high-yield","lectures/l8/slide_042.jpg","42",""
-"A smear shows neutrophils with 6 lobes.
-
-**Which mechanism explains this?**
-A. Phagocytic reaction
-B. Philadelphia chromosome
-C. Demargination
-D. Abnormal DNA synthesis
-E. Autosomal dominant hyposegmentation","**D. Abnormal DNA synthesis**
-**Megaloblastic anemia**: abnormal DNA synthesis.
+✗ A: affects RBC
+✗ C: Döhle bodies
+✗ D: Pelger Hüet anomaly","morphology high-yield","images/cells/vac2.jpg","40","front"
+"**A healthy man and his father both have this neutrophil in almost every field. Which of the following is the most likely?**
+A. Pelger Hüet anomaly
+B. Pseudo Pelger Hüet anomaly
+C. Shift to the left
+D. Myelodysplastic syndrome","**A. Pelger Hüet anomaly**
+**Autosomal dominant**, bilobed nucleus, **coarse chromatin**.
 
 *Why not the others*
-✗ A: vacuoles
-✗ B: CML
-✗ C: changes the count, not the shape
-✗ E: Pelger Hüet, too few lobes","morphology high-yield","images/cells/hyperseg1.jpg","44",""
-"A neutrophil has round, dark nuclear fragments with no pattern.
-
-**What does this suggest?**
-A. Hereditary Pelger Hüet anomaly
-B. Old blood or overwhelming sepsis
-C. Vitamin B₁₂ deficiency
-D. Parasitic infection
-E. Hypothyroidism","**B. Old blood or overwhelming sepsis**
-**Pyknotic/necrotic cell** = a dead neutrophil.
+✗ B: acquired, mixed with normal cells
+✗ C: chromatin is less coarse and other immature cells are present
+✗ D: pseudo Pelger Hüet, not inherited in health","morphology high-yield","images/cells/pelger1.jpg","43","front"
+"**Which of the following is most likely associated with this neutrophil?**
+A. Megaloblastic anemia
+B. Iron deficiency anemia
+C. Chronic myeloid leukemia
+D. Infectious mononucleosis","**A. Megaloblastic anemia**
+**Hypersegmented** (5 lobes > 5% or 6 lobes): abnormal DNA synthesis.
 
 *Why not the others*
-✗ A: bilobed, coarse chromatin
-✗ C: hypersegmented neutrophils
-✗ D: eosinophilia
-✗ E: basophilia","morphology high-yield","images/cells/pyknotic.jpg","45",""
-"A patient takes a drug that acts as a hapten. Antibodies destroy the neutrophils.
-
-**Which drug works this way?**
-A. Valproic acid
-B. G-CSF
-C. Epinephrine
-D. Lithium
-E. Penicillin","**E. Penicillin**
-Hapten-induced antibody: **penicillin, PTU, gold**.
+✗ B: hypochromic microcytic RBC
+✗ C: left shift
+✗ D: atypical lymphocytes","morphology high-yield","images/cells/hyperseg1.jpg","44",""
+"**Which of the following is the most likely explanation of this cell?**
+A. A nucleated red blood cell
+B. A hypersegmented neutrophil
+C. An eosinophil
+D. A dead neutrophil in old blood or overwhelming sepsis","**D. A dead neutrophil in old blood or overwhelming sepsis**
+**Pyknotic/necrotic cell**: degenerated nuclear lobes with no pattern.
 
 *Why not the others*
-✗ A: dose-dependent inhibition of CFU-GM
-✗ B: raises neutrophils
-✗ C: demargination
-✗ D: a cause of left shift","neutropenia","lectures/l8/slide_057.jpg","57",""
+✗ A: cytoplasm still has granules
+✗ B: lobes are connected and keep a chromatin pattern
+✗ C: no large orange-red granules","morphology high-yield","images/cells/pyknotic.jpg","45",""
+"**Which of the following is a congenital cause of neutropenia?**
+A. Antineutrophil Ab
+B. Kostmann syndrome
+C. Phenothiazine
+D. Aplastic anemia after chemotherapy","**B. Kostmann syndrome**
+Congenital: **Kostmann, Chediak-Higashi, Shwachman-Diamond, cyclical neutropenia**.
+
+*Why not the others*
+✗ A: acquired
+✗ C: drug-induced
+✗ D: acquired","neutropenia","lectures/l8/slide_057.jpg","57",""
 "เด็กชาย อายุ 5 ปี ซีด มีประวัติชอบวิ่งเล่นตามคันนา ตรวจร่างกายพบมีผื่นแดงที่เท้า เป็นรอยนูนคล้ายแผนที่
 
 **เจาะเลือดดูจะพบ cell อะไรสูงกว่าปกติ (NL)**

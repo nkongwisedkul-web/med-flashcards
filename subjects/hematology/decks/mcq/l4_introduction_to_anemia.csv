@@ -1,229 +1,327 @@
 "front","back","tags","image","slide","show"
-"A 24-year-old woman collapses. BP is 78/40 mmHg, pulse 134/min, Hb 7 g/dL. Another woman with HbE/β-thalassemia also has Hb 7 g/dL but walks into the clinic.
-
-**What best explains the difference?**
-A. Different oxygen-carrying capacity per gram of Hb
-B. Age
-C. Iron stores
-D. MCV
-E. Speed of the fall in Hb","**E. Speed of the fall in Hb**
-**Acute** loss gives no time to adapt and also lowers blood volume. Chronic anemia is compensated.
+"**รูปร่างของเม็ดเลือดแดงที่ลูกศรชี้ มีชื่อเรียกว่าอะไร**
+A. Spherocyte
+B. Tear drop cell
+C. Elliptocyte
+D. Acanthocyte","**B. Tear drop cell**
+**Tear drop cell (dacrocyte)**: thalassemia, primary myelofibrosis, MDS.
 
 *Why not the others*
-✗ A: the main problem is time and volume, not this
-✗ B: both are young
-✗ C: not related to shock
-✗ D: cell size does not decide symptoms","definition","images/l4/p1_8.jpg","1",""
-"A healthy woman at 30 weeks of pregnancy has Hb 11.4 g/dL, MCV 89 fL and ferritin 60 ng/mL.
+✗ A: กลม ไม่มี central pallor
+✗ C: รูปวงรี
+✗ D: irregular, spiky projections
 
-**What is the best explanation?**
-A. Hemolysis
-B. Physiologic hemodilution
-C. Folate deficiency
-D. Iron deficiency anemia
-E. Bone marrow failure","**B. Physiologic hemodilution**
-Plasma volume rises more than RBC mass. Cutoff in pregnancy is **<11 g/dL**, so she is not anemic.
-
-*Why not the others*
-✗ A: no jaundice or retic rise
-✗ C: MCV would be high
-✗ D: ferritin and MCV are normal
-✗ E: other counts would be low","definition","images/l4/p1_5.jpg","1",""
-"A 40-year-old man has Hct 27% and reticulocytes 9%.
-
-**What is his reticulocyte production index?**
-A. 3.6
-B. 9.0
-C. 5.4
-D. 0.9
-E. 2.7","**A. 3.6**
-CRC = 9 × 27 ÷ 45 = 5.4. Hct 26–35 → divide by 1.5 = **3.6** (>2 = good response).
-
-*Why not the others*
-✗ B: this is the raw count
-✗ C: this is the CRC, before the maturation step
-✗ D: calculation error
-✗ E: this divides by 2.0, for Hct 16–25","retic","images/l4/p3_4.jpg","3",""
-"A 50-year-old woman has Hct 20% and reticulocytes 4%. The resident says, ""The marrow responds well, because the count is above normal.""
-
-**What is the correct reply?**
-A. The count is normal for an adult woman
-B. The RPI is 4.0, so there is hemolysis
-C. The RPI is 1.0, so the response is inadequate
-D. The RPI is 2.5, so there is bleeding
-E. Reticulocytes cannot be used in severe anemia","**C. The RPI is 1.0, so the response is inadequate**
-CRC = 4 × 20 ÷ 40 = 2; RPI = 2 ÷ 2 = **1.0** (<2).
-
-*Why not the others*
-✗ A: normal is 0.5–2.5%
-✗ B: no correction was made
-✗ D: wrong maturation time
-✗ E: they can, after correction","retic","images/l4/p3_5.jpg","3",""
-"A 30-year-old man has Hb 8 g/dL, RPI 4, LDH high, haptoglobin very low.
-
-**Which mechanism is most likely?**
-A. Low erythropoietin
-B. Iron deficiency
-C. Aplastic anemia
-D. Folate deficiency
-E. Increased RBC destruction","**E. Increased RBC destruction**
-RPI >2 + LDH ↑ + haptoglobin ↓ = **hemolysis**.
-
-*Why not the others*
-✗ A: RPI <2
-✗ B: RPI <2
-✗ C: RPI <2
-✗ D: RPI <2","retic","images/l4/p3_5.jpg","3",""
-"A 9-year-old boy has jaundice, gallstones and splenomegaly. His father had a splenectomy. MCHC is 37 g/dL. The smear is shown (arrows).
-
-**What is the primary defect?**
-A. DNA synthesis
-B. RBC membrane skeleton
-C. Hemoglobin β chain
-D. Heme synthesis
-E. G6PD enzyme","**B. RBC membrane skeleton**
-**Hereditary spherocytosis**: membrane defects in ankyrin, band 3, protein 4.2 or spectrin → spherocyte, MCHC ↑.
-
-*Why not the others*
-✗ A: gives macroovalocytes
-✗ C: gives target or sickle cells
-✗ D: gives microcytic pale cells
-✗ E: gives bite cells","shapes","images/cells/spherocyte.jpg","4","front"
-"A 4-year-old girl has bloody diarrhea, then low urine output. Platelets are 40,000/µL and creatinine is high. PT and aPTT are normal. The smear is shown.
-
-**What causes the RBC shape (arrows)?**
-A. Shearing by microthrombi in small vessels
-B. Oxidation of hemoglobin
-C. Marrow fibrosis
-D. Lack of vitamin B₁₂
-E. Antibody on the RBC surface","**A. Shearing by microthrombi in small vessels**
-**HUS** → microangiopathic hemolysis → **schistocytes**.
-
-*Why not the others*
-✗ B: gives bite cells
-✗ C: gives teardrops
-✗ D: gives macroovalocytes
-✗ E: gives spherocytes","shapes","images/cells/schistocyte.jpg","4","front"
-"A 67-year-old man has weight loss and a massive spleen. The smear is shown.
-
-**What will the marrow biopsy show?**
-A. Sheets of plasma cells
-B. Giant metamyelocytes
-C. Normal cellularity
-D. Fibrosis
-E. Fat replacing the marrow","**D. Fibrosis**
-**Tear drop cells** + splenomegaly → **primary myelofibrosis**.
-
-*Why not the others*
-✗ A: myeloma shows rouleaux
-✗ B: megaloblastic anemia
-✗ C: does not fit a dry tap
-✗ E: aplastic anemia has no splenomegaly","shapes","images/cells/teardrop.jpg","4","front"
-"A 45-year-old man has long-standing cirrhosis. The smear is shown.
-
-**What is the name of the cells with arrows?**
-A. Target cells
-B. Stomatocytes
-C. Schistocytes
-D. Spherocytes
-E. Acanthocytes","**A. Target cells**
-Extra membrane for the Hb inside. Seen in **liver disease, thalassemia, HbE, post-splenectomy**.
-
-*Why not the others*
-✗ B: slit-like center
-✗ C: broken pieces
-✗ D: no central pallor
-✗ E: uneven spikes","shapes","images/cells/target.jpg","4","front"
-"A healthy blood donor's tube was left at room temperature for a day. The smear is shown.
-
-**What is the best action?**
-A. Refer for splenectomy
-B. Order a lipid panel for abetalipoproteinemia
-C. Start folate
-D. Repeat with a fresh sample
-E. Order G6PD level","**D. Repeat with a fresh sample**
-Echinocytes with short, even spikes are usually a **storage artifact**.
-
-*Why not the others*
-✗ A: no hemolysis
-✗ B: that gives acanthocytes with uneven spikes
-✗ C: not megaloblastic
-✗ E: that gives bite cells","shapes","images/cells/echinocyte.jpg","5","front"
-"A 3-year-old child from an old house has irritability, abdominal pain and Hb 9 g/dL, MCV 68 fL. The smear is shown.
-
-**The dots in the red cells (arrows) are made of which material?**
-A. Denatured hemoglobin
-B. Mitotic spindle
-C. Iron
-D. Ribosomal RNA
-E. DNA","**D. Ribosomal RNA**
-**Basophilic stippling** in **lead poisoning**.
-
-*Why not the others*
-✗ A: Heinz bodies, seen only with supravital stain
-✗ B: Cabot rings
-✗ C: Pappenheimer bodies
-✗ E: Howell–Jolly bodies","inclusions","images/cells/stippling.jpg","5","front"
-"A 6-year-old girl with sickle cell disease has the smear shown.
-
-**The finding (arrows) points to loss of function of which organ?**
-A. Spleen
-B. Bone marrow
-C. Kidney
-D. Thymus
-E. Liver","**A. Spleen**
-**Howell–Jolly body = nuclear remnant**, seen in asplenia and post splenectomy.
-
-*Why not the others*
-✗ B: pancytopenia
-✗ C: echinocytes (uremia)
-✗ D: T-cell maturation
-✗ E: target cells, acanthocytes","inclusions","images/cells/howelljolly.jpg","5","front"
-"A 60-year-old woman with cold agglutinin disease has blood drawn. The smear is shown.
-
-**What causes this pattern?**
-A. Loss of the spleen
-B. Low plasma protein
-C. IgM antibody on RBCs
-D. Iron deficiency
-E. High plasma immunoglobulin","**C. IgM antibody on RBCs**
-Irregular clumping = **agglutination** (AIHA). Cold agglutinin is **IgM, anti-I**.
-
-*Why not the others*
-✗ A: gives Howell–Jolly bodies
-✗ B: does not clump cells
-✗ D: gives pencil cells
-✗ E: gives rouleaux, neat stacks","distribution","images/cells/agglutination.jpg","6","front"
-"A 52-year-old man drinks a bottle of whisky daily. Hb 11 g/dL, MCV 105 fL. Neutrophils have 3–4 lobes. B₁₂ and folate are normal.
-
-**What is the most likely cause of the macrocytosis?**
+*Post-test question*","post-test shapes","images/cells/pt_l4_teardrop.jpg","4","front"
+"**รูปร่างของเม็ดเลือดแดงที่ลูกศรชี้ สามารถพบได้ในภาวะหรือโรคใด**
 A. Hereditary spherocytosis
-B. Folate deficiency
-C. Direct effect of alcohol and liver disease
-D. Pernicious anemia
-E. Iron deficiency","**C. Direct effect of alcohol and liver disease**
-Non-megaloblastic: **round** macrocytes, no hypersegmentation.
+B. Thalassemia
+C. AIHA
+D. ถูกทุกข้อ","**D. ถูกทุกข้อ**
+**Spherocyte** (no central pallor): HS, AIHA, thalassemia, post transfusion, severe burn, ABO incompatibility.
 
 *Why not the others*
-✗ A: MCV is not high
-✗ B: folate is normal
-✗ D: B₁₂ is normal
-✗ E: MCV would be low","mcv","images/l4/p6_8.jpg","6",""
-"Which patient is most likely to have a normal MCV?
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: ถูก แต่ไม่ครบ
 
-**Choose the best answer.**
-A. A vegan with numb feet
-B. A boy with HbE/β-thalassemia
-C. A woman with menorrhagia for 2 years
-D. A child with lead poisoning
-E. A man with end-stage kidney disease","**E. A man with end-stage kidney disease**
-Low EPO → fewer cells, but **normal size**.
+*Post-test question*","post-test shapes","images/cells/pt_l4_spherocyte.jpg","4","front"
+"**จากรูป ข้อใดต่อไปนี้ถูกต้อง**
+A. Anisocytosis
+B. Poikilocytosis
+C. Rouleaux formation
+D. Agglutination
+E. Both A and B","**E. Both A and B**
+ขนาดต่างกัน = **anisocytosis**; รูปร่างผิดปกติหลายชนิด = **poikilocytosis**.
 
 *Why not the others*
-✗ A: macrocytic
-✗ B: microcytic
-✗ C: iron deficiency → microcytic
-✗ D: microcytic","mcv","images/l4/p6_7.jpg","6",""
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: RBCs stacked like coins
+✗ D: irregular clumping of RBCs
+
+*Post-test question*","post-test distribution","images/cells/pt_l4_poik.jpg","6","front"
+"**เซลล์ที่ลูกศรสีแดงชี้ มีชื่อเรียกว่าอะไร**
+A. Malarial pigment
+B. Pappenheimer Bodies
+C. Carbot's Ring
+D. Basophilic Stippling
+E. Howell-Jolly bodies","**D. Basophilic Stippling**
+**Basophilic stippling** = ribosomes (RNA) aggregation. (ในรูปลูกศรเป็นสีดำ)
+
+*Why not the others*
+✗ A: จาก Plasmodium spp. infection
+✗ B: blue-purple granules ของ iron
+✗ C: rings, loops or figure-8
+✗ E: round body เม็ดเดียว
+
+*Post-test question*","post-test inclusions","images/cells/pt_l4_stippling.jpg","5","front"
+"**เซลล์ที่ลูกศรชี้ พบได้ในโรคหรือภาวะใด**
+A. Thalassemia
+B. Kidney disease
+C. G6PD deficiency
+D. Lead poisoning","**A. Thalassemia**
+**Howell-Jolly body** (nuclear remnant): asplenia, thalassemia, post splenectomy, severe hemolytic anemia.
+
+*Why not the others*
+✗ B: พบ echinocyte (burr cell)
+✗ C: พบ Heinz bodies, bite cell
+✗ D: พบ basophilic stippling
+
+*Post-test question*","post-test inclusions","images/cells/pt_l4_howelljolly.jpg","5","front"
+"จากรูป เซลล์ที่ลูกศรชี้มี MCHC สูง
+
+**ภาวะใดไม่พบเซลล์ชนิดนี้เป็นลักษณะเด่น**
+A. ABO incompatibility
+B. Severe burn
+C. Iron deficiency anemia
+D. AIHA
+E. Post transfusion","**C. Iron deficiency anemia**
+เซลล์คือ **spherocyte**; IDA พบ hypochromic microcytic RBC และ pencil cell.
+
+*Why not the others*
+✗ A: พบ spherocyte ได้
+✗ B: พบ spherocyte ได้
+✗ D: พบ spherocyte ได้
+✗ E: พบ spherocyte ได้","shapes","images/cells/spherocyte.jpg","4","front"
+"**เซลล์ที่ลูกศรชี้ มีชื่อเรียกว่าอะไร และพบในกลุ่มโรคใด**
+A. Schistocyte – TTP, HUS, DIC
+B. Schistocyte – Abetalipoproteinemia
+C. Acanthocyte – TTP, HUS, DIC
+D. Target cell – Liver disease
+E. Bite cell – G6PD deficiency","**A. Schistocyte – TTP, HUS, DIC**
+**Schistocyte (helmet cell, fragmented RBC)** = MAHA, thalassemia, severe burn, mechanical heart valve.
+
+*Why not the others*
+✗ B: พบ acanthocyte
+✗ C: acanthocyte มี spiky projections
+✗ D: target cell มีจุด Hb ตรงกลาง
+✗ E: bite cell เว้าเหมือนถูกกัด","shapes","images/cells/schistocyte.jpg","4","front"
+"ผู้ป่วยชายอายุ 67 ปี ม้ามโตมาก Blood smear ดังรูป
+
+**โรคใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. Hereditary stomatocytosis
+B. Multiple myeloma
+C. G6PD deficiency
+D. Primary myelofibrosis
+E. Uremia","**D. Primary myelofibrosis**
+**Tear drop cell** + splenomegaly → PMF.
+
+*Why not the others*
+✗ A: slit-like central pallor
+✗ B: rouleaux formation
+✗ C: bite cell, eccentrocyte
+✗ E: echinocyte","shapes","images/cells/teardrop.jpg","4","front"
+"**เซลล์ที่ลูกศรชี้ พบได้ในโรคหรือภาวะใด**
+A. Sickle cell trait ในภาวะปกติ
+B. Homozygous Hb E
+C. Prolonged storage
+D. Vitamin B12 deficiency
+E. Uremia","**B. Homozygous Hb E**
+**Target cell (codocyte)**: thalassemia, homozygous Hb E, liver disease, post splenectomy.
+
+*Why not the others*
+✗ A: ไม่มีอาการ
+✗ C: echinocyte
+✗ D: macroovalocyte
+✗ E: echinocyte","shapes","images/cells/target.jpg","4","front"
+"เลือดของผู้บริจาคถูกตั้งทิ้งไว้ 1 วันก่อนทำ smear ได้ผลดังรูป
+
+**เซลล์นี้ชื่ออะไร และควรแปลผลอย่างไร**
+A. Acanthocyte – abetalipoproteinemia
+B. Echinocyte – severe hemolytic anemia
+C. Schistocyte – MAHA
+D. Stomatocyte – alcoholic cirrhosis
+E. Echinocyte – artifact ควรทำ smear จากเลือดใหม่","**E. Echinocyte – artifact ควรทำ smear จากเลือดใหม่**
+**Echinocyte (crenated cell)**: short, evenly spaced spikes; artifact (most), uremia.
+
+*Why not the others*
+✗ A: acanthocyte มี spikes ไม่สม่ำเสมอ
+✗ B: ส่วนใหญ่เป็น artifact
+✗ C: เป็นชิ้นส่วนของ RBC
+✗ D: slit-like central pallor","shapes","images/cells/echinocyte.jpg","5","front"
+"**Inclusion ที่พบในรูปยืนยันได้ด้วยวิธีใด**
+A. Vital stain
+B. Prussian blue (Perls' stain)
+C. Wright's stain ซ้ำ
+D. Thick film
+E. Direct Coombs' test","**B. Prussian blue (Perls' stain)**
+**Pappenheimer bodies** = abnormal granules of iron → confirm ด้วย Prussian blue.
+
+*Why not the others*
+✗ A: ใช้กับ reticulocyte
+✗ C: แยกจาก stippling ไม่ได้
+✗ D: ใช้หา malaria
+✗ E: ใช้กับ AIHA","inclusions","images/cells/pappenheimer.jpg","6","front"
+"**Inclusion ในรูปคือ remnant ของโครงสร้างใด**
+A. Nucleus
+B. Ribosome (RNA)
+C. Mitotic spindle
+D. Iron granules
+E. Denatured Hb","**C. Mitotic spindle**
+**Cabot's ring** (rings, loops, figure-8): thalassemia, lead poisoning, hemolytic anemia, pernicious anemia.
+
+*Why not the others*
+✗ A: Howell-Jolly body
+✗ B: basophilic stippling
+✗ D: Pappenheimer bodies
+✗ E: Heinz bodies","inclusions","images/cells/cabot.jpg","5","front"
+"เด็กอายุ 3 ปี ปวดท้อง Hb 9 g/dl, MCV 68 fl Blood smear ดังรูป
+
+**จุดในเม็ดเลือดแดงที่ลูกศรชี้เกิดจากอะไร และพบในโรคใด**
+A. Nuclear remnant – Post splenectomy
+B. Iron granules – Sideroblastic anemia
+C. Ribosomes (RNA) aggregation – Lead poisoning
+D. Denatured Hb – G6PD deficiency
+E. Mitotic spindle – Pernicious anemia","**C. Ribosomes (RNA) aggregation – Lead poisoning**
+**Basophilic stippling**: lead poisoning, thalassemia, homozygous Hb CS.
+
+*Why not the others*
+✗ A: Howell-Jolly body
+✗ B: Pappenheimer bodies
+✗ D: Heinz bodies
+✗ E: Cabot's ring","inclusions","images/cells/stippling.jpg","5","front"
+"**Inclusion ในรูป (ลูกศร) เกิดขึ้นเมื่ออวัยวะใดไม่ทำงาน**
+A. Spleen
+B. Liver
+C. Kidney
+D. Bone marrow
+E. Thymus","**A. Spleen**
+**Howell-Jolly body = nuclear remnant** → asplenia, hyposplenism, post splenectomy.
+
+*Why not the others*
+✗ B: ไม่ใช่อวัยวะที่กำจัด nuclear remnant
+✗ C: kidney disease พบ echinocyte
+✗ D: marrow failure ไม่ทำให้พบ inclusion นี้
+✗ E: เป็นที่เจริญของ T cell","inclusions","images/cells/howelljolly.jpg","5","front"
+"**จากรูป ลักษณะการเรียงตัวของเม็ดเลือดแดงพบได้ในโรคใด**
+A. Multiple myeloma
+B. Hypergammaglobulinemia
+C. Iron deficiency anemia
+D. AIHA
+E. Primary myelofibrosis","**D. AIHA**
+**RBC agglutination** = irregular clumping → AIHA.
+
+*Why not the others*
+✗ A: rouleaux formation
+✗ B: rouleaux formation
+✗ C: hypochromic microcytic
+✗ E: tear drop cell","distribution","images/cells/agglutination.jpg","6","front"
+"**จากรูป ข้อใดถูกต้อง**
+A. เกิดจาก plasma proteins เพิ่มขึ้น
+B. พบใน Multiple myeloma
+C. เป็น irregular clumping จาก autoantibody
+D. ถูกทั้งข้อ A และ B
+E. ถูกทุกข้อ","**D. ถูกทั้งข้อ A และ B**
+**Rouleaux formation**: RBCs stacked like coins, plasma proteins ↑.
+
+*Why not the others*
+✗ A: ถูก แต่ไม่ครบ
+✗ B: ถูก แต่ไม่ครบ
+✗ C: เป็น agglutination
+✗ E: ข้อ C ผิด","distribution","images/cells/rouleaux.jpg","6","front"
+"ผู้ป่วยชาย Hct 27%, reticulocyte 9% (normal Hct 45%, maturation time 1.5 วัน)
+
+**RPI เท่ากับเท่าไหร่ และแปลผลอย่างไร**
+A. 0.9 – สร้าง RBC ไม่เพียงพอ
+B. 2.7 – สร้าง RBC ไม่เพียงพอ
+C. 3.6 – เพิ่มการสร้าง RBC เช่น hemolysis หรือ hemorrhage
+D. 5.4 – เพิ่มการสร้าง RBC เช่น hemolysis หรือ hemorrhage
+E. 9.0 – ค่าปกติ","**C. 3.6 – เพิ่มการสร้าง RBC เช่น hemolysis หรือ hemorrhage**
+CRC = 9 × 27 ÷ 45 = 5.4; RPI = 5.4 ÷ 1.5 = **3.6 (> 2)**.
+
+*Why not the others*
+✗ A: คำนวณผิด
+✗ B: คำนวณผิด
+✗ D: เป็น CRC ยังไม่ได้หาร 1.5
+✗ E: เป็น % reticulocyte","retic","images/l4/p3_4.jpg","3",""
+"ผู้ป่วยหญิง Hb 7 g/dl, Hct 20%, reticulocyte 4%
+
+**ข้อใดแปลผลถูกต้อง**
+A. RPI 2.0 – ตอบสนองเพียงพอ
+B. RPI 1.0 – สาเหตุอาจเป็น deficiency anemia หรือ CKD
+C. RPI 4.0 – สาเหตุเป็น hemolysis
+D. RPI 1.0 – สาเหตุเป็น hemorrhage
+E. แปลผลไม่ได้เพราะซีดมาก","**B. RPI 1.0 – สาเหตุอาจเป็น deficiency anemia หรือ CKD**
+CRC = 4 × 20 ÷ 40 = 2; RPI = 2 ÷ 2.0 = **1.0 (< 2)**.
+
+*Why not the others*
+✗ A: 2.0 คือ CRC ยังไม่ได้หาร maturation time
+✗ C: 4 คือ % reticulocyte
+✗ D: hemorrhage ให้ RPI > 2
+✗ E: ใช้ RPI แก้ค่าได้","retic","images/l4/p3_5.jpg","3",""
+"ผู้ป่วยหญิงอายุ 30 ปี สามราย มี Hb 7.0 g/dl เท่ากัน
+
+**รายใดจะมีอาการรุนแรงที่สุด และเพราะเหตุใด**
+A. β-thalassemia / Hb E disease – ซีดมาตั้งแต่เด็ก
+B. Iron deficiency anemia – มีอาการ 3-4 เดือน
+C. อาการเท่ากัน เพราะ Hb เท่ากัน
+D. Iron deficiency anemia – เพราะ MCV ต่ำ
+E. Ruptured ectopic pregnancy – Hb ลดลงภายใน 1 วัน","**E. Ruptured ectopic pregnancy – Hb ลดลงภายใน 1 วัน**
+**Acute** → hypovolemic shock.
+
+*Why not the others*
+✗ A: chronic ร่างกาย compensate แล้ว
+✗ B: ค่อย ๆ เพิ่มขึ้น ไม่ค่อยรุนแรง
+✗ C: ขึ้นกับ duration ด้วย
+✗ D: MCV ไม่ได้กำหนดความรุนแรงของอาการ","definition","images/l4/p1_8.jpg","1",""
+"หญิงตั้งครรภ์ 30 สัปดาห์ Hb 11.4 g/dl, MCV 89 fl
+
+**ข้อใดแปลผลถูกต้อง**
+A. Mild anemia จาก iron deficiency
+B. Moderate anemia จาก hemolysis
+C. ไม่ซีดตามเกณฑ์ WHO ค่าลดลงจาก physiologic hemodilution
+D. Mild anemia เพราะ Hb < 12 g/dl
+E. Severe anemia จาก blood loss","**C. ไม่ซีดตามเกณฑ์ WHO ค่าลดลงจาก physiologic hemodilution**
+WHO: pregnant **< 11 g/dl** = anemia.
+
+*Why not the others*
+✗ A: เกณฑ์หญิงตั้งครรภ์ < 11 g/dl
+✗ B: moderate = 7.0–9.9 g/dl
+✗ D: < 12 ใช้กับหญิงไม่ตั้งครรภ์
+✗ E: severe < 7.0 g/dl","definition","images/l4/p1_5.jpg","1",""
+"**โรคหรือภาวะใดให้ Normochromic normocytic anemia**
+A. Chronic renal failure
+B. Lead poisoning
+C. Thalassemia
+D. Hypothyroidism
+E. Myelodysplastic syndrome","**A. Chronic renal failure**
+Normocytic: acute blood loss, hemolysis, ACD, aplastic anemia, **chronic renal failure**.
+
+*Why not the others*
+✗ B: hypochromic microcytic
+✗ C: hypochromic microcytic
+✗ D: macrocytic
+✗ E: macrocytic","mcv","images/l4/p6_7.jpg","6",""
+"ผู้ป่วยดื่มสุราเรื้อรัง Hb 11 g/dl, MCV 105 fl, vitamin B12 และ folate ปกติ
+
+**สาเหตุของ macrocytic anemia คือข้อใด**
+A. Megaloblastic anemia
+B. Iron deficiency anemia
+C. Hereditary spherocytosis
+D. Liver disease / Chronic alcohol intake
+E. Anemia of chronic disease","**D. Liver disease / Chronic alcohol intake**
+Macrocytic ที่ไม่ใช่ megaloblastic: **liver disease/alcohol**, reticulocytosis, hypothyroidism, MDS, drugs.
+
+*Why not the others*
+✗ A: vitamin B12 และ folate ปกติ
+✗ B: MCV < 80
+✗ C: normocytic, MCHC สูง
+✗ E: normocytic","mcv","images/l4/p6_8.jpg","6",""
+"จากรูป พบเซลล์ที่ลูกศรชี้เฉลี่ย 5 ตัว/oil field
+
+**ควรรายงาน grade ใด และบ่งบอกถึงอะไร**
+A. Polychromasia 1+ – Bone marrow suppression
+B. Polychromasia 2+ – Bone marrow response
+C. Polychromasia 3+ – Bone marrow response
+D. Polychromasia 2+ – Iron deficiency
+E. Hypochromia 2+ – Hemolysis","**B. Polychromasia 2+ – Bone marrow response**
+Polychromasia: 0–1 few, 2–3 = 1+, **4–6 = 2+**, 7–12 = 3+, >12 = 4+.
+
+*Why not the others*
+✗ A: 1+ = 2–3 ตัว/oil field
+✗ C: 3+ = 7–12 ตัว/oil field
+✗ D: บอกการตอบสนองของ bone marrow
+✗ E: เซลล์สีเทาน้ำเงิน ไม่ใช่สีจาง","retic","images/cells/polychromasia.jpg","8","front"
 "Howell-Jolly bodies ใน blood smear พบในโรคหรือภาวะใด ?
 
 **เลือกข้อที่ถูกต้อง**

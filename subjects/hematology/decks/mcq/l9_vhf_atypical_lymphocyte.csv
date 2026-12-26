@@ -1,199 +1,221 @@
 "front","back","tags","image","slide","show"
-"A patient with a viral hemorrhagic fever is in shock, but blood loss is small.
+"A 40-year-old man with viral hemorrhagic fever has BP 80/50 mmHg but only minor gum bleeding.
 
-**What is the main reason for the shock?**
-A. Adrenal tumor
-B. Increased vascular permeability
-C. Low iron
-D. Red cell destruction
-E. Heart valve damage","**B. Increased vascular permeability**
-**Capillary leak** from cytokines.
-
-*Why not the others*
-✗ A: no
-✗ C: no
-✗ D: not the main cause
-✗ E: not a VHF feature","mechanism !","lectures/l9/slide_006.jpg","6",""
-"A researcher studies early Ebola infection.
-
-**Which cells are infected first?**
-A. Red blood cells
-B. Macrophages and dendritic cells
-C. Platelets
-D. Plasma cells
-E. Neutrophils","**B. Macrophages and dendritic cells**
-They spread virus and release **cytokines**.
+**Which of the following best explains the shock?**
+A. Chronic iron loss
+B. Neutralizing antibody
+C. Increased vascular permeability
+D. Absolute lymphocytosis
+E. Hemolysis of red cells","**C. Increased vascular permeability**
+VHF: cytokines (IL-6, TNF-α) + complement → **increased vascular permeability**, defective coagulation, organ damage.
 
 *Why not the others*
-✗ A: no
-✗ C: fall later
-✗ D: no
-✗ E: not the first targets","mechanism !","lectures/l9/slide_010.jpg","10",""
-"A traveler has had fever and bleeding for 3 days. VHF is suspected.
-
-**Which test is best now?**
-A. IgG serology
-B. Blood culture
-C. Monospot
-D. Tourniquet test
-E. RT-PCR","**E. RT-PCR**
-Finds **viral RNA** early.
+✗ A: not a cause of acute shock
+✗ B: protects from the virus
+✗ D: typical of EBV, does not cause shock
+✗ E: not the main mechanism","mechanism !","lectures/l9/slide_006.jpg","6",""
+"**Which of the following is true about the viruses that cause viral hemorrhagic fever?**
+A. They are enveloped RNA viruses and zoonotic
+B. They are non-enveloped DNA viruses
+C. They are found worldwide regardless of reservoir
+D. They are all transmitted by mosquitoes
+E. They all have a live attenuated vaccine","**A. They are enveloped RNA viruses and zoonotic**
+Key points: **enveloped RNA, zoonotic, limited to the reservoir area**.
 
 *Why not the others*
-✗ A: rises late
-✗ B: bacteria only
-✗ C: EBV
-✗ D: not specific","lab !","lectures/l9/slide_011.jpg","11",""
-"A man from Sierra Leone survived a fever with facial swelling.
+✗ B: they are enveloped RNA viruses
+✗ C: limited to areas where the animal reservoirs live
+✗ D: also rodents, ticks, bats
+✗ E: yellow fever has one; many have none","mechanism !","lectures/l9/slide_010.jpg","10",""
+"A health worker returns from West Africa with fever for 3 days and bleeding gums.
 
-**What is the most typical long-term problem?**
-A. Kidney stones
-B. Blindness
-C. Hearing loss
-D. Cirrhosis
-E. Heart block","**C. Hearing loss**
-Classic for **Lassa fever**.
-
-*Why not the others*
-✗ A: no
-✗ B: not typical
-✗ D: not typical
-✗ E: not typical","Lassa !","lectures/l9/slide_017.jpg","17",""
-"A camper slept in a mouse-infested cabin in the western US. Now he has cough and lung edema.
-
-**Which virus?**
-A. Lassa virus
-B. Hantaan virus
-C. Dengue virus
-D. Sin Nombre virus
-E. CCHF virus","**D. Sin Nombre virus**
-New World **hantavirus** → pulmonary syndrome.
+**Which of the following is the best test for early diagnosis?**
+A. IgG antibody alone
+B. Heterophil antibody test
+C. Blood culture on agar
+D. Detection of viral RNA by RT-PCR
+E. Tourniquet test","**D. Detection of viral RNA by RT-PCR**
+**RT-PCR** finds viral RNA early.
 
 *Why not the others*
-✗ A: West Africa
-✗ B: kidney, Asia
-✗ C: mosquito
-✗ E: ticks, livestock","Hanta !","lectures/l9/slide_023.jpg","23",""
-"A slaughterhouse worker has fever, then large bruises on day 4.
+✗ A: appears later
+✗ B: for EBV
+✗ C: viruses do not grow on agar
+✗ E: supports dengue, does not identify the virus","lab !","lectures/l9/slide_011.jpg","11",""
+"A man from Sierra Leone had fever, facial swelling and bleeding gums after contact with a multimammate rat.
 
-**Which vector carries this virus?**
-A. Tick
-B. Fruit bat
-C. Sandfly
-D. *Aedes* mosquito
-E. Deer mouse","**A. Tick**
-**CCHF**: ticks or livestock blood.
-
-*Why not the others*
-✗ B: Marburg
-✗ C: leishmaniasis
-✗ D: dengue, yellow fever
-✗ E: hantavirus","CCHF !","lectures/l9/slide_026.jpg","26",""
-"An elderly Thai woman has fever, vomiting, WBC 1,400 and platelets 28,000. Her cats died last week.
-
-**What is the most likely diagnosis?**
-A. Toxoplasmosis
-B. SFTS
-C. Lassa fever
-D. Infectious mononucleosis
-E. Yellow fever","**B. SFTS**
-**Cats/ticks + low WBC + low platelets**.
+**Which organism is the cause, and which long-term problem is typical?**
+A. Lassa virus – acute kidney failure
+B. Lassa virus – hearing loss
+C. Hantaan virus – hearing loss
+D. Ebola virus – pulmonary syndrome
+E. CCHF virus – jaundice","**B. Lassa virus – hearing loss**
+**Lassa fever**: *Mastomys natalensis*, ribavirin when given early.
 
 *Why not the others*
-✗ A: platelets usually normal
-✗ C: West Africa, rats
-✗ D: lymphocytosis
-✗ E: jaundice, not in Asia","SFTS !","lectures/l9/slide_032.jpg","32",""
-"An unvaccinated traveler to the Amazon develops fever, hepatitis and intense jaundice after mosquito bites.
+✗ A: kidney failure is typical of HFRS
+✗ C: Hantaan causes HFRS in Asia
+✗ D: pulmonary syndrome = Sin Nombre
+✗ E: tick-borne, severe bruising","Lassa !","lectures/l9/slide_017.jpg","17",""
+"A camper slept in a mouse-infested cabin in the western US. One week after fever and muscle aches he has cough and shortness of breath.
 
-**What would have prevented this?**
-A. Mefloquine
-B. Rat control
-C. Live attenuated vaccine
-D. Immunoglobulin each month
-E. Ribavirin","**C. Live attenuated vaccine**
-**Yellow fever** has an effective live vaccine.
-
-*Why not the others*
-✗ A: malaria
-✗ B: mosquito-borne
-✗ D: not used
-✗ E: not used","yellow-fever !","lectures/l9/slide_035.jpg","35",""
-"A girl has dengue for the second time, with a new serotype.
-
-**Why is she at higher risk of shock?**
-A. Antibody-dependent enhancement
-B. Bacterial superinfection
-C. Complement deficiency
-D. Vaccine failure
-E. Loss of all T cells","**A. Antibody-dependent enhancement**
-Old antibody carries virus **into macrophages**.
+**Which organism is the cause?**
+A. Hantaan virus
+B. Seoul virus
+C. Lassa virus
+D. Junin virus
+E. Sin Nombre virus","**E. Sin Nombre virus**
+**New World hantavirus** → HPS; host = deer mouse, airborne from urine, droppings and saliva.
 
 *Why not the others*
-✗ B: not the mechanism
-✗ C: not the mechanism
-✗ D: not the mechanism
-✗ E: no","dengue !","lectures/l9/slide_036.jpg","36",""
-"A volunteer asks what the approved Ebola vaccine and antibodies cover.
+✗ A: Old World, renal syndrome
+✗ B: Old World, renal syndrome
+✗ C: West Africa
+✗ D: Argentine hemorrhagic fever","Hanta !","lectures/l9/slide_023.jpg","23",""
+"A farmer in Korea has fever, flushed face, hypotension and then acute kidney failure after cleaning a barn full of rodents.
 
-**What is the correct answer?**
-A. Zaire strain only
-B. Reston strain only
-C. All five species
-D. Sudan strain only
-E. Marburg and Ebola","**A. Zaire strain only**
-Approved products target **Zaire**.
-
-*Why not the others*
-✗ B: not a human disease
-✗ C: not true
-✗ D: not true
-✗ E: not true","Ebola !","lectures/l9/slide_039.jpg","39",""
-"A student has fever and sore throat. The smear is shown.
-
-**What is this cell?**
-A. Myeloblast
-B. Monocyte
-C. Atypical lymphocyte
-D. Plasma cell
-E. Band neutrophil","**C. Atypical lymphocyte**
-Abundant blue cytoplasm **hugging red cells**.
+**Which of the following is the most likely disease?**
+A. Hantavirus pulmonary syndrome
+B. Lassa fever
+C. Hemorrhagic fever with renal syndrome
+D. Yellow fever
+E. SFTS","**C. Hemorrhagic fever with renal syndrome**
+**HFRS** by Old World hantaviruses: Hantaan, Dobrava, Saaremaa, Seoul, Puumala.
 
 *Why not the others*
-✗ A: high N:C, fine chromatin
-✗ B: gray cytoplasm, vacuoles
-✗ D: eccentric round nucleus, pale halo
-✗ E: U-shaped nucleus, granules","ATL !","images/cells/atyp1.jpg","55","front"
-"A child has bone pain, anemia and low platelets. The smear is shown.
+✗ A: New World, shortness of breath
+✗ B: West Africa, deafness
+✗ D: jaundice, mosquito
+✗ E: tick, thrombocytopenia and leukopenia","Hanta !","lectures/l9/slide_023.jpg","23",""
+"A slaughterhouse worker has high fever, red eyes and petechiae on the palate. On day 4 he develops severe bruising and nosebleeds.
 
-**What makes these cells blasts and not atypical lymphocytes?**
-A. Indentation by red cells
-B. Coarse clumped chromatin
-C. Abundant cytoplasm
-D. High N:C ratio and uniform look
-E. Dark cytoplasm edge","**D. High N:C ratio and uniform look**
-Blasts look alike; **atypical cells vary**.
-
-*Why not the others*
-✗ A: atypical lymphocyte
-✗ B: mature lymphocyte
-✗ C: atypical lymphocyte
-✗ E: atypical lymphocyte","ATL !","images/cells/blast.jpg","73","front"
-"A boy has fever for 4 days. A few atypical lymphocytes are seen.
-
-**Which CBC suggests dengue, not EBV?**
-A. WBC 25,000 with 90% neutrophils
-B. WBC 90,000 with blasts
-C. WBC 18,000 with 60% lymphocytes
-D. WBC 7,000 with 20% eosinophils
-E. WBC 2,500, Hct 48%, platelets 70,000","**E. WBC 2,500, Hct 48%, platelets 70,000**
-**Leukopenia + hemoconcentration + low platelets**.
+**Which organism is the cause?**
+A. Crimean-Congo hemorrhagic fever virus
+B. Dengue virus
+C. Marburg virus
+D. Machupo virus
+E. Epstein-Barr virus","**A. Crimean-Congo hemorrhagic fever virus**
+**CCHF**: ticks or livestock; severe bruising about day 4.
 
 *Why not the others*
-✗ A: bacteria
-✗ B: leukemia
-✗ C: EBV
-✗ D: parasite, allergy","dengue ATL !","lectures/l9/slide_049.jpg","49",""
+✗ B: mosquito, no livestock contact
+✗ C: bats
+✗ D: Bolivian hemorrhagic fever, rodent
+✗ E: pharyngitis and lymphadenopathy","CCHF !","lectures/l9/slide_026.jpg","26",""
+"A 70-year-old Thai woman has high fever and vomiting. WBC 1,400/µL, platelets 28,000/µL, Hct 38%. All her cats died last week.
+
+**Which organism is the cause?**
+A. Dengue virus
+B. Epstein-Barr virus
+C. Lassa virus
+D. SFTS virus (Dabie bandavirus)
+E. Sin Nombre virus","**D. SFTS virus (Dabie bandavirus)**
+**SFTS**: ticks (and sick cats), leukocytopenia + thrombocytopenia.
+
+*Why not the others*
+✗ A: hemoconcentration, no cat contact
+✗ B: lymphocytosis
+✗ C: West Africa, rodent
+✗ E: America, pulmonary syndrome","SFTS !","lectures/l9/slide_032.jpg","32",""
+"An unvaccinated traveler to the Amazon has fever, then intense jaundice and renal failure after mosquito bites.
+
+**Which organism is the cause?**
+A. Dengue virus
+B. Yellow fever virus
+C. Hantaan virus
+D. Ebola virus
+E. Chapare virus","**B. Yellow fever virus**
+**Yellow fever**: infects hepatocytes, ""intoxication"" stage; preventable by vaccine.
+
+*Why not the others*
+✗ A: breakbone fever, jaundice is not typical
+✗ C: rodent, no intense jaundice
+✗ D: direct contact, not mosquito
+✗ E: rodent-borne arenavirus","yellow-fever !","lectures/l9/slide_035.jpg","35",""
+"A girl with a second dengue infection by a new serotype has severe abdominal pain, Hct rising from 38% to 48% and platelets 40,000/µL.
+
+**Which of the following best explains the severe disease?**
+A. Lack of any antibody
+B. Reactivation of the first serotype
+C. Bacterial superinfection
+D. Spread of EBV in B cells
+E. Antibody-dependent enhancement","**E. Antibody-dependent enhancement**
+Old antibody carries the new serotype **into macrophages** → cytokines → plasma leakage.
+
+*Why not the others*
+✗ A: old non-neutralizing antibody is present
+✗ B: dengue is not latent
+✗ C: does not explain hemoconcentration
+✗ D: not dengue","dengue !","lectures/l9/slide_036.jpg","36",""
+"**Which of the following is true about Ebola virus disease?**
+A. It is transmitted by mosquitoes
+B. Reston is the most dangerous species for humans
+C. Approved vaccine and monoclonal antibodies are limited to the Zaire strain
+D. Case fatality rate is 1-5%
+E. Its reservoir is the deer mouse","**C. Approved vaccine and monoclonal antibodies are limited to the Zaire strain**
+**Zaire**: most dangerous, most outbreaks, covered by Inmazeb, Ebanga and the vaccine.
+
+*Why not the others*
+✗ A: direct contact with body fluids
+✗ B: Zaire is the most dangerous
+✗ D: 50–90%
+✗ E: fruit bats","Ebola !","lectures/l9/slide_039.jpg","39",""
+"A 19-year-old student has fever, pharyngitis and cervical lymphadenopathy. The smear shows many of the cells pictured (more than 20%).
+
+**Which organism is the cause?**
+A. EBV
+B. Dengue virus
+C. Streptococcus pyogenes
+D. Yellow fever virus
+E. SFTS virus","**A. EBV**
+**Infectious mononucleosis**: absolute lymphocytosis + atypical lymphocytes > 20%, heterophil antibody.
+
+*Why not the others*
+✗ B: atypical lymphocytes about 10%, leukopenia
+✗ C: neutrophilia
+✗ D: jaundice
+✗ E: leukopenia and thrombocytopenia","ATL !","images/cells/atyp1.jpg","55","front"
+"**Which of the following features identifies this cell as an atypical lymphocyte rather than a blast?**
+A. High N:C ratio and fine chromatin
+B. Uniform (homogeneous) cell population
+C. Low N:C ratio with cytoplasm darker at the periphery
+D. Auer rods
+E. Eccentric nucleus with perinuclear halo","**C. Low N:C ratio with cytoplasm darker at the periphery**
+Atypical lymphocyte: **low N:C ratio, abundant blue cytoplasm, heterogeneous**, may be indented by red cells.
+
+*Why not the others*
+✗ A: blast
+✗ B: blast
+✗ D: myeloblast
+✗ E: plasma cell","ATL !","images/cells/atyp3.jpg","55","front"
+"A 4-year-old boy has bone pain, pallor and platelets 20,000/µL. The smear is shown.
+
+**Which of the following is the most likely?**
+A. Atypical lymphocytes – infectious mononucleosis
+B. Plasma cells – multiple myeloma
+C. Band neutrophils – bacterial infection
+D. Blast cells – acute leukemia
+E. Monocytes – tuberculosis","**D. Blast cells – acute leukemia**
+**High N:C ratio, fine chromatin, uniform cells** = blasts.
+
+*Why not the others*
+✗ A: atypical cells have a low N:C ratio and vary in shape
+✗ B: eccentric nucleus and halo, not in a child
+✗ C: nucleus is not band-shaped
+✗ E: nucleus not folded, cytoplasm too scanty","ATL !","images/cells/blast.jpg","73","front"
+"**Which CBC best supports dengue rather than infectious mononucleosis on day 4 of fever?**
+A. WBC 18,000/µL, Hct 40%, platelets 200,000/µL, atypical lymphocytes 30%
+B. WBC 2,500/µL, Hct 48%, platelets 70,000/µL, atypical lymphocytes 8%
+C. WBC 25,000/µL, Hct 40%, platelets 400,000/µL, neutrophils 90%
+D. WBC 90,000/µL, Hct 24%, platelets 20,000/µL, blasts 80%
+E. WBC 7,000/µL, Hct 40%, platelets 250,000/µL, eosinophils 20%","**B. WBC 2,500/µL, Hct 48%, platelets 70,000/µL, atypical lymphocytes 8%**
+Dengue: **leukopenia + hemoconcentration + platelets < 100,000/µL**.
+
+*Why not the others*
+✗ A: infectious mononucleosis
+✗ C: bacterial infection
+✗ D: acute leukemia
+✗ E: parasite or allergy","dengue ATL !","lectures/l9/slide_049.jpg","49",""
 "A 20-year-old woman has enlarged cervical lymph nodes and lymphocytosis 30%. (The slide prints three choices.)
 
 **Which organism is the cause?**

@@ -1,454 +1,383 @@
 "front","back","tags","image","slide","show"
-"A 32-year-old woman has fatigue. Hb 7.5 g/dL, Hct 25%, RBC 3.8 ×10⁶/µL.
-
-**What is her MCV, and how is the anemia classified?**
-A. 20 fL, microcytic
-B. 30 fL, microcytic
-C. 66 fL, microcytic
-D. 86 fL, normocytic
-E. 105 fL, macrocytic","**C. 66 fL, microcytic**
-MCV = Hct × 10 ÷ RBC = 250 ÷ 3.8 = **66 fL** (normal 80–100).
+"**จากการนับ platelet ด้วยหัว oil field เฉลี่ย = 30 ตัว /oil field ผู้ป่วยรายนี้ควรมีค่า platelet เท่าไหร่**
+A. 300,000 cell/µl
+B. 450,000 cell/µl
+C. 600,000 cell/µl
+D. 750,000 cell/µl","**C. 600,000 cell/µl**
+Platelet = n × 20,000 = 30 × 20,000 = **600,000 cell/µl** (increased).
 
 *Why not the others*
-✗ A: 20 is close to her MCH in pg
-✗ B: 30 is her MCHC in g/dL
-✗ D: would need Hct of about 33%
-✗ E: would need fewer RBCs","indices","images/l3-2/p2_7.jpg","2",""
-"A 50-year-old man has Hb 10 g/dL, Hct 30% and RBC 2.5 ×10⁶/µL.
+✗ A: เท่ากับ 15 ตัว/oil field
+✗ B: เท่ากับ 22–23 ตัว/oil field
+✗ D: เท่ากับ 37–38 ตัว/oil field
 
-**Which set of indices is correct?**
-A. MCV 120 fL, MCH 25 pg, MCHC 33 g/dL
-B. MCV 120 fL, MCH 40 pg, MCHC 33 g/dL
-C. MCV 120 fL, MCH 40 pg, MCHC 45 g/dL
-D. MCV 75 fL, MCH 40 pg, MCHC 30 g/dL
-E. MCV 83 fL, MCH 28 pg, MCHC 33 g/dL","**B. MCV 120 fL, MCH 40 pg, MCHC 33 g/dL**
-**MCV** 300 ÷ 2.5 = 120; **MCH** 100 ÷ 2.5 = 40; **MCHC** 1,000 ÷ 30 = 33. Macrocytic, normal MCHC.
+*Post-test question*","post-test smear","images/l3-2/p1_8.jpg","1",""
+"**จากการนับ WBC ด้วย Objective - 40X รวม 10 fields แล้วได้ทั้งหมด 6 ตัว ผู้ป่วยรายนี้ควรมีค่า WBC เท่าไหร่**
+A. 1,000 cell/µl
+B. 1,500 cell/µl
+C. 1,200 cell/µl
+D. 12,000 cell/µl","**C. 1,200 cell/µl**
+Average per field = 6 ÷ 10 = 0.6; WBC = 0.6 × 2,000 = **1,200 cell/µl**.
 
 *Why not the others*
-✗ A: MCH = 100 ÷ 2.5 = 40
-✗ C: MCHC = 1,000 ÷ 30 = 33
-✗ D: MCV and MCHC are wrong
-✗ E: needs RBC of about 3.6","indices","images/l3-2/p2_8.jpg","2",""
-"A 17-year-old boy has jaundice and splenomegaly. Hb 9.8 g/dL, MCV 80 fL, MCHC 37.5 g/dL. The result is unchanged after the blood is warmed to 37 °C.
+✗ A: ไม่ตรงสูตร
+✗ B: ไม่ตรงสูตร
+✗ D: ลืมหาร 10 fields (6 × 2,000)
 
-**What is the smear most likely to show?**
-A. Hypochromic microcytes
-B. RBC agglutination
-C. Macrocytes
-D. Normal RBCs
-E. Spherocytes","**E. Spherocytes**
-**High MCHC = spherocytes** (Hb packed in a small round cell).
+*Post-test question*","post-test smear","images/l3-2/p1_8.jpg","1",""
+"จาก blood smear นับ WBC ด้วยหัว 40X รวม 10 fields ได้ทั้งหมด 70 ตัว และนับ platelet ด้วยหัว 100X รวม 10 fields ได้ทั้งหมด 30 ตัว
 
-*Why not the others*
-✗ A: MCHC would be low
-✗ B: would disappear on warming
-✗ C: MCV would be high
-✗ D: MCHC is above 35","indices","images/l3-2/p2_9.jpg","2",""
-"A 60-year-old woman has both iron and vitamin B12 deficiency. MCV is 89 fL.
-
-**Which result best shows that two RBC populations are present?**
-A. RDW 23%
-B. Hct 28%
-C. MCHC 33 g/dL
-D. WBC 7,000/µL
-E. Platelets 300,000/µL","**A. RDW 23%**
-**RDW** (11.5–14.5%) measures variation in RBC size; the MCV average can look normal.
+**ผู้ป่วยรายนี้ควรมีค่า WBC และ platelet เท่าไหร่**
+A. WBC 140,000 และ platelet 600,000 cell/µl
+B. WBC 7,000 และ platelet 60,000 cell/µl
+C. WBC 14,000 และ platelet 60,000 cell/µl
+D. WBC 14,000 และ platelet 6,000 cell/µl","**C. WBC 14,000 และ platelet 60,000 cell/µl**
+WBC 7 × 2,000 = **14,000**; platelet 3 × 20,000 = **60,000**.
 
 *Why not the others*
-✗ B: shows anemia only
-✗ C: normal, does not show variation
-✗ D: unrelated
-✗ E: unrelated","indices","images/l3-2/p3_1.jpg","3",""
-"A 47-year-old woman has fever 10 days after chemotherapy. WBC 1,600/µL: neutrophils 25%, lymphocytes 65%, monocytes 10%.
+✗ A: ลืมหาร 10 fields
+✗ B: WBC ต้องคูณ 2,000
+✗ D: platelet ต้องคูณ 20,000","smear","images/l3-2/p1_8.jpg","1",""
+"ผู้ป่วยได้รับ chemotherapy WBC 1,600/µl: neutrophil 25%, lymphocyte 65%, monocyte 10%
 
-**What is the absolute neutrophil count, and is it critical?**
-A. 400/µL, critical
-B. 640/µL, not critical
-C. 1,040/µL, not critical
-D. 1,600/µL, not critical
-E. 4,000/µL, not critical","**A. 400/µL, critical**
-1,600 × 25 ÷ 100 = **400/µL**. **<500 = severe neutropenia**, immediate alert.
+**Absolute neutrophil count เท่ากับเท่าไหร่ และแปลผลอย่างไร**
+A. 400/µl – Severe neutropenia ต้องแจ้งทันที
+B. 640/µl – ไม่ใช่ critical value
+C. 1,040/µl – ค่าปกติ
+D. 4,000/µl – ค่าปกติ","**A. 400/µl – Severe neutropenia ต้องแจ้งทันที**
+1,600 × 25 ÷ 100 = **400/µl** (< 500 = immediate alert).
 
 *Why not the others*
-✗ B: wrong percentage
-✗ C: that is the lymphocyte count
-✗ D: that is the total WBC
-✗ E: calculation error","cbc","images/l3-2/p1_5.jpg","1",""
-"The analyzer is broken. In a good area of the smear you find an average of 7 WBCs per 40× field and 3 platelets per 100× oil field.
+✗ B: คำนวณผิด
+✗ C: เป็น absolute lymphocyte
+✗ D: ลืมหาร 100","cbc","images/l3-2/p1_5.jpg","1",""
+"ผู้ป่วยหญิง Hb 7.5 g/dl, Hct 25%, RBC 3.8 x 10⁶/µl
 
-**What is the best estimate?**
-A. WBC 14,000/µL, platelets 6,000/µL
-B. WBC 3,500/µL, platelets 300,000/µL
-C. WBC 14,000/µL, platelets 60,000/µL
-D. WBC 7,000/µL, platelets 150,000/µL
-E. WBC 140,000/µL, platelets 60,000/µL","**C. WBC 14,000/µL, platelets 60,000/µL**
-WBC **n × 2,000**, platelets **n × 20,000**. <5 platelets/oil field = decreased.
+**MCV เท่ากับเท่าไหร่ และเป็น anemia ชนิดใด**
+A. 20 fl – Microcytic
+B. 66 fl – Microcytic
+C. 86 fl – Normocytic
+D. 105 fl – Macrocytic","**B. 66 fl – Microcytic**
+MCV = Hct × 10 ÷ RBC = 250 ÷ 3.8 = **66 fl** (80–100).
 
 *Why not the others*
-✗ A: platelet factor is 20,000
-✗ B: wrong factors
-✗ D: wrong factors
-✗ E: WBC factor is 2,000","smear","images/l3-2/p1_8.jpg","1",""
-"A reagent containing potassium ferricyanide and potassium cyanide is added to blood, and light absorption is read.
+✗ A: เป็น MCH (pg)
+✗ C: คำนวณผิด
+✗ D: คำนวณผิด","indices","images/l3-2/p2_7.jpg","2",""
+"ผู้ป่วยชาย Hb 10 g/dl, Hct 30%, RBC 2.5 x 10⁶/µl
 
-**What is being measured?**
-A. Reticulocyte count
-B. Hematocrit
-C. Carboxyhemoglobin fraction
-D. Hemoglobin concentration
-E. RBC count","**D. Hemoglobin concentration**
-**Drabkin's reagent** turns Hb into stable **cyanmethemoglobin**.
+**ค่า RBC indices ข้อใดถูกต้อง**
+A. MCV 120 fl, MCH 40 pg, MCHC 33 g/dl
+B. MCV 120 fl, MCH 25 pg, MCHC 33 g/dl
+C. MCV 75 fl, MCH 40 pg, MCHC 33 g/dl
+D. MCV 120 fl, MCH 40 pg, MCHC 45 g/dl","**A. MCV 120 fl, MCH 40 pg, MCHC 33 g/dl**
+MCV = Hct×10/RBC, MCH = Hb×10/RBC, MCHC = Hb×100/Hct → **macrocytic, normal MCHC**.
 
 *Why not the others*
-✗ A: needs a supravital stain
-✗ B: measured by centrifugation
-✗ C: needs co-oximetry
-✗ E: counted by chamber or impedance","cbc","images/l3-2/p2_2.jpg","2",""
-"A healthy man has Hb 15 g/dL. The analyzer reports Hct 62%.
+✗ B: MCH = 100 ÷ 2.5 = 40
+✗ C: MCV = 300 ÷ 2.5 = 120
+✗ D: MCHC = 1,000 ÷ 30 = 33","indices","images/l3-2/p2_8.jpg","2",""
+"ผู้ป่วยมี MCV 80 fl, MCHC 37.5 g/dl อุ่นเลือดที่ 37 °C แล้วค่าไม่เปลี่ยน
 
-**What is the best next step?**
-A. Start phlebotomy for polycythemia
-B. Report the result as consistent
-C. Recheck the sample, because the values do not match
-D. Perform marrow biopsy
-E. Give intravenous fluids","**C. Recheck the sample, because the values do not match**
-**Hct ≈ Hb × 3**. A mismatch suggests an artifact or error.
+**Blood smear ควรพบเซลล์ใด**
+A. RBC agglutination
+B. Hypochromic RBC
+C. Macrocyte
+D. Spherocyte","**D. Spherocyte**
+**MCHC สูง = spherocyte** (ปกติ 31–35 g/dl).
 
 *Why not the others*
-✗ A: Hb is normal
-✗ B: Hct should be about 45%
-✗ D: not indicated
-✗ E: no sign of dehydration","cbc","images/l3-2/p2_3.jpg","2",""
-"A 36-year-old woman is told before surgery that her platelets are 22,000/µL. She has never bled abnormally. Hb and WBC are normal. The smear shows many platelet clumps.
+✗ A: ค่าจะกลับมาปกติเมื่ออุ่นเลือด
+✗ B: MCHC ต่ำหรือปกติ
+✗ C: MCV > 100","indices","images/l3-2/p2_9.jpg","2",""
+"ผู้ป่วยขาดทั้ง iron และ vitamin B12 มี MCV 89 fl
 
-**What is the most appropriate next step?**
-A. Transfuse platelets
-B. Perform bone marrow examination
-C. Start corticosteroids for ITP
-D. Cancel surgery permanently
-E. Repeat the count in a sodium citrate tube","**E. Repeat the count in a sodium citrate tube**
-**EDTA-dependent pseudothrombocytopenia**. Multiply the citrate result by **1.1**.
+**ค่าใดบอกว่ามี RBC สองกลุ่ม (mixed population)**
+A. MCHC 33 g/dl
+B. RDW 23%
+C. Hct 28%
+D. MCH 30 pg","**B. RDW 23%**
+**RDW** (11.5–14.5%) = anisocytosis; MCV เป็นค่าเฉลี่ยจึงดูปกติ.
 
 *Why not the others*
-✗ A: true count is probably normal
-✗ B: not indicated
-✗ C: a diagnosis of ITP needs a true low count
-✗ D: this is an in-vitro artifact","clumping","images/l3-2/p4_7.jpg","4",""
-"EDTA causes platelets of some healthy people to clump in the tube.
-
-**What is the mechanism?**
-A. Antibodies bind hidden epitopes exposed on GPIIb/IIIa
-B. Platelets bind neutrophil CD16 without antibodies
-C. EDTA destroys megakaryocytes
-D. EDTA activates thrombin
-E. IgM coats RBCs at low temperature","**A. Antibodies bind hidden epitopes exposed on GPIIb/IIIa**
-EDTA removes Ca²⁺ → **GPIIb/IIIa dissociates** → natural antibodies cross-link platelets.
+✗ A: บอก concentration ของ Hb
+✗ C: บอกปริมาตรของ RBC ทั้งหมด
+✗ D: เป็นค่าเฉลี่ย","indices","images/l3-2/p3_1.jpg","3",""
+"**สารใดเปลี่ยน Hb ให้เป็น cyanmethemoglobin เพื่อวัดค่าด้วยวิธี Colorimetric**
+A. K₂EDTA
+B. Methanol
+C. Drabkin (potassium ferricyanide + potassium cyanide)
+D. Lysing agent อย่างเดียว","**C. Drabkin (potassium ferricyanide + potassium cyanide)**
+Hb → methemoglobin → **cyanmethemoglobin (stable)**.
 
 *Why not the others*
-✗ B: describes satellitism wrongly; IgG is needed
-✗ C: it acts only in the tube
-✗ D: EDTA blocks coagulation
-✗ E: cold agglutinin","clumping","images/l3-2/p4_7.jpg","4",""
-"A 58-year-old man has a platelet count of 70,000/µL in an EDTA sample and no bleeding. The smear is shown.
+✗ A: เป็น anticoagulant
+✗ B: ใช้ fix blood smear
+✗ D: ทำให้ RBC แตกเพื่อนับ WBC","cbc","images/l3-2/p2_2.jpg","2",""
+"ผู้ป่วยชาย Hb 15 g/dl เครื่องรายงาน Hct 62%
 
-**What is the best interpretation?**
-A. Bacteria being engulfed by a neutrophil
-B. Falsely low platelet count from a benign in-vitro effect
-C. True thrombocytopenia from ITP
-D. Disseminated intravascular coagulation
-E. Acute leukemia","**B. Falsely low platelet count from a benign in-vitro effect**
-**Platelet satellitism**: IgG bridges GPIIb/IIIa and CD16. Recollect in citrate or heparin.
+**ข้อใดเหมาะสมที่สุด**
+A. ตรวจซ้ำ เพราะ Hct ควรใกล้เคียง 45%
+B. รายงานผลได้ เพราะค่าสอดคล้องกัน
+C. รายงานเป็น polycythemia vera
+D. รายงานเป็น critical value ทันที","**A. ตรวจซ้ำ เพราะ Hct ควรใกล้เคียง 45%**
+**Hct ≈ Hb × 3** = 45%.
 
 *Why not the others*
-✗ A: the bodies are platelets on the surface
-✗ C: platelets are present around neutrophils
-✗ D: patient is well; RBC fragments expected
-✗ E: the cell is a mature neutrophil","clumping","images/cells/satellite.jpg","4","front"
-"A 6-year-old's blood draw was slow and difficult. The purple tube contains a small clot. Platelets read 48,000/µL.
+✗ B: Hct ≈ Hb × 3
+✗ C: Hb ปกติ
+✗ D: ต้องตรวจสอบก่อน เพราะ Hb ไม่สอดคล้อง","cbc","images/l3-2/p2_3.jpg","2",""
+"ผู้ป่วยหญิงไม่มีประวัติเลือดออก platelet 22,000/µl จาก EDTA blood Blood smear พบ platelet clumping
 
-**What is the best action?**
-A. Remove the clot and run the rest
-B. Warm the tube to 37 °C
-C. Report a critical platelet count
-D. Reject the sample and draw a new one
-E. Pour the blood into a citrate tube","**D. Reject the sample and draw a new one**
-**A clotted sample cannot be rescued.** Recollect and invert 8–10 times.
+**ควรทำอย่างไร**
+A. รายงาน critical value ทันที
+B. เจาะเลือดใหม่ใส่ EDTA เท่านั้น
+C. อุ่นหลอดที่ 37 °C แล้วคูณด้วย 1.1
+D. เจาะเลือดใหม่ใส่ sodium citrate แล้วคูณผลด้วย 1.1","**D. เจาะเลือดใหม่ใส่ sodium citrate แล้วคูณผลด้วย 1.1**
+**EDTA-dependent pseudothrombocytopenia** → recollect in **sodium citrate (× 1.1)** or heparin.
 
 *Why not the others*
-✗ A: cells are lost in the clot
-✗ B: helps with cold agglutinins only
-✗ C: the value is not valid
-✗ E: cannot reverse a clot","clumping","images/l3-2/p4_5.jpg","4",""
-"A 20-year-old with a dry cough for 2 weeks has RBC 1.7 ×10⁶/µL, Hct 22%, MCV 129 fL, MCHC 50 g/dL and Hb 11 g/dL. The smear at room temperature is shown.
-
-**What should the laboratory do?**
-A. Give vitamin B12
-B. Dilute the plasma to remove lipid
-C. Report severe macrocytic anemia
-D. Recollect in sodium citrate
-E. Warm the tube to 37 °C, mix and re-run","**E. Warm the tube to 37 °C, mix and re-run**
-**Cold agglutinin** (IgM, *Mycoplasma*): RBC and Hct falsely low; MCV, MCH, MCHC falsely high; **Hb stays reliable**.
+✗ A: platelet < 50,000 ต้องดู smear หา clumps ก่อน
+✗ B: จะ clumping ซ้ำ
+✗ C: การอุ่นใช้กับ cold agglutinin","clumping","images/l3-2/p4_7.jpg","4",""
+"**กลไกของ EDTA-dependent pseudothrombocytopenia คือข้อใด**
+A. EDTA จับ Fe²⁺ → platelet แตก
+B. EDTA จับ Ca²⁺ → GPIIb/IIIa แยกตัว → antibody จับ epitope → platelet เกาะกลุ่ม
+C. IgM anti-I จับ platelet เมื่อเลือดเย็นลง
+D. Tissue fluid กระตุ้น platelet ในหลอด","**B. EDTA จับ Ca²⁺ → GPIIb/IIIa แยกตัว → antibody จับ epitope → platelet เกาะกลุ่ม**
+Hidden epitopes are exposed to **natural antibodies** → clumps in vitro.
 
 *Why not the others*
-✗ A: macrocytosis is false here
-✗ B: plasma is not lipemic
-✗ C: indices are an artifact
-✗ D: solves platelet clumping","clumping","images/cells/cold.jpg","5","front"
-"A 3-year-old with severe thalassemia has WBC 45,000/µL by analyzer. He has no fever. Smear: 80 nucleated RBCs per 100 WBC.
-
-**What best explains the high WBC count?**
-A. Lipemia made the sample cloudy
-B. Too much EDTA was in the tube
-C. Nucleated RBCs were counted as WBC
-D. RBC fragments were counted as WBC
-E. RBCs swelled in the diluent","**C. Nucleated RBCs were counted as WBC**
-**NRC** have a nucleus and are **not lysed by the lysing agent** → WBC เพิ่ม.
+✗ A: EDTA chelates Ca²⁺
+✗ C: cold agglutinin จับ RBC
+✗ D: เป็น capillary collection artifact","clumping","images/l3-2/p4_7.jpg","4",""
+"**จากรูป ลักษณะนี้มีชื่อเรียกว่าอะไร และมีผลอย่างไร**
+A. Platelet satellitism – platelet สูงกว่าความจริง
+B. Phagocytosis – platelet ต่ำจริง
+C. Platelet satellitism – platelet ต่ำกว่าความจริง
+D. Rouleaux formation – RBC ต่ำกว่าความจริง","**C. Platelet satellitism – platelet ต่ำกว่าความจริง**
+**IgG** bridges platelet GPIIb/IIIa and neutrophil **CD16**; recollect in citrate or heparin.
 
 *Why not the others*
-✗ A: raises Hb, not WBC
-✗ B: RBCs shrink: MCV falls
-✗ D: fragments are counted as platelets
-✗ E: hyperglycemia: MCV and Hct rise","analyzer","images/l3-2/p4_1.jpg","4",""
-"A 42-year-old woman has kidney failure, confusion and many fragmented RBCs. The analyzer reports platelets 160,000/µL, but the smear shows 2 platelets per oil field.
+✗ A: platelet ที่เกาะ neutrophil ไม่ถูกนับ
+✗ B: platelet อยู่รอบเซลล์ ไม่ได้ถูกกิน
+✗ D: เป็นการเรียงตัวของ RBC","clumping","images/cells/satellite.jpg","4","front"
+"เจาะเลือดเด็กได้ยาก หลอด EDTA พบ clot เล็ก ๆ platelet 48,000/µl
 
-**What is the best explanation?**
-A. Glucose swelled the RBCs
-B. The smear method cannot estimate platelets
-C. RBC fragments were counted as platelets
-D. Platelets were counted as WBCs
-E. Cold agglutinins clumped the RBCs","**C. RBC fragments were counted as platelets**
-2 × 20,000 = **40,000/µL**. Fragments are platelet-sized → false high platelets.
+**ควรทำอย่างไร**
+A. ปฏิเสธสิ่งส่งตรวจและเจาะเลือดใหม่
+B. เขี่ย clot ออกแล้วตรวจต่อ
+C. เทเลือดใส่หลอด sodium citrate
+D. อุ่นที่ 37 °C 30 นาที","**A. ปฏิเสธสิ่งส่งตรวจและเจาะเลือดใหม่**
+**A clotted sample cannot be rescued** → recollect, invert 8–10 times.
 
 *Why not the others*
-✗ A: raises MCV and Hct
-✗ B: it can (n × 20,000)
-✗ D: would LOWER the platelet count
-✗ E: lowers the RBC count","analyzer","images/l3-2/p4_2.jpg","4",""
-"A 19-year-old with diabetic ketoacidosis has glucose 920 mg/dL. MCV is 109 fL; two weeks ago it was 87 fL. The smear shows normal-sized RBCs.
+✗ B: platelet ถูกใช้ในการ clot ไปแล้ว
+✗ C: clot แล้วแก้ด้วย anticoagulant อื่นไม่ได้
+✗ D: ใช้กับ cold agglutinin","clumping","images/l3-2/p4_5.jpg","4",""
+"Blood smear ดังรูป เครื่องรายงาน RBC 1.7 x 10⁶/µl, Hct 22%, MCV 129 fl, MCHC 50 g/dl, Hb 11 g/dl
 
-**What is the best explanation?**
-A. RBC swelling in the analyzer diluent
-B. Reticulocytosis
-C. Vitamin B12 deficiency
-D. Lipemia
-E. Too much EDTA","**A. RBC swelling in the analyzer diluent**
-Sugar-loaded RBCs take in water in the diluent → **false ↑ MCV and Hct** (glucose >600).
+**ค่าใดเชื่อถือได้ และควรทำอย่างไร**
+A. MCV เชื่อถือได้ – ให้ vitamin B12
+B. RBC เชื่อถือได้ – รายงานผลได้เลย
+C. Hb เชื่อถือได้ – เจาะใหม่ใส่ sodium citrate
+D. Hb เชื่อถือได้ – อุ่นหลอดที่ 37 °C แล้วตรวจซ้ำ","**D. Hb เชื่อถือได้ – อุ่นหลอดที่ 37 °C แล้วตรวจซ้ำ**
+**Cold agglutinin (IgM, anti-I)**: RBC, Hct ↓; MCV, MCH, MCHC ↑; **Hb stays reliable**.
 
 *Why not the others*
-✗ B: smear would show polychromasia
-✗ C: develops over months; smear would show macrocytes
-✗ D: raises Hb
-✗ E: shrinks RBCs","analyzer","images/l3-2/p3_9.jpg","3",""
-"Only 0.5 mL of blood was placed in a tube made for 3 mL with EDTA.
-
-**Which false result is expected?**
-A. High WBC
-B. High Hb
-C. High platelets
-D. Low MCV
-E. High MCV","**D. Low MCV**
-Excess EDTA is hypertonic → **RBCs shrink**.
+✗ A: MCV สูงปลอมจาก RBC เกาะกลุ่ม
+✗ B: RBC ต่ำปลอม
+✗ C: ใช้กับ platelet clumping","clumping","images/cells/cold.jpg","5","front"
+"**ภาวะใดทำให้เครื่องอัตโนมัติรายงาน WBC ต่ำกว่าความจริง**
+A. NRC สูง
+B. Micro-clots
+C. Giant platelet
+D. Malaria (gametocyte)","**B. Micro-clots**
+NRC, giant platelet, platelet clumping, malaria, cryoglobulin → WBC เพิ่ม; **micro-clots → PLT, WBC, RBC ต่ำ**.
 
 *Why not the others*
-✗ A: seen with NRCs or clumped platelets
-✗ B: seen with lipemia
-✗ C: seen with RBC fragments
-✗ E: seen with high glucose or cold agglutinins","analyzer","images/l3-2/p3_9.jpg","3",""
-"A laboratory wants an analyzer that separates neutrophils from lymphocytes by nucleus and granules, not only by size.
+✗ A: WBC เพิ่ม
+✗ C: มีขนาดเท่า WBC → WBC เพิ่ม
+✗ D: ถูกนับเป็น WBC → WBC เพิ่ม","analyzer","images/l3-2/p4_1.jpg","4",""
+"ผู้ป่วยมี fragmented RBC จำนวนมาก เครื่องรายงาน platelet 160,000/µl แต่ blood smear พบ platelet เฉลี่ย 2 ตัว/oil field
 
-**Which principle is needed?**
-A. Cyanmethemoglobin reaction
-B. Light scattering
-C. Electrical impedance
-D. Centrifugation
-E. Hemocytometer counting","**B. Light scattering**
-**Light scattering** detects size + contents. Impedance detects size only.
+**Platelet ที่แท้จริงประมาณเท่าไหร่ และเพราะเหตุใด**
+A. 4,000/µl – fragmented RBC ถูกนับเป็น platelet
+B. 40,000/µl – fragmented RBC ถูกนับเป็น platelet
+C. 160,000/µl – blood smear ใช้ประเมิน platelet ไม่ได้
+D. 320,000/µl – platelet ถูกนับเป็น WBC","**B. 40,000/µl – fragmented RBC ถูกนับเป็น platelet**
+2 × 20,000 = **40,000/µl**; fragment มีขนาดเท่าเกล็ดเลือด → Plt เพิ่มปลอม.
 
 *Why not the others*
-✗ A: measures Hb
-✗ C: measures volume
-✗ D: gives hematocrit
-✗ E: gives total number","analyzer","images/l3-2/p3_6.jpg","3",""
-"An analyzer reports a normal differential in a patient with weight loss and bruising, but gives a flag.
+✗ A: ต้องคูณ 20,000
+✗ C: blood smear เป็น gold standard
+✗ D: คำนวณผิด","analyzer","images/l3-2/p4_2.jpg","4",""
+"ผู้ป่วยเบาหวาน glucose 920 mg/dl MCV 109 fl แต่ blood smear พบ RBC ขนาดปกติ
 
-**Why must a smear be examined?**
-A. Analyzers cannot measure Hb
-B. A smear gives a more exact total WBC
-C. Analyzers can misclassify blast cells
-D. Analyzers cannot count RBCs
-E. A smear is needed to calculate MCV","**C. Analyzers can misclassify blast cells**
-**Smear = gold standard** for blasts, toxic granules, inclusions, abnormal RBCs and malaria.
+**เกิดจากสาเหตุใด**
+A. RBC เหี่ยวจาก EDTA มากเกินไป
+B. Lipemia ทำให้เลือดขุ่น
+C. RBC บวมจาก diluent osmosis
+D. RBC เกาะกลุ่มจาก autoantibody","**C. RBC บวมจาก diluent osmosis**
+**Hyperglycemia > 600 mg/dl** → MCV เพิ่ม, Hct เพิ่ม.
 
 *Why not the others*
-✗ A: they can
-✗ B: it only gives an estimate
-✗ D: they can
-✗ E: MCV comes from the analyzer","analyzer","images/l3-2/p3_8.jpg","3",""
-"A student examines the very end (tail) of a thin smear and reports that all RBCs lack central pallor.
+✗ A: MCV ลด
+✗ B: Hb เพิ่ม
+✗ D: จะเห็น clumping ใน smear","analyzer","images/l3-2/p3_9.jpg","3",""
+"ใส่เลือด 0.5 ml ในหลอด EDTA ขนาด 3 ml
 
-**What is the best response?**
-A. Re-examine the area where RBCs just touch without overlapping
-B. Report the finding as normal in adults
-C. Examine the thickest part
-D. Diagnose hereditary spherocytosis
-E. Repeat the stain without methanol","**A. Re-examine the area where RBCs just touch without overlapping**
-Tail = too thin, head = too thick. Use the **ideal area** between them.
+**ผลที่ผิดพลาดจากเครื่องอัตโนมัติคือข้อใด**
+A. MCV ลด
+B. MCV เพิ่ม
+C. Hb เพิ่ม
+D. WBC เพิ่ม","**A. MCV ลด**
+สารกันเลือดแข็งมาก เลือดน้อย → RBC **เหี่ยวลง** → MCV ลด.
 
 *Why not the others*
-✗ B: normal RBCs have pallor
-✗ C: cells overlap
-✗ D: wrong area; artifact
-✗ E: methanol is needed to fix the film","smear","images/l3-2/p6_3.jpg","6",""
-"A blood film covers almost the entire slide, reaches both edges and has waves.
-
-**Which film would be correct?**
-A. One quarter of the slide with a thick end
-B. Smooth, full length, even thickness
-C. Thick circle in the center
-D. Any shape if the stain is good
-E. Smooth, half to two thirds of the slide, thinning gradually","**E. Smooth, half to two thirds of the slide, thinning gradually**
-Factors: **drop size, spreader angle (30–40°), speed, pressure, clean slides**.
+✗ B: พบใน hyperglycemia, RBC เกาะกลุ่ม
+✗ C: พบใน lipemia, icterus
+✗ D: พบใน NRC สูง","analyzer","images/l3-2/p3_9.jpg","3",""
+"**หลักการ Light scattering ต่างจาก Electrical impedance อย่างไร**
+A. วัดได้เฉพาะ cell size
+B. ใช้วัด Hb ด้วยการดูดกลืนแสง
+C. แยก blast cell ได้แม่นยำกว่า blood smear
+D. วัดได้ทั้ง cell size และ cell contents (nucleus, granules)","**D. วัดได้ทั้ง cell size และ cell contents (nucleus, granules)**
+Impedance = size; **light scattering = size + contents**.
 
 *Why not the others*
-✗ A: too short
-✗ B: must thin out gradually
-✗ C: thick film for malaria
-✗ D: shape affects cell distribution","smear","images/l3-2/p5_7.jpg","5",""
-"A 34-year-old forest worker has high fever every other day. Few parasites are expected in the blood.
-
-**Which preparation is most sensitive for finding them?**
-A. Vital stain for reticulocytes
-B. Thick film
-C. Thin film
-D. Microhematocrit
-E. Cover slip film for differential count","**B. Thick film**
-**Thick film** looks at more blood per field → detects malaria.
+✗ A: เป็น electrical impedance
+✗ B: เป็น colorimetric
+✗ C: blood smear เป็น gold standard","analyzer","images/l3-2/p3_6.jpg","3",""
+"**ข้อใดเป็นเหตุผลที่ต้องดู blood smear แม้เครื่องอัตโนมัติรายงานค่าปกติ**
+A. เครื่องวัด Hb ไม่ได้
+B. เครื่องไม่สามารถระบุ blast cells, toxic granules และ malaria ได้
+C. เครื่องนับ platelet ไม่ได้
+D. เครื่องคำนวณ MCV ไม่ได้","**B. เครื่องไม่สามารถระบุ blast cells, toxic granules และ malaria ได้**
+Blood smear examination = **gold standard**.
 
 *Why not the others*
-✗ A: shows RNA
-✗ C: better for morphology, less sensitive
-✗ D: measures packed cell volume
-✗ E: small volume","smear","images/l3-2/p5_5.jpg","5",""
-"A 45-year-old man has vomited for 2 days. Hb 18.8 g/dL, Hct 57%, RBC 6.3 ×10⁶/µL. After 3 L of fluid, Hb is 14.9 g/dL.
-
-**What was the cause of the first result?**
-A. Polycythemia vera
-B. Chronic lung disease
-C. High altitude exposure
-D. Reduced plasma volume
-E. EPO-producing kidney disease","**D. Reduced plasma volume**
-**Dehydration** concentrates cells: relative, not absolute, increase.
+✗ A: วัดได้ด้วย OD
+✗ C: นับได้ด้วย impedance
+✗ D: คำนวณได้","analyzer","images/l3-2/p3_8.jpg","3",""
+"**ควรดูลักษณะรูปร่างของเม็ดเลือดแดงที่บริเวณใดของ smear**
+A. ปลายสเมียร์
+B. หัวสเมียร์
+C. บริเวณที่เซลล์เรียงตัวชิดกันแต่ไม่ซ้อนทับกัน
+D. ขอบด้านข้างของสเมียร์","**C. บริเวณที่เซลล์เรียงตัวชิดกันแต่ไม่ซ้อนทับกัน**
+**Ideal area** อยู่ระหว่างหัวและปลายสเมียร์.
 
 *Why not the others*
-✗ A: would persist after fluid
-✗ B: would persist after fluid
-✗ C: would persist after fluid
-✗ E: would persist after fluid","interpretation","images/l3-2/p6_7.jpg","6",""
-"A 61-year-old man with chronic renal failure has Hb 8.4 g/dL, MCV 90 fL and low reticulocytes.
-
-**What is the main cause of the anemia?**
-A. Low erythropoietin
-B. Hemolysis
-C. Iron overload
-D. High erythropoietin
-E. Folate deficiency","**A. Low erythropoietin**
-**Chronic renal failure → low EPO** → normocytic anemia.
+✗ A: บางเกินไป
+✗ B: หนาเกินไป เซลล์ซ้อนทับกัน
+✗ D: ไม่ใช่ ideal area","smear","images/l3-2/p6_3.jpg","6",""
+"**ข้อใดไม่ใช่ลักษณะของ smear เลือดที่ดี**
+A. ยาวเต็มสไลด์ และขอบจดขอบ slide
+B. ความหนาค่อย ๆ บางลง
+C. เรียบ ไม่เป็นคลื่น
+D. ยาวประมาณ 1/2 - 2/3 ของ slide","**A. ยาวเต็มสไลด์ และขอบจดขอบ slide**
+Smear ที่ดี: **1/2–2/3 ของ slide, ขอบไม่จดขอบ slide**, มุมตัวไถ 30–40°.
 
 *Why not the others*
-✗ B: reticulocytes would be high
-✗ C: does not cause this
-✗ D: raises Hb
-✗ E: MCV would be high","interpretation","images/l3-2/p6_5.jpg","6",""
-"A 15-year-old boy has had high fever for 4 days, headache and petechiae. WBC 2,100/µL, platelets 45,000/µL, Hct 51% (baseline 42%). The smear shows no platelet clumps.
+✗ B: เป็นลักษณะที่ดี
+✗ C: เป็นลักษณะที่ดี
+✗ D: เป็นลักษณะที่ดี","smear","images/l3-2/p5_7.jpg","5",""
+"ผู้ป่วยไข้สูง สงสัย malaria
 
-**What is the most likely diagnosis?**
-A. Iron deficiency anemia
+**ควรเตรียม blood smear แบบใดเพื่อค้นหาเชื้อ**
+A. Cover slip method
+B. Microhematocrit
+C. Vital stain
+D. Thick film","**D. Thick film**
+**Thick film (malaria)**.
+
+*Why not the others*
+✗ A: ไม่ใช่วิธีสำหรับ malaria ในสไลด์
+✗ B: วัด Hct
+✗ C: ใช้ดู reticulocyte","smear","images/l3-2/p5_5.jpg","5",""
+"ผู้ป่วยท้องเสียมาก Hb 18.8 g/dl, Hct 57% หลังได้รับสารน้ำ Hb เหลือ 14.9 g/dl
+
+**สาเหตุของ Hb สูงในครั้งแรกคือข้อใด**
+A. High altitude
+B. Dehydration
+C. Kidney diseases (high EPO)
+D. Lung disease (fibrosis)","**B. Dehydration**
+High RBC, Hb, Hct จาก plasma ลดลง = **dehydration (diarrhea)**.
+
+*Why not the others*
+✗ A: ไม่กลับมาปกติหลังให้สารน้ำ
+✗ C: ไม่กลับมาปกติหลังให้สารน้ำ
+✗ D: ไม่กลับมาปกติหลังให้สารน้ำ","interpretation","images/l3-2/p6_7.jpg","6",""
+"**ข้อใดทำให้ Hb และ Hct ต่ำโดยไม่มีการสูญเสียหรือสร้าง RBC ลดลง**
+A. Chronic renal failure
+B. Bone marrow failure
+C. Fluid overload / Overhydration
+D. GI bleeding","**C. Fluid overload / Overhydration**
+**Fluid overload** เจือจางเลือด ทำให้ค่าลดลง.
+
+*Why not the others*
+✗ A: low EPO → สร้างลดลง
+✗ B: สร้างลดลง
+✗ D: สูญเสียเลือด","interpretation","images/l3-2/p6_5.jpg","6",""
+"ผู้ป่วยชายอายุ 15 ปี ไข้สูง 4 วัน มี petechiae WBC 2,100/µl, platelet 45,000/µl, Hct 51% (เดิม 42%) ไม่พบ platelet clumping
+
+**โรคใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. Dengue hemorrhagic fever
 B. EDTA-dependent pseudothrombocytopenia
 C. Essential thrombocythemia
-D. Dengue hemorrhagic fever
-E. Bacterial sepsis with left shift","**D. Dengue hemorrhagic fever**
-Low WBC + low platelets + **rising Hct** in a febrile teenager → dengue.
+D. Iron deficiency anemia","**A. Dengue hemorrhagic fever**
+Low WBC + low platelet + **Hct สูงขึ้น** + ไข้.
 
 *Why not the others*
-✗ A: Hct would be low
-✗ B: excluded by the smear
-✗ C: platelets are high
-✗ E: rising Hct and leukopenia fit dengue better","interpretation","images/l3-2/p6_9.jpg","6",""
-"A 50-year-old woman has platelets of 720,000/µL. She had her spleen removed 2 weeks ago after trauma. She feels well.
-
-**What is the most likely cause?**
-A. Disseminated intravascular coagulation
+✗ B: smear ต้องพบ clumps และไม่มีเลือดออก
+✗ C: platelet สูง
+✗ D: Hct ต่ำ","interpretation","images/l3-2/p6_9.jpg","6",""
+"**ภาวะใดทำให้ platelet สูง**
+A. DIC
 B. Hypersplenism
-C. Essential thrombocythemia
-D. Chronic myeloid leukemia
-E. Reactive increase after splenectomy","**E. Reactive increase after splenectomy**
-Splenectomy removes the storage site for **1/3 of platelets**.
+C. ITP
+D. Splenectomy","**D. Splenectomy**
+High Plt: ET, PV, MF, CML, inflammation/infection, **surgery (splenectomy)**.
 
 *Why not the others*
-✗ A: lowers platelets
-✗ B: lowers platelets
-✗ C: considered when reactive causes are excluded
-✗ D: WBC would be high","interpretation","images/l3-2/p6_9.jpg","6",""
-"A 28-year-old woman has joint pain, a facial rash and WBC 2,600/µL.
-
-**Which cause of leukopenia is most likely?**
+✗ A: platelet ต่ำ
+✗ B: platelet ต่ำ
+✗ C: platelet ต่ำ","interpretation","images/l3-2/p6_9.jpg","6",""
+"**ภาวะใดทำให้ WBC ต่ำ**
 A. Burn
-B. Bacterial infection with left shift
-C. Autoimmune disease
-D. Physical stress
-E. Chronic myeloid leukemia","**C. Autoimmune disease**
-**SLE** is a listed cause of low WBC. High WBC: infection, inflammation, leukemia, stress, burn.
+B. SLE
+C. Stress
+D. Inflammation","**B. SLE**
+Low WBC: BM diseases, infection, cancer, toxin, **autoimmune (SLE)**, hypersplenism, radiation.
 
 *Why not the others*
-✗ A: raises WBC
-✗ B: usually raises WBC
-✗ D: raises WBC
-✗ E: raises WBC","interpretation","images/l3-2/p6_8.jpg","6",""
-"Five results are ready at the same time.
-
-**Which one needs an immediate call to the physician?**
-A. Hb 17.5 g/dL
-B. Hb 6.2 g/dL
-C. Hct 34%
-D. WBC 13,500/µL
-E. Platelets 120,000/µL","**B. Hb 6.2 g/dL**
-Critical: **Hb <7 or >20, Hct <20 or >60, WBC <2,000 or >30,000, platelets <50,000 or >1,000,000**, neutrophils <500.
+✗ A: WBC สูง
+✗ C: WBC สูง
+✗ D: WBC สูง","interpretation","images/l3-2/p6_8.jpg","6",""
+"**ผลใดเป็น critical value ที่ต้องแจ้งแพทย์ทันที**
+A. Hb 17.5 g/dl, WBC 6,000/µl, platelet 200,000/µl
+B. Hb 9.0 g/dl, WBC 13,500/µl, platelet 200,000/µl
+C. Hb 6.2 g/dl, WBC 6,000/µl, platelet 200,000/µl
+D. Hb 9.0 g/dl, WBC 6,000/µl, platelet 120,000/µl","**C. Hb 6.2 g/dl, WBC 6,000/µl, platelet 200,000/µl**
+**Hb < 7 or > 20, Hct < 20 or > 60, WBC < 2,000 or > 30,000, platelet < 50,000 or > 1,000,000**.
 
 *Why not the others*
-✗ A: slightly high, below 20
-✗ C: low, but above 20%
-✗ D: high, but below 30,000
-✗ E: low, but above 50,000","critical","images/l3-2/p7_1.jpg","7",""
-"A smear made directly from a finger prick shows platelet clumps at the feathered edge. The EDTA venous sample from the same patient has a normal platelet count and no clumps.
+✗ A: Hb critical > 20
+✗ B: WBC critical > 30,000
+✗ D: platelet critical < 50,000","critical","images/l3-2/p7_1.jpg","7",""
+"Blood smear จากปลายนิ้วพบ platelet clumping แต่ blood smear จาก EDTA venous blood ไม่พบ และ platelet ปกติ
 
-**What is the most likely cause?**
-A. Cold agglutinin
+**เกิดจากสาเหตุใด**
+A. Platelet ถูกกระตุ้นโดย tissue fluid ขณะเจาะปลายนิ้ว
 B. EDTA-dependent antibodies
-C. Too much EDTA
-D. Platelet activation during capillary collection
-E. True thrombocytopenia","**D. Platelet activation during capillary collection**
-Wipe away the first drop, puncture deeply, **do not squeeze**, smear at once.
+C. Cold agglutinins
+D. Platelet satellitism","**A. Platelet ถูกกระตุ้นโดย tissue fluid ขณะเจาะปลายนิ้ว**
+**Capillary collection artifact**: เช็ดหยดแรกทิ้ง เจาะลึกพอ ไม่บีบ และไถ smear ทันที.
 
 *Why not the others*
-✗ A: clumps RBCs
-✗ B: clumps would be in the EDTA sample
-✗ C: no EDTA is used in a direct smear
-✗ E: venous count is normal","clumping","images/l3-2/p4_6.jpg","4",""
-"A student asks why EDTA, not heparin, is the standard anticoagulant for CBC.
-
-**What is the best answer?**
-A. It stops glycolysis
-B. It chelates Ca²⁺ and preserves cell size and shape
-C. It activates antithrombin
-D. It never affects platelets
-E. It allows blood to clot","**B. It chelates Ca²⁺ and preserves cell size and shape**
-**K₂EDTA** is the recommended anticoagulant for CBC.
-
-*Why not the others*
-✗ A: sodium fluoride
-✗ C: heparin
-✗ D: it can cause pseudothrombocytopenia
-✗ E: that is a plain tube","clumping","images/l3-2/p4_3.jpg","4",""
+✗ B: จะพบใน EDTA blood
+✗ C: เกาะกลุ่มเป็น RBC
+✗ D: พบใน EDTA blood รอบ neutrophil","clumping","images/l3-2/p4_6.jpg","4",""
 "การใช้เครื่องวิเคราะห์เม็ดเลือดอัตโนมัติ อ่านค่าเม็ดเลือดขาวของผู้ป่วยรายหนึ่งได้สูงกว่าความเป็นจริง สาเหตุเกิดจาก
 A. ผู้ป่วยเป็นโรค autoimmune
 B. มี nucleated red blood cells ในเลือด

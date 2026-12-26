@@ -1,199 +1,313 @@
 "front","back","tags","image","slide","show"
-"A 25-year-old man is pale and jaundiced. LDH and indirect bilirubin are high. Reticulocytes are 12%.
-
-**Which other result is expected?**
-A. High ferritin only
-B. Bilirubin in urine
-C. Low haptoglobin
-D. Low urobilinogen
-E. Low MCHC","**C. Low haptoglobin**
-Haptoglobin binds **free Hb** and is cleared.
+"**จากรูป Blood smear ลักษณะดังกล่าว พบได้ในโรคใด**
+A. AIHA
+B. G6PD deficiency
+C. Hereditary Elliptocytosis
+D. Hereditary Spherocytosis
+E. PNH","**C. Hereditary Elliptocytosis**
+**Elliptocytes** เต็ม smear (> 25%) จาก defect ของ **spectrin, protein 4.1**.
 
 *Why not the others*
-✗ A: not the key change
-✗ B: unconjugated bilirubin is not water soluble
-✗ D: it goes up
-✗ E: not a feature of hemolysis","retic !","lectures/l6/slide_017.jpg","17",""
-"A woman has anemia, jaundice and a palpable spleen. Urine is yellow. Smear shows spherocytes.
+✗ A: spherocyte และ agglutination
+✗ B: bite cell, eccentrocyte
+✗ D: spherocyte
+✗ E: ไม่มี elliptocyte เด่น
 
-**Where are her red cells destroyed?**
-A. Inside blood vessels
-B. Intestine
-C. Kidney
-D. Bone marrow
-E. Splenic macrophages","**E. Splenic macrophages**
-Splenomegaly, spherocytes, no hemoglobinuria = **extravascular**.
+*Post-test question*","post-test HE","images/cells/pt_l6_elliptocyte.jpg","55","front"
+"**จากรูป ลักษณะเม็ดเลือดแดงที่ลูกศรชี้ มีชื่อเรียกว่าอะไร**
+A. Spherocyte
+B. Rouleaux Formation
+C. Autoagglutination
+D. Schistocyte
+E. Macroovalocyte","**C. Autoagglutination**
+Irregular, grape-like clumps = **autoagglutination**.
 
 *Why not the others*
-✗ A: would give hemoglobinuria
-✗ B: not a site of destruction
-✗ C: not a site of destruction
-✗ D: that is ineffective erythropoiesis","mechanism !","lectures/l6/slide_028.jpg","28",""
-"MCV is 122 fL, LDH is very high, indirect bilirubin is raised, and RPI is 0.7.
+✗ A: เป็นเซลล์เดี่ยว กลม ทึบ
+✗ B: เรียงเหมือนเหรียญ
+✗ D: เป็นเศษเซลล์ขนาดเล็ก
+✗ E: เซลล์เดี่ยวใหญ่รูปไข่
 
-**What is the best explanation?**
-A. Acute bleeding
-B. Ineffective erythropoiesis
-C. Hereditary spherocytosis
+*Post-test question*","post-test AIHA","images/cells/pt_l6_agglutination.jpg","78","front"
+"**จากรูป ลักษณะเม็ดเลือดแดงที่ลูกศรชี้ พบได้ในโรคหรือภาวะใด**
+A. AIHA
+B. PNH
+C. G6PD deficiency
+D. Hereditary Spherocytosis
+E. DIC","**A. AIHA**
+**AIHA**, especially cold agglutinin disease (IgM).
+
+*Why not the others*
+✗ B: complement-mediated lysis ไม่มี agglutination
+✗ C: eccentrocyte, bite cell
+✗ D: spherocyte, DAT negative
+✗ E: schistocyte
+
+*Post-test question*","post-test AIHA","images/cells/pt_l6_agglutination.jpg","78","front"
+"**จากรูป ลักษณะเม็ดเลือดแดงที่ลูกศรชี้ มีชื่อเรียกว่าอะไร**
+A. Polychromasia
+B. Schistocyte
+C. Eccentrocyte
+D. Target cell
+E. Tear drop cell","**C. Eccentrocyte**
+Hb shifted to one side = **eccentrocyte (blister, bleb cell)**.
+
+*Why not the others*
+✗ A: เซลล์ใหญ่สีเทาน้ำเงิน
+✗ B: เศษเซลล์มีมุมแหลม
+✗ D: มีจุด Hb ตรงกลาง
+✗ E: มีหางเดียว
+
+*Post-test question*","post-test G6PD","images/cells/pt_l6_eccentrocyte.jpg","102","front"
+"**จากรูป ลักษณะเม็ดเลือดแดงที่ลูกศรชี้ พบได้ในโรคใด**
+A. AIHA
+B. PNH
+C. G6PD deficiency
+D. Hereditary Spherocytosis
+E. TTP","**C. G6PD deficiency**
+**Oxidative hemolysis**: eccentrocyte, bite cell, Heinz bodies.
+
+*Why not the others*
+✗ A: spherocyte, autoagglutination
+✗ B: CD55, CD59 deficient cells
+✗ D: spherocyte
+✗ E: schistocyte
+
+*Post-test question*","post-test G6PD","images/cells/pt_l6_eccentrocyte.jpg","102","front"
+"จากรูป Blood smear ของคนไทยที่ไม่มีอาการ
+
+**ความผิดปกตินี้เกิดจาก protein ใด และผล OF test เป็นอย่างไร**
+A. Band 3 – OF test increased
+B. Ankyrin – OF test increased
+C. Band 3 – OF test normal
+D. α-Spectrin – OF test increased
+E. CD59 – OF test normal","**C. Band 3 – OF test normal**
+**Southeast Asian ovalocytosis (SAO)**: rigid RBC, resistance to malaria, asymptomatic.
+
+*Why not the others*
+✗ A: OF ของ SAO ปกติ
+✗ B: พบใน HS
+✗ D: พบใน HPP
+✗ E: พบใน PNH","HE","images/cells/sao.jpg","60","front"
+"จากรูป Blood smear ของเด็กที่ซีด เหลือง ม้ามโต MCHC สูง Direct Coombs' test: negative
+
+**ผลการตรวจใดสนับสนุนโรคนี้**
+A. OF test increased และ EMA binding test ผิดปกติ
+B. CD55, CD59 deficient cells
+C. Fluorescent spot test ผิดปกติ
+D. Heinz bodies positive
+E. Cold agglutinin titer สูง","**A. OF test increased และ EMA binding test ผิดปกติ**
+**Hereditary spherocytosis**: defect ใน vertical interaction (ankyrin, band 3, protein 4.2, spectrin).
+
+*Why not the others*
+✗ B: PNH
+✗ C: G6PD deficiency
+✗ D: G6PD deficiency
+✗ E: cold agglutinin disease","HS !","images/cells/hs.jpg","43","front"
+"**ข้อใดแยก Hereditary spherocytosis ออกจาก Warm AIHA ได้ดีที่สุด**
+A. Spherocyte ใน blood smear
+B. Reticulocyte count
+C. Indirect bilirubin
+D. Direct Coombs' test
+E. Splenomegaly","**D. Direct Coombs' test**
+HS: **DAT negative**; AIHA: **DAT positive**.
+
+*Why not the others*
+✗ A: พบทั้งสองโรค
+✗ B: สูงทั้งสองโรค
+✗ C: สูงทั้งสองโรค
+✗ E: พบได้ทั้งสองโรค","HS !","lectures/l6/slide_048.jpg","48",""
+"จากรูป Blood smear ของผู้ป่วยหญิง SLE ที่ซีดและเหลือง
+
+**ผล Direct Coombs' test ใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. C3 only
+B. IgG ± C3
+C. Negative
+D. IgM only
+E. Anti-P IgG","**B. IgG ± C3**
+Secondary **warm AIHA** (SLE): spherocyte, extravascular hemolysis ที่ spleen.
+
+*Why not the others*
+✗ A: cold agglutinin disease, PCH
+✗ C: HS
+✗ D: IgM หลุดออกเมื่ออุ่น
+✗ E: PCH ในเด็ก","AIHA !","images/cells/aiha.jpg","71","front"
+"จากรูป หลอดเลือดที่ 37 °C และ 4 °C ของผู้ป่วยหลังติดเชื้อ Mycoplasma pneumoniae
+
+**Antibody ที่เกี่ยวข้องและอวัยวะหลักที่ทำลาย RBC คือข้อใด**
+A. IgM (anti-I) – Spleen
+B. IgG – Spleen
+C. IgG (anti-P) – Liver
+D. IgA – Bone marrow
+E. IgM (anti-I) – Liver","**E. IgM (anti-I) – Liver**
+**Cold reactive AIHA**: IgM, complement, DAT = C3 only.
+
+*Why not the others*
+✗ A: spleen เป็นของ warm AIHA
+✗ B: warm AIHA
+✗ C: PCH เป็น intravascular
+✗ D: ไม่ใช่","AIHA !","images/cells/coldtube.jpg","69","front"
+"จากรูป supravital stain ของผู้ป่วยที่ได้ dapsone มา 2 วัน
+
+**Inclusion ที่เห็นคืออะไร และมีผลอย่างไรต่อเม็ดเลือดแดง**
+A. Heinz bodies – complement ทำให้เกิด MAC
+B. Howell-Jolly bodies – พบหลัง splenectomy
+C. Heinz bodies – macrophage กัดออกเกิด bite cell
+D. Pappenheimer bodies – ย้อม Prussian blue ติด
+E. Reticulocyte – RNA ที่เหลืออยู่","**C. Heinz bodies – macrophage กัดออกเกิด bite cell**
+**Hb denaturation** → Heinz bodies → **bite cell**.
+
+*Why not the others*
+✗ A: MAC เป็นกลไกของ PNH
+✗ B: เป็น nuclear remnant
+✗ D: เป็น iron granules
+✗ E: เป็นเส้นใย ไม่ใช่ก้อนติดขอบเซลล์","G6PD !","images/cells/heinz.jpg","92","front"
+"จากรูป ผู้ป่วยชายมีปัสสาวะสีเข้มหลังได้ยา ตรวจ G6PD ขณะ reticulocyte 15% ได้ผลปกติ
+
+**ข้อใดแปลผลถูกต้องที่สุด**
+A. False negative เพราะ young RBC มี enzyme activity สูง
+B. ตัดโรค G6PD deficiency ออกได้
+C. เป็น AIHA เพราะพบเซลล์ในรูป
+D. เป็น HS เพราะ G6PD ปกติ
+E. False positive จาก hemoglobinuria","**A. False negative เพราะ young RBC มี enzyme activity สูง**
+**Reticulocyte ↑ → false negative** → ตรวจซ้ำหลังพ้นระยะ hemolysis.
+
+*Why not the others*
+✗ B: reticulocyte สูงทำให้ผลปกติปลอม
+✗ C: เซลล์ในรูปเป็น bite cell
+✗ D: ไม่ใช่ spherocyte เด่น
+✗ E: ผลคือ false negative","G6PD !","images/cells/bite.jpg","102","front"
+"**ยาหรือสารใดปลอดภัยที่สุดในผู้ป่วย G6PD deficiency**
+A. Primaquine
+B. Nitrofurantoin
+C. Methylene blue
+D. Acetaminophen
+E. Naphthalene (ลูกเหม็น)","**D. Acetaminophen**
+Unsafe: **dapsone, primaquine, nitrofurantoin, nalidixic acid, methylene blue, naphthalene, fava beans**.
+
+*Why not the others*
+✗ A: unsafe
+✗ B: unsafe
+✗ C: unsafe
+✗ E: unsafe","G6PD !","lectures/l6/slide_097.jpg","97",""
+"จากรูป เซลล์ที่ลูกศรชี้ พบในหญิงอายุ 30 ปี ไข้ สับสน platelet 10,000/µl PT/aPTT ปกติ
+
+**โรคใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. DIC
+B. TTP
+C. HUS
+D. AIHA
+E. PNH","**B. TTP**
+**TTP pentad**: MAHA, thrombocytopenia, neurological symptoms, renal dysfunction, fever (ADAMTS13 deficiency).
+
+*Why not the others*
+✗ A: PT/aPTT ผิดปกติ
+✗ C: พบในเด็ก หลังท้องเสีย acute renal failure เด่น
+✗ D: spherocyte, platelet ปกติ
+✗ E: ไม่มี schistocyte เด่น","MAHA !","images/cells/schistocyte.jpg","115","front"
+"จากรูป Blood smear ของผู้ป่วย bacterial sepsis platelet 25,000/µl PT และ aPTT prolonged
+
+**โรคหรือภาวะใดสัมพันธ์กับผู้ป่วยรายนี้**
+A. TTP
+B. HUS
+C. Hereditary Elliptocytosis
 D. G6PD deficiency
-E. Autoimmune hemolysis","**B. Ineffective erythropoiesis**
-Cells die **in the marrow**: low RPI separates it from true hemolysis.
+E. DIC","**E. DIC**
+Schistocyte ↑ + platelet ↓ + **coagulation test abnormal** = DIC.
 
 *Why not the others*
-✗ A: LDH is normal
-✗ C: RPI would be >2
-✗ D: RPI would be >2
-✗ E: RPI would be >2","mechanism !","lectures/l6/slide_009.jpg","9",""
-"A child has spherocytes, high MCHC and a negative DAT. His father had a splenectomy.
+✗ A: PT/aPTT ปกติ
+✗ B: PT/aPTT ปกติ
+✗ C: elliptocyte > 25%
+✗ D: platelet และ coagulation ปกติ","MAHA !","images/cells/maha.jpg","115","front"
+"ผู้ป่วยชาย morning hemoglobinuria, pancytopenia และ thrombosis
 
-**Which protein is most often defective?**
-A. Ankyrin
-B. α-spectrin
-C. Glycophorin A
-D. CD59
-E. β-globin","**A. Ankyrin**
-Most common in **HS**; vertical linkage is lost.
-
-*Why not the others*
-✗ B: most common in elliptocytosis
-✗ C: not a cause
-✗ D: PNH
-✗ E: hemoglobin disease","HS !","lectures/l6/slide_037.jpg","37",""
-"A boy has suspected hereditary spherocytosis.
-
-**Which result supports it best?**
-A. Heinz bodies
-B. Reduced EMA binding
-C. Positive DAT
-D. Decreased osmotic fragility
-E. CD55 loss","**B. Reduced EMA binding**
-EMA binds **band 3**; less membrane = less binding.
-
-*Why not the others*
-✗ A: G6PD deficiency
-✗ C: autoimmune hemolysis
-✗ D: thalassemia, target cells
-✗ E: PNH","HS !","lectures/l6/slide_048.jpg","48",""
-"A healthy man from southern Thailand has this smear.
-
-**What advantage may he have?**
-A. Protection from iron overload
-B. Protection from malaria
-C. Protection from EBV
-D. Protection from thrombosis
-E. Better oxygen release","**B. Protection from malaria**
-**Southeast Asian ovalocytosis**: stiff band 3 membrane.
-
-*Why not the others*
-✗ A: no link
-✗ C: no link
-✗ D: no link
-✗ E: no link","HE","images/cells/sao.jpg","60","front"
-"A woman with SLE has jaundice, Hb 7 g/dL and spherocytes.
-
-**Which test is most useful now?**
-A. G6PD assay
-B. Osmotic fragility
-C. Bone marrow biopsy
-D. Direct antiglobulin test
-E. Hb typing","**D. Direct antiglobulin test**
-Finds **IgG/C3 on red cells**: AIHA.
-
-*Why not the others*
-✗ A: spherocytes and SLE point to AIHA
-✗ B: high in any spherocytosis
-✗ C: not needed first
-✗ E: not a hemoglobin problem","AIHA !","lectures/l6/slide_072.jpg","72",""
-"After *Mycoplasma* pneumonia a man has anemia. His blood is shown at two temperatures.
-
-**Which DAT result fits?**
-A. IgG only
-B. IgA only
-C. IgM strongly positive
-D. C3 only
-E. Negative for both","**D. C3 only**
-**IgM** falls off in the warm; complement stays.
-
-*Why not the others*
-✗ A: warm AIHA
-✗ B: rare
-✗ C: routine DAT detects IgG and C3
-✗ E: complement is on the cells","AIHA !","images/cells/coldtube.jpg","69","front"
-"A man with G6PD deficiency needs treatment.
-
-**Which drug is most dangerous?**
-A. Paracetamol
-B. Chloroquine
-C. Primaquine
-D. Amoxicillin
-E. Aspirin","**C. Primaquine**
-A strong **oxidant**.
-
-*Why not the others*
-✗ A: probably safe at normal dose
-✗ B: probably safe
-✗ D: safe
-✗ E: probably safe at normal dose","G6PD !","lectures/l6/slide_097.jpg","97",""
-"A man has dark urine 2 days after dapsone. A supravital stain is shown.
-
-**What are the inclusions?**
-A. Denatured hemoglobin
-B. Ribosomal RNA
-C. Malaria parasites
-D. Iron granules
-E. DNA remnants","**A. Denatured hemoglobin**
-**Heinz bodies** from oxidant damage.
-
-*Why not the others*
-✗ B: reticulocytes, stippling
-✗ C: rings, on Wright or Giemsa
-✗ D: Pappenheimer bodies
-✗ E: Howell–Jolly bodies","G6PD !","images/cells/heinz.jpg","92","front"
-"A 30-year-old woman has fever, confusion, platelets 10,000 and schistocytes. PT and aPTT are normal.
-
-**What is the cause?**
-A. Low ADAMTS13 activity
+**ความผิดปกติใดเป็นต้นเหตุของโรคนี้**
+A. ADAMTS13 deficiency
 B. Shiga toxin
-C. Factor consumption
-D. Antiplatelet antibody
-E. PIGA mutation","**A. Low ADAMTS13 activity**
-**TTP**: ultra-large vWF forms platelet clots.
+C. PIG-A gene mutation ทำให้ขาด GPI anchor
+D. Ankyrin defect
+E. NADPH ลดลง","**C. PIG-A gene mutation ทำให้ขาด GPI anchor**
+**PNH**: ไม่มี **CD55, CD59** → complement-induced intravascular hemolysis.
 
 *Why not the others*
-✗ B: HUS: child, bloody diarrhea, kidney
-✗ C: DIC: PT/aPTT long
-✗ D: ITP: no schistocytes
-✗ E: PNH: no schistocytes","MAHA !","lectures/l6/slide_106.jpg","106",""
-"A man has dark morning urine, pancytopenia and a clot. CD55 and CD59 are absent.
+✗ A: TTP
+✗ B: HUS
+✗ D: HS
+✗ E: G6PD deficiency","PNH !","lectures/l6/slide_118.jpg","118",""
+"จากรูป urine sediment ย้อม Prussian blue
 
-**What destroys his red cells?**
-A. Splenic trapping alone
-B. Oxidant stress
-C. IgG and macrophages
-D. Fibrin strands
-E. Complement","**E. Complement**
-Without CD55/59 the **MAC** lyses cells.
-
-*Why not the others*
-✗ A: PNH is intravascular
-✗ B: G6PD deficiency
-✗ C: warm AIHA
-✗ D: MAHA","PNH !","lectures/l6/slide_118.jpg","118",""
-"Urine sediment stained with Prussian blue is shown.
-
-**What does it mean?**
-A. Extravascular hemolysis
-B. Acute bacterial cystitis
-C. Chronic intravascular hemolysis
-D. Glomerulonephritis
-E. Rhabdomyolysis","**C. Chronic intravascular hemolysis**
-**Hemosiderinuria**: tubular cells store iron, then shed.
+**ลักษณะนี้พบได้ในโรคใด**
+A. PNH
+B. Hereditary Spherocytosis
+C. Hereditary Elliptocytosis (heterozygous)
+D. Warm AIHA
+E. SAO","**A. PNH**
+**Hemosiderinuria** = chronic **intravascular** hemolysis.
 
 *Why not the others*
-✗ A: no free Hb in urine
-✗ B: no iron
-✗ D: red cell casts
-✗ E: myoglobin","PNH !","images/cells/hemosiderin.jpg","125","front"
+✗ B: extravascular hemolysis
+✗ C: asymptomatic
+✗ D: ส่วนใหญ่เป็น extravascular
+✗ E: asymptomatic","PNH !","images/cells/hemosiderin.jpg","125","front"
+"ผู้ป่วยหญิงซีด เหลือง คลำม้ามได้ ปัสสาวะไม่เป็นสีน้ำตาลเข้ม indirect bilirubin สูง haptoglobin ปกติ
+
+**โรคใดสัมพันธ์กับผู้ป่วยรายนี้มากที่สุด**
+A. G6PD deficiency
+B. PNH
+C. TTP
+D. Hereditary Spherocytosis
+E. HUS","**D. Hereditary Spherocytosis**
+**Extravascular**: splenomegaly +, hemoglobinuria −, haptoglobin normal or ↓.
+
+*Why not the others*
+✗ A: intravascular, haptoglobin ต่ำ
+✗ B: intravascular, hemoglobinuria
+✗ C: intravascular, schistocyte
+✗ E: intravascular, schistocyte","mechanism !","lectures/l6/slide_028.jpg","28",""
+"**ผลการตรวจข้อใดไม่พบใน pre-hepatic jaundice จาก hemolysis**
+A. Unconjugated bilirubin สูง
+B. Urine bile positive
+C. Urine urobilinogen เพิ่มขึ้น
+D. LDH สูง
+E. Haptoglobin ลดลง","**B. Urine bile positive**
+Hemolysis: **bile in urine – negative**; positive ใน hepatic/post-hepatic.
+
+*Why not the others*
+✗ A: พบ
+✗ C: พบ
+✗ D: พบ
+✗ E: พบ","retic !","lectures/l6/slide_017.jpg","17",""
+"ผู้ป่วย MCV 122 fl, LDH สูงมาก, indirect bilirubin สูง, RPI 0.7
+
+**ข้อใดอธิบายได้ดีที่สุด**
+A. Compensated hemolytic state
+B. Hereditary Spherocytosis
+C. Acute hemolysis จาก G6PD deficiency
+D. Hepatic jaundice
+E. Ineffective erythropoiesis","**E. Ineffective erythropoiesis**
+**RPI < 2 + erythroid hyperplasia**: megaloblastic anemia, thalassemia, MDS.
+
+*Why not the others*
+✗ A: RPI > 2
+✗ B: RPI > 2, MCHC สูง
+✗ C: RPI > 2
+✗ D: ไม่อธิบาย MCV และ RPI","mechanism !","lectures/l6/slide_009.jpg","9",""
+"จากรูป Blood smear ของช่างทำงานโรงงาน battery ปวดท้อง ความจำแย่ลง MCV 70 fl
+
+**ผลการตรวจใดสนับสนุนโรคนี้มากที่สุด**
+A. Serum B12 ต่ำ
+B. CD59 deficient cells
+C. ALA ในเลือดและปัสสาวะสูง
+D. Direct Coombs' test: positive
+E. EMA binding test ผิดปกติ","**C. ALA ในเลือดและปัสสาวะสูง**
+**Lead poisoning**: interferes with heme synthesis → ALA ↑, basophilic stippling; รักษาด้วย chelating agent.
+
+*Why not the others*
+✗ A: MCV สูง
+✗ B: PNH
+✗ D: AIHA
+✗ E: HS","lead","images/cells/lead.jpg","131","front"
 "A 29-year-old man presents with anemia, jaundice and passes dark urine after a fever for 3 days. PE: liver and spleen are not palpable. Hb 12 g/dL, WBC 12,000/µL (N 80%, L 20%), platelet 250,000/µL, reticulocyte count 10%, and haptoglobin was reduced.
 
 **Which of the following is primarily responsible for decreased haptoglobin?**

@@ -1,196 +1,266 @@
 "front","back","tags","image","slide","show"
-"An 8-year-old boy with pneumonia develops jaundice and dark urine. Hb 7.5 g/dL, MCV 60 fL. Hb typing: A₂A Bart’s H.
-
-**What is the diagnosis?**
-A. Hb H disease with hemolytic crisis
-B. α-thal 2 trait
-C. β-thalassemia/Hb E disease
-D. Hb E trait
-E. Homozygous Hb E","**A. Hb H disease with hemolytic crisis**
-**Hb H disease** + infection → **hemolytic crisis**.
+"**The thalassemias are caused by:**
+A. Structurally abnormal hemoglobin
+B. Absent or defective synthesis of a polypeptide chain in hemoglobin
+C. Excessive absorption of iron
+D. Abnormal or defective porphyrin synthesis","**B. Absent or defective synthesis of a polypeptide chain in hemoglobin**
+Thalassemias = **quantitative globin chain defects**.
 
 *Why not the others*
-✗ B: typing A₂A, no Hb H
-✗ C: typing would be EF
-✗ D: typing would be EA
-✗ E: typing would be EE","alpha high-yield","lectures/l7/slide_009.jpg","9",""
-"A child has Hb H disease from the SEA and 3.7 deletions.
+✗ A: hemoglobinopathies such as Hb S and Hb C
+✗ C: hemochromatosis
+✗ D: sideroblastic anemia
 
-**Which genotype is this?**
-A. − α³·⁷ / αα
-B. − − / − −
-C. αα / αα
-D. − − SEA / − α³·⁷
-E. − − SEA / αα","**D. − − SEA / − α³·⁷**
-**− − SEA/− α³·⁷**: only one α gene works.
+*Post-test question*","post-test definition","lectures/l7/slide_020.jpg","20",""
+"**The hemolytic anemia associated with the thalassemias is due to:**
+A. Imbalance of globin chain synthesis
+B. Microcytic, hypochromic cells
+C. Ineffective erythropoiesis caused by immune factors
+D. Structurally abnormal hemoglobin","**A. Imbalance of globin chain synthesis**
+**Excess unpaired chains precipitate** → membrane damage → hemolysis + ineffective erythropoiesis.
 
 *Why not the others*
-✗ A: α-thal 2 trait
-✗ B: Hb Bart’s hydrops fetalis
-✗ C: normal
-✗ E: α-thal 1 trait","alpha high-yield","lectures/l7/slide_008.jpg","8",""
-"A man with MCV 75 fL and MCH 21 pg has Hb typing A₂A with Hb A₂ 2.3%. Iron status is normal.
+✗ B: a finding, not the cause of hemolysis
+✗ C: thalassemia is not immune-mediated
+✗ D: hemoglobinopathy
 
-**Which test finds the cause?**
-A. Osmotic fragility test
-B. PCR for α-thalassemia
-C. DCIP
-D. Fluorescent spot test
-E. Direct Coombs’ test","**B. PCR for α-thalassemia**
-A₂A with **Hb A₂ ≤ 3.5%** = suspected α-thal → **PCR**.
+*Post-test question*","post-test mechanism","lectures/l7/slide_009.jpg","9",""
+"**β-Thalassemia minor (heterozygous) usually exhibits:**
+A. Increased Hb Constant Spring
+B. 50% Hb F
+C. No Hb A
+D. Increased Hb A2","**D. Increased Hb A2**
+β-thal trait: **Hb A₂ > 3.5%**.
 
 *Why not the others*
-✗ A: a screening test, does not give the genotype
-✗ C: looks for Hb E, already absent
-✗ D: for G6PD deficiency
-✗ E: for AIHA","screening high-yield","lectures/l7/slide_021.jpg","21",""
-"An 18-year-old man is pale and jaundiced since childhood. The spleen is 5 cm below the costal margin. Hb A 0%, Hb E 60%, Hb F 40%.
+✗ A: α-chain variant
+✗ B: severe β-thalassemia
+✗ C: β⁰ homozygous state
 
-**What is the diagnosis?**
-A. β-thal trait
+*Post-test question*","post-test beta high-yield","lectures/l7/slide_015.jpg","15",""
+"**RBC morphologic feature in β-Thalassemia would most likely include:**
+A. Microcytic cells, hypochromic cells, target cells, elliptocytes, basophilic stippling
+B. Macrocytic cells, ovalocytes, target cells, basophilic stippling
+C. Microcytic cells, sickle cells
+D. Macrocytic cells, hypochromic cells target cells, basophilic stippling","**A. Microcytic cells, hypochromic cells, target cells, elliptocytes, basophilic stippling**
+Reduced Hb synthesis → **microcytosis + hypochromia**, target cells, basophilic stippling.
+
+*Why not the others*
+✗ B: not macrocytic
+✗ C: sickle cells = Hb S
+✗ D: not macrocytic
+
+*Post-test question*","post-test morphology","lectures/l7/slide_014.jpg","14",""
+"**The predominant hemoglobin present in β0-Thalassemia major is:**
+A. Hb A
+B. Hb A2
+C. Hb F
+D. Hb C
+E. Hb H","**C. Hb F**
+No β chains → **Hb F (α₂γ₂)** predominates.
+
+*Why not the others*
+✗ A: no β chains, so no Hb A
+✗ B: only a small amount
+✗ D: structural variant
+✗ E: β₄, seen in α-thalassemia
+
+*Post-test question*","post-test beta high-yield","lectures/l7/slide_020.jpg","20",""
+"**Hb H is composed of:**
+A. Two α and two β chains
+B. Two ε and two γ chains
+C. Four β chains
+D. Four γ chains","**C. Four β chains**
+**Hb H = β₄**, three α genes deleted.
+
+*Why not the others*
+✗ A: Hb A
+✗ B: not Hb H
+✗ D: Hb Bart's
+
+*Post-test question*","post-test alpha high-yield","lectures/l7/slide_009.jpg","9",""
+"**Hb Bart is composed of:**
+A. Two α and two β chains
+B. Two ε and two γ chains
+C. Four β chains
+D. Four γ chains","**D. Four γ chains**
+**Hb Bart's = γ₄**, very high O₂ affinity.
+
+*Why not the others*
+✗ A: Hb A
+✗ B: not Hb Bart's
+✗ C: Hb H
+
+*Post-test question*","post-test alpha high-yield","lectures/l7/slide_020.jpg","20",""
+"**When one α gene is deleted (- α/ αα), a patient has:**
+A. Normal hemoglobin
+B. Mild anemia (hemoglobin range 9 to 11 g/dl)
+C. Moderate anemia (hemoglobin range 7 to 9 g/dl)
+D. Marked anemia requiring regular transfusions","**A. Normal hemoglobin**
+One α gene deleted = **silent carrier (α-thal 2 trait)**.
+
+*Why not the others*
+✗ B: silent carrier is not anemic
+✗ C: Hb H disease
+✗ D: severe thalassemia
+
+*Post-test question*","post-test alpha high-yield","lectures/l7/slide_008.jpg","8",""
+"**In which part of the world is the α gene mutation causing Hb Bart hydrops fetalis (– –/– –) most common?**
+A. Northern Africa
+B. Mediterranean
+C. Middle East
+D. Southeast Asia","**D. Southeast Asia**
+The **α⁰ deletion (– –SEA)** is common in Southeast Asia, including Thailand.
+
+*Why not the others*
+✗ A: α⁰ deletion is uncommon
+✗ B: less common than in Southeast Asia
+✗ C: α⁰ deletion is uncommon
+
+*Post-test question*","post-test screening high-yield","lectures/l7/slide_020.jpg","20",""
+"**Which of the following laboratory findings is inconsistent with β-Thalassemia minor?**
+A. A slightly elevated RBC count and marked microcytosis
+B. Target cells and basophillic stippling on the peripheral blood film
+C. Hemoglobin level of 10 to 13 g/dl
+D. Elevated MCHC and spherocytic RBCs","**D. Elevated MCHC and spherocytic RBCs**
+**High MCHC + spherocytes = hereditary spherocytosis**.
+
+*Why not the others*
+✗ A: consistent
+✗ B: consistent
+✗ C: consistent
+
+*Post-test question*","post-test beta","lectures/l7/slide_015.jpg","15",""
+"An 8-year-old boy with bacterial pneumonia becomes more jaundiced with dark urine. Hb 7.5 g/dL, MCV 60 fL, Hb typing: A₂A Bart's H.
+
+**The most likely diagnosis is:**
+A. β-Thalassemia/Hb E disease
 B. Homozygous Hb E
-C. Hb H disease
-D. Hb E trait
-E. β-thalassemia/Hb E disease","**E. β-thalassemia/Hb E disease**
-No Hb A + **E and F** = **EF**.
+C. Hb H disease with hemolytic crisis
+D. α-thal 2 trait","**C. Hb H disease with hemolytic crisis**
+**Hb H disease** is often asymptomatic without stress; infection → **hemolytic crisis**.
 
 *Why not the others*
-✗ A: A₂A with Hb A₂ > 3.5%
-✗ B: Hb E ≥ 80%
-✗ C: A₂A Bart’s H
-✗ D: Hb A would be present","beta high-yield","lectures/l7/slide_015.jpg","15",""
-"A woman has Hb A 72% and Hb E 28%.
+✗ A: typing is EF
+✗ B: typing is EE
+✗ D: no Hb H or Hb Bart's, no anemia","alpha high-yield","lectures/l7/slide_009.jpg","9",""
+"**A child with genotype – –SEA/–α3.7 is expected to have parents with which genotypes?**
+A. – –SEA/αα and –α3.7/αα
+B. – –SEA/αα and αα/αα
+C. –α3.7/αα and –α3.7/αα
+D. – –SEA/– –SEA and αα/αα","**A. – –SEA/αα and –α3.7/αα**
+Hb H disease = **α-thal 1 trait × α-thal 2 trait**.
 
-**How is this result read?**
+*Why not the others*
+✗ B: no –α³·⁷ allele in the parents
+✗ C: no – –SEA allele in the parents
+✗ D: Hb Bart's hydrops fetalis is not compatible with life","alpha high-yield","lectures/l7/slide_008.jpg","8",""
+"A man has MCV 75 fL, MCH 21 pg, negative DCIP and Hb typing A₂A with Hb A₂ 2.3%.
+
+**The next appropriate investigation is:**
+A. No further test
+B. Repeat DCIP
+C. Direct Coombs' test
+D. PCR for α-thalassemia","**D. PCR for α-thalassemia**
+A₂A with **Hb A₂ ≤ 3.5%** = suspected α-thal → PCR.
+
+*Why not the others*
+✗ A: MCV < 80 fL is a positive screening test
+✗ B: DCIP detects Hb E
+✗ C: for AIHA","screening high-yield","lectures/l7/slide_021.jpg","21",""
+"An 18-year-old man has been pale and jaundiced since childhood. Spleen 5 cm below costal margin. Hb 6 g/dL, MCV 61 fL.
+
+**Which hemoglobin typing result is consistent with β-Thalassemia/Hb E disease?**
+A. Hb A 72%, Hb E 28%, Hb F 0%
+B. Hb A 0%, Hb E 60.2%, Hb F 39.8%
+C. Hb A 94.5%, Hb A2 5.5%, Hb F 0%
+D. Hb A 91%, Hb A2 2%, Hb H 5%, Hb Bart's 2%","**B. Hb A 0%, Hb E 60.2%, Hb F 39.8%**
+**EF** pattern, no Hb A.
+
+*Why not the others*
+✗ A: Hb E trait
+✗ C: β-thal trait
+✗ D: Hb H disease","beta high-yield","lectures/l7/slide_015.jpg","15",""
+"**Hb typing shows EA with Hb E 20%. The correct interpretation is:**
 A. Homozygous Hb E
-B. β-thal/Hb E disease
-C. Hb E trait
-D. Suspected α-thal trait only
-E. β-thal trait","**C. Hb E trait**
-EA with **Hb E ≥ 25%**.
+B. β-Thalassemia/Hb E disease
+C. Suspected Hb E trait with or without α-thalassemia
+D. β-Thalassemia trait","**C. Suspected Hb E trait with or without α-thalassemia**
+**Hb E < 25%** → think of co-inherited α-thal; Hb E ≥ 25% = Hb E trait.
 
 *Why not the others*
-✗ A: EE, Hb E ≥ 80%
-✗ B: no Hb A
-✗ D: typing would be A₂A
-✗ E: A₂A with Hb A₂ > 3.5%","beta high-yield","lectures/l7/slide_021.jpg","21",""
-"A man has MCV 70 fL and MCH 21 pg. Hb typing is A₂A with Hb A₂ 5.5%.
-
-**What does he have?**
-A. β-thal trait
-B. Homozygous β-thalassemia
-C. Hb H disease
-D. Hb E trait
-E. α-thal 1 trait","**A. β-thal trait**
-**Hb A₂ > 3.5%** = β-thal trait.
+✗ A: Hb E ≥ 80%
+✗ B: no Hb A, high Hb F
+✗ D: A₂A with Hb A₂ > 3.5%","beta high-yield","lectures/l7/slide_021.jpg","21",""
+"**The treatment of β-Thalassemia/Hb E disease includes all of the following EXCEPT:**
+A. Corticosteroid therapy
+B. Leukocyte poor packed red cell transfusion
+C. Iron chelation
+D. Splenectomy for hypersplenism","**A. Corticosteroid therapy**
+Slide: **transfusion, splenectomy, iron chelation**. Steroid is for AIHA.
 
 *Why not the others*
-✗ B: no or little Hb A, severe disease
-✗ C: Hb H would be seen
-✗ D: EA
-✗ E: Hb A₂ ≤ 3.5%","beta high-yield","lectures/l7/slide_015.jpg","15",""
-"A patient with β-thalassemia/Hb E is transfused regularly.
-
-**Which blood component do the slides recommend?**
-A. Cryoprecipitate
-B. Fresh frozen plasma
-C. Whole blood
-D. Leukocyte poor packed red cells
-E. Single donor platelets","**D. Leukocyte poor packed red cells**
-**Leukocyte poor packed red cell**.
+✗ B: transfusion therapy
+✗ C: treats iron deposits
+✗ D: indicated for hypersplenism","treatment","lectures/l7/slide_017.jpg","17",""
+"**According to the thalassemia guideline, which screening result requires Hb typing?**
+A. MCV 88 fL, MCH 30 pg, DCIP negative
+B. MCV 82 fL, MCH 28 pg, DCIP negative
+C. MCV 95 fL, MCH 31 pg, DCIP negative
+D. MCV 79 fL, MCH 28 pg, DCIP negative","**D. MCV 79 fL, MCH 28 pg, DCIP negative**
+Positive = **MCV < 80 fL or MCH < 27 pg**; one positive test is enough.
 
 *Why not the others*
-✗ A: does not treat anemia
-✗ B: does not treat anemia
-✗ C: not the listed component
-✗ E: for platelet transfusion","treatment","lectures/l7/slide_017.jpg","17",""
-"A patient with β-thalassemia/Hb E has a very large spleen, and the WBC and platelets are now falling too.
+✗ A: negative/negative, no further test
+✗ B: negative/negative, no further test
+✗ C: negative/negative, no further test","screening high-yield","lectures/l7/slide_021.jpg","21",""
+"A pregnant woman has Hb 12.5 g/dL, MCV 79 fL, positive DCIP, Hb A 72% and Hb E 28%.
 
-**What is the indication for splenectomy?**
-A. Iron deposits
-B. Hypersplenism
-C. A positive DCIP
-D. Hb F of 40%
-E. Hemolytic crisis from infection","**B. Hypersplenism**
-Splenectomy in thalassemia: **hypersplenism**.
+**What should be done next for this couple?**
+A. No further test because she is not anemic
+B. Screen the husband for β-thalassemia, α-thal 1 and Hb E
+C. Start iron chelation for the wife
+D. Diagnose the fetus with β-Thalassemia/Hb E disease","**B. Screen the husband for β-thalassemia, α-thal 1 and Hb E**
+Aim: find the **couple at risk**.
 
 *Why not the others*
-✗ A: treated with iron chelation
-✗ C: only shows Hb E
-✗ D: part of the disease, not an indication
-✗ E: treat the infection","treatment high-yield","lectures/l7/slide_017.jpg","17",""
-"A couple asks for thalassemia screening. The laboratory uses MCV/MCH and DCIP.
-
-**Which result is positive?**
-A. MCV 85 fL, MCH 29 pg
-B. MCV 90 fL, MCH 30 pg
-C. MCV 82 fL, MCH 28 pg
-D. MCV 95 fL, MCH 31 pg
-E. MCV 76 fL, MCH 28 pg","**E. MCV 76 fL, MCH 28 pg**
-Positive = **MCV < 80 fL** or **MCH < 27 pg**.
+✗ A: she carries Hb E
+✗ C: she is only a carrier
+✗ D: depends on the husband's status","screening","lectures/l7/slide_021.jpg","21",""
+"**Which couple is at risk of having a child with severe thalassemia?**
+A. Hb E trait and α-thal 1 trait
+B. β-thal trait and α-thal 1 trait
+C. Hb E trait and β-thal trait
+D. Hb E trait and Hb E trait","**C. Hb E trait and β-thal trait**
+Severe: Hb Bart's hydrops (α-thal 1 × α-thal 1), homozygous β-thal, **β-thal/Hb E**.
 
 *Why not the others*
-✗ A: both normal
-✗ B: both normal
-✗ C: both above the cut-off
-✗ D: both normal","screening high-yield","lectures/l7/slide_021.jpg","21",""
-"A pregnant woman has MCV 88 fL, MCH 30 pg and a negative DCIP.
+✗ A: no thalassemia disease in the child
+✗ B: child cannot be homozygous for either
+✗ D: homozygous Hb E is not in the severe list","screening high-yield","lectures/l7/slide_020.jpg","20",""
+"The wife has Hb E trait and the husband has α-thal 1 trait.
 
-**What is the next step for thalassemia?**
-A. Repeat DCIP every month
-B. Bone marrow examination
-C. No further test is needed
-D. PCR for α-thalassemia
-E. Hb typing","**C. No further test is needed**
-⊖/⊖ = **ไม่ต้องตรวจต่อ**.
-
-*Why not the others*
-✗ A: not needed
-✗ B: not part of screening
-✗ D: only for the listed typing results
-✗ E: only if one screening test is positive","screening","lectures/l7/slide_021.jpg","21",""
-"The aim of the thalassemia guideline is to find couples at risk of a severely affected child.
-
-**Which carrier state is NOT one of the three to look for?**
-A. α-thal 2 trait
-B. α-thal 1 trait
-C. β-thal trait
-D. Hb E trait
-E. β⁰ carrier","**A. α-thal 2 trait**
-Look for **β-thal, α-thal 1 and Hb E**.
-
-*Why not the others*
-✗ B: risk of Hb Bart’s hydrops fetalis
-✗ C: risk of homozygous β-thal
-✗ D: risk of β-thal/Hb E
-✗ E: a β-thal carrier","screening high-yield","lectures/l7/slide_020.jpg","20",""
-"The wife has Hb E trait. The husband has α-thal 1 trait.
-
-**What is the chance that a child has both traits?**
+**The chance that a child has neither trait is:**
 A. 0%
 B. 25%
 C. 50%
-D. 75%
-E. 100%","**B. 25%**
-50% × 50% = **25%**. The child will not have thalassemia disease.
+D. 75%","**B. 25%**
+50% × 50% = **25%** (αα/αα, β/β).
 
 *Why not the others*
-✗ A: both traits can be inherited together
-✗ C: the chance of each single trait
-✗ D: the chance of at least one trait
-✗ E: each parent also has a normal gene set","genetics high-yield","lectures/l7/slide_024.jpg","24",""
-"A child has anemia with jaundice, dark urine and splenomegaly.
+✗ A: each parent can pass the normal allele
+✗ C: chance of each single trait
+✗ D: chance of at least one trait","genetics high-yield","lectures/l7/slide_024.jpg","24",""
+"A child with Hb 7.5 g/dL has total bilirubin 4 mg/dL and direct bilirubin 0.6 mg/dL, dark urine and splenomegaly.
 
-**Which disease is NOT in the differential diagnosis on the slide?**
-A. G6PD deficiency
-B. Aplastic anemia
-C. Thalassemia
-D. AIHA
-E. Hereditary spherocytosis","**B. Aplastic anemia**
-Slide list: **thalassemia, AIHA, HS, G6PD deficiency**.
+**Which finding supports thalassemia rather than hereditary spherocytosis?**
+A. MCV 60 fL with hypochromic RBC
+B. Indirect hyperbilirubinemia
+C. Splenomegaly
+D. Anemia since childhood","**A. MCV 60 fL with hypochromic RBC**
+**Hypochromic microcytic, tear drop, schistocyte** → thalassemia; HS has spherocytes and high MCHC.
 
 *Why not the others*
-✗ A: on the list
-✗ C: on the list
-✗ D: on the list
-✗ E: on the list","approach","lectures/l7/slide_004.jpg","4",""
+✗ B: both diseases
+✗ C: both diseases
+✗ D: both diseases","approach","lectures/l7/slide_004.jpg","4",""
