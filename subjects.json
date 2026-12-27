@@ -8,6 +8,7 @@
   "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น ferritin, schistocyte, PT/INR",
   "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia",
   "section_info": {
+   "lab": "ข้อสอบแล็บแบบเขียนตอบ (written exam) มีรูปทุกใบ ไม่มีตัวเลือก: ดูรูป ตอบข้อ A, B ในใจหรือเขียนลงกระดาษ แล้วค่อยพลิกดูเฉลย · เลือก Lab 1–5 ที่เมนู 📚 เลคเชอร์ · ชุด lab_exam_bm31 = ข้อสอบเก่า BM31 ที่จำมาได้ 19 ข้อ",
    "exam": "USMLE-style vignettes (L1–L10) on what the slides teach: each needs two or three steps of reasoning.",
    "mock": "Exam 1: 24 mixed questions from L1–L3. Exam 2: 26 questions, mostly L4–L5 anemia with some L1–L3. Exam 3: 30 questions, mostly L6 hemolysis and L9 VHF with some L1–L5. Exam 4: 22 questions, mostly L7 thalassemia and L8 benign WBC disorders. Exam 5: 20 questions, L10 drugs mixed with the diseases of L1–L8. Answer every question, then press 🖨️ Print / PDF for an answer sheet with your answers marked ✓/✗ and the explanations.",
    "review": "เลือกชุดได้ที่เมนู All decks · set1_old_exam = ข้อสอบเก่า 100 ข้อจาก BM31, BM30, BM28 (เติมข้อที่จำมาไม่ครบแล้ว) · set2_new_exam = ข้อสอบใหม่ 100 ข้อจากสไลด์ ตามแนวอาจารย์ · เมนู All tags ใช้เลือกบทหรือรุ่นได้ เช่น L5, BM31"}},
