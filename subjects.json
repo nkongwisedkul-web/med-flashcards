@@ -9,7 +9,8 @@
   "search_notes": "ค้นหาคำในสรุปทุกบท เช่น iron deficiency, DIC, thalassemia",
   "section_info": {
    "exam": "USMLE-style vignettes (L1–L10) on what the slides teach: each needs two or three steps of reasoning.",
-   "mock": "Exam 1: 24 mixed questions from L1–L3. Exam 2: 26 questions, mostly L4–L5 anemia with some L1–L3. Exam 3: 30 questions, mostly L6 hemolysis and L9 VHF with some L1–L5. Exam 4: 22 questions, mostly L7 thalassemia and L8 benign WBC disorders. Exam 5: 20 questions, L10 drugs mixed with the diseases of L1–L8. Answer every question, then press 🖨️ Print / PDF for an answer sheet with your answers marked ✓/✗ and the explanations."}},
+   "mock": "Exam 1: 24 mixed questions from L1–L3. Exam 2: 26 questions, mostly L4–L5 anemia with some L1–L3. Exam 3: 30 questions, mostly L6 hemolysis and L9 VHF with some L1–L5. Exam 4: 22 questions, mostly L7 thalassemia and L8 benign WBC disorders. Exam 5: 20 questions, L10 drugs mixed with the diseases of L1–L8. Answer every question, then press 🖨️ Print / PDF for an answer sheet with your answers marked ✓/✗ and the explanations.",
+   "review": "เลือกชุดได้ที่เมนู All decks · set1_old_exam = ข้อสอบเก่า 100 ข้อจาก BM31, BM30, BM28 (เติมข้อที่จำมาไม่ครบแล้ว) · set2_new_exam = ข้อสอบใหม่ 100 ข้อจากสไลด์ ตามแนวอาจารย์ · เมนู All tags ใช้เลือกบทหรือรุ่นได้ เช่น L5, BM31"}},
  {"id": "finance", "name": "Finance", "th": "การเงินส่วนบุคคล", "icon": "💰", "color": "#0a714e",
   "desc": "Financial planning, balance sheet & cash flow, ratios, forecasting, time value of money, liquidity & installments, personal income tax",
   "search_lectures": "ค้นหาคำในสไลด์ทุกบท เช่น สภาพคล่อง, ทบต้น, ลดหย่อน",
