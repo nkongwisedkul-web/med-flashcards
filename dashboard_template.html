@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Med Flashcards · My scores</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e1dc; --rest:#e3e1dc;
+          --good:#18824f; --bad:#d40e0e; --good-bg:rgba(24,130,79,.12); --bad-bg:rgba(212,14,14,.10); --accent:#7e1a9b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17161a; --card:#232227; --ink:#f1f0f3; --muted:#a09fa6; --line:#38363d; --rest:#46444d;
+            --good:#22a699; --bad:#e5484d; --good-bg:rgba(34,166,153,.18); --bad-bg:rgba(229,72,77,.18); } }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header, main { max-width:980px; margin:0 auto; padding:0 16px; }
+  header { padding-top:18px; display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; }
+  h1 { font-size:24px; margin:0; margin-right:auto; }
+  h2 { font-size:18px; margin:0; }
+  main { padding-bottom:60px; }
+  button, a.btn { font:inherit; font-weight:600; font-size:14px; padding:8px 14px; border-radius:10px; border:1px solid var(--line);
+          background:var(--card); color:var(--ink); cursor:pointer; text-decoration:none; display:inline-block; }
+  button:hover, a.btn:hover { border-color:var(--ink); }
+  button:focus-visible, a:focus-visible { outline:3px solid var(--c, var(--accent)); outline-offset:2px; }
+  button.main { background:var(--c, var(--accent)); border-color:transparent; color:#fff; }
+  button.miss { border-color:var(--bad); }
+  .x { color:var(--bad); } .v { color:var(--good); }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .subjects { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px; margin:16px 0; }
+  .subjects button { text-align:left; padding:12px 14px; border-radius:14px; border-width:2px; }
+  .subjects button.on { border-color:var(--c); }
+  .subjects .pc { font-size:22px; font-weight:800; display:block; }
+  .subjects small { color:var(--muted); font-weight:400; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:14px 0; }
+  .panel > .row:first-child { margin-bottom:12px; justify-content:space-between; }
+  .hero { display:flex; flex-wrap:wrap; gap:20px 28px; align-items:center; }
+  .ring { position:relative; width:150px; height:150px; flex:none; }
+  .ring svg { width:100%; height:100%; transform:rotate(-90deg); }
+  .ring .in { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .ring b { font-size:36px; line-height:1; } .ring span { font-size:13px; color:var(--muted); margin-top:4px; }
+  .tiles { flex:1 1 320px; display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+  .tile { border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .tile b { display:block; font-size:26px; line-height:1.2; } .tile > span { font-size:13px; color:var(--muted); }
+  .hero .row { flex-basis:100%; }
+  .line { display:grid; grid-template-columns:minmax(150px, 250px) 1fr 56px 132px; gap:4px 14px; align-items:center;
+          padding:10px 0; border-top:1px solid var(--line); }
+  .line .name { font-weight:600; overflow-wrap:anywhere; } .line .name small { display:block; font-weight:400; color:var(--muted); }
+  .line .pct { font-weight:800; font-size:18px; text-align:right; }
+  .line .do { text-align:right; }
+  .line .do button { width:100%; }
+  .bar { display:flex; gap:2px; height:12px; border-radius:4px; overflow:hidden; }
+  .bar i { display:block; min-width:3px; } .bar .g { background:var(--good); } .bar .r { background:var(--rest); flex:1; }
+  /* stripes: missed can be told from correct without seeing red and green */
+  .bar .b { background:repeating-linear-gradient(135deg, var(--bad) 0 5px, color-mix(in srgb, var(--bad) 60%, var(--card)) 5px 8px); }
+  .counts { font-size:13px; color:var(--muted); margin-top:4px; }
+  details summary { cursor:pointer; padding:12px 0 6px; border-top:1px solid var(--line); font-weight:600; font-size:14px; color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips button { border-radius:99px; padding:6px 14px; }
+  .chips button.on { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+  .note { color:var(--muted); font-size:14px; margin:0; }
+  .day { font-weight:700; font-size:14px; color:var(--muted); margin:14px 0 4px; }
+  .q { background:var(--card); border:1px solid var(--line); border-left:5px solid var(--rest); border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .q.ok { border-left-color:var(--good); } .q.bad { border-left-color:var(--bad); }
+  .q .head { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .q .head b { margin-left:auto; }
+  .q .front { font-size:17px; } .q .front.short { font-weight:600; font-size:19px; }
+  .q img { display:block; max-width:100%; max-height:44vh; margin:12px auto; border-radius:8px; }
+  .opt { display:flex; gap:10px; padding:7px 12px; border:1px solid var(--line); border-radius:9px; margin-top:6px; }
+  .opt.right { border-color:var(--good); background:var(--good-bg); } .opt.picked { border-color:var(--bad); background:var(--bad-bg); }
+  .opt em { font-style:normal; font-weight:700; font-size:13px; margin-left:auto; white-space:nowrap; }
+  .q .back { margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+  .q .foot { margin-top:12px; } .q .foot a { color:var(--c); font-weight:600; font-size:14px; }
+  @media (prefers-color-scheme: dark) { .q .foot a { color:var(--ink); } }
+  .sticky { position:sticky; top:0; background:var(--bg); padding:12px 0; z-index:5; border-bottom:1px solid var(--line); }
+  @media (max-width: 640px) {
+    .line { grid-template-columns:1fr auto; } .line .name { grid-column:1; } .line .pct { grid-column:2; grid-row:1; }
+    .line .mid { grid-column:1 / -1; } .line .do { grid-column:1 / -1; text-align:left; }
+    .hero { justify-content:center; } .tiles { flex-basis:100%; gap:8px; } .tile { padding:10px; } .tile b { font-size:22px; }
+  }
+</style>
+</head>
+<body>
+<header><h1>📊 My scores</h1><a class="btn" href="index.html">🏠 Home</a><a class="btn" id="study" href="#">🧠 Flashcards</a></header>
+<main id="main"></main>
+<script>
+const SUBJECTS = /*__SCORES__*/[];
+const SECTIONS = /*__SECTIONS__*/{};
+const PAPER = { mock: 1, review: 1 };   // whole exam papers: scored per paper as well as per lecture
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } };
+const secName = s => SECTIONS[s] || s.charAt(0).toUpperCase() + s.slice(1);
+const deckName = d => d.replace(/^l(\d+)_l(\d+)_/, "L$1–L$2 ").replace(/_/g, " ").replace(/\bl(?=\d)/g, "L").replace(/^./, c => c.toUpperCase());
+const pct = n => n.ok + n.bad ? Math.round(100 * n.ok / (n.ok + n.bad)) + "%" : "–";
+const setOrder = s => { const k = Object.keys(SECTIONS).indexOf(s); return k < 0 ? 99 : k; };
+
+// every card of a subject with its latest result: "ok", "bad" or "" (not done yet)
+function load(S) {
+  const known = read(S.ns + "flashcards-progress-v1", {}), picks = read(S.ns + "flashcards-picks-v1", {}),
+        results = read(S.ns + "flashcards-results-v1", {});
+  S.cards = Object.entries(S.decks).flatMap(([deck, D]) => D.c.map(([hash, lec, group, answer, tag]) => {
+    const id = deck + ":" + hash, r = results[id];
+    // answered before scores were recorded: use the saved option, then "Know it"
+    const st = r ? (r[0] ? "ok" : "bad") : answer && picks[id] ? (picks[id] === answer ? "ok" : "bad") : known[id] ? "ok" : "";
+    return { id, sec: D.s, deck: deck.split("/").pop(), lec, group: S.groups[group] || "", topic: lec || "#" + tag, st, pick: picks[id] };
+  }));
+  S.byId = new Map(S.cards.map(c => [c.id, c]));
+  S.history = read(S.ns + "flashcards-history-v1", []);
+}
+const tally = cards => cards.reduce((n, c) => { n[c.st || "rest"]++; return n; }, { ok: 0, bad: 0, rest: 0 });
+const topicName = (S, t) => S.lectures[t] ? S.lectures[t] : ["", t.slice(1) || "Other"];
+
+// The address holds what is shown: #hematology?type=mcq&group=…  and #hematology?view=review&…  (so Back works)
+function route() {
+  const [id, q] = location.hash.slice(1).split("?");
+  let S = SUBJECTS.find(s => s.id === id);
+  if (!S) {   // no subject in the address: the one studied last
+    const last = s => Math.max(0, ...s.history.map(h => h.t || 0));
+    S = [...SUBJECTS].sort((a, b) => last(b) - last(a) || tally(a.cards).rest - a.cards.length - tally(b.cards).rest + b.cards.length)[0];
+  }
+  return { S, p: Object.fromEntries(new URLSearchParams(q || "")) };
+}
+const link = (S, p) => "#" + S.id + (Object.keys(p).length ? "?" + new URLSearchParams(p) : "");
+const go = (S, p) => { location.hash = link(S, p); };
+const keep = p => Object.fromEntries(["type", "group"].filter(k => p[k]).map(k => [k, p[k]]));
+const inScope = (c, p) => (!p.type || c.sec === p.type) && (!p.group || c.group === p.group)
+  && (!p.topic || c.topic === p.topic) && (!p.deck || c.deck === p.deck);
+
+function draw() {
+  const { S, p } = route();
+  document.body.style.setProperty("--c", S.color);
+  $("study").href = S.id + "/index.html";
+  p.view === "review" ? drawReview(S, p) : drawBoard(S, p);
+}
+
+function bar(n) {
+  const t = n.ok + n.bad + n.rest || 1, w = x => (100 * x / t) + "%";
+  return `<div class="bar" aria-hidden="true">${n.ok ? `<i class="g" style="width:${w(n.ok)}"></i>` : ""}${n.bad ? `<i class="b" style="width:${w(n.bad)}"></i>` : ""}${n.rest ? `<i class="r"></i>` : ""}</div>
+    <div class="counts"><span class="v">✓</span> ${n.ok} correct · <span class="x">✗</span> ${n.bad} missed${n.rest ? ` · ${n.rest} not done` : ""}</div>`;
+}
+const act = p => `data-go="${esc(JSON.stringify(p))}"`;
+function line(name, sub, cards, p) {
+  const n = tally(cards), show = n.bad ? "bad" : n.ok ? "ok" : "rest";
+  return `<div class="line"><div class="name">${esc(name)}${sub ? `<small>${esc(sub)}</small>` : ""}</div>
+    <div class="mid">${bar(n)}</div><div class="pct">${pct(n)}</div>
+    <div class="do"><button class="${n.bad ? "miss" : ""}" ${act({ ...p, view: "review", show })}>${n.bad ? `✗ Review ${n.bad}` : n.ok ? "✓ Review" : "Start"}</button></div></div>`;
+}
+// rows with answers first; the ones not started yet are folded away
+const isDone = cs => cs.some(c => c.st);
+function lines(rows, toLine) {
+  const a = rows.filter(([, cs]) => isDone(cs)), b = rows.filter(([, cs]) => !isDone(cs)), html = b.map(toLine).join("");
+  return a.map(toLine).join("") + (a.length && b.length ? `<details><summary>Not started yet (${b.length})</summary>${html}</details>` : html);
+}
+const groupBy = (cards, f) => { const m = new Map(); cards.forEach(c => { const k = f(c); m.has(k) ? m.get(k).push(c) : m.set(k, [c]); }); return m; };
+
+function drawBoard(S, p) {
+  const f = keep(p), groups = S.groups.filter(g => S.cards.some(c => c.group === g));
+  const inGroup = S.cards.filter(c => !f.group || c.group === f.group), cards = inGroup.filter(c => inScope(c, f));
+  const n = tally(cards), done = n.ok + n.bad, score = done ? n.ok / done : 0, R = 64, len = 2 * Math.PI * R;
+  const types = [...groupBy(inGroup, c => c.sec)].sort((a, b) => setOrder(a[0]) - setOrder(b[0]));
+  const order = Object.keys(S.lectures), pos = t => { const k = order.indexOf(t); return k < 0 ? 999 : k; };
+  const topics = [...groupBy(cards, c => c.topic)].sort((a, b) => pos(a[0]) - pos(b[0]));
+  const papers = [...groupBy(cards.filter(c => PAPER[c.sec]), c => c.deck)];
+  const chip = (label, on, q) => `<button class="${on ? "on" : ""}" aria-pressed="${on}" ${act(q)}>${esc(label)}</button>`;
+  const without = (o, k) => { const q = { ...o }; delete q[k]; return q; };
+  $("main").innerHTML = `
+    <div class="subjects">${SUBJECTS.map(s => { const m = tally(s.cards);
+      return `<button style="--c:${esc(s.color)}" class="${s === S ? "on" : ""}" aria-pressed="${s === S}" data-subject="${esc(s.id)}">${esc(s.icon)} ${esc(s.name)}
+        <span class="pc">${pct(m)}</span><small>${m.ok + m.bad} of ${s.cards.length} done</small></button>`; }).join("")}</div>
+    ${groups.length > 1 ? `<div class="chips" style="margin-bottom:8px">${chip("All exams", !f.group, without(f, "group"))}${groups.map(g => chip(g, f.group === g, { ...f, group: g })).join("")}</div>` : ""}
+    <div class="chips">${chip("All types", !f.type, without(f, "type"))}${types.map(([s]) => chip(secName(s), f.type === s, { ...f, type: s })).join("")}</div>
+    <section class="panel hero">
+      <div class="ring" role="img" aria-label="Score ${pct(n)}"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--rest)" stroke-width="12"/>
+        ${score ? `<circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--good)" stroke-width="12" stroke-linecap="${score < 1 ? "round" : "butt"}" stroke-dasharray="${len * score} ${len}"/>` : ""}</svg>
+        <div class="in"><b>${pct(n)}</b><span>${done ? "score" : "no answers yet"}</span></div></div>
+      <div class="tiles"><div class="tile"><b><span class="v">✓</span> ${n.ok}</b><span>correct</span></div>
+        <div class="tile"><b><span class="x">✗</span> ${n.bad}</b><span>missed</span></div>
+        <div class="tile"><b>${n.rest}</b><span>not done yet</span></div></div>
+      <div class="row">${n.bad ? `<button class="main" data-redo>🔁 Redo ${n.bad} missed</button><button class="miss" ${act({ ...f, view: "review", show: "bad" })}>✗ Review missed with answers</button>` : ""}
+        <p class="note">Score = correct ÷ answered, using your latest answer to each question.</p></div>
+    </section>
+    <section class="panel"><div class="row"><h2>What I did</h2></div>${drawHistory(S, f)}</section>
+    ${f.type ? "" : `<section class="panel"><div class="row"><h2>By type</h2></div>${lines(types, ([s, cs]) => line(secName(s), "", cs, { ...f, type: s }))}</section>`}
+    ${papers.length ? `<section class="panel"><div class="row"><h2>By exam paper</h2></div>${lines(papers, ([d, cs]) => line(deckName(d), secName(cs[0].sec), cs, { ...f, type: cs[0].sec, deck: d }))}</section>` : ""}
+    <section class="panel"><div class="row"><h2>By topic</h2>${done ? `<button id="sort">${weakest ? "Sort by lecture" : "Weakest first"}</button>` : ""}</div>
+      ${lines(weakest ? [...topics].sort((a, b) => { const r = ([, cs]) => { const m = tally(cs); return m.ok + m.bad ? m.ok / (m.ok + m.bad) : 2; }; return r(a) - r(b); }) : topics,
+        ([t, cs]) => { const [code, title] = topicName(S, t); return line(code || title, code ? title : "", cs, { ...f, topic: t }); })}</section>
+    <p class="note">Scores are saved in this browser, on this device only.</p>`;
+  const redoAll = document.querySelector("[data-redo]");
+  if (redoAll) redoAll.onclick = () => redo(S, cards.filter(c => c.st === "bad").map(c => c.id), scopeName(S, f));
+  if ($("sort")) $("sort").onclick = () => { weakest = !weakest; draw(); };
+  document.querySelectorAll("[data-subject]").forEach(b => b.onclick = () => go({ id: b.dataset.subject }, {}));
+  wire(S);
+}
+let weakest = false;
+const wire = S => document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(S, JSON.parse(b.dataset.go)));
+
+// ---- what was done: one line per day + type + lecture / paper, or per redo round
+const actName = (S, h) => h.redo ? "🔁 " + h.title : `${secName(h.s)} · ${S.lectures[h.k] ? S.lectures[h.k].join(" · ") : deckName(h.k)}`;
+function actIds(S, h) { return Object.keys(h.a).filter(id => S.byId.has(id)); }   // questions edited since are gone
+let shown = 6;
+function drawHistory(S, f) {
+  const list = S.history.map((h, k) => ({ h, k, ids: actIds(S, h) }))
+    .filter(x => x.ids.some(id => inScope(S.byId.get(id), f))).sort((a, b) => b.h.t - a.h.t);
+  if (!list.length) return `<p class="note">Nothing here yet. Answer some cards or questions and each activity shows up here with its score.</p>`;
+  let day = "";
+  const rows = list.slice(0, shown).map(({ h, ids }) => {
+    const ok = ids.filter(id => h.a[id]).length, bad = ids.length - ok, at = new Date(h.t);
+    const label = new Date(h.d + "T12:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+    const head = label === day ? "" : `<div class="day">${day = label}</div>`;
+    return `${head}<div class="line"><div class="name">${esc(actName(S, h))}<small>${at.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}</small></div>
+      <div class="mid">${bar({ ok, bad, rest: 0 })}</div><div class="pct">${pct({ ok, bad })}</div>
+      <div class="do"><button class="${bad ? "miss" : ""}" ${act({ ...f, view: "review", act: h.t, show: bad ? "bad" : "ok" })}>${bad ? `✗ Review ${bad}` : "✓ Review"}</button></div></div>`;
+  }).join("");
+  return `<p class="note">Score of your first try each time.</p>` + rows + (list.length > shown ? `<button id="more" onclick="shown += 30; draw()">Show older</button>` : "");
+}
+
+// ---- review: the questions themselves, with your answer, the right one and the explanation
+function scopeName(S, p) {
+  const t = p.topic && topicName(S, p.topic);
+  return [p.group, p.type && secName(p.type), p.deck && deckName(p.deck), t && (t[0] || t[1])].filter(Boolean).join(" · ") || S.name;
+}
+function loadCards(S) {
+  return S.full || (S.full = new Promise((ok, no) => {
+    const s = document.createElement("script"); s.src = `${S.id}/cards.js?v=${S.v}`;
+    s.onload = () => { ok(new Map(window.CARDS.map(c => [c.id, c]))); s.remove(); };
+    s.onerror = () => { S.full = null; s.remove(); no(); };
+    document.head.append(s);
+  }));
+}
+const PAGE = 20;
+async function drawReview(S, p) {
+  const h = p.act && S.history.find(x => String(x.t) === p.act), show = p.show || "bad";
+  // an activity shows how it went then; anything else shows the latest answers
+  const all = h ? actIds(S, h).map(id => ({ ...S.byId.get(id), was: h.a[id] ? "ok" : "bad" }))
+                : p.act ? [] : S.cards.filter(c => inScope(c, p)).map(c => ({ ...c, was: c.st || "rest" }));
+  const n = { ok: 0, bad: 0, rest: 0 }; all.forEach(c => n[c.was]++);
+  const list = all.filter(c => c.was === show), title = h ? actName(S, h).replace(/^(🔁 )+/, "") : scopeName(S, p);
+  const tabs = [["bad", "✗ Missed"], ["ok", "✓ Correct"], ["rest", "Not done"]].filter(([k]) => n[k] || k === show);
+  const verb = show === "rest" ? "▶ Do" : "🔁 Redo";
+  $("main").innerHTML = `<div class="sticky"><div class="row" style="margin-bottom:10px"><button id="back">← My scores</button><h2>${esc(title)}</h2>
+      <span class="note">${pct(n)}</span></div>
+    <div class="row"><div class="chips">${tabs.map(([k, l]) => `<button class="${k === show ? "on" : ""}" aria-pressed="${k === show}" ${act({ ...p, show: k })}>${l} ${n[k]}</button>`).join("")}</div>
+      ${list.length ? `<button class="main" id="redo">${verb} ${list.length === 1 ? "this question" : `these ${list.length}`}</button>` : ""}</div></div>
+    <div id="list"><p class="note" style="padding:20px 0">${list.length ? "Loading questions…" : show === "bad" ? "🎉 Nothing missed here." : "Nothing here."}</p></div>`;
+  scrollTo(0, 0);
+  $("back").onclick = () => go(S, keep(p));
+  wire(S);
+  if (!list.length) return;
+  $("redo").onclick = () => redo(S, list.map(c => c.id), title);
+  const here = location.hash;
+  let full; try { full = await loadCards(S); } catch (e) {
+    if (location.hash === here) $("list").innerHTML = `<p class="note" style="padding:20px 0">The questions did not load. Check the connection and open this page again.</p>`;
+    return; }
+  if (location.hash !== here) return;   // moved on while loading
+  let at = 0;
+  $("list").innerHTML = `<div id="qs"></div><button id="more">Show more</button>`;
+  const more = () => {
+    $("qs").insertAdjacentHTML("beforeend", list.slice(at, at += PAGE).map(c => question(S, c, full.get(c.id))).join(""));
+    $("more").hidden = at >= list.length;
+    $("qs").querySelectorAll("[data-one]").forEach(b => b.onclick = () => redo(S, [b.dataset.one], title));
+  };
+  $("more").onclick = more; more();
+}
+function question(S, c, q) {
+  if (!q) return "";
+  const [code, name] = topicName(S, c.topic), img = q.image ? `<img src="${/^https?:/.test(q.image) ? q.image : S.id + "/" + q.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+  const hide = c.was === "rest", stale = c.was === "bad" && c.st === "ok";
+  // an activity from an earlier day: the option picked then is not kept, only the latest one
+  const pick = c.was === c.st ? c.pick : "";
+  const opts = (q.choices || []).map(([k, t]) => { const right = !hide && k === q.answer, picked = !hide && !right && k === pick;
+    return `<div class="opt${right ? " right" : picked ? " picked" : ""}"><b>${k}</b><span>${t}${picked && q.why && q.why[k] ? `<br><small>${q.why[k]}</small>` : ""}</span>${right ? "<em>✓ Answer</em>" : picked ? "<em>✗ You</em>" : ""}</div>`; }).join("");
+  const links = hide ? "" : [q.lec && `<a href="${S.id}/lectures.html#${q.lec}${q.slide ? "/" + q.slide : ""}">📖 Slide</a>`,
+    q.nid && `<a href="${S.id}/notes.html#${q.nid}/${q.npage}">📝 Notes</a>`].filter(Boolean).join("");
+  return `<article class="q ${c.was}"><div class="head"><span>${esc(secName(c.sec))} · ${esc(code || name)}${q.tags[0] && q.lec ? " · " + esc(q.tags[0].replace(/-/g, " ")) : ""}</span>
+      ${c.was === "bad" ? `<b>${stale ? '<span class="v">✓ correct since</span>' : '<span class="x">✗ missed</span>'}</b>` : c.was === "ok" ? '<b class="v">✓ correct</b>' : ""}</div>
+    <div class="front${q.choices || c.sec === "clinical" || c.sec === "calc" ? "" : " short"}">${q.front}</div>${q.fimg ? img : ""}${opts}
+    ${hide ? "" : `<div class="back">${q.back}${q.fimg ? "" : img}</div>`}
+    <div class="foot row"><button data-one="${esc(c.id)}">${hide ? "▶ Do this one" : "🔁 Redo this one"}</button>${links}</div></article>`;
+}
+function redo(S, ids, title) {
+  try { sessionStorage.setItem(S.ns + "redo-v1", JSON.stringify({ ids, title: title.replace(/^(🔁 )+/, ""), t: Date.now(), done: {} })); }
+  catch (e) { alert("This browser blocks saved data, so the redo round cannot start."); return; }
+  location.href = S.id + "/index.html#redo";
+}
+
+const refresh = () => { SUBJECTS.forEach(load); draw(); };
+addEventListener("hashchange", draw);
+addEventListener("pageshow", e => { if (e.persisted) refresh(); });   // back from a redo round: scores have changed
+SUBJECTS.length ? refresh() : $("main").textContent = "No cards yet.";
+</script>
+</body>
+</html>

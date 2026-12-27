@@ -86,6 +86,18 @@
   #sv .nav button { min-width:110px; }
   #sv .here { font-size:12px; color:#bbb; text-align:center; }
   .qbadge { display:inline-block; font-size:12px; font-weight:700; color:#fff; background:var(--accent); border-radius:99px; padding:2px 10px; margin-bottom:10px; align-self:flex-start; }
+  .redobar { max-width:760px; margin:16px auto 0; padding:12px 16px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center;
+             background:var(--card); border:2px solid var(--accent); border-radius:12px; }
+  .redobar .t { font-weight:700; margin-right:auto; }
+  .redobar a { color:var(--accent); font-weight:600; }
+  body.redo header select, body.redo #reset, body.redo #print, body.redo nav, body.redo .lecpick, body.redo .lecnote,
+  body.redo .sec-desc, body.redo .jump { display:none !important; }
+  .sum { text-align:center; }
+  .sum .big { font-size:52px; font-weight:800; line-height:1.1; }
+  .sum .act { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:20px; }
+  .sum .act button, .sum .act a { font:inherit; font-weight:700; text-decoration:none; padding:10px 18px; border-radius:10px;
+             border:1px solid var(--accent); color:var(--accent); background:transparent; cursor:pointer; }
+  .sum .act .main { background:var(--accent); color:#fff; }
   #printarea { display:none; }
   @media print {
     @page { size:A4; margin:14mm 12mm; }
@@ -118,6 +130,7 @@
   <h1>🧠 /*__SUBJECT__*/ <span class="sub">Flashcards</span></h1>
   <a class="leclink" id="leclink" href="lectures.html" hidden>📖 Lectures</a>
   <a class="leclink" id="notelink" href="notes.html" hidden>📝 Notes</a>
+  <a class="leclink" id="scorelink" href="../dashboard.html" title="คะแนน หัวข้อ และข้อที่ผิด">📊 My scores</a>
   <select id="deck" autocomplete="off"></select>
   <select id="tag" autocomplete="off"></select>
   <select id="mode" autocomplete="off">
@@ -128,6 +141,7 @@
   <button id="reset" title="Forget all progress for these cards">↺ Reset progress</button>
   <button id="print" title="Print every question shown here (or save as PDF) with your answers, the key and explanations" hidden>🖨️ Print / PDF</button>
 </header>
+<div class="redobar" id="redobar" hidden><span class="t" id="redotitle"></span><a id="redoexit" href="../dashboard.html">← Back to my scores</a></div>
 <nav class="groups" id="groups" hidden></nav>
 <div class="lecpick" id="lecpick"><label for="lec">📚 เลคเชอร์</label><!-- autocomplete off: the page restores its own choices, the browser must not --><select id="lec" autocomplete="off" title="เลือกครั้งเดียว ใช้กับทุกหมวด รวมทั้งหน้า Lectures และ Notes"></select></div>
 <nav class="tabs" id="tabs"></nav>
@@ -181,6 +195,7 @@ function slideLink(c) {
 }
 // saved progress is kept per subject ("" = Endocrine, the original keys)
 const NS = "/*__NS__*/";
+const SUBJECT_ID = "/*__SUBJECT_ID__*/";
 const KEY = NS + "flashcards-progress-v1";
 let known = {};
 try { known = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
@@ -190,6 +205,36 @@ const PKEY = NS + "flashcards-picks-v1";
 let picks = {};
 try { picks = JSON.parse(localStorage.getItem(PKEY) || "{}"); } catch (e) {}
 const savePicks = () => { try { localStorage.setItem(PKEY, JSON.stringify(picks)); } catch (e) {} };
+
+// Scores for the dashboard (dashboard.html reads these keys).
+//   results: the latest answer per card   { id: [1 right / 0 missed, times answered, time] }
+//   history: what was done, newest last   [{ d: "2026-12-27", t, s: section, k: lecture or deck, title?, redo?, a: { id: 1/0 } }]
+// One history entry = one day + type + lecture (or whole exam paper), or one redo round; "a" keeps the FIRST answer in it.
+const RKEY = NS + "flashcards-results-v1", HKEY = NS + "flashcards-history-v1", MAX_HISTORY = 400;
+const readStore = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } };
+function record(c, ok) {
+  const now = Date.now(), D = new Date(now), val = ok ? 1 : 0;
+  const day = [D.getFullYear(), D.getMonth() + 1, D.getDate()].map(x => String(x).padStart(2, "0")).join("-");
+  const results = readStore(RKEY, {});
+  results[c.id] = [val, ((results[c.id] || [])[1] || 0) + 1, now];
+  try { localStorage.setItem(RKEY, JSON.stringify(results)); } catch (e) {}
+  let hist = readStore(HKEY, []);
+  const paper = c.section === "mock" || c.section === "review";
+  const key = redo ? { redo: redo.t, title: redo.title } : { d: day, s: c.section, k: paper || !c.lec ? c.deck : c.lec };
+  let h = hist.find(x => redo ? x.redo === redo.t : !x.redo && x.d === key.d && x.s === key.s && x.k === key.k);
+  if (!h) hist.push(h = { d: day, ...key, a: {} });
+  if (!(c.id in h.a)) h.a[c.id] = val;
+  h.t = now;
+  hist = hist.sort((a, b) => a.t - b.t).slice(-MAX_HISTORY);
+  // storage full: drop the oldest entries rather than lose the new one
+  while (hist.length) { try { localStorage.setItem(HKEY, JSON.stringify(hist)); break; } catch (e) { hist = hist.slice(Math.ceil(hist.length / 4)); } }
+}
+// Redo round: the dashboard puts { ids, title, t } in sessionStorage and opens index.html#redo.
+// Only those cards are shown; the saved view (section, lecture, card) of normal study is left alone.
+const REDO = NS + "redo-v1";
+let redo = null;
+if (location.hash === "#redo") { try { redo = JSON.parse(sessionStorage.getItem(REDO)); } catch (e) {} }
+const saveRedo = () => { try { sessionStorage.setItem(REDO, JSON.stringify(redo)); } catch (e) {} };
 
 const $ = id => document.getElementById(id);
 // Part = first tag of a card; questions are numbered in file order within each deck + part.
@@ -203,6 +248,7 @@ CARDS.forEach(c => {
 CARDS.forEach(c => { c.qtotal = partCount[c.section + "/" + c.part]; });
 const plain = h => { const d = document.createElement("div"); d.innerHTML = h; return d.textContent.replace(/\s+/g, " ").trim(); };
 let queue = [], i = 0;
+const byId = new Map(CARDS.map(c => [c.id, c]));
 const SECTION_INFO = {
   memorize: ["🔑 Memorization", "See the keyword → recall the answer fast."],
   clinical: ["🩺 Clinically applied", "USMLE-style vignettes: read the case, answer, then flip for the reasoning."],
@@ -303,23 +349,29 @@ function jumpTo(id) {
 }
 
 function pool() {
+  if (redo) return redo.ids.map(id => byId.get(id)).filter(Boolean);
   return CARDS.filter(c => inGroup(c) && c.section === section && inLec(c) &&
     (!$("deck").value || c.deck === $("deck").value) &&
     (!$("part").value || c.part === $("part").value) &&
     (!$("tag").value || c.tags.includes($("tag").value)));
 }
 function rebuild(shuffle = false) {
-  queue = pool().filter(c => $("mode").value === "all" || !known[c.id]);
+  queue = pool().filter(c => redo || $("mode").value === "all" || !known[c.id]);
   if (shuffle) for (let k = queue.length - 1; k > 0; k--) {
     const j = Math.floor(Math.random() * (k + 1)); [queue[k], queue[j]] = [queue[j], queue[k]];
   }
   i = 0; fillQuestions(); render();
-  $("print").hidden = !pool().some(c => c.choices);
+  $("print").hidden = !!redo || !pool().some(c => c.choices);
 }
-function render() {
-  const p = pool(), done = p.filter(c => known[c.id]).length;
-  $("score").textContent = `Known ${done} / ${p.length}`;
+function drawScore() {
+  const p = pool(), done = p.filter(c => redo ? c.id in redo.done : known[c.id]).length;
+  $("score").textContent = redo ? `✓ ${redoCount(1)} · ✗ ${redoCount(0)} · ${p.length - done} left` : `Known ${done} / ${p.length}`;
   $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
+}
+const redoCount = v => pool().filter(c => redo.done[c.id] === v).length;
+function render() {
+  const p = pool();
+  drawScore();
   if (!queue.length) {
     $("pos").textContent = "";
     saveView();
@@ -371,19 +423,43 @@ function choose(k) {
   $("verdict").style.color = ok ? "var(--good)" : "var(--bad)";
   card.classList.add("flipped");
   if (ok) known[c.id] = Date.now(); else delete known[c.id];
-  save(); picks[c.id] = k; savePicks();
-  const p = pool(), done = p.filter(x => known[x.id]).length;
-  $("score").textContent = `Known ${done} / ${p.length}`;
-  $("progress").style.width = p.length ? (100 * done / p.length) + "%" : "0";
+  save(); picks[c.id] = k; savePicks(); score(c, ok); drawScore();
+}
+function score(c, ok) {
+  record(c, ok);
+  if (redo && !(c.id in redo.done)) { redo.done[c.id] = ok ? 1 : 0; saveRedo(); }
+}
+// after the last card of a redo round: the result, and the ones still missed
+function showSummary() {
+  const n = pool().length, right = redoCount(1), wrong = pool().filter(c => redo.done[c.id] === 0), left = n - right - wrong.length;
+  i = queue.length; drawScore(); $("pos").textContent = redo.title;
+  $("stage").innerHTML = `<div class="card mcq sum"><div class="side-label">Redo finished</div>
+    <div class="big">${right} / ${n}</div><div>right this time${wrong.length ? ` · <span style="color:var(--bad)">✗ ${wrong.length} still missed</span>` : ""}${left ? ` · ${left} skipped` : ""}</div>
+    <div class="act">${wrong.length ? `<button class="main" id="redoagain">🔁 Redo the ${wrong.length} still missed</button>` : ""}
+      ${left ? `<button id="redoleft">Do the ${left} skipped</button>` : ""}
+      <a class="${wrong.length ? "" : "main"}" href="${$("redoexit").href}">📊 Back to my scores</a></div></div>`;
+  if (wrong.length) $("redoagain").onclick = () => { redo = { ...redo, ids: wrong.map(c => c.id), t: Date.now(), done: {} }; saveRedo(); startRedo(); };
+  if (left) $("redoleft").onclick = () => { i = queue.findIndex(c => !(c.id in redo.done)); render(); };
+}
+function startRedo() {
+  redo.done = redo.done || {};
+  document.body.classList.add("redo");
+  $("redobar").hidden = false; $("redotitle").textContent = "🔁 " + redo.title;
+  rebuild();
+  const next = queue.findIndex(c => !(c.id in redo.done));   // page reloaded in the middle of a round
+  if (next > 0) { i = next; render(); } else if (next < 0) showSummary();
 }
 const flip = () => { const el = $("card"); if (el && !el.classList.contains("mcq")) el.classList.toggle("flipped"); };
-const move = d => { if (queue.length) { i = (i + d + queue.length) % queue.length; render(); } };
+const move = d => { if (redo && d > 0 && i >= queue.length - 1) return showSummary();
+  if (redo && i + d < 0) return;
+  if (queue.length) { i = (i + d + queue.length) % queue.length; render(); } };
 function mark(ok) {
-  if (!queue.length) return;
   const c = queue[i];
+  if (!c) return;
   if (ok) known[c.id] = Date.now(); else delete known[c.id];
   save();
-  if (ok && $("mode").value === "due") { queue.splice(i, 1); if (i >= queue.length) i = 0; render(); }
+  if (!c.choices) score(c, ok);   // an MCQ is scored by the option picked, not by these buttons
+  if (ok && !redo && $("mode").value === "due") { queue.splice(i, 1); if (i >= queue.length) i = 0; render(); }
   else move(1);
 }
 
@@ -394,7 +470,10 @@ $("qnum").onchange = () => jumpTo($("qnum").value);
 $("shuffle").onclick = () => rebuild(true);
 $("reset").onclick = () => {
   if (!confirm("Reset progress for the cards shown?")) return;
-  pool().forEach(c => { delete known[c.id]; delete picks[c.id]; }); save(); savePicks(); rebuild();
+  const results = readStore(RKEY, {});
+  pool().forEach(c => { delete known[c.id]; delete picks[c.id]; delete results[c.id]; }); save(); savePicks();
+  try { localStorage.setItem(RKEY, JSON.stringify(results)); } catch (e) {}
+  rebuild();
 };
 // Printable answer sheet: every MCQ in the current filter, your answer (✓/✗), the key,
 // why each wrong option is wrong, and the explanation. Use the browser's "Save as PDF".
@@ -472,6 +551,7 @@ $("svpane").addEventListener("touchend", e => { if (svx === null || !sv) return;
 // Remember where you are (section, filters, card) so coming back resumes the same card.
 const VIEW = NS + "flashcards-view-v1";
 function saveView() {
+  if (redo) return;
   const c = queue[i];
   try { localStorage.setItem(VIEW, JSON.stringify({ group, section, lec, deck: $("deck").value, part: $("part").value,
     tag: $("tag").value, mode: $("mode").value, id: c ? c.id : "" })); } catch (e) {}
@@ -500,7 +580,7 @@ function restoreView() {
 }
 window.addEventListener("pagehide", saveView);
 // Back button: the page comes back as it was, but another lecture may have been chosen on the Lectures or Notes page
-window.addEventListener("pageshow", e => { if (e.persisted && savedLec() !== null && savedLec() !== lec) restoreView(); });
+window.addEventListener("pageshow", e => { if (e.persisted && !redo && savedLec() !== null && savedLec() !== lec) restoreView(); });
 document.addEventListener("visibilitychange", () => { if (document.hidden) saveView(); });
 $("leclink").addEventListener("click", saveView);
 $("notelink").addEventListener("click", saveView);
@@ -520,7 +600,10 @@ document.addEventListener("keydown", e => {
   else if (e.key === "2") mark(true);
   else if (/^[a-h]$/i.test(e.key)) choose(e.key.toUpperCase());
 });
-if (!restoreView()) { setGroup(group); drawGroups(); drawTabs(); fillFilters(); rebuild(); }
+$("scorelink").href = $("redoexit").href = "../dashboard.html#" + SUBJECT_ID;
+window.addEventListener("hashchange", () => location.reload());   // #redo opened or left on the same page
+if (redo && pool().length) startRedo();
+else if (redo = null, !restoreView()) { setGroup(group); drawGroups(); drawTabs(); fillFilters(); rebuild(); }
 </script>
 </body>
 </html>

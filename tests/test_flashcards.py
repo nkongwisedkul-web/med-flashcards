@@ -120,6 +120,21 @@ class FlashcardTests(unittest.TestCase):
         self.assertFalse((fc.DIST_ROOT / "hematology").exists())   # nothing yet -> coming soon
         self.assertIn("endocrine/lectures.html", (fc.DIST_ROOT / "lectures.html").read_text(encoding="utf-8"))
 
+    def test_dashboard_indexes_every_card(self):
+        import json
+        fc.SUBJECTS_FILE.write_text(json.dumps([{"id": "endocrine", "name": "Endocrine System"},
+                                                {"id": "hematology", "name": "Hematology"}]), encoding="utf-8")
+        fc.append_cards("mcq/demo", [{"front": "Q </script>\nA. x\nB. y", "back": "**B. y**", "tags": "iron"}])
+        fc.build()
+        page = (fc.DIST_ROOT / "dashboard.html").read_text(encoding="utf-8")
+        data = json.loads(page.split("const SUBJECTS = ")[1].split(";\n")[0])
+        self.assertEqual([s["id"] for s in data], ["endocrine"])   # nothing to score in the empty subject
+        deck = data[0]["decks"]["mcq/demo"]
+        self.assertEqual((deck["s"], deck["c"][0][1:]), ("mcq", ["", -1, "B", "iron"]))
+        # same card id as the flashcard page, which saves the scores
+        self.assertIn(f'"id": "mcq/demo:{deck["c"][0][0]}"', (fc.DIST_ROOT / "endocrine" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn("window.CARDS = [", (fc.DIST_ROOT / "endocrine" / "cards.js").read_text(encoding="utf-8"))
+
     def test_progress_is_kept_per_subject(self):
         fc.append_cards("clinical/demo", [{"front": "Q", "back": "A"}])
         fc.build_subject()
