@@ -20,6 +20,18 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 - Commands: `build`, `list` and `validate` cover every subject; `add`/`new` take `-s SUBJECT` (default `endocrine`),
   e.g. `python flashcards.py -s hematology new memorize/l1_hematopoiesis`. Notes: `python tools/add_notes.py -s hematology …`.
 
+## 📊 My scores
+
+`dashboard.html` (button on Home and on every flashcard page) shows, per subject, the score by type (Memorization, MCQ, …),
+exam paper and topic (lecture), and **What I did**: one line per day + type + lecture, or per redo round.
+Every line opens a review of its missed questions with your answer, the key and the explanation; **🔁 Redo** opens them
+as a round of their own on the flashcard page (`index.html#redo`), which leaves the place saved in normal study alone.
+
+- Score = correct ÷ answered, by the latest answer to each card; activity lines keep the first try. MCQs are scored by the option picked, flashcards by *Know it / Again*.
+- Everything is in the browser's localStorage, like the saved progress (keys `…flashcards-results-v1` and `…flashcards-history-v1`, see `record()` in `template.html`),
+  so each device has its own scores. Answers from before this page count in the scores; the activity list starts with it, and a flashcard marked *Again* before it counts as not done.
+- Changing a card's front gives it a new id, so its old result no longer counts. `dist/<subject>/cards.js` holds the card text for the review.
+
 ## ➕ Adding material from the site
 
 Home → **➕ เพิ่มเอกสาร** (`upload.html`) sends a file straight to this repo; GitHub then converts and publishes it (2–4 min):

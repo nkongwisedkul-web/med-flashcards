@@ -43,6 +43,7 @@ ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "template.html"
 LECTURE_TEMPLATE = ROOT / "lectures_template.html"
 HOME_TEMPLATE = ROOT / "home_template.html"
+DASHBOARD_TEMPLATE = ROOT / "dashboard_template.html"   # "📊 My scores": reads the scores saved in the browser
 UPLOAD_TEMPLATE = ROOT / "upload_template.html"   # "➕ เพิ่มเอกสาร": sends files to inbox/ via the GitHub API
 REPO = os.environ.get("GITHUB_REPOSITORY") or "nkongwisedkul-web/med-flashcards"
 BRANCH = "main"
@@ -234,14 +235,17 @@ def build() -> None:
     """Build every subject into dist/<id>/, then the Home page dist/index.html."""
     DIST_ROOT.mkdir(exist_ok=True)
     shutil.copytree(ROOT / "vendor", DIST_ROOT / "vendor", dirs_exist_ok=True)   # pdf-lib (print button)
-    stats, uploads = [], []
+    stats, uploads, scores = [], [], []
     for subject in load_subjects():
         use_subject(subject)
         print(f"[{subject['id']}] {subject['name']}")
         stats.append(build_subject())
+        if stats[-1]["cards"]:
+            scores.append(score_info())
         uploads.append(upload_info())
     build_home(stats)
     build_upload(uploads)
+    build_dashboard(scores)
 
 
 def build_subject() -> dict:
@@ -305,6 +309,8 @@ def build_subject() -> dict:
         "/*__GROUPS__*/[]", json.dumps([g["name"] for g in groups], ensure_ascii=False)).replace(
         "/*__SECTION_INFO__*/{}", json.dumps(SUBJECT.get("section_info", {}), ensure_ascii=False))
     (DIST / "index.html").write_text(page, encoding="utf-8")
+    # the same cards for the dashboard, which loads them only when a review is opened
+    (DIST / "cards.js").write_text(f"window.CARDS = {json.dumps(payload, ensure_ascii=False)};\n", encoding="utf-8")
     total = sum(len(c) for c in decks.values())
     print(f"Built {total} cards from {len(decks)} deck(s)")
     print(f"  -> {DIST / 'index.html'}  (open in any browser)")
@@ -322,7 +328,36 @@ def build_subject() -> dict:
 def subject_page(page: str) -> str:
     """Fill the subject placeholders shared by every page of a subject."""
     return (page.replace("/*__SUBJECT__*/", html.escape(SUBJECT["name"]))
-                .replace('"/*__NS__*/"', json.dumps(storage_ns(SUBJECT))))
+                .replace('"/*__NS__*/"', json.dumps(storage_ns(SUBJECT)))
+                .replace('"/*__SUBJECT_ID__*/"', json.dumps(SUBJECT["id"])))
+
+
+def score_info() -> dict:
+    """What the dashboard needs to score the subject just built: a small index of its cards
+    ({deck: {s: section, c: [[id hash, lecture, group number, answer, first tag]]}}) without their text."""
+    source = (DIST / "cards.js").read_text(encoding="utf-8")
+    groups = [g["name"] for g in load_groups()]
+    decks: dict[str, dict] = {}
+    for c in json.loads(source[source.index("["):source.rindex("]") + 1]):
+        deck, digest = c["id"].rsplit(":", 1)
+        group = groups.index(c["group"]) if c["group"] in groups else -1
+        decks.setdefault(deck, {"s": c["section"], "c": []})["c"].append(
+            [digest, c.get("lec", ""), group, c.get("answer", ""), "" if c.get("lec") else (c["tags"] or [""])[0]])
+    return {"id": SUBJECT["id"], "name": SUBJECT["name"], "icon": SUBJECT.get("icon", ""),
+            "color": SUBJECT.get("color", "#7e1a9b"), "ns": storage_ns(SUBJECT), "groups": groups,
+            "v": hashlib.sha1(source.encode()).hexdigest()[:10],   # so browsers don't keep an old cards.js
+            "lectures": {L["id"]: [L["code"], L["title"]] for L in load_lectures()}, "decks": decks}
+
+
+def build_dashboard(subjects: list[dict]) -> None:
+    """dist/dashboard.html: scores by type, topic and activity for every subject."""
+    if not DASHBOARD_TEMPLATE.is_file():
+        return
+    page = DASHBOARD_TEMPLATE.read_text(encoding="utf-8")
+    for mark, data in (("/*__SCORES__*/[]", subjects), ("/*__SECTIONS__*/{}", SECTIONS)):
+        page = page.replace(mark, json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    (DIST_ROOT / "dashboard.html").write_text(page, encoding="utf-8")
+    print(f"Scores: {DIST_ROOT / 'dashboard.html'}")
 
 
 def upload_info() -> dict:
