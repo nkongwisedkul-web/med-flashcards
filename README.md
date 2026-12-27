@@ -50,7 +50,7 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L2 RBC structure, metabolism & hemoglobin | 44 | 21 | 38 | 10 | 6 pages |
 | L3.1 Blood collection | 25 | 10 | 16 | 6 | 3 pages |
 | L3.2 CBC | 42 | 20 | 33 | 10 | 6 pages |
-| L4 Introduction to anemia | 41 | 14 | 27 | 10 | 30 pages (L4–L7 combined) |
+| L4 Introduction to anemia | 41 | 14 | 27 | 10 | 31 pages (L4–L7 combined) |
 | L5.1 IDA, ACD, megaloblastic | 44 | 18 | 29 | 10 | L4–L7 |
 | L5.2 Aplastic, renal, acute blood loss | 24 | 10 | 17 | 8 | L4–L7 |
 | L5.3 Case study | 10 | 10 | – | – | L4–L7 |
