@@ -57,8 +57,8 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L6 Hemolytic anemia & cases | 63 | 24 | 30 | 14 | L4–L7 |
 | L7 Thalassemia case study | 27 | 10 | 21 | 8 | L4–L7 |
 | L8 Benign WBC disorders | 51 | 15 | 27 | 10 | 10 pages |
-| L9 VHF & atypical lymphocyte | 37 | 15 | 16 | 10 | 8 pages |
-| L10 Drug used in anemia | 57 | 20 | 24 | 12 | 11 pages |
+| L9 VHF & atypical lymphocyte | 37 | 15 | 16 | 10 | 11 pages |
+| L10 Drug used in anemia | 57 | 20 | 24 | 12 | 12 pages |
 
 - Notes also has a 8-page cram sheet for L1–L10 (ทวนก่อนสอบ); `decks/mock/` has five mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30), `l1_l9_mock_exam_4.csv` (22) and `l1_l10_mock_exam_5.csv` (20).
 - The **📚 ทบทวน** tab (`decks/review/`) has two 100-question sets: `set1_old_exam.csv` (recalled BM31, BM30 and BM28 questions, completed and checked against the slides; the back says which were filled in or corrected) and `set2_new_exam.csv` (new questions on other points of the slides). Like the mock exams, they are shown whole whatever lecture is chosen; the tag menu picks a lecture or a batch. Pictures: `images/exam/`.
