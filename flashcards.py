@@ -48,7 +48,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY") or "nkongwisedkul-web/med-flashcards"
 BRANCH = "main"
 # flashcard sections offered on the upload page (folders that exist in a subject are added too)
 SECTIONS = {"memorize": "🔑 Memorization", "clinical": "🩺 Clinically applied", "lab": "🔬 Lab (spot exam)", "mcq": "✅ MCQ", "calc": "🧮 คำนวณ",
-            "exam": "🎓 Exam-style MCQ", "mock": "📝 Mock exam"}
+            "exam": "🎓 Exam-style MCQ", "mock": "📝 Mock exam", "review": "📚 ทบทวน"}
 SUBJECTS_FILE = ROOT / "subjects.json"   # the subjects shown on the Home page, in order
 SUBJECTS_DIR = ROOT / "subjects"
 DIST_ROOT = ROOT / "dist"
@@ -651,7 +651,7 @@ def validate_subject() -> int:
             if key in seen:
                 print(f"{where}: duplicate of line {seen[key]}"); problems += 1
             seen.setdefault(key, c["line"])
-            if section_of(deck) in ("mcq", "exam", "mock"):
+            if section_of(deck) in ("mcq", "exam", "mock", "review"):
                 mcq = parse_mcq(c["front"], c["back"])
                 if not mcq or len(mcq["choices"]) < 2:
                     print(f"{where}: MCQ needs at least 2 options (lines like 'A. ...')"); problems += 1

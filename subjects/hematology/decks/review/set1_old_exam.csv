@@ -1,0 +1,1107 @@
+front,back,tags,image,slide,show
+"A 35-year-old woman undergoes bone marrow biopsy for evaluation of pancytopenia. The pathology report describes “hypercellular bone marrow with 70% cellularity, trilineage hematopoiesis with left-shifted maturation in the myeloid series, and increased megakaryocytes.”
+
+**Which of the following best defines the term “trilineage hematopoiesis”?**
+A. Production of neutrophils, lymphocytes and monocytes
+B. Presence of myeloid, lymphoid and stem cells
+C. Production of red blood cells, white blood cells and platelets
+D. Presence of early, intermediate and late progenitor cells
+E. Blood cell production in bone marrow, spleen and liver","**C. Production of red blood cells, white blood cells and platelets**
+**Trilineage = 3 สาย** ที่ไขกระดูกสร้าง ได้แก่ RBC, WBC (granulocyte) และ platelet ส่วน neutrophil/lymphocyte/monocyte เป็น WBC ทั้งหมด จึงไม่ใช่ 3 สาย
+
+**โจทย์เดิม** · BM31 ข้อ 1 · 📖 L1.1 หน้า 8–9",ข้อสอบเก่า L1 BM31 โจทย์เดิม,,l1-1/8,
+"A bone marrow aspirate shows the largest cell of the erythroid series. It has a round nucleus with fine, loosely packed chromatin and visible nucleoli, and scant deep-blue cytoplasm without hemoglobin.
+
+**Which of the following is this cell?**
+A. Polychromatic normoblast
+B. Basophilic normoblast
+C. Reticulocyte
+D. Pronormoblast
+E. Orthochromatic normoblast","**D. Pronormoblast**
+**Pronormoblast** เป็นตัวอ่อนที่สุดและใหญ่ที่สุดในสาย erythroid: chromatin ละเอียด มี nucleoli, cytoplasm น้ำเงินเข้มเพราะ RNA เยอะ พอเป็น basophilic normoblast chromatin จะเริ่มหยาบขึ้นและไม่เห็น nucleoli แล้ว
+
+**เติมให้ครบ** · BM31 ข้อ 2 · 📖 L1.1 หน้า 12–14",ข้อสอบเก่า L1 BM31 เติมให้ครบ,,l1-1/12,
+"A 28-year-old man with acute leukemia receives a bone marrow transplant. One year later his marrow still produces all types of blood cells.
+
+**Which characteristics of the transplanted stem cells allow this continuous production?**
+A. Phagocytosis and antigen presentation
+B. Endomitosis and cytoplasmic fragmentation
+C. Self-renewal and differentiation
+D. Positive selection and negative selection
+E. Nuclear condensation and loss of basophilia","**C. Self-renewal and differentiation**
+Stem cell ต้อง **self-renewal** (แบ่งแล้วได้ตัวเดิม ไม่หมด) และ **differentiation** (เปลี่ยนเป็นเซลล์เม็ดเลือดชนิดต่าง ๆ) อีกคุณสมบัติในสไลด์คือ quiescence (G0)
+
+**เติมให้ครบ** · BM31 ข้อ 3 · 📖 L1.1 หน้า 10",ข้อสอบเก่า L1 BM31 เติมให้ครบ,,l1-1/10,
+"A 40-year-old man has anemia. Laboratory results: Hb 7 g/dL, WBC 4,000/µL, platelets 160,000/µL. Bone marrow examination shows an M:E ratio of 1:1 and no increase in blasts.
+
+**Which of the following best explains the bone marrow finding?**
+A. Erythroid hyperplasia to compensate for anemia
+B. Chronic leukemia with myelocyte proliferation
+C. Acute leukemia with blast expansion
+D. Replacement of marrow by fat cells
+E. Selective loss of the myeloid series","**A. Erythroid hyperplasia to compensate for anemia**
+M:E ปกติ **2–4:1** พอเหลือ 1:1 แปลว่า E เพิ่ม = **erythroid hyperplasia** ไขกระดูกเร่งสร้าง RBC ชดเชยซีด ส่วน leukemia จะทำให้ M เพิ่ม (M:E สูงขึ้น) และ WBC ที่ยังปกติไม่เข้ากับ myeloid หายไป
+
+**เติมให้ครบ** · BM31 ข้อ 4 · 📖 L1.1 หน้า 39, 48",ข้อสอบเก่า L1 BM31 เติมให้ครบ,,l1-1/39,
+"A peripheral blood smear shows a white blood cell with a bilobed nucleus and large dark-blue to purple granules covering the nucleus.
+
+**Which of the following is correct about this cell?**
+A. Its granules contain proteinase 3 and collagenase
+B. Its granules contain major basic protein
+C. Its main role is to destroy nematode larvae
+D. Its granules contain histamine
+E. Its granules contain heparin and myeloperoxidase","**D. Its granules contain histamine**
+เซลล์นี้คือ **basophil**: granule มี **histamine และ heparin** ตัวเลือก heparin + myeloperoxidase ผิดเพราะ myeloperoxidase อยู่ใน neutrophil ส่วน MBP และการทำลายพยาธิเป็นของ eosinophil
+
+**แก้แล้ว** · BM31 ข้อ 9 · 📖 L1.2 หน้า 48; L8 หน้า 4",ข้อสอบเก่า L1 BM31 แก้แล้ว,,l1-2/48,
+"A 12-year-old boy has fever and dermatitis on his feet. The blood smear shows an increased number of white blood cells with a bilobed nucleus and orange-red granules.
+
+**What is the function of these cells in this situation?**
+A. Defense against parasitic infection
+B. Primary hemostasis
+C. Release of heparin as an anticoagulant
+D. Production of specific antibodies
+E. First responders to bacterial infection","**A. Defense against parasitic infection**
+Bilobed + granule ส้มแดง = **eosinophil** เพิ่มใน **allergy และ parasitic infection** ใช้ major basic protein ทำลายตัวอ่อนพยาธิ
+
+**เติมให้ครบ** · BM28 ข้อ 5 · 📖 L1.2 หน้า 46–47",ข้อสอบเก่า L1 BM28 เติมให้ครบ,images/exam/eos.jpg,l1-2/46,front
+"A physician is deciding which patient needs a bone marrow examination for diagnosis.
+
+**Which of the following diseases requires bone marrow examination?**
+A. Autoimmune hemolytic anemia
+B. Primary myelofibrosis
+C. Coagulation disorder
+D. Iron deficiency anemia
+E. Thrombotic thrombocytopenic purpura","**B. Primary myelofibrosis**
+Myelofibrosis ต้อง **biopsy** เพื่อดู fibrosis และ architecture ส่วน hemolytic anemia, IDA, anemia of systemic disease และ coagulation disorder สไลด์บอกว่า **not necessary**
+
+**เติมให้ครบ** · BM28 ข้อ 7 · 📖 L1.1 หน้า 40, 46–47",ข้อสอบเก่า L1 BM28 เติมให้ครบ,,l1-1/40,
+"A 30-year-old woman has pallor and mild jaundice. Hb is 7.8 g/dL. The blood smear shows spherocytes 1+ and polychromasia 1+.
+
+**Which of the following is the expected result of her bone marrow examination?**
+A. Decreased M:E ratio with hypercellularity
+B. Normal M:E ratio with hypocellularity
+C. Hypocellularity replaced by fat cells
+D. Increased blasts of more than 20%
+E. Increased M:E ratio with hypercellularity","**A. Decreased M:E ratio with hypercellularity**
+Spherocyte + polychromasia = **hemolysis** ไขกระดูกสร้าง erythroid เพิ่ม → เซลล์แน่น (hypercellular) และ E เพิ่ม → **M:E ลดลง**
+
+**เติมให้ครบ** · BM28 ข้อ 8 · 📖 L1.1 หน้า 48; L6.1 หน้า 6",ข้อสอบเก่า L1 BM28 เติมให้ครบ,,l1-1/48,
+"A student is asked to arrange the erythroid series from the youngest to the most mature cell.
+
+**Which of the following is the correct order?**
+A. Pronormoblast → polychromatic normoblast → basophilic normoblast → orthochromatic normoblast → reticulocyte
+B. Pronormoblast → basophilic normoblast → polychromatic normoblast → reticulocyte → orthochromatic normoblast
+C. Pronormoblast → basophilic normoblast → orthochromatic normoblast → polychromatic normoblast → reticulocyte
+D. Basophilic normoblast → pronormoblast → orthochromatic normoblast → polychromatic normoblast → reticulocyte
+E. Pronormoblast → basophilic normoblast → polychromatic normoblast → orthochromatic normoblast → reticulocyte","**E. Pronormoblast → basophilic normoblast → polychromatic normoblast → orthochromatic normoblast → reticulocyte**
+จำสี cytoplasm: **น้ำเงิน (baso) → ปนกัน (poly) → ชมพู (ortho)** แล้วคาย nucleus ออกกลายเป็น reticulocyte สาย granulocyte: myeloblast → promyelocyte → myelocyte → metamyelocyte → band → segmented
+
+**เติมให้ครบ** · BM30 ข้อ 1 · 📖 L1.1 หน้า 13, 19",ข้อสอบเก่า L1 BM30 เติมให้ครบ,,l1-1/13,
+"Compare a pronormoblast with an orthochromatic normoblast.
+
+**Which characteristic is present in the pronormoblast but NOT in the orthochromatic normoblast?**
+A. Primary granules
+B. Specific granules
+C. Pyknotic nucleus
+D. Bluish-pink cytoplasm
+E. Fine chromatin","**E. Fine chromatin**
+ตัวอ่อน = **chromatin ละเอียด หลวม** พอโตขึ้น chromatin แน่นจน pyknotic (ortho) ส่วน primary/specific granules เป็นของสาย granulocyte ไม่ใช่ erythroid
+
+**โจทย์เดิม** · BM30 ข้อ 2 · 📖 L1.1 หน้า 12–15",ข้อสอบเก่า L1 BM30 โจทย์เดิม,,l1-1/12,
+"นักศึกษาแพทย์กำลังทบทวนเรื่อง bone marrow
+
+**ข้อใดกล่าวถูกต้อง**
+A. Myeloblast เป็นเซลล์ที่พบมากที่สุดใน myeloid series
+B. ไขกระดูกในเด็ก hypercellular กว่าในผู้ใหญ่
+C. ผู้ใหญ่ควรเจาะไขกระดูกที่ medial condyle of tibia
+D. Yellow marrow ลดลงเมื่ออายุมากขึ้น
+E. WBC เริ่มสร้างที่ไขกระดูกตั้งแต่ first trimester","**B. ไขกระดูกในเด็ก hypercellular กว่าในผู้ใหญ่**
+Cellularity ≈ **100 − อายุ** เด็กจึงเซลล์แน่นกว่า; medial condyle of tibia ใช้ใน **infant/เด็กเล็ก** ผู้ใหญ่ใช้ posterior superior iliac spine; medullary period เริ่ม **เดือนที่ 4**; อายุมาก fat (yellow marrow) เพิ่ม
+
+**โจทย์เดิม** · BM30 ข้อ 3 · 📖 L1.1 หน้า 7, 35, 42, 49",ข้อสอบเก่า L1 BM30 โจทย์เดิม,,l1-1/7,
+"A 1-year-old child is admitted with respiratory syncytial virus (RSV) infection.
+
+**Which of the following describes the white blood cell that mainly responds to this infection?**
+A. Kidney-shaped nucleus with abundant grayish-blue cytoplasm
+B. Round nucleus with a small amount of pale-blue cytoplasm
+C. Bilobed nucleus covered by dark-purple granules
+D. Bilobed nucleus with orange-red granules
+E. Nucleus with 2–5 lobes and small pink granules","**B. Round nucleus with a small amount of pale-blue cytoplasm**
+Virus → **lymphocyte**: nucleus กลมใหญ่เกือบเต็มเซลล์ สีม่วงเข้ม cytoplasm น้อย ฟ้าอ่อน ส่วน kidney-shaped + grayish-blue คือ monocyte
+
+**เติมให้ครบ** · BM30 ข้อ 7 · 📖 L1.2 หน้า 51; L8 หน้า 4",ข้อสอบเก่า L1 BM30 เติมให้ครบ,,l1-2/51,
+"A 25-year-old woman presents to the hospital with a 2-day history of tonsillar bleeding. She has had episodes of epistaxis for the last 2 weeks and increasing bruising in the last month.
+
+**Which of the following statements is true for the blood cell that causes these symptoms?**
+A. It helps in phagocytosis
+B. Its size is about 10 µm
+C. It has grayish-blue cytoplasm
+D. It is the first responder in inflammation
+E. It is a round cell without a nucleus","**E. It is a round cell without a nucleus**
+เลือดออกง่าย = **platelet ต่ำ**: ขนาด 3–5 µm กลม/discoid **ไม่มี nucleus** เป็นชิ้นส่วนจาก megakaryocyte ทำ primary hemostasis
+
+**โจทย์เดิม** · BM30 ข้อ 8 · 📖 L1.2 หน้า 54–56",ข้อสอบเก่า L1 BM30 โจทย์เดิม,,l1-2/54,
+"A 20-year-old man has painful swelling of the posterior auricular region after a scalp infection.
+
+**Which of the following is a function of the enlarged organ?**
+A. Removal of senescent red blood cells
+B. B-cell maturation and differentiation
+C. Production of thymosin
+D. Red blood cell and platelet storage
+E. T-cell maturation and development","**B. B-cell maturation and differentiation**
+ก้อนหลังหู = **posterior auricular lymph node** ชั้น outer cortex (follicle) เป็นที่ของ **B-cell maturation and differentiation** ส่วน T-cell maturation/thymosin = thymus, เก็บและทำลาย RBC = spleen
+
+**แก้แล้ว** · BM30 ข้อ 9 · 📖 L1.2 หน้า 15–16",ข้อสอบเก่า L1 BM30 แก้แล้ว,,l1-2/15,
+"A bone marrow aspirate shows a group of cells about 20–30 µm in size, each with an eccentric nucleus. A plasma cell is considered, but these cells are larger and occur in clusters.
+
+**What is the function of these cells?**
+A. Bone resorption
+B. Bone formation
+C. Histamine release
+D. Antibody production
+E. Platelet production","**B. Bone formation**
+**Osteoblast** หน้าตาคล้าย plasma cell แต่ใหญ่กว่า (20–30 µm) และมักอยู่เป็นกลุ่ม ทำหน้าที่ **สร้างกระดูก** ส่วน osteoclast (หลาย nucleus, 80–100 µm) สลายกระดูก
+
+**เติมให้ครบ** · BM30 Lab ข้อ 4A · 📖 L1.1 หน้า 58–59",ข้อสอบเก่า L1 BM30 เติมให้ครบ,images/exam/bm30_002.jpg,l1-1/58,front
+"The arrow points to a cell found in a bone marrow aspirate.
+
+**Which of the following cells is this?**
+A. Osteoblast
+B. Reticulum cell
+C. Polychromatic normoblast
+D. Plasma cell
+E. Monocyte","**D. Plasma cell**
+**Plasma cell**: nucleus อยู่ชิดขอบ (eccentric), มี **perinuclear halo**, cytoplasm น้ำเงินเข้ม มาจาก B lymphocyte สร้าง antibody
+
+**เติมให้ครบ** · BM30 Lab ข้อ 4B · 📖 L1.1 หน้า 55",ข้อสอบเก่า L1 BM30 เติมให้ครบ,images/exam/bm30_003.jpg,l1-1/55,front
+"This cell is found in a normal bone marrow aspirate.
+
+**Which of the following is produced by this cell?**
+A. Platelets
+B. Reticular fibers
+C. Red blood cells
+D. Antibodies
+E. Histamine","**A. Platelets**
+เซลล์ยักษ์ nucleus หลาย lobe cytoplasm กว้าง = **megakaryocyte** (50–150 µm) โตด้วย endomitosis แล้ว cytoplasm แตกเป็น **platelet**
+
+**เติมให้ครบ** · BM30 Lab (รูปท้ายชุด) · 📖 L1.1 หน้า 25–26",ข้อสอบเก่า L1 BM30 เติมให้ครบ,images/exam/bm30_009.jpg,l1-1/25,front
+"A healthy woman has a normal RBC count, Hb 12 g/dL and Hct 36%. Her smear shows normochromic normocytic red cells.
+
+**Which of the following is a characteristic of her red blood cells?**
+A. Central pallor of more than 1/2 of the cell diameter
+B. A flat disc without central pallor
+C. Gray-blue cytoplasm
+D. Central pallor of about 1/3 of the cell diameter
+E. A diameter of 10–15 µm","**D. Central pallor of about 1/3 of the cell diameter**
+RBC ปกติ: **biconcave, 6–8 µm, ไม่มี nucleus, central pallor ~1/3** ถ้า pallor กว้างกว่า 1/3 = hypochromia ถ้าไม่มี pallor = spherocyte
+
+**แก้แล้ว** · BM28 ข้อ 6 · 📖 L1.2 หน้า 39",ข้อสอบเก่า L1 BM28 แก้แล้ว,,l1-2/39,
+"A bone marrow smear shows two nucleated red cells. Cell A has mixed blue-pink cytoplasm and moderately condensed chromatin. Cell B is smaller, with pink cytoplasm and a dense nucleus.
+
+**Which of the following are cells A and B, respectively?**
+A. Basophilic normoblast, polychromatic normoblast
+B. Polychromatic normoblast, reticulocyte
+C. Pronormoblast, basophilic normoblast
+D. Polychromatic normoblast, orthochromatic normoblast
+E. Orthochromatic normoblast, polychromatic normoblast","**D. Polychromatic normoblast, orthochromatic normoblast**
+**Polychromatic** = เริ่มสร้าง Hb สีจึงปนกัน และเป็นตัวสุดท้ายที่ยังแบ่งตัวได้ **Orthochromatic** = Hb เกือบเต็ม cytoplasm ชมพู nucleus แน่น แบ่งตัวไม่ได้แล้ว
+
+**เติมให้ครบ** · BM30 Lab ข้อ 1 · 📖 L1.1 หน้า 15",ข้อสอบเก่า L1 BM30 เติมให้ครบ,,l1-1/15,
+"A 25-year-old man takes primaquine for malaria. Two days later he becomes pale and jaundiced and passes dark urine.
+
+**A defect in which metabolic pathway causes his disease?**
+A. Heme synthesis pathway
+B. Hexose monophosphate pathway
+C. Rapoport-Luebering pathway
+D. Methemoglobin reductase pathway
+E. Embden-Meyerhof pathway","**B. Hexose monophosphate pathway**
+ยามาลาเรีย → เม็ดเลือดแดงแตก = **G6PD deficiency** G6PD อยู่ใน **HMP shunt** สร้าง NADPH → GSH กัน oxidative damage
+
+**เติมให้ครบ** · BM31 ข้อ 11 · 📖 L2 หน้า 12–13; L6.2 หน้า 12",ข้อสอบเก่า L2 BM31 เติมให้ครบ,,l2/12,
+"A 22-year-old man has had bluish-brown skin since birth. PaO₂ is normal, but his arterial blood is chocolate-colored.
+
+**A deficiency of which enzyme is most likely?**
+A. Glucose 6-phosphate dehydrogenase
+B. Bisphosphoglycerate mutase
+C. NADH-cytochrome b5 reductase
+D. Glutathione peroxidase
+E. Pyruvate kinase","**C. NADH-cytochrome b5 reductase**
+เลือดสี chocolate + **PaO₂ ปกติ** = methemoglobinemia (Fe³⁺ จับ O₂ ไม่ได้) เอนไซม์ที่เปลี่ยน Fe³⁺ → Fe²⁺ คือ **methemoglobin reductase = NADH-cytochrome b5 reductase**
+
+**เติมให้ครบ** · BM31 ข้อ 12, BM30 ข้อ 11 · 📖 L2 หน้า 14, 38–39",ข้อสอบเก่า L2 BM31 BM30 เติมให้ครบ,,l2/14,
+"A patient has a hereditary deficiency of bisphosphoglycerate mutase in the red blood cells.
+
+**What change is expected in the O₂ dissociation curve?**
+A. Right shift with decreased O₂ affinity
+B. No shift because pH is normal
+C. Left shift with decreased O₂ affinity
+D. Left shift with increased O₂ affinity
+E. Right shift with increased P50","**D. Left shift with increased O₂ affinity**
+Mutase สร้าง **2,3-BPG** ขาดเอนไซม์ → 2,3-BPG ↓ → Hb อยู่ใน R state จับ O₂ แน่น → **shift ซ้าย, P50 ลดลง**
+
+**เติมให้ครบ** · BM31 ข้อ 13 · 📖 L2 หน้า 15, 26–27",ข้อสอบเก่า L2 BM31 เติมให้ครบ,,l2/15,
+"A 19-year-old woman with type 1 diabetes mellitus is confused and has Kussmaul breathing. Arterial blood pH is 7.10.
+
+**What is the effect on her hemoglobin?**
+A. Right shift, O₂ affinity decreased
+B. Left shift, O₂ affinity decreased
+C. Right shift, O₂ affinity increased
+D. Left shift, O₂ affinity increased
+E. No shift, O₂ affinity unchanged","**A. Right shift, O₂ affinity decreased**
+DKA → H⁺ ↑ (pH ↓) → **Bohr effect** → shift **ขวา** ปล่อย O₂ ให้เนื้อเยื่อง่ายขึ้น = affinity ลดลง จำว่า ขวา = ปล่อย: H⁺, CO₂, อุณหภูมิ, 2,3-BPG เพิ่ม
+
+**เติมให้ครบ** · BM31 ข้อ 14, BM28 ข้อ 15 · 📖 L2 หน้า 23–24, 27",ข้อสอบเก่า L2 BM31 BM28 เติมให้ครบ,,l2/23,
+"A 14-year-old boy with sickle cell anemia has frequent painful crises. He is treated with hydroxyurea.
+
+**How does this drug help him?**
+A. It increases the level of Hb F
+B. It converts Fe³⁺ to Fe²⁺
+C. It increases the level of 2,3-BPG
+D. It corrects the β-globin gene mutation
+E. It suppresses the spleen","**A. It increases the level of Hb F**
+Hydroxyurea → **Hb F ↑** Hb F ไม่มี β chain จึงไม่ร่วม polymerize → sickling ลด ปวดน้อยลง ลด mortality
+
+**เติมให้ครบ** · BM31 ข้อ 15 · 📖 L2 หน้า 37",ข้อสอบเก่า L2 BM31 เติมให้ครบ,,l2/37,
+"A fetus obtains O₂ from maternal blood because fetal hemoglobin has a higher O₂ affinity than Hb A.
+
+**Which of the following explains this property of Hb F?**
+A. Its iron is in the ferric state
+B. It binds strongly to 2,3-BPG
+C. It contains two β chains
+D. It binds weakly to 2,3-BPG
+E. It has a higher P50 than Hb A","**D. It binds weakly to 2,3-BPG**
+Hb F (α₂γ₂) **จับ 2,3-BPG ได้อ่อน** → affinity ต่อ O₂ สูง → shift ซ้าย P50 ต่ำ ดึง O₂ จากแม่ได้
+
+**เติมให้ครบ** · BM28 ข้อ 16 · 📖 L2 หน้า 20, 27",ข้อสอบเก่า L2 BM28 เติมให้ครบ,,l2/20,
+"Hemoglobin analysis is performed in a healthy 30-year-old man.
+
+**Which globin chain composition is found in the largest amount?**
+A. α₂β₂
+B. α₂ε₂
+C. ζ₂ε₂
+D. α₂γ₂
+E. α₂δ₂","**A. α₂β₂**
+ผู้ใหญ่: **Hb A (α₂β₂) > 95%**, Hb A₂ (α₂δ₂) < 3.5%, Hb F (α₂γ₂) 1–2% ส่วน ζ₂ε₂ = Gower 1, α₂ε₂ = Gower 2 พบใน embryo
+
+**เติมให้ครบ** · BM30 ข้อ 12 · 📖 L2 หน้า 20",ข้อสอบเก่า L2 BM30 เติมให้ครบ,,l2/20,
+"A 30-year-old man moves from Bangkok to a town at 3,500 meters above sea level. After several weeks he can exercise normally again.
+
+**Which is the main mechanism of adaptation in his red blood cells?**
+A. Increased O₂ affinity of hemoglobin
+B. Decreased 2,3-BPG binding to hemoglobin
+C. Increased methemoglobin
+D. Increased Hb F
+E. Increased 2,3-BPG production","**E. Increased 2,3-BPG production**
+Chronic hypoxia (**high altitude**, COPD) และ chronic anemia → **2,3-BPG ↑** → shift ขวา → ปล่อย O₂ ที่เนื้อเยื่อมากขึ้น
+
+**เติมให้ครบ** · BM30 ข้อ 14 · 📖 L2 หน้า 26",ข้อสอบเก่า L2 BM30 เติมให้ครบ,,l2/26,
+"A 10-year-old boy from sub-Saharan Africa has recurrent bone pain. The arrows point to abnormal cells in his blood smear.
+
+**What is the pathogenesis of this disease?**
+A. Point mutation in the β-globin gene
+B. Decreased β-globin chain synthesis
+C. Defect of the RBC membrane protein
+D. Deletion of the α-globin gene
+E. Defect of the GPI anchor","**A. Point mutation in the β-globin gene**
+Crescent shape = **sickle cell** จาก **point mutation: Glu → Val ที่ตำแหน่ง 6 ของ β-globin** ตอน deoxygenation Hb S polymerize เป็นเส้นยาว ถ้าสร้าง β chain ลดลง = β-thalassemia
+
+**เติมให้ครบ** · BM30 ข้อ 15 · 📖 L2 หน้า 30, 33",ข้อสอบเก่า L2 BM30 เติมให้ครบ,images/exam/sickle.jpg,l2/30,front
+"A 90-year-old man with a medical history of severe depression and prior suicide attempts presents after being found in an enclosed garage with the car engine running.
+
+**Which of the following is the pathogenesis of this condition?**
+A. Exposure to oxidizing chemicals and drugs
+B. Reduced oxygen-carrying capacity of hemoglobin
+C. NADH-methemoglobin reductase deficiency
+D. Activation of hemoglobin polymerization
+E. Impaired heme synthesis due to enzyme inhibition","**B. Reduced oxygen-carrying capacity of hemoglobin**
+ไอเสียรถ = **CO** จับ heme iron แน่นกว่า O₂ ~240 เท่า → COHb → Hb ขน O₂ ได้น้อยลง (BM28 ถามเรื่องเดียวกันเป็นแม่ลูกนอนในรถ)
+
+**โจทย์เดิม** · BM30 ข้อ 16, BM28 ข้อ 14 · 📖 L2 หน้า 42–43",ข้อสอบเก่า L2 BM30 BM28 โจทย์เดิม,,l2/42,
+"A blood smear is examined. The average WBC count is 3.4 cells/field (40×) and the average platelet count is 16 cells/oil field (100×).
+
+**What are the estimated WBC and platelet counts?**
+A. WBC 68,000/µL, platelets 32,000/µL
+B. WBC 3,400/µL, platelets 160,000/µL
+C. WBC 6,800/µL, platelets 160,000/µL
+D. WBC 34,000/µL, platelets 320,000/µL
+E. WBC 6,800/µL, platelets 320,000/µL","**E. WBC 6,800/µL, platelets 320,000/µL**
+WBC (40×) **× 2,000** = 3.4 × 2,000 = 6,800; Plt (100×) **× 20,000** = 16 × 20,000 = 320,000
+BM30 ใช้ตัวเลข WBC 5.2 กับ Plt 18 → 10,400 และ 360,000
+
+**เติมให้ครบ** · BM31 ข้อ 21, BM30 ข้อ 22 · 📖 L3.2 หน้า 1",ข้อสอบเก่า L3 BM31 BM30 เติมให้ครบ,,l3-2/1,
+"นักศึกษาแพทย์กำลังฝึก venipuncture
+
+**ข้อใดกล่าวถูกต้อง**
+A. รัด tourniquet ได้นาน 5 นาที
+B. ดึงเข็มออกจากตำแหน่งที่เจาะก่อนปลด tourniquet
+C. เจาะได้เฉพาะ median cubital vein เท่านั้น
+D. เจาะทันทีหลังเช็ด alcohol โดยไม่ต้องรอแห้ง
+E. รัด tourniquet เหนือตำแหน่งที่จะเจาะประมาณ 10 cm","**E. รัด tourniquet เหนือตำแหน่งที่จะเจาะประมาณ 10 cm**
+รัดเหนือจุดเจาะ **~10 cm** ไม่เกิน **1–2 นาที** ต้อง **ปลด tourniquet ก่อนดึงเข็ม** และรอ alcohol แห้งสนิท เส้นที่ใช้ได้มี cephalic, basilic, median cubital ฯลฯ
+
+**เติมให้ครบ** · BM30 ข้อ 17 · 📖 L3.1 หน้า 1–2",ข้อสอบเก่า L3 BM30 เติมให้ครบ,,l3-1/1,
+"A student prepares to collect venous blood with a syringe.
+
+**Which of the following is the correct sequence?**
+A. Select the site → apply the tourniquet → clean the site → puncture → remove the needle → remove the tourniquet
+B. Select the site → clean the site → puncture → apply the tourniquet → remove the needle → remove the tourniquet
+C. Select the site → apply the tourniquet → clean the site → puncture → remove the tourniquet → remove the needle
+D. Apply the tourniquet → puncture → clean the site → remove the needle → remove the tourniquet → select the site
+E. Clean the site → select the site → apply the tourniquet → puncture → remove the needle → remove the tourniquet","**C. Select the site → apply the tourniquet → clean the site → puncture → remove the tourniquet → remove the needle**
+สไลด์: position → **select → tourniquet → clean** → เจาะ → **ปลด tourniquet → วางสำลี → ดึงเข็ม** จุดที่ชอบหลอกคือ tourniquet ต้องออกก่อนเข็มเสมอ
+
+**เติมให้ครบ** · BM30 ข้อ 18 · 📖 L3.1 หน้า 2",ข้อสอบเก่า L3 BM30 เติมให้ครบ,,l3-1/2,
+"A patient with severe thalassemia has a WBC count of 25,000/µL from the automatic counter. The blood smear shows 400 nucleated red cells (NRC) per 100 WBC.
+
+**What is the corrected WBC count?**
+A. 5,000/µL
+B. 6,250/µL
+C. 10,000/µL
+D. 20,000/µL
+E. 25,000/µL","**A. 5,000/µL**
+Corrected WBC = WBC × 100 / (100 + NRC) = 25,000 × 100 / 500 = **5,000/µL** เครื่องนับ NRC เป็น WBC เพราะยังมี nucleus
+
+**เติมให้ครบ** · BM30 ข้อ 19 · 📖 L3.2 หน้า 4 (สูตรเป็นสูตรมาตรฐาน ไม่ได้เขียนไว้ในสไลด์)",ข้อสอบเก่า L3 BM30 เติมให้ครบ,,l3-2/4,
+"A 50-year-old man has Hb 10 g/dL, MCV 85 fL and MCH 29 pg.
+
+**How should his anemia be classified?**
+A. Hypochromic microcytic
+B. Normochromic normocytic
+C. Hypochromic normocytic
+D. Normochromic microcytic
+E. Normochromic macrocytic","**B. Normochromic normocytic**
+MCV 80–100 = **normocytic**; MCH 27–32 = **normochromic** นึกถึง acute blood loss, hemolysis, CKD, aplastic anemia
+
+**เติมให้ครบ** · BM30 ข้อ 23 · 📖 L3.2 หน้า 2; L4 หน้า 6",ข้อสอบเก่า L3 BM30 เติมให้ครบ,,l3-2/2,
+"นักศึกษานับแยกชนิดเม็ดเลือดขาว (WBC differential) จากบริเวณที่เม็ดเลือดแดงซ้อนทับกันหนา
+
+**ข้อใดกล่าวถูกต้องที่สุด**
+A. ไม่ควรนับ เพราะเซลล์ซ้อนทับกัน เห็นรูปร่างไม่ชัด
+B. นับได้ เพราะ WBC มีจำนวนมากกว่าบริเวณอื่น
+C. นับได้ ถ้าคูณผลด้วย 2,000
+D. นับได้ เพราะ WBC มี nucleus จึงไม่มีผล
+E. ไม่ควรนับ เพราะบริเวณนี้มีแต่ lymphocyte","**A. ไม่ควรนับ เพราะเซลล์ซ้อนทับกัน เห็นรูปร่างไม่ชัด**
+ต้องดูที่ **ideal area** (RBC เรียงชิดแต่ไม่ซ้อน) ปลายสเมียร์บางเกินไป ส่วนโคนหนาเกินไป เซลล์ซ้อนทับและแยกชนิดผิดได้
+
+**เติมให้ครบ** · BM30 Lab (ideal area) · 📖 L3.2 หน้า 6",ข้อสอบเก่า L3 BM30 เติมให้ครบ,,l3-2/6,
+"A healthy 28-year-old woman has a platelet count of 40,000/µL from the automatic counter. She has no bleeding. Her blood smear is shown.
+
+**Which of the following is correct about this platelet count?**
+A. It shows increased platelet destruction in the spleen
+B. It is reliable because the analyzer counts each platelet
+C. It shows bone marrow failure
+D. It is falsely high because the platelets are giant
+E. It is falsely low because the platelets are clumped","**E. It is falsely low because the platelets are clumped**
+Platelet เกาะกลุ่ม → เครื่องนับทั้งก้อนเป็น 1 (หรือเป็น WBC) → **ต่ำปลอม** จึงประเมินไม่ได้ ต้องเจาะใหม่ใน **sodium citrate** แล้วคูณ 1.1
+
+**เติมให้ครบ** · BM30 Lab (platelet clumping) · 📖 L3.2 หน้า 4",ข้อสอบเก่า L3 BM30 เติมให้ครบ,images/exam/clump.jpg,l3-2/4,front
+"A 20-year-old man with G6PD deficiency has acute hemolytic anemia. His reticulocyte count is 8%.
+
+**What does the reticulocyte count represent?**
+A. Increased destruction of reticulocytes
+B. Iron deficiency
+C. Bone marrow failure
+D. Ineffective erythropoiesis
+E. Bone marrow compensation","**E. Bone marrow compensation**
+Reticulocyte ปกติ 0.5–2.5% ค่าที่สูงถึง 8% แปลว่า **ไขกระดูกเร่งสร้างชดเชย** ถ้าไขกระดูกล้มเหลวหรือ ineffective จะต่ำ (RPI < 2)
+
+**เติมให้ครบ** · BM31 ข้อ 24 · 📖 L4 หน้า 3",ข้อสอบเก่า L4 BM31 เติมให้ครบ,,l4/3,
+"A 16-year-old girl with hereditary spherocytosis has Hb 8 g/dL. Her smear shows hypochromia 2+, microcytes 2+, anisocytosis, poikilocytosis 2+ and spherocytes 3+.
+
+**What reticulocyte production index (RPI) is expected, and why?**
+A. < 2, because erythropoiesis is ineffective
+B. > 2, because the marrow is replaced by fat
+C. > 2, because the marrow responds to hemolysis
+D. < 2, because the marrow cannot respond
+E. < 2, because iron is deficient","**C. > 2, because the marrow responds to hemolysis**
+HS = RBC แตกที่ม้าม แต่**ไขกระดูกปกติ**จึงตอบสนองได้ → **RPI > 2** (hemolysis, hemorrhage) ส่วน RPI < 2: ขาดเหล็ก, CKD, BM failure, ineffective erythropoiesis
+
+**เติมให้ครบ** · BM31 ข้อ 26 · 📖 L4 หน้า 3; L6.1 หน้า 8",ข้อสอบเก่า L4 BM31 เติมให้ครบ,,l4/3,
+"A student matches abnormal red cell findings with diseases.
+
+**Which of the following pairs is correct?**
+A. Basophilic stippling — primary myelofibrosis
+B. Howell-Jolly body — asplenia
+C. Rouleaux formation — autoimmune hemolytic anemia
+D. Heinz body — asplenia
+E. Polychromasia — aplastic anemia","**B. Howell-Jolly body — asplenia**
+**Howell-Jolly** = เศษ nucleus ที่ปกติม้ามเก็บทิ้ง ไม่มีม้ามจึงเจอ; stippling = lead, thalassemia, Hb CS; Heinz = G6PD; rouleaux = multiple myeloma (AIHA คือ agglutination); aplastic anemia สร้างไม่ได้จึงไม่มี polychromasia
+
+**แก้แล้ว** · BM30 ข้อ 24 · 📖 L4 หน้า 5–6",ข้อสอบเก่า L4 BM30 แก้แล้ว,,l4/5,
+"A 50-year-old man who has drunk alcohol heavily for 12 years presents with fever, diarrhea and jaundice. Hct is low.
+
+**Which set of abnormal red cells is most likely in his blood smear?**
+A. Pencil cell, microcyte, ovalocyte
+B. Acanthocyte, stomatocyte, target cell
+C. Schistocyte, spherocyte, bite cell
+D. Spherocyte, eccentrocyte, schistocyte
+E. Sickle cell, ovalocyte, tear drop cell","**B. Acanthocyte, stomatocyte, target cell**
+**Alcoholic liver disease**: acanthocyte, stomatocyte และ target cell จำว่า “ตับพัง ผนัง RBC เพี้ยน” ส่วน pencil cell = IDA, schistocyte = MAHA, bite cell = G6PD
+
+**เติมให้ครบ** · BM28 ข้อ 25, BM30 ข้อ 25 · 📖 L4 หน้า 4",ข้อสอบเก่า L4 BM30 BM28 เติมให้ครบ,,l4/4,
+"Five anemic patients have their reticulocyte production index (RPI) calculated.
+
+**Which patient most likely has an RPI of less than 2?**
+A. A woman with iron deficiency anemia
+B. A man 4 days after acute blood loss
+C. A boy with hereditary spherocytosis
+D. A woman with warm AIHA
+E. A man with G6PD deficiency in acute crisis","**A. A woman with iron deficiency anemia**
+RPI < 2 = **สร้างไม่พอ** (deficiency anemia, CKD, BM suppression, ineffective erythropoiesis) ที่เหลือเป็น hemolysis หรือ hemorrhage ไขกระดูกปกติ → RPI > 2
+
+**เติมให้ครบ** · BM30 ข้อ 26 · 📖 L4 หน้า 3",ข้อสอบเก่า L4 BM30 เติมให้ครบ,,l4/3,
+"A man has Hct 27% and a reticulocyte count of 10% (normal Hct = 45%).
+
+**What is his corrected reticulocyte count?**
+A. 2.7%
+B. 4.5%
+C. 6%
+D. 10%
+E. 16.7%","**C. 6%**
+CRC = retic × Pt. Hct / normal Hct = 10 × 27/45 = **6%** (ถ้าถาม RPI ต้องหาร maturation time ต่อ: Hct 26–35 = 1.5 → 6/1.5 = 4)
+
+**เติมให้ครบ** · BM30 ข้อ 38 · 📖 L4 หน้า 3",ข้อสอบเก่า L4 BM30 เติมให้ครบ,,l4/3,
+"The arrows point to red cells with irregular, spiky projections of varying length.
+
+**Which condition is most likely associated with these cells?**
+A. Alcoholic liver disease
+B. Iron deficiency anemia
+C. Multiple myeloma
+D. G6PD deficiency
+E. Megaloblastic anemia","**A. Alcoholic liver disease**
+หนามไม่เท่ากัน = **acanthocyte**: alcoholic liver disease, abetalipoproteinemia, congenital acanthocytosis ถ้าหนามสั้นเท่ากันทั้งเซลล์ = echinocyte
+
+**เติมให้ครบ** · BM30 Lab ข้อ 3 · 📖 L4 หน้า 4",ข้อสอบเก่า L4 BM30 เติมให้ครบ,images/exam/bm30_001.jpg,l4/4,front
+"The arrow points to a red cell with uniformly short, evenly spaced spikes. The EDTA tube was kept overnight before the smear was made.
+
+**Which of the following cells is this?**
+A. Echinocyte
+B. Stomatocyte
+C. Acanthocyte
+D. Schistocyte
+E. Codocyte","**A. Echinocyte**
+**Echinocyte (crenated cell)**: หนามสั้น เท่ากัน ส่วนใหญ่เป็น **artifact** จากเก็บเลือดนาน/ทำสเมียร์ช้า ของจริงพบใน uremia
+
+**เติมให้ครบ** · BM30 Lab ข้อ 18 · 📖 L4 หน้า 5",ข้อสอบเก่า L4 BM30 เติมให้ครบ,images/exam/bm30_005.jpg,l4/5,front
+"Blood is mixed with a supravital stain. The circled cells contain a blue network.
+
+**What is the blue network in the circled cells?**
+A. Malarial pigment
+B. Denatured hemoglobin
+C. Nuclear remnant
+D. Iron granules
+E. Residual RNA","**E. Residual RNA**
+Vital stain ย้อม **RNA ที่เหลือใน reticulocyte** เป็นร่างแหสีน้ำเงิน เซลล์เดียวกันถ้าย้อม Wright จะเห็นเป็น polychromasia ส่วน denatured Hb = Heinz body, nuclear remnant = Howell-Jolly, iron = Pappenheimer
+
+**แก้แล้ว** · BM30 Lab ข้อ 2 · 📖 L1.1 หน้า 17; L4 หน้า 3",ข้อสอบเก่า L4 BM30 แก้แล้ว,images/exam/bm30_000.jpg,l1-1/17,front
+"A 45-year-old woman with a history of strict veganism for 20 years presents with weakness, a sore tongue, and numbness in her feet. CBC: Hb 8.9 g/dL, MCV 122 fL, WBC 3,500/µL, platelets 110,000/µL.
+
+**Which of the following would the bone marrow most likely reveal?**
+A. Increased and abnormal megakaryocytes with fibrosis
+B. Megaloblastic maturation with nuclear-cytoplasmic asynchrony
+C. Hypercellularity with 30% blasts
+D. Increased myeloid progenitors with an M:E ratio of 10:1
+E. Hypocellularity with fatty infiltration","**B. Megaloblastic maturation with nuclear-cytoplasmic asynchrony**
+Vegan + ชาเท้า + MCV 122 = **vitamin B₁₂ deficiency** DNA สร้างไม่ได้ nucleus จึงแก่ช้ากว่า cytoplasm = **asynchrony** (ข้อเดิมจำมาเป็น “synchrony” ซึ่งกลับความหมาย)
+
+**แก้แล้ว** · BM31 ข้อ 5 · 📖 L5.1 หน้า 42, 47, 53, 58",ข้อสอบเก่า L5 BM31 แก้แล้ว,,l5-1/42,
+"A 33-year-old woman has Hb 7.2 g/dL, MCV 70 fL, MCH 21 pg, reticulocyte count 0.8% and WBC 7,500/µL with a normal differential count. Renal and liver function tests and chest X-ray are normal.
+
+**Which set of laboratory results is expected?**
+A. Serum iron ↓, TIBC ↑, ferritin ↑, hepcidin ↑
+B. Serum iron ↑, TIBC ↓, ferritin ↑, hepcidin ↓
+C. Serum iron ↓, TIBC ↑, ferritin ↓, hepcidin ↓
+D. Serum iron normal, TIBC normal, ferritin normal, hepcidin normal
+E. Serum iron ↓, TIBC ↓, ferritin ↑, hepcidin ↑","**C. Serum iron ↓, TIBC ↑, ferritin ↓, hepcidin ↓**
+Microcytic hypochromic + retic ต่ำ + ไม่มีโรคเรื้อรัง = **IDA** เหล็กหมด → ferritin ↓, TIBC ↑ และตับลด **hepcidin** เพื่อเปิดให้ดูดซึมเหล็ก ชุดที่ TIBC ↓ ferritin ↑ hepcidin ↑ คือ ACD
+
+**เติมให้ครบ** · BM28 ข้อ 27 · 📖 L5.1 หน้า 22, 26, 39",ข้อสอบเก่า L5 BM28 เติมให้ครบ,,l5-1/22,
+"A 42-year-old man has had rheumatoid arthritis for 6 months. Hb is 7.0 g/dL with hypochromic microcytic red cells. Ferritin is high.
+
+**Which of the following causes this condition?**
+A. Impaired DNA synthesis
+B. Decreased globin chain synthesis
+C. Lack of iron from chronic blood loss
+D. Overproduction of cytokines
+E. Inhibition of ferrochelatase by a toxin","**D. Overproduction of cytokines**
+RA → **IL-6, IL-1, IFN-γ ↑** → ตับสร้าง hepcidin ↑ → เหล็กติดใน macrophage และดูดซึมไม่ได้ = **ACD/AI** รุนแรงแล้วเป็น microcytic ได้
+
+**โจทย์เดิม** · BM28 ข้อ 28 · 📖 L5.1 หน้า 34–38",ข้อสอบเก่า L5 BM28 โจทย์เดิม,,l5-1/34,
+"A 60-year-old man with alcoholism eats mostly overcooked food. He has pallor and a beefy red tongue but no neurologic symptoms. MCV is 118 fL.
+
+**Which set of laboratory results is most likely?**
+A. Serum folate normal, vitamin B₁₂ normal, homocysteine ↓, MMA ↓
+B. Serum folate ↓, vitamin B₁₂ normal, homocysteine normal, MMA ↑
+C. Serum folate normal, vitamin B₁₂ ↓, homocysteine ↑, MMA ↑
+D. Serum folate ↑, vitamin B₁₂ ↓, homocysteine normal, MMA normal
+E. Serum folate ↓, vitamin B₁₂ normal, homocysteine ↑, MMA normal","**E. Serum folate ↓, vitamin B₁₂ normal, homocysteine ↑, MMA normal**
+Alcohol + อาหารสุกเกิน + **ไม่มีอาการทางประสาท** = **folate deficiency** homocysteine ↑ ทั้ง folate และ B₁₂ แต่ **MMA ↑ เฉพาะ B₁₂**
+
+**เติมให้ครบ** · BM30 ข้อ 27 · 📖 L5.1 หน้า 48, 51–53, 59",ข้อสอบเก่า L5 BM30 เติมให้ครบ,,l5-1/48,
+"A CBC shows Hb 7 g/dL, WBC 2,100/µL and platelets 45,000/µL. The smear shows no blast cells.
+
+**Which pair of diseases is most likely to give this picture?**
+A. Aplastic anemia and megaloblastic anemia
+B. Iron deficiency anemia and thalassemia trait
+C. Lead poisoning and renal anemia
+D. Hereditary spherocytosis and G6PD deficiency
+E. Anemia of chronic disease and acute blood loss","**A. Aplastic anemia and megaloblastic anemia**
+ต่ำทั้ง 3 สาย = **pancytopenia**: aplastic anemia (ไขกระดูกว่าง) และ megaloblastic anemia รุนแรง (สร้าง DNA ไม่ได้ทุกสาย) คู่อื่นมีแต่ซีด
+
+**เติมให้ครบ** · BM30 (จำเลขข้อไม่ได้) · 📖 L5.1 หน้า 54; L5.2 หน้า 5, 13",ข้อสอบเก่า L5 BM30 เติมให้ครบ,,l5-1/54,
+"A 45-year-old man who works in a battery factory has anemia, abdominal pain and constipation.
+
+**Which laboratory finding is expected?**
+A. Decreased zinc protoporphyrin
+B. Positive direct Coombs’ test
+C. Decreased blood lead level
+D. Increased activity of ferrochelatase
+E. Increased δ-aminolevulinic acid (ALA)","**E. Increased δ-aminolevulinic acid (ALA)**
+**Lead** ยับยั้ง **ALA dehydratase → ALA ↑** และ **ferrochelatase → zinc protoporphyrin ↑** (ไม่ใช่ลดลง) → heme ↓ → microcytic + basophilic stippling
+
+**เติมให้ครบ** · BM31 ข้อ 39 · 📖 L6.2 หน้า 44–46",ข้อสอบเก่า L6 BM31 เติมให้ครบ,,l6/129,
+"A 9-year-old boy presents to the hospital with a 1-day history of dark brown urine. He had a febrile illness 2 days earlier, for which he was prescribed an unknown antibiotic. He is markedly pale and moderately jaundiced but has no hepatosplenomegaly.
+
+**What is the pathophysiology in this patient?**
+A. Vertical interaction defect of the RBC cytoskeleton
+B. Deficiency of GPI-anchored proteins on the RBC membrane
+C. Autoimmune antibody-mediated RBC destruction
+D. Imbalance of globin chain synthesis
+E. Oxidative damage to hemoglobin and the RBC membrane","**E. Oxidative damage to hemoglobin and the RBC membrane**
+เด็กชาย + ไข้/ยา + ปัสสาวะดำใน 24–48 ชม. + **ม้ามไม่โต** = **G6PD deficiency** NADPH ↓ → GSH ↓ → **oxidative damage** → Heinz body, bite cell
+
+**เติมให้ครบ** · BM31 ข้อ 40 · 📖 L6.2 หน้า 6–7, 11",ข้อสอบเก่า L6 BM31 เติมให้ครบ,,l6/91,
+"A 79-year-old woman has fever, confusion and petechiae. Hb and platelets are low (platelets 20,000/µL) and WBC is normal. Creatinine is slightly increased. PT and aPTT are normal. The smear shows hypochromic red cells and schistocytes.
+
+**What is the most likely diagnosis?**
+A. Paroxysmal cold hemoglobinuria
+B. G6PD deficiency
+C. Disseminated intravascular coagulation
+D. Thrombotic thrombocytopenic purpura (TTP)
+E. Paroxysmal nocturnal hemoglobinuria","**D. Thrombotic thrombocytopenic purpura (TTP)**
+Schistocyte + platelet ↓↓ = MAHA; ไข้ + สับสน + ไตเสียเล็กน้อย + **PT/aPTT ปกติ** = **TTP (pentad)** ถ้าไตวายเด่นหลังท้องเสียในเด็ก = HUS ถ้า PT/aPTT ยาว = DIC
+
+**เติมให้ครบ** · BM31 ข้อ 42 · 📖 L6.2 หน้า 21, 26–28",ข้อสอบเก่า L6 BM31 เติมให้ครบ,,l6/106,
+"A 5-year-old boy has had a cold for the past 2 days. Now he has dark urine. He is pale and jaundiced without splenomegaly. Hb is 8.8 g/dL and indirect bilirubin is elevated. The smear shows bite cells, and the direct Coombs’ test is negative.
+
+**What is the most likely diagnosis?**
+A. Paroxysmal cold hemoglobinuria
+B. Hereditary spherocytosis
+C. Warm autoimmune hemolytic anemia
+D. Aplastic anemia
+E. G6PD deficiency","**E. G6PD deficiency**
+ติดเชื้อเป็น **trigger ที่พบบ่อยที่สุด** ของ G6PD deficiency
+ข้อที่จำมาไม่มีผล smear/Coombs’ ทำให้ตอบ immune hemolysis (PCH) ก็ได้ จึงเติม **bite cell + Coombs’ negative** ให้เหลือคำตอบเดียว
+
+**แก้แล้ว** · BM31 ข้อ 43 · 📖 L6.2 หน้า 11, 13, 17",ข้อสอบเก่า L6 BM31 แก้แล้ว,,l6/96,
+"A 40-year-old woman has pallor and jaundice. Hb 8.0 g/dL, MCV 105 fL, reticulocyte count 6%, high LDH, haptoglobin not detected. The smear shows spherocytes 2+ and polychromasia 1+.
+
+**Which test should be performed for diagnosis?**
+A. Flow cytometry for CD55 and CD59
+B. Bone marrow aspiration
+C. Hemoglobin typing
+D. Osmotic fragility test
+E. Direct Coombs’ test","**E. Direct Coombs’ test**
+ผู้ใหญ่เพิ่งเป็น + spherocyte ต้องแยก **AIHA กับ HS** → **Direct Coombs’ (DAT)**: AIHA บวก, HS ลบ OF test เพิ่มได้ทั้งคู่จึงแยกไม่ได้ MCV สูงเพราะ reticulocyte ตัวใหญ่
+
+**โจทย์เดิม** · BM31 ข้อ 44, BM30 ข้อ 44 · 📖 L6.1 หน้า 42, 71",ข้อสอบเก่า L6 BM31 BM30 โจทย์เดิม,,l6/42,
+"A 38-year-old worker from a battery factory has cramping abdominal pain and mild mental impairment.
+
+**Which red cell inclusions are most likely in his blood smear?**
+A. Howell-Jolly body and Heinz body
+B. Basophilic stippling and Cabot’s ring
+C. Malarial pigment and Cabot’s ring
+D. Heinz body and Pappenheimer body
+E. Pappenheimer body and malarial pigment","**B. Basophilic stippling and Cabot’s ring**
+Lead poisoning: **basophilic stippling** (ribosome RNA จับกลุ่ม) และสไลด์ L4 ระบุ **Cabot’s ring** ใน lead poisoning ด้วย
+
+**เติมให้ครบ** · BM28 ข้อ 26 · 📖 L4 หน้า 5; L6.2 หน้า 45–46",ข้อสอบเก่า L6 BM28 เติมให้ครบ,,l4/5,
+"A 6-year-old boy has acute pallor and dark urine after eating fava beans. His blood smear is shown.
+
+**Which of the following best describes the abnormal red cells?**
+A. Sickle cells and target cells
+B. Macroovalocytes and tear drop cells
+C. Bite cells and eccentrocytes
+D. Target cells and ovalocytes
+E. Pencil cells and microcytes","**C. Bite cells and eccentrocytes**
+**Defected spherocyte** ของ G6PD: bite cell (macrophage กัด Heinz body ออก), eccentrocyte/blister (Hb ถูกดันไปข้างเดียว)
+
+**เติมให้ครบ** · BM28 ข้อ 41 · 📖 L4 หน้า 5; L6.2 หน้า 17",ข้อสอบเก่า L6 BM28 เติมให้ครบ,images/exam/bm30_006.jpg,l4/5,front
+"A 35-year-old man has recurrent dark urine in the morning, pancytopenia and reticulocytosis.
+
+**Which test result supports the diagnosis?**
+A. Decreased ADAMTS13 activity
+B. Positive cold agglutinin test
+C. Increased osmotic fragility
+D. Positive acidified serum lysis test
+E. Positive direct Coombs’ test","**D. Positive acidified serum lysis test**
+ปัสสาวะดำตอนเช้า + pancytopenia = **PNH** RBC ขาด CD55/CD59 จึงแตกเมื่อ complement ถูกกระตุ้นด้วยกรด = **Ham’s test บวก** ปัจจุบันใช้ flow cytometry CD55/CD59, FLAER
+
+**เติมให้ครบ** · BM28 ข้อ 42 · 📖 L6.2 หน้า 32–39",ข้อสอบเก่า L6 BM28 เติมให้ครบ,,l6/117,
+"A 32-year-old woman has microangiopathic hemolytic anemia, thrombocytopenia and seizures. ADAMTS13 activity is very low.
+
+**What is the direct result of this enzyme deficiency?**
+A. Loss of the GPI anchor on red cells
+B. Accumulation of ultra-large von Willebrand factor
+C. Shiga toxin damage to glomerular capillaries
+D. Fibrin deposition from activated coagulation factors
+E. Antibody binding to the RBC membrane","**B. Accumulation of ultra-large von Willebrand factor**
+**ADAMTS13 = กรรไกรตัด vWF** ขาดแล้ว vWF เส้นยาวค้าง → platelet เกาะเป็น microthrombi → RBC ถูกเฉือน = schistocyte (TTP)
+
+**เติมให้ครบ** · BM28 ข้อ 43 · 📖 L6.2 หน้า 19",ข้อสอบเก่า L6 BM28 เติมให้ครบ,,l6/104,
+"A woman who is 7 months pregnant with placental abruption develops purpura and pallor. Her smear shows schistocytes (arrows) and few platelets.
+
+**Which additional finding supports disseminated intravascular coagulation (DIC)?**
+A. Decreased ADAMTS13 with normal PT
+B. Normal PT and aPTT
+C. Prolonged PT and aPTT
+D. Positive direct Coombs’ test
+E. Positive acidified serum lysis test","**C. Prolonged PT and aPTT**
+TTP, HUS, DIC มี schistocyte + platelet ↓ เหมือนกัน ตัวแยกคือ **coagulation test: DIC ผิดปกติ (PT/aPTT ยาว)** เพราะ clotting factor ถูกใช้หมด
+
+**แก้แล้ว** · BM28 ข้อ 44, BM30 Lab ข้อ 7 · 📖 L6.2 หน้า 24–25, 28",ข้อสอบเก่า L6 BM30 BM28 แก้แล้ว,images/exam/schistocyte.jpg,l6/109,front
+"A 12-year-old girl has jaundice, splenomegaly and spherocytes. Her father has the same disease, and the direct Coombs’ test is negative.
+
+**How is this hemolytic anemia classified?**
+A. Acquired defect with intravascular hemolysis
+B. Extrinsic defect with intravascular hemolysis
+C. Extrinsic defect with extravascular hemolysis
+D. Intrinsic defect with intravascular hemolysis
+E. Intrinsic defect with extravascular hemolysis","**E. Intrinsic defect with extravascular hemolysis**
+**HS**: ความผิดปกติอยู่ที่ membrane ของ RBC เอง (**intrinsic**) และถูกทำลายที่ม้าม (**extravascular**) ม้ามจึงโต
+
+**โจทย์เดิม** · BM30 (ไม่มีเลขข้อ: HS) · 📖 L6.1 หน้า 25, 27, 35",ข้อสอบเก่า L6 BM30 โจทย์เดิม,,l6/25,
+"A patient with acute pallor passes the urine shown (right). The supernatant remains red-brown after centrifugation and no red cells are seen under the microscope.
+
+**In which disease is this finding expected?**
+A. Anemia of chronic disease
+B. Hereditary spherocytosis
+C. Hereditary elliptocytosis
+D. Paroxysmal nocturnal hemoglobinuria
+E. Iron deficiency anemia","**D. Paroxysmal nocturnal hemoglobinuria**
+**Hemoglobinuria** = free Hb เกิน renal threshold (100–150 mg/dL) พบใน **intravascular hemolysis**: PNH, G6PD deficiency, MAHA ส่วน HS/HE เป็น extravascular
+
+**เติมให้ครบ** · BM30 Lab ข้อ 17 · 📖 L6.1 หน้า 14, 27–28; L6.2 หน้า 38",ข้อสอบเก่า L6 BM30 เติมให้ครบ,images/exam/urine.jpg,l6/14,front
+"Urine sediment is stained with Prussian blue. The right tube is from a patient with chronic intravascular hemolysis.
+
+**What does this stain detect, and in which disease is it typically found?**
+A. Bilirubin, obstructive jaundice
+B. Myoglobin, G6PD deficiency
+C. Hemosiderin, paroxysmal nocturnal hemoglobinuria
+D. Hemoglobin, hereditary spherocytosis
+E. Urobilinogen, thalassemia","**C. Hemosiderin, paroxysmal nocturnal hemoglobinuria**
+**Prussian blue ย้อมเหล็ก = hemosiderin** พบในปัสสาวะเมื่อมี intravascular hemolysis **เรื้อรัง** คลาสสิกคือ **PNH**
+
+**เติมให้ครบ** · BM30 Lab (Prussian blue) · 📖 L6.1 หน้า 14; L6.2 หน้า 37, 40",ข้อสอบเก่า L6 BM30 เติมให้ครบ,images/exam/hemos.jpg,l6/14,front
+"A 65-year-old woman has anemia, and her fingers turn blue in cold weather. Her blood smear is shown.
+
+**What is the most likely diagnosis?**
+A. Hereditary elliptocytosis
+B. Multiple myeloma
+C. Thrombotic thrombocytopenic purpura
+D. Cold agglutinin disease
+E. G6PD deficiency","**D. Cold agglutinin disease**
+RBC เกาะเป็นก้อนไม่เป็นระเบียบ = **autoagglutination** ใน AIHA โดยเฉพาะชนิดเย็น (IgM) ถ้าเรียงเป็นตั้งเหรียญ = rouleaux (multiple myeloma)
+
+**เติมให้ครบ** · BM30 Lab (RBC autoagglutination) · 📖 L4 หน้า 6; L6.1 หน้า 65–71",ข้อสอบเก่า L6 BM30 เติมให้ครบ,images/exam/bm30_004.jpg,l4/6,front
+"Hemoglobin typing of a 30-year-old man shows Hb Constant Spring.
+
+**Which gene is abnormal?**
+A. β-globin gene
+B. PIG-A gene
+C. δ-globin gene
+D. γ-globin gene
+E. α₂-globin gene","**E. α₂-globin gene**
+Hb CS = **point mutation ที่ stop codon ของ α₂-globin gene (TAA → CAA)** อ่านเลยไปอีก 31 amino acids สาย α ยาวเกินและไม่เสถียร
+
+**เติมให้ครบ** · BM31 ข้อ 45 · 📖 สไลด์ Thalassemia ที่แนบใน BM31 (Hb CS หน้า 20)",ข้อสอบเก่า L7 BM31 เติมให้ครบ,,l7,
+"A 27-year-old woman comes for a premarital health check. Hb 10 g/dL, MCV 72 fL, target cells 3+. Hemoglobin typing shows mostly Hb E.
+
+**What is the molecular defect of this hemoglobin?**
+A. TAA → CAA at the stop codon of the α₂-globin gene
+B. Glu → Val at position 6 of the β-globin chain
+C. GAG → AAG at codon 26 of the β-globin gene
+D. Mutation of the PIG-A gene on the X chromosome
+E. Deletion of two α-globin genes (− −SEA)","**C. GAG → AAG at codon 26 of the β-globin gene**
+**Hb E = β-globin variant, codon 26: GAG (Glu) → AAG (Lys)** target cell 3+ ชวนให้นึกถึง **homozygous Hb E** (BM28 ข้อ 45 ถามตรง ๆ แบบนี้) ส่วน Glu → Val ตำแหน่ง 6 = Hb S
+
+**เติมให้ครบ** · BM31 ข้อ 46, BM30 (codon 26) · 📖 สไลด์ Thalassemia ที่แนบใน BM31 (Hb E หน้า 14); L4 หน้า 4",ข้อสอบเก่า L7 BM31 BM30 เติมให้ครบ,images/exam/target.jpg,l4/4,front
+"A 25-year-old man with thalassemia has received blood transfusions since the age of 5. He now has dark skin, diabetes mellitus, hepatosplenomegaly and abnormal liver function tests.
+
+**What is the cause of these findings?**
+A. Autoimmune hepatitis
+B. Pigmented gallstones
+C. Hemochromatosis
+D. Hypersplenism
+E. Hepatitis C infection","**C. Hemochromatosis**
+ให้เลือดซ้ำ ๆ → **iron overload** สะสมที่ผิวหนัง (คล้ำ), ตับอ่อน (DM), ตับ, หัวใจ hepatitis C อธิบายตับได้ แต่อธิบายผิวคล้ำกับ DM พร้อมกันไม่ได้
+
+**เติมให้ครบ** · BM31 ข้อ 47 · 📖 สไลด์ Complications ที่แนบใน BM31 (หน้า 38); L7 หน้า 17",ข้อสอบเก่า L7 BM31 เติมให้ครบ,,l7/17,
+"A 28-year-old woman with a long history of pallor and jaundice presents with right upper abdominal pain. Ultrasound shows gallstones.
+
+**What is the mechanism of her gallstones?**
+A. Chronic hemolysis increases unconjugated bilirubin
+B. Urobilinogen is not excreted in urine
+C. Iron overload blocks the bile duct
+D. Decreased bilirubin production from the marrow
+E. Excess cholesterol secretion from the liver","**A. Chronic hemolysis increases unconjugated bilirubin**
+RBC แตกเรื้อรัง → heme สลาย ↑ → **bilirubin ↑** → ตกตะกอนเป็น **pigmented gallstone** พบใน HS และ thalassemia
+
+**เติมให้ครบ** · BM31 ข้อ 48 · 📖 L6.1 หน้า 16, 41",ข้อสอบเก่า L7 BM31 เติมให้ครบ,,l6/16,
+"A 20-year-old woman has anemia with MCV 65 fL. Hemoglobin typing: Hb A 91%, Hb A₂ 3%, Hb CS 5%, Hb F 1%.
+
+**What is the abnormality of the globin chain in this patient?**
+A. β chain with Glu → Val at position 6
+B. β chain with Glu → Lys at position 26
+C. Absent β chain synthesis
+D. α chain elongated by 31 amino acids
+E. Tetramer of four γ chains","**D. α chain elongated by 31 amino acids**
+พบ **Hb CS** → stop codon ของ α₂ กลายเป็น CAA → สาย α **ยาวเพิ่ม 31 amino acids** ถ้าเป็น Hb H-CS disease ต้องเห็น Hb H หรือ Bart’s ด้วย
+
+**แก้แล้ว** · BM28 ข้อ 46 · 📖 สไลด์ Thalassemia ที่แนบใน BM31 (Hb CS หน้า 20)",ข้อสอบเก่า L7 BM28 แก้แล้ว,,l7,
+"A 17-year-old boy took antibiotics for a sore throat 2 weeks ago. He now has anemia, mild jaundice and mild splenomegaly. The smear shows hypochromic microcytic red cells.
+
+**Which test result is most likely in this patient?**
+A. Positive G6PD deficiency screening
+B. Decreased serum ferritin
+C. Decreased osmotic fragility
+D. Positive direct Coombs’ test
+E. Decreased serum folate","**C. Decreased osmotic fragility**
+Hypochromic microcytic + เหลือง + ม้ามโต = **thalassemia** ที่ซีดลงหลังติดเชื้อ RBC แบนและผิวเหลือจึงทนน้ำเกลือจาง = **OF ลดลง** AIHA และ G6PD ไม่ทำให้ microcytic, IDA ไม่เหลือง
+
+**เติมให้ครบ** · BM28 ข้อ 47 · 📖 L7 หน้า 4, 9, 21",ข้อสอบเก่า L7 BM28 เติมให้ครบ,,l7/4,
+"A 20-year-old patient is diagnosed with transfusion-dependent thalassemia. Hemoglobin typing before transfusion shows Hb A 0%, Hb A₂ 6% and Hb F 94%.
+
+**What are the possible genotypes of the parents?**
+A. βᴱ/β and β⁰/β
+B. β⁺/β and β⁰/β
+C. β⁰/β and β⁰/β
+D. β⁰/β and β/β
+E. β⁺/β and β⁺/β","**C. β⁰/β and β⁰/β**
+**ไม่มี Hb A เลย** → ลูกเป็น β⁰/β⁰ ต้องได้ β⁰ จากพ่อและแม่ ถ้ามี β⁺ จะยังเห็น Hb A บ้าง ถ้าเป็น β⁰/βᴱ จะเห็น Hb E
+ข้อที่จำมาเขียน A₂ 94% F 6% ซึ่งเข้ากับ homozygous Hb E มากกว่า จึงสลับค่ากลับให้ตรงกับเฉลยเดิม (β⁰/β × β⁰/β)
+
+**แก้แล้ว** · BM28 ข้อ 48 · 📖 L7 หน้า 20",ข้อสอบเก่า L7 BM28 แก้แล้ว,,l7/20,
+"A 2-year-old girl was brought to the clinic by her mother because of easy fatigability and growth delay. PE: mild pallor, moderate jaundice and hepatosplenomegaly. CBC: Hb 7.8 g/dL, MCV 75 fL, WBC 7,000/mm³. PBS: hypochromia 2+, anisocytosis 2+, microcyte 2+, poikilocyte 3+, schistocyte 1+, ovalocyte 1+. A blood transfusion is given regularly.
+
+**Which of the following is the most likely long-term effect of this treatment?**
+A. Hypogonadism
+B. Hemosiderinuria
+C. Lymphadenopathy
+D. Chronic pancreatitis
+E. Bone marrow failure","**A. Hypogonadism**
+ให้เลือดประจำ → iron overload → เหล็กสะสมต่อมไร้ท่อ: **hypogonadism, DM, hypothyroidism**
+เฉลยเดิมของรุ่นพี่ตอบ hemosiderinuria แต่ข้อนั้นเป็นผลของ **chronic intravascular hemolysis** (เช่น PNH) สไลด์ complications ของ thalassemia ระบุ hypogonadism ชัด จึงแก้เฉลย
+
+**แก้แล้ว** · BM28 ข้อ 49 · 📖 สไลด์ Complications ที่แนบใน BM31 (หน้า 38); L6.1 หน้า 14",ข้อสอบเก่า L7 BM28 แก้แล้ว,,l6/14,
+"A 26-year-old woman was sick and received antibiotics 2 days ago. Today she has pale skin, jaundice and splenomegaly. Blood smear: microcytic 2+, hypochromic 2+, poikilocytosis 1+, target cell 1+, spherocyte 1+, tear drop few, schistocyte few, polychromasia 2+, basophilic stippling.
+
+**What is the pathophysiology of this disease?**
+A. Autoimmune hemolysis
+B. Drug-induced oxidative hemolysis
+C. Decreased heme synthesis from iron deficiency
+D. Abnormal α-globin synthesis
+E. Abnormal RBC membrane protein","**D. Abnormal α-globin synthesis**
+Hypochromic microcytic + target cell + stippling + ม้ามโต ซีดลงตอนติดเชื้อ = **Hb H disease (α-thalassemia) with hemolytic crisis** ยาเป็นตัวหลอก G6PD/AIHA เป็น normocytic
+
+**โจทย์เดิม** · BM30 ข้อ 48 · 📖 L7 หน้า 2–9",ข้อสอบเก่า L7 BM30 โจทย์เดิม,images/exam/thalh.jpg,l7/2,front
+"PCR for α-thalassemia: the father has no gene deletion (αα/αα). The mother has a 3.7-kb deletion (−α³·⁷/αα).
+
+**What is the chance that their child will have α-thalassemia disease?**
+A. 0%
+B. 25%
+C. 50%
+D. 75%
+E. 100%","**A. 0%**
+ลูกแย่ที่สุดได้แค่ −α³·⁷/αα = α-thal 2 trait (50%) ซึ่ง **ไม่เป็นโรค** Hb H disease ต้องมีข้างหนึ่งเป็น − − ด้วย
+
+**แก้แล้ว** · BM30 (จำเลขข้อไม่ได้: ยีน α พ่อแม่) · 📖 L7 หน้า 7–8",ข้อสอบเก่า L7 BM30 แก้แล้ว,,l7/7,
+"Father: Hb A 72%, Hb E 26%, Hb F 2%. Mother: Hb A 92.5%, Hb A₂ 5.5%, Hb F 2%, MCV 68 fL.
+
+**What is the chance that their child will have β-thalassemia/Hb E disease?**
+A. 0%
+B. 25%
+C. 50%
+D. 75%
+E. 100%","**B. 25%**
+พ่อ = **Hb E trait**, แม่ = **β-thal trait** (Hb A₂ > 3.5%) → ½ × ½ = **25%** β-thal/Hb E
+ข้อที่จำมาเขียน Hb A₂ 3.5% พอดีซึ่งแปลผลไม่ได้ จึงปรับเป็น 5.5%
+
+**แก้แล้ว** · BM30 (จำเลขข้อไม่ได้: Hb typing พ่อแม่) · 📖 L7 หน้า 15, 20–21",ข้อสอบเก่า L7 BM30 แก้แล้ว,,l7/15,
+"A 24-year-old man has mild anemia and splenomegaly. He has no exposure to lead. His blood smear shows many red cells with the finding at the arrows, and hemoglobin typing shows Hb A, Hb A₂ and Hb CS 6%.
+
+**What is the cause of this disease?**
+A. Impaired DNA synthesis
+B. Inhibition of ALA dehydratase
+C. Point mutation at the stop codon of the β-globin gene
+D. Point mutation at the stop codon of the α-globin gene
+E. Point mutation at codon 26 of the β-globin gene","**D. Point mutation at the stop codon of the α-globin gene**
+**Basophilic stippling**: lead, thalassemia, **homozygous Hb Constant Spring** เมื่อเห็น Hb CS = stop codon ของ **α** ไม่ใช่ β; codon 26 = Hb E
+
+**เติมให้ครบ** · BM30 (จำเลขข้อไม่ได้: stippling) · 📖 L4 หน้า 5; สไลด์ Thalassemia ที่แนบใน BM31 (หน้า 20)",ข้อสอบเก่า L7 BM30 เติมให้ครบ,images/exam/stippling.jpg,l4/5,front
+"A 15-year-old boy has been pale and jaundiced since childhood, with a large spleen. Hemoglobin typing: Hb A 0%, Hb E 60%, Hb F 40%.
+
+**What is his genotype?**
+A. − −SEA/−α³·⁷
+B. β⁰/βᴱ
+C. βᴱ/βᴱ
+D. β⁰/β
+E. β/βᴱ","**B. β⁰/βᴱ**
+**EF ไม่มี Hb A** = β-thalassemia/Hb E disease (β⁰/βᴱ); βᴱ/βᴱ จะมี Hb E ≥ 80%; β/βᴱ (trait) มี Hb A เด่น; Hb H disease = A₂A Bart’s H
+
+**เติมให้ครบ** · BM30 Lab (Hb typing → genotype) · 📖 L7 หน้า 15–16, 20–21",ข้อสอบเก่า L7 BM30 เติมให้ครบ,,l7/15,
+"A 30-year-old woman with severe aplastic anemia receives anti-thymocyte globulin (ATG). Twelve days later she develops fever, urticaria and rash.
+
+**What is the cause of her symptoms?**
+A. Cyclosporine toxicity
+B. Anaphylaxis
+C. Neisserial infection
+D. Serum sickness
+E. Aplastic crisis","**D. Serum sickness**
+ATG เป็นโปรตีนจากสัตว์ → ร่างกายสร้าง antibody → **serum sickness เกิดช้า 1–2 สัปดาห์** Anaphylaxis เกิดเป็นนาทีหลังได้ยา
+
+**เติมให้ครบ** · BM31 ข้อ 57 · 📖 L10 หน้า 21 (ระยะเวลาที่เกิดเป็นความรู้ทั่วไป ไม่ได้เขียนในสไลด์)",ข้อสอบเก่า L10 BM31 เติมให้ครบ,,l10/21,
+"A 60-year-old man presents with pallor and glossitis but is otherwise normal. CBC: Hb 10.2 g/dL, MCV 70 fL, WBC 9,000/mm³ with a normal differential, platelets 350,000/mm³. His serum ferritin is markedly decreased.
+
+**Which of the following medications is the most appropriate for this patient?**
+A. Ferrous sulfate
+B. Prednisolone
+C. Folate
+D. Deferoxamine
+E. Erythropoietin","**A. Ferrous sulfate**
+Ferritin ต่ำ + microcytic = **IDA → oral iron** Hb 10.2 อาการคงที่จึงไม่ต้องให้เลือด อย่าลืมหาสาเหตุ: ชายสูงอายุต้องสงสัย **GI bleeding/cancer** ก่อน
+
+**โจทย์เดิม** · BM28 ข้อ 51, BM30 (ferrous sulfate) · 📖 L10 หน้า 7–8; L5.1 หน้า 27",ข้อสอบเก่า L10 BM30 BM28 โจทย์เดิม,,l10/7,
+"A 25-year-old woman has had fever for 2 weeks. Five days later she develops pallor, jaundice and hepatomegaly. CBC: Hb 10.5 g/dL, WBC 8,000/mm³, platelets 240,000/mm³. PBS: normochromia, anisocytosis 1+, microcyte few, spherocyte 2+, polychromasia 2+. Direct Coombs’ test is positive.
+
+**Which of the following medications is the most appropriate for this patient?**
+A. Cobalamin
+B. Hydroxychloroquine
+C. Eculizumab
+D. Folate
+E. Prednisolone","**E. Prednisolone**
+Spherocyte + DAT บวก = **warm AIHA → corticosteroid** เป็น first-line; eculizumab = PNH; folate เป็นแค่ตัวเสริม
+
+**โจทย์เดิม** · BM28 ข้อ 52 · 📖 L10 หน้า 28; L6.1 หน้า 76",ข้อสอบเก่า L10 BM28 โจทย์เดิม,,l10/28,
+"A 45-year-old woman has hypertension, chronic kidney disease and chronic anemia for 8 months. PE: moderate pallor, no jaundice, liver and spleen not palpable, no lymphadenopathy. CBC: low Hb and Hct, normal WBC and platelets. Serum ferritin is high; serum iron, TIBC and transferrin saturation are normal. Creatinine is high.
+
+**What is the most appropriate management?**
+A. Folic acid
+B. Blood transfusion
+C. Intravenous iron
+D. Erythropoietin
+E. Prednisolone","**D. Erythropoietin**
+CKD → ไตสร้าง EPO ไม่พอ = **renal anemia** เหล็กพอแล้ว (TSAT ปกติ) จึงให้ **ESA** เป้า Hb 10–11.5 และต้องคุมความดันเพราะ ESA ทำให้ BP สูงขึ้นได้
+
+**โจทย์เดิม** · BM30 ข้อ 57 · 📖 L10 หน้า 32–34; L5.2 หน้า 25",ข้อสอบเก่า L10 BM30 โจทย์เดิม,,l10/32,
+"A 55-year-old man with type 2 diabetes mellitus presents with high fever, severe pain and a swollen right leg. CBC: Hb 14 g/dL, Hct 42%, WBC 5,000/µL (neutrophil 60%, band form 20%, metamyelocyte and myelocyte 2%), platelets 200,000/µL. He is diagnosed with necrotizing fasciitis.
+
+**What would be present in his laboratory results?**
+A. Toxic granulation in neutrophils
+B. Decreased LAP score
+C. Basophilia
+D. Cells with Auer rods
+E. Philadelphia chromosome","**A. Toxic granulation in neutrophils**
+Severe infection → **left shift + toxic granulation** Auer rod = AML; LAP ต่ำ, Ph chromosome, basophilia = CML
+ตัวเลือกที่จำกันมาไม่มีข้อใดถูกเลย จึงเติม toxic granulation แทนตัวเลือก “JAK pathway mutation?” ที่ผู้จดเองก็ไม่แน่ใจ
+
+**แก้แล้ว** · BM31 ข้อ 60 · 📖 L8 หน้า 15, 19, 37",ข้อสอบเก่า L8 BM31 แก้แล้ว,,l8/15,
+"A 50-year-old man has pharyngeal erythema and maxillary sinus tenderness. CBC: Hb 10.1 g/dL, platelets 240,000/µL, WBC 75,000/µL (PMN 70%, band form 8%). The Philadelphia chromosome is present.
+
+**Which additional finding is expected?**
+A. Basophilia
+B. Atypical lymphocytes > 20%
+C. Absolute neutropenia
+D. Lymphopenia with Reed-Sternberg cells
+E. Very high LAP score","**A. Basophilia**
+WBC สูงมาก + ติดเชื้อ ชวนให้ตอบ leukemoid แต่ **Ph chromosome t(9;22) = CML** → basophilia, splenomegaly, LAP ต่ำมาก
+
+**เติมให้ครบ** · BM28 ข้อ 56 · 📖 L8 หน้า 19, 25",ข้อสอบเก่า L8 BM28 เติมให้ครบ,,l8/19,
+"A 35-year-old man has *Streptococcus suis* infection. CBC: Hb 14 g/dL, platelets 200,000/µL, WBC 15,000/µL (PMN 70%, band form 18%). The arrow points to a finding in his neutrophil.
+
+**What is this structure made of?**
+A. Phagocytic vacuoles
+B. Rough endoplasmic reticulum and free ribosomes
+C. Immature azurophilic granules
+D. Nuclear remnants
+E. Fused lysosomal granules","**B. Rough endoplasmic reticulum and free ribosomes**
+ปื้นฟ้าเทาที่ขอบ cytoplasm = **Döhle body** (RER + free ribosome) พบใน severe infection, burn, chemotherapy, pregnancy ส่วน immature azurophilic granules = toxic granulation
+
+**เติมให้ครบ** · BM28 ข้อ 57, BM30 Lab (Döhle body) · 📖 L8 หน้า 35–37",ข้อสอบเก่า L8 BM30 BM28 เติมให้ครบ,images/exam/bm30_008.jpg,l8/35,front
+"A 50-year-old man has fever and pneumonia. WBC is 62,000/µL with a shift to the left. His LAP score is very high, and the spleen is not palpable.
+
+**What is the most likely diagnosis?**
+A. Infectious mononucleosis
+B. Pseudoneutrophilia
+C. Leukemoid reaction
+D. Chronic myeloid leukemia
+E. Acute myeloid leukemia","**C. Leukemoid reaction**
+WBC > 50,000 + **LAP สูงมาก** + ม้ามไม่โต = **leukemoid reaction** CML: LAP ต่ำมาก ม้ามโต Ph+
+
+**เติมให้ครบ** · BM28 ข้อ 58 · 📖 L8 หน้า 17–19",ข้อสอบเก่า L8 BM28 เติมให้ครบ,,l8/17,
+"A 9-year-old boy often eats raw vegetables and walks barefoot. Stool examination shows parasite eggs.
+
+**Which finding is expected in his CBC?**
+A. Monocytosis
+B. Eosinophilia
+C. Neutrophilia
+D. Basophilia
+E. Lymphocytosis","**B. Eosinophilia**
+พยาธิ + allergy → **eosinophilia (> 500/µL)**; monocytosis = TB, malaria; basophilia = allergy, CML; lymphocytosis = virus, pertussis
+
+**โจทย์เดิม** · BM30 ข้อ 64 · 📖 L8 หน้า 23",ข้อสอบเก่า L8 BM30 โจทย์เดิม,,l8/23,
+"A patient with severe sepsis has a blood smear showing an average of 27 WBC per field (40×). Most are segmented and band neutrophils with toxic changes.
+
+**What are the estimated WBC count and the condition?**
+A. 5,400/µL, normal WBC count
+B. 540,000/µL, acute leukemia
+C. 54,000/µL, leukemoid reaction
+D. 27,000/µL, leukocytosis
+E. 54,000/µL, chronic myeloid leukemia","**C. 54,000/µL, leukemoid reaction**
+27 × 2,000 = **54,000/µL** เกิน 50,000 + เซลล์แก่เด่นและมี toxic change = **leukemoid reaction**
+
+**เติมให้ครบ** · BM30 Lab ข้อ 32 · 📖 L3.2 หน้า 1; L8 หน้า 11, 17, 19",ข้อสอบเก่า L8 BM30 เติมให้ครบ,images/exam/leukemoid.jpg,l3-2/1,front
+"A patient with septic shock has this neutrophil in the peripheral blood smear.
+
+**What are the dark coarse granules in this cell?**
+A. Major basic protein
+B. Histamine and heparin
+C. Immature or abnormal azurophilic granules
+D. Iron granules
+E. Aggregated ribosomes","**C. Immature or abnormal azurophilic granules**
+**Toxic granulation** = azurophilic (primary) granule ที่ยังไม่แก่ ติดสีเข้มหยาบ เพราะไขกระดูกเร่งส่งออกมา พบใน severe infection, inflammation, chemotherapy
+
+**เติมให้ครบ** · BM30 Lab (toxic granulation) · 📖 L8 หน้า 37–39",ข้อสอบเก่า L8 BM30 เติมให้ครบ,images/exam/bm30_007.jpg,l8/37,front
+"A 12-year-old girl with dengue hemorrhagic fever has 12% atypical lymphocytes in her blood smear.
+
+**Which of the following describes these cells?**
+A. Bilobed nucleus with orange-red granules
+B. Abundant basophilic cytoplasm indented by adjacent red cells
+C. Large cells with fine chromatin and Auer rods
+D. Small uniform cells with scant cytoplasm
+E. Cells with a nucleus of more than 6 lobes","**B. Abundant basophilic cytoplasm indented by adjacent red cells**
+**Atypical lymphocyte**: N:C ratio ต่ำ, cytoplasm มาก น้ำเงินเข้มที่ขอบ **เว้าตาม RBC ที่อยู่ติดกัน** หน้าตาหลากหลาย (heterogeneous) ถ้าเหมือนกันหมดให้นึกถึง leukemia
+
+**เติมให้ครบ** · BM31 ข้อ 65 · 📖 L9.2 หน้า 4, 8–9",ข้อสอบเก่า L9 BM31 เติมให้ครบ,images/exam/atyp1.jpg,l9/49,front
+"A 35-year-old man returns from Sierra Leone with fever, facial swelling and gum bleeding. He stayed in a house with multimammate rats. After recovery he has hearing loss.
+
+**What is the causative agent?**
+A. Yellow fever virus
+B. Lassa virus
+C. Ebola virus
+D. Crimean-Congo hemorrhagic fever virus
+E. Hantaan virus","**B. Lassa virus**
+**Multimammate rat (Mastomys) + deafness + West Africa = Lassa virus** (Arenaviridae)
+
+**เติมให้ครบ** · BM31 ข้อ 66 · 📖 L9.1 หน้า 16–17",ข้อสอบเก่า L9 BM31 เติมให้ครบ,,l9/16,
+"A 65-year-old farmer has high fever, nosebleeds, bruising and diarrhea. He was bitten by a tick 9 days ago. Platelets are 40,000/µL and WBC is 1,900/µL.
+
+**What is the most likely diagnosis?**
+A. Hantavirus pulmonary syndrome
+B. Infectious mononucleosis
+C. Dengue hemorrhagic fever
+D. Lassa fever
+E. Severe fever with thrombocytopenia syndrome (SFTS)","**E. Severe fever with thrombocytopenia syndrome (SFTS)**
+**Tick + ไข้สูง + platelet ↓ + WBC ↓ + GI symptoms = SFTS** (Dabie bandavirus) incubation 7–14 วัน เฉลี่ย 9 วัน
+
+**เติมให้ครบ** · BM31 ข้อ 67 · 📖 L9.1 หน้า 29–31",ข้อสอบเก่า L9 BM31 เติมให้ครบ,,l9/29,
+"Hantaviruses are divided into “Old World” and “New World” types.
+
+**Which of the following is a hallmark of New World hantavirus infection?**
+A. Severe hepatitis with jaundice
+B. Hemorrhagic rash and gum bleeding
+C. Acute renal failure requiring dialysis
+D. Permanent hearing loss
+E. Pulmonary edema with shortness of breath","**E. Pulmonary edema with shortness of breath**
+**New World → ปอด (HPS)**: Sin Nombre, deer mouse, mortality 38% **Old World → ไต (HFRS)**: Hantaan, Seoul, Puumala
+
+**เติมให้ครบ** · BM31 ข้อ 68 · 📖 L9.1 หน้า 19–23",ข้อสอบเก่า L9 BM31 เติมให้ครบ,,l9/19,
+"A 22-year-old woman presents with fever, headache, retro-orbital pain and a macular rash on the trunk, arms and legs. CBC: WBC 6,700/µL (neutrophil 60%, lymphocyte 20%, monocyte 16%, atypical lymphocyte 4%), platelets 65,000/µL.
+
+**Which laboratory result is most likely to be positive?**
+A. RT-PCR for hantavirus
+B. RT-PCR for yellow fever virus
+C. Specific IgM to JC virus
+D. NS1 antigen
+E. RT-PCR for SFTSV","**D. NS1 antigen**
+ปวดหลังตา + ผื่น + platelet ต่ำ + atypical lymphocyte = **dengue → NS1 antigen** ตรวจพบได้ตั้งแต่ระยะไข้ ออกซ้ำทั้ง 3 ปี
+
+**โจทย์เดิม** · BM31 ข้อ 70, BM30 ข้อ 65, BM28 ข้อ 64 · 📖 L9.1 หน้า 35–36; L9.2 หน้า 4 (NS1 เป็นความรู้เสริม ไม่ได้เขียนเป็นตัวหนังสือในสไลด์)",ข้อสอบเก่า L9 BM31 BM30 BM28 โจทย์เดิม,,l9/35,
+"Several cases of hemorrhagic fever with renal syndrome are reported in a district.
+
+**What is the primary strategy to prevent hantavirus infection?**
+A. Mosquito control
+B. Vaccination of livestock
+C. Rodent control
+D. Tick repellent
+E. Avoiding contact with fruit bats","**C. Rodent control**
+Hantavirus มาจาก aerosol ของ **ปัสสาวะ มูล น้ำลายหนู → คุมหนู** ยุง = dengue/yellow fever, เห็บ = CCHF/SFTS, ค้างคาว = Ebola/Marburg
+
+**เติมให้ครบ** · BM28 ข้อ 62 · 📖 L9.1 หน้า 19–21",ข้อสอบเก่า L9 BM28 เติมให้ครบ,,l9/19,
+"An outbreak in Africa causes fever, profuse watery diarrhea and severe bleeding. The case fatality rate is more than 70%, and the disease spreads through body fluids of patients and corpses.
+
+**Which virus is the most likely cause?**
+A. Lassa virus
+B. Dengue virus
+C. Ebola virus
+D. Puumala virus
+E. Yellow fever virus","**C. Ebola virus**
+**Ebola: fatality 50–90%** ติดจาก body fluid และศพ เทียบกับ Lassa 1% (admit 15–20%), Marburg 25%, yellow fever 15–30%, dengue 1–5%
+
+**เติมให้ครบ** · BM28 ข้อ 63, BM30 ข้อ 70 · 📖 L9.1 หน้า 17, 36, 39–42",ข้อสอบเก่า L9 BM30 BM28 เติมให้ครบ,,l9/17,
+"A mountain climber in Korea slept in an old hut for several nights. Two weeks later he develops fever, back pain, low blood pressure and acute kidney failure.
+
+**What is the reservoir of this disease?**
+A. Tick
+B. Bat
+C. Mosquito
+D. Rat
+E. Human","**D. Rat**
+ไข้ + **ไตวายเฉียบพลัน** = **HFRS** (Old World hantavirus) ได้จากการสูดฝุ่นที่ปนฉี่/มูล **หนู**
+
+**เติมให้ครบ** · BM30 ข้อ 66 · 📖 L9.1 หน้า 20",ข้อสอบเก่า L9 BM30 เติมให้ครบ,,l9/20,
+"A 36-year-old man has fever, muscle aches and shortness of breath. He recently cleaned an old, unused cabin. Chest X-ray reveals bilateral pulmonary edema, and laboratory tests confirm Sin Nombre hantavirus.
+
+**Which of the following would have been the most appropriate prevention?**
+A. Sleeping under a mosquito net
+B. Receiving a hantavirus vaccine
+C. Using insect repellent
+D. Taking antiviral medication before cleaning
+E. Wearing a mask when cleaning rodent-infested areas","**E. Wearing a mask when cleaning rodent-infested areas**
+เชื้อมา **ทางอากาศ** จากฉี่/มูล deer mouse ที่ฟุ้งขณะกวาด → ลดการสูดและเลี่ยงหนู ไม่มีแมลงเป็นพาหะ และไม่ติดจากคนสู่คน
+
+**แก้แล้ว** · BM30 ข้อ 67 · 📖 L9.1 หน้า 22–23",ข้อสอบเก่า L9 BM30 แก้แล้ว,,l9/22,
+"A 40-year-old woman in Nigeria inhaled dust containing secretions of multimammate rats and developed hemorrhagic fever. She survived.
+
+**What is the most common complication in survivors of this disease?**
+A. Blindness
+B. Deafness
+C. Liver failure
+D. Pulmonary fibrosis
+E. Renal failure","**B. Deafness**
+Lassa fever: **deafness** เป็นภาวะแทรกซ้อนที่พบบ่อยที่สุด และหลายรายเป็นถาวร
+
+**เติมให้ครบ** · BM30 ข้อ 68 · 📖 L9.1 หน้า 17",ข้อสอบเก่า L9 BM30 เติมให้ครบ,,l9/17,
+"A 10-year-old boy has had high fever for 4 days. Platelets are 70,000/µL. The cell shown is 15 µm, with a low N:C ratio and cytoplasm that is darker at the periphery.
+
+**Which of the following is this cell?**
+A. Monocyte
+B. Small lymphocyte
+C. Metamyelocyte
+D. Atypical lymphocyte
+E. Lymphoblast","**D. Atypical lymphocyte**
+แยกให้ออก 3 ตัว: **ATL** cytoplasm น้ำเงินเข้มที่ขอบ เว้าตาม RBC; **monocyte** cytoplasm เทาฟ้าสม่ำเสมอ มี vacuole nucleus รูปไต; **small lymphocyte** cytoplasm นิดเดียว โรคในข้อนี้คือ dengue
+
+**เติมให้ครบ** · BM30 Lab ข้อ 33 · 📖 L9.2 หน้า 6, 8–9",ข้อสอบเก่า L9 BM30 เติมให้ครบ,images/exam/atyp3.jpg,l9/51,front
+"An 18-year-old student has fever, sore throat and enlarged cervical lymph nodes. Atypical lymphocytes are 30%.
+
+**What is the cause of this disease, and how is it transmitted?**
+A. SFTS virus, tick bite
+B. Hantaan virus, rodent excreta
+C. Epstein-Barr virus, saliva
+D. Dengue virus, mosquito bite
+E. Ebola virus, body fluids of bats","**C. Epstein-Barr virus, saliva**
+Triad **fever + pharyngitis + lymphadenopathy** + ATL > 20% = **infectious mononucleosis (EBV)** = kissing disease ติดทางน้ำลาย
+
+**เติมให้ครบ** · BM30 Lab ข้อ 34 · 📖 L9.2 หน้า 5",ข้อสอบเก่า L9 BM30 เติมให้ครบ,,l9/50,
