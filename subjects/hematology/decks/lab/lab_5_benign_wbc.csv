@@ -1,0 +1,121 @@
+"front","back","tags","image","slide","show"
+"**A:** จงบอกว่า WBC ชนิดใดสูงในภาพ A–E
+**B:** ภาพ F คือเซลล์อะไร","**A)** A = **Neutrophilia** · B = **Lymphocytosis** · C = **Eosinophilia** · D = **Monocytosis** · E = **Basophilia**
+**B) Atypical lymphocyte**
+*Lab 5 · รูปภาพประกอบ · หน้า 10 ในไฟล์รวม*","Lab5 benign-WBC WBC-morphology","images/lab/l5_wbc6.jpg","lab-5/10","front"
+"ชายอายุ 35 ปี ไข้ ปวดท้องน้อยด้านขวา กดเจ็บ RLQ **WBC 18,100** Neutrophil 93%, Band 5%, Mono 2%, CRP 85
+**A:** มีภาวะ neutrophilia หรือไม่ จงคำนวณ
+**B:** จงบอกสาเหตุ 3 ข้อ","**A) มี**: ANC = 18,100 × (93 + 5)/100 = **17,738 /µl** (> 7,500)
+**B) Acute / chronic infection** · **Toxic agents** (ตะกั่ว, พิษแมลง) · **Metabolic** (uremia, gout, diabetic acidosis) · **Tissue necrosis** (burn, trauma, หลังผ่าตัด) · **Acute hemorrhage / hemolysis**
+*Lab 5 · ใบรายงานผล · หน้า 27 ในไฟล์รวม*","Lab5 benign-WBC neutrophilia calculation case","images/lab/l5_neutro.jpg","lab-5/27","front"
+"**A:** จงบอกความผิดปกติของ neutrophil ในภาพ A, B, C
+**B:** บ่งถึงภาวะใด","**A)** A = **Toxic granulation** · B = **Cytoplasmic vacuoles** · C = **Döhle body** (ลูกศรชี้)
+**B)** **การติดเชื้อ** หรือมี **toxic agents** ต่อ neutrophil
+*Lab 5 · รูปภาพประกอบ · หน้า 13 ในไฟล์รวม*","Lab5 benign-WBC toxic-change neutrophil","images/lab/l5_toxic3.jpg","lab-5/13","front"
+"**A:** granules หยาบใน neutrophil เรียกว่าอะไร พบในเซลล์ชนิดใด
+**B:** คือ granules ชนิดใด","**A) Toxic granulation** พบใน **neutrophil** (ทั้งตัวแก่และตัวอ่อน)
+**B) Primary (non-specific) granules** ที่ใหญ่และหยาบขึ้น
+*Lab 5 · รูปภาพประกอบ · หน้า 13 ในไฟล์รวม*","Lab5 benign-WBC toxic-change neutrophil","images/lab/l5_toxic.jpg","lab-5/13","front"
+"**A:** ลูกศรชี้อะไรใน cytoplasm ของ neutrophil
+**B:** จงบอกลักษณะ (ขนาด สี ตำแหน่ง)
+**C:** Electron microscope พบว่าเป็นอะไร","**A) Döhle body**
+**B)** ประมาณ **2 µm** **สีฟ้าจางหรือฟ้าเทา** รูปกระสวยหรือรี มัก**ชิดขอบเซลล์**
+**C)** Aggregate ของ **ribosome** (พบในภาวะเดียวกับ toxic granulation)
+*Lab 5 · รูปภาพประกอบ · หน้า 15 ในไฟล์รวม*","Lab5 benign-WBC toxic-change neutrophil","images/lab/l5_dohle2.jpg","lab-5/15","front"
+"ผู้ป่วยไส้ติ่งแตก เยื่อบุช่องท้องอักเสบ **WBC 62,000** Neutrophil 58, Band 25, Metamyelocyte 8, Myelocyte 4% toxic granulation 3+ **LAP score 240, BCR::ABL1 negative**
+**A:** จัดเป็นภาวะใด เพราะเหตุใด
+**B:** แยกจาก **CML** อย่างไร","**A) Leukemoid reaction**: WBC > **50,000** และมี **left shift** (ตัวอ่อน: band, metamyelocyte, myelocyte) จาก infection
+**B)** Leukemoid: **LAP score สูง**, **Philadelphia chromosome negative**, มีแหล่งติดเชื้อ
+CML: LAP score **ต่ำ**, **BCR::ABL1 positive**
+*Lab 5 · ใบรายงานผล · หน้า 28 ในไฟล์รวม*","Lab5 benign-WBC leukemoid CML case","images/lab/l5_leuk40.jpg","lab-5/28","front"
+"**A:** ภาพ A (ลูกศร) คือความผิดปกติใด
+**B:** ภาพ B คืออะไร พบในโรคใด","**A) Pelger-Huët anomaly**: neutrophil มีนิวเคลียส **2 lobes** (hyposegmented)
+**B) Hypersegmented neutrophil** (≥ 6 lobes) พบใน **Megaloblastic anemia**
+*Lab 5 · รูปภาพประกอบ · หน้า 16 ในไฟล์รวม*","Lab5 benign-WBC neutrophil","images/lab/l5_nucleus.jpg","lab-5/16","front"
+"ชายอายุ 28 ปี ไข้สูงเฉียบพลัน ปวดเมื่อยตัว ไอแห้ง **Influenza A positive** **WBC 13,500, Lymphocyte 73%**
+**A:** จงคำนวณ absolute lymphocyte count และแปลผล
+**B:** จงบอกโรคที่ทำให้เกิดภาวะนี้ 3 โรค","**A)** 13,500 × 73/100 = **9,855 /µl** = **Lymphocytosis** (> 4,000)
+**B) Viral infection** · **Pertussis** · **Infectious mononucleosis** · **Tuberculosis** · CLL / ALL
+*Lab 5 · ใบรายงานผล · หน้า 29 ในไฟล์รวม*","Lab5 benign-WBC lymphocytosis calculation case","images/lab/l5_lympho.jpg","lab-5/29","front"
+"จงบอกชื่อเซลล์สาย lymphoid ในภาพ A–F","A = **Lymphoblast** (เห็น nucleolus chromatin ละเอียด)
+B = **Prolymphocyte**
+C = **Large lymphocyte** (cytoplasm มาก มี azurophilic granules)
+D = **Small lymphocyte** (cytoplasm น้อยมาก)
+E = **Atypical lymphocyte, plasmacytoid**
+F = **Atypical lymphocyte, monocytoid**
+*Lab 5 · รูปภาพประกอบ · หน้า 23 ในไฟล์รวม*","Lab5 benign-WBC lymphocyte atypical-lymphocyte","images/lab/l5_lymph6.jpg","lab-5/23","front"
+"เกษตรกรชาย 45 ปี ภาคอีสาน **เดินเท้าเปล่าในนา** ผื่นคันเคลื่อนที่ตามผิวหนัง ท้องเสียสลับท้องผูก IgE สูง พบตัวอ่อนพยาธิในอุจจาระ **WBC 28,500, Eosinophil 54%**
+**A:** จงคำนวณ absolute eosinophil count และแปลผล
+**B:** น่าจะติดเชื้ออะไร
+**C:** จงบอกสาเหตุอื่น 2 ข้อ","**A)** 28,500 × 54/100 = **15,390 /µl** = **Eosinophilia** (> 500)
+**B)** ***Strongyloides*** (parasitic infection)
+**C) Allergy** (หืด, แพ้ฝุ่นละออง) · **Chronic skin disease**
+*Lab 5 · ใบรายงานผล · หน้า 30 ในไฟล์รวม*","Lab5 benign-WBC eosinophilia calculation case","images/lab/l5_eosino.jpg","lab-5/30","front"
+"ชายอายุ 52 ปี ไข้ต่ำ เหงื่อออกกลางคืน น้ำหนักลด ไอเรื้อรัง **โพรงที่ปอดกลีบบนขวา Sputum AFB 2+** **WBC 20,700, Monocyte 30%**
+**A:** จงคำนวณ absolute monocyte count และแปลผล
+**B:** โรคในผู้ป่วยรายนี้คืออะไร
+**C:** จงบอกสาเหตุอื่น 3 ข้อ","**A)** 20,700 × 30/100 = **6,210 /µl** = **Monocytosis** (> 800)
+**B) Tuberculosis**
+**C) Subacute bacterial endocarditis** · **Malaria** · **Collagen vascular disease** (SLE, RA) · Hodgkin's disease · monocytic leukemia · ระยะฟื้นจากโรคติดเชื้อ
+*Lab 5 · ใบรายงานผล · หน้า 31 ในไฟล์รวม*","Lab5 benign-WBC monocytosis calculation case","images/lab/l5_mono.jpg","lab-5/31","front"
+"**A:** WBC ที่มี granules สีเข้มเต็มเซลล์จนบังนิวเคลียสคืออะไร
+**B:** ถ้าพบมากเรียกว่าภาวะอะไร","**A) Basophil**
+**B) Basophilia** (ปกติพบเพียง 0–1%)
+
+• **Eosinophil:** granules **ส้มแดง** ใหญ่เท่ากัน **ไม่บังนิวเคลียส** มัก 2 lobes
+*Lab 5 · รูปภาพประกอบ · หน้า 12 ในไฟล์รวม*","Lab5 benign-WBC basophil","images/lab/l5_baso.jpg","lab-5/12","front"
+"ชายอายุ 17 ปี ไข้สูง 4 วัน ปวดกระบอกตา ไข้เริ่มลด พบ petechiae **tourniquet test positive** Hct 46% (พื้นฐาน 38%) **NS1 positive** platelet ต่ำ
+**A:** เซลล์ในภาพคืออะไร
+**B:** เป็นโรคใด
+**C:** Hct ที่สูงขึ้นบอกอะไร","**A) Atypical lymphocyte**
+**B) Dengue hemorrhagic fever (DHF)**
+**C) Hemoconcentration** จาก **plasma leakage** (เพิ่มขึ้น > 20%)
+
+• จำ: **atypical lymphocyte + platelet ต่ำ + Hct สูง**
+*Lab 5 · ใบรายงานผล · หน้า 32 ในไฟล์รวม*","Lab5 benign-WBC dengue atypical-lymphocyte case","images/lab/l5_atyp.jpg","lab-5/32","front"
+"หญิงอายุ 20 ปี ไข้ เจ็บคอมาก เพลีย 1 สัปดาห์ **palatine petechiae, pharyngeal exudate, cervical lymphadenopathy** WBC 12,000 (Lym 50%, **atypical 20%**) PLT 150,000
+**A:** เซลล์ในภาพคืออะไร
+**B:** วินิจฉัยโรคใด เกิดจากเชื้อใด","**A) Atypical lymphocyte**
+**B) Infectious mononucleosis (IM)** จาก **EBV** (เชื้ออื่นที่ให้ภาพคล้ายกัน = **CMV**)
+
+• **2 โรคไวรัสที่พบ atypical lymphocyte มาก = DHF และ IM** (IM: platelet มักปกติ, ต่อมน้ำเหลืองโต, เจ็บคอ)
+*Lab 5 · ใบรายงานผล · หน้า 33 ในไฟล์รวม*","Lab5 benign-WBC IM atypical-lymphocyte case","images/lab/l5_plasm.jpg","lab-5/33","front"
+"เซลล์ในทั้ง 4 ภาพเป็นชนิดเดียวกัน
+**A:** เซลล์อะไร แบบใด
+**B:** จงบอกลักษณะเด่น 3 ข้อ","**A) Atypical lymphocyte** แบบ **plasmacytoid**
+**B)** 1. **ใหญ่กว่า lymphocyte ปกติ** nucleus กลม/oval อยู่ด้านใดด้านหนึ่ง
+2. **Cytoplasm มาก สีฟ้าเข้ม** บริเวณชิด nucleus สีจางกว่า อาจมี vacuole
+3. **Chromatin เข้มเป็นจ้ำ** อาจเห็น nucleolus
+*Lab 5 · เอกสารประกอบการสอน · หน้า 7 ในไฟล์รวม*","Lab5 benign-WBC atypical-lymphocyte","images/lab/l5_plasm.jpg","lab-5/7","front"
+"**A:** เซลล์ทั้ง 4 ภาพคืออะไร แบบใด
+**B:** ขอบเซลล์หยักเพราะเหตุใด
+**C:** แยกจาก **monocyte** อย่างไร","**A) Atypical lymphocyte** แบบ **monocytoid**
+**B)** Cytoplasm มากจึง**หยักตาม RBC ที่อยู่ข้าง ๆ**
+**C)** Atypical lymphocyte มี **nuclear membrane ชัดกว่า**, **chromatin หยาบกว่า**, **azurophilic granules น้อย หยาบ อยู่เฉพาะที่** (monocyte = ละเอียด กระจายทั่ว)
+*Lab 5 · เอกสารประกอบการสอน · หน้า 7 ในไฟล์รวม*","Lab5 benign-WBC atypical-lymphocyte monocyte","images/lab/l5_monoc.jpg","lab-5/7","front"
+"ภาพนี้มี 2 เซลล์ (มุมบนขวา และมุมล่างซ้าย)
+**A:** เซลล์ใดคือ **atypical lymphocyte** เซลล์ใดคือ **monocyte**
+**B:** ดูจากอะไร","**A)** ล่างซ้าย = **Atypical lymphocyte** · บนขวา = **Monocyte**
+**B) Atypical lymphocyte:** ขอบเซลล์เรียบ cytoplasm **สีฟ้า/น้ำเงิน** chromatin หยาบเป็นจ้ำ
+**Monocyte:** nucleus เว้าไม่เป็นรูปร่าง chromatin โปร่ง cytoplasm **สีเทาจาง** granules ละเอียดทั่วเซลล์
+*Lab 5 · รูปภาพประกอบ · หน้า 24 ในไฟล์รวม*","Lab5 benign-WBC atypical-lymphocyte monocyte","images/lab/l5_v_mono.jpg","lab-5/24","front"
+"**Buffy coat** จากเลือดผู้ป่วย **DHF** จงบอกชื่อเซลล์หมายเลข 1, 2, 3","1 = **Monocyte**
+2 = **Atypical lymphocyte**
+3 = **Lymphocyte**
+*Lab 5 · รูปภาพประกอบ · หน้า 25 ในไฟล์รวม*","Lab5 benign-WBC dengue atypical-lymphocyte","images/lab/l5_buffy.jpg","lab-5/25","front"
+"**Question (อาจารย์):** จงบอกชื่อเซลล์หมายเลข 1 และ 2","1 = **Large lymphocyte** (cytoplasm ใส มี **azurophilic granules**)
+2 = **Atypical lymphocyte** (cytoplasm มาก สีฟ้า nucleus ชิดด้านหนึ่ง)
+
+*ไฟล์อาจารย์ไม่มีเฉลยข้อนี้ คำตอบนี้เทียบจากภาพตัวอย่างหน้า 23–24 ในไฟล์รวม Lab 5*
+*Lab 5 · รูปภาพประกอบ · หน้า 26 ในไฟล์รวม*","Lab5 benign-WBC atypical-lymphocyte","images/lab/l5_q1.jpg","lab-5/26","front"
+"**แบบฝึกหัด LAB 5:** WBC ชนิดใดสูงในภาวะต่อไปนี้ (จับคู่กับภาพ A–E)
+**1.** *Strongyloides* infection
+**2.** Bacterial pharyngitis
+**3.** Subacute bacterial endocarditis
+**4.** Pertussis
+**5.** Infectious mononucleosis","1 = **Eosinophil** (ภาพ C)
+2 = **Neutrophil** (ภาพ A)
+3 = **Monocyte** (ภาพ D)
+4 = **Lymphocyte** (ภาพ B)
+5 = **Lymphocyte** (ภาพ B, พบ atypical lymphocyte)
+*Lab 5 · ใบรายงานผล · หน้า 33 ในไฟล์รวม*","Lab5 benign-WBC WBC-causes","images/lab/l5_wbc6.jpg","lab-5/33","front"

@@ -10,7 +10,7 @@ pages (and its own saved progress). Every page has a **🏠 Home** button to com
 | Subject | Folder | Site |
 | --- | --- | --- |
 | 🦋 Endocrine System | `subjects/endocrine/` | `endocrine/index.html`, `endocrine/lectures.html`, `endocrine/notes.html` |
-| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L10) |
+| 🩸 Hematology | `subjects/hematology/` | `hematology/index.html`, `hematology/lectures.html`, `hematology/notes.html` (L1.1–L10, Lab 1–5) |
 | 💰 Finance (การเงินส่วนบุคคล) | `subjects/finance/` | `finance/index.html`, `finance/lectures.html`, `finance/notes.html` |
 
 - Subjects (name, Thai name, icon, colour, description, search hints) are listed in **`subjects.json`**, in Home-page order.
@@ -71,6 +71,19 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L8 Benign WBC disorders | 51 | 15 | 27 | 10 | 10 pages |
 | L9 VHF & atypical lymphocyte | 37 | 15 | 16 | 10 | 11 pages |
 | L10 Drug used in anemia | 57 | 20 | 24 | 12 | 12 pages |
+
+**🔬 Lab (written exam)** · `decks/lab/`, pictures in `images/lab/`. The lab exam is written, so these are picture flashcards with A/B parts and no choices.
+
+| Lab | Cards | File in the Lectures tab |
+| --- | --- | --- |
+| Lab 1 Bone marrow cells | 28 | 41 pages |
+| Lab 2 CBC, blood smear, IDA, AA, megaloblastic | 31 | 44 pages |
+| Lab 3 Hemolytic anemia & special tests | 30 | 52 pages |
+| Lab 4 Thalassemia, Hb typing, OF | 34 | 49 pages |
+| Lab 5 Benign WBC, atypical lymphocyte | 20 | 33 pages |
+| BM31 past lab exam (recalled) | 19 | cards belong to the lab they ask about |
+
+- Each lab file is the handout, then the lecturer's picture files, then the worksheet. Student name, ID, group, signatures and patient names are covered, and photos of the lab screen are cropped to the screen. Keep it that way when a file is replaced.
 
 - Notes also has a 8-page cram sheet for L1–L10 (ทวนก่อนสอบ); `decks/mock/` has five mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30), `l1_l9_mock_exam_4.csv` (22) and `l1_l10_mock_exam_5.csv` (20).
 - The **📚 ทบทวน** tab (`decks/review/`) has two 100-question sets: `set1_old_exam.csv` (recalled BM31, BM30 and BM28 questions, completed and checked against the slides; the back says which were filled in or corrected) and `set2_new_exam.csv` (new questions on other points of the slides). Like the mock exams, they are shown whole whatever lecture is chosen; the tag menu picks a lecture or a batch. Pictures: `images/exam/`.
