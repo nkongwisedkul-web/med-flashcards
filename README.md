@@ -60,7 +60,7 @@ for this repo only, with *Contents: Read and write* and *Actions: Read-only*. It
 | L9 VHF & atypical lymphocyte | 37 | 15 | 16 | 10 | 8 pages |
 | L10 Drug used in anemia | 57 | 20 | 24 | 12 | 11 pages |
 
-- Notes also has a 7-page cram sheet for L1–L10 (ทวนก่อนสอบ); `decks/mock/` has five mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30), `l1_l9_mock_exam_4.csv` (22) and `l1_l10_mock_exam_5.csv` (20).
+- Notes also has a 8-page cram sheet for L1–L10 (ทวนก่อนสอบ); `decks/mock/` has five mixed mock exams: `l1_l3_mock_exam_1.csv` (24 questions), `l1_l5_mock_exam_2.csv` (26), `l1_l9_mock_exam_3.csv` (30), `l1_l9_mock_exam_4.csv` (22) and `l1_l10_mock_exam_5.csv` (20).
 - The **📚 ทบทวน** tab (`decks/review/`) has two 100-question sets: `set1_old_exam.csv` (recalled BM31, BM30 and BM28 questions, completed and checked against the slides; the back says which were filled in or corrected) and `set2_new_exam.csv` (new questions on other points of the slides). Like the mock exams, they are shown whole whatever lecture is chosen; the tag menu picks a lecture or a batch. Pictures: `images/exam/`.
 - One notes PDF can cover several lectures: `tools/add_notes.py --covers l4,l5-1` writes `covers` in `notes.json`, and cards of those lectures link to it.
 - The contact slides of L5.2, L5.3, L6 and L9 are left out of the Lectures tab.
